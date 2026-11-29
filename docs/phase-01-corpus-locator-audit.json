@@ -1,0 +1,456 @@
+{
+  "date": "2026-11-29",
+  "method": "Normalize single displayed timestamp range tied to a single explicit Index range using supplied CSV Start/End; not semantic validation of all evidence",
+  "changes": [
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 7,
+      "old": "00:00–00:43",
+      "new": "00:00:00.000–00:00:45.080",
+      "indices": [
+        1,
+        26
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 8,
+      "old": "00:43–05:59",
+      "new": "00:00:43.480–00:06:03.840",
+      "indices": [
+        27,
+        203
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 10,
+      "old": "09:52–15:27",
+      "new": "00:09:55.440–00:15:30.680",
+      "indices": [
+        335,
+        524
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 11,
+      "old": "15:27–20:11",
+      "new": "00:15:27.400–00:20:15.400",
+      "indices": [
+        524,
+        681
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 12,
+      "old": "20:11–22:32",
+      "new": "00:20:11.360–00:22:35.360",
+      "indices": [
+        681,
+        760
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 13,
+      "old": "22:32–25:30",
+      "new": "00:22:31.600–00:25:34.720",
+      "indices": [
+        760,
+        863
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/chapter-analysis.md",
+      "line": 14,
+      "old": "25:30–28:10",
+      "new": "00:25:30.720–00:28:10.200",
+      "indices": [
+        863,
+        950
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/findings.md",
+      "line": 5,
+      "old": "00:00–00:43",
+      "new": "00:00:00.000–00:00:45.080",
+      "indices": [
+        1,
+        26
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/findings.md",
+      "line": 6,
+      "old": "00:43–05:59",
+      "new": "00:00:43.480–00:06:03.840",
+      "indices": [
+        27,
+        203
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/findings.md",
+      "line": 7,
+      "old": "05:54–09:52",
+      "new": "00:05:54.600–00:09:59.880",
+      "indices": [
+        200,
+        335
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/findings.md",
+      "line": 8,
+      "old": "09:52–15:27",
+      "new": "00:09:55.440–00:15:30.680",
+      "indices": [
+        335,
+        524
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/findings.md",
+      "line": 9,
+      "old": "15:27–22:32",
+      "new": "00:15:27.400–00:20:15.400",
+      "indices": [
+        524,
+        681
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/findings.md",
+      "line": 10,
+      "old": "25:30–28:10",
+      "new": "00:25:30.720–00:28:10.200",
+      "indices": [
+        863,
+        950
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 7,
+      "old": "00:00–00:43",
+      "new": "00:00:00.000–00:00:45.080",
+      "indices": [
+        1,
+        26
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 8,
+      "old": "00:43–03:04",
+      "new": "00:00:43.480–00:03:04.920",
+      "indices": [
+        27,
+        102
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 9,
+      "old": "03:03–04:02",
+      "new": "00:03:03.239–00:04:02.680",
+      "indices": [
+        103,
+        134
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 10,
+      "old": "05:54–08:44",
+      "new": "00:05:54.600–00:08:44.520",
+      "indices": [
+        200,
+        292
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 11,
+      "old": "08:43–09:52",
+      "new": "00:08:43.039–00:09:51.040",
+      "indices": [
+        293,
+        330
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 12,
+      "old": "09:52–12:56",
+      "new": "00:09:55.440–00:12:53.960",
+      "indices": [
+        335,
+        436
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 13,
+      "old": "12:52–15:27",
+      "new": "00:12:52.560–00:15:28.760",
+      "indices": [
+        437,
+        523
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 14,
+      "old": "15:27–20:11",
+      "new": "00:15:27.400–00:20:13.280",
+      "indices": [
+        524,
+        680
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 15,
+      "old": "20:11–22:32",
+      "new": "00:20:11.360–00:22:33.000",
+      "indices": [
+        681,
+        759
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 16,
+      "old": "22:32–25:30",
+      "new": "00:22:31.600–00:25:32.720",
+      "indices": [
+        760,
+        862
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-002/paragraph-analysis.md",
+      "line": 17,
+      "old": "25:30–28:10",
+      "new": "00:25:30.720–00:28:10.200",
+      "indices": [
+        863,
+        950
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/chapter-analysis.md",
+      "line": 8,
+      "old": "00:55–01:55",
+      "new": "00:00:53.800–00:01:55.900",
+      "indices": [
+        29,
+        60
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/chapter-analysis.md",
+      "line": 9,
+      "old": "01:55–03:22",
+      "new": "00:01:54.500–00:03:23.992",
+      "indices": [
+        61,
+        107
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/chapter-analysis.md",
+      "line": 10,
+      "old": "03:22–05:37",
+      "new": "00:03:22.092–00:05:54.794",
+      "indices": [
+        108,
+        180
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/chapter-analysis.md",
+      "line": 11,
+      "old": "05:37–07:42",
+      "new": "00:05:53.094–00:07:41.995",
+      "indices": [
+        181,
+        238
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/chapter-analysis.md",
+      "line": 13,
+      "old": "08:30–09:17",
+      "new": "00:08:26.797–00:09:31.797",
+      "indices": [
+        264,
+        299
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/chapter-analysis.md",
+      "line": 14,
+      "old": "09:17–10:53",
+      "new": "00:09:13.497–00:10:53.098",
+      "indices": [
+        291,
+        343
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/findings.md",
+      "line": 5,
+      "old": "00:00–00:55",
+      "new": "00:00:00.200–00:00:57.400",
+      "indices": [
+        1,
+        29
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 7,
+      "old": "00:00–00:55",
+      "new": "00:00:00.200–00:00:53.800",
+      "indices": [
+        1,
+        27
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 8,
+      "old": "00:53–01:55",
+      "new": "00:00:53.800–00:01:55.900",
+      "indices": [
+        29,
+        60
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 9,
+      "old": "01:54–02:20",
+      "new": "00:01:54.500–00:02:18.492",
+      "indices": [
+        61,
+        72
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 10,
+      "old": "02:16–02:49",
+      "new": "00:02:16.992–00:02:47.092",
+      "indices": [
+        73,
+        87
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 11,
+      "old": "02:52–03:22",
+      "new": "00:02:52.592–00:03:23.992",
+      "indices": [
+        92,
+        107
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 12,
+      "old": "03:22–03:44",
+      "new": "00:03:22.092–00:03:44.692",
+      "indices": [
+        108,
+        118
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 13,
+      "old": "04:03–05:20",
+      "new": "00:04:05.694–00:05:20.094",
+      "indices": [
+        131,
+        162
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 14,
+      "old": "05:18–05:55",
+      "new": "00:05:18.294–00:05:54.794",
+      "indices": [
+        163,
+        180
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 15,
+      "old": "05:53–07:02",
+      "new": "00:05:53.094–00:07:02.995",
+      "indices": [
+        181,
+        218
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 16,
+      "old": "07:01–07:42",
+      "new": "00:07:01.695–00:07:41.995",
+      "indices": [
+        219,
+        238
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 17,
+      "old": "07:40–08:30",
+      "new": "00:07:40.295–00:08:28.497",
+      "indices": [
+        239,
+        263
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 18,
+      "old": "08:26–09:29",
+      "new": "00:08:26.797–00:09:31.797",
+      "indices": [
+        264,
+        299
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 19,
+      "old": "09:29–10:02",
+      "new": "00:09:29.897–00:10:04.097",
+      "indices": [
+        300,
+        316
+      ]
+    },
+    {
+      "file": "research/corpus/CASE-003/paragraph-analysis.md",
+      "line": 20,
+      "old": "10:02–10:53",
+      "new": "00:10:02.097–00:10:53.098",
+      "indices": [
+        317,
+        343
+      ]
+    }
+  ]
+}

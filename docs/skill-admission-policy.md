@@ -17,3 +17,7 @@ Chỉ đề xuất khi có trách nhiệm lặp lại cần context/tool/quyền
 ## Tài sản tri thức
 
 Knowledge cần claim verified có phạm vi/ngày; pattern giữ hypothesis; framework cần tổng hợp nhiều pattern và nhu cầu thực tế, so với checklist đơn giản. Tất cả có counterevidence và đường retire. Các README rỗng nghiệp vụ là admission contracts có mục đích, không phải implementation giả.
+
+## Lifecycle áp dụng cho discovery Phase 01
+
+Phase 01 dùng Observed, Candidate, Hypothesis, Experiment-supported, Inconclusive, Rejected theo master task. Các nhãn này ghi rõ là quan sát cấu trúc, giả thuyết hoặc kết quả experiment trong scope; không tự tương đương Validated-in-scope hoặc admission production. Giữ trạng thái gốc Phase 00 trong hồ sơ lịch sử; catalog Phase 01 có evidence map riêng. EXP-002 kiểm workflow bundle và EXP-003 kiểm research packet, chưa isolate sáu patterns nên không tự nâng chúng từ điểm trung bình tốt. Phase 01 vẫn không cho phép tạo production agents/skills, kể cả khi một candidate đáp ứng một phần ngưỡng xem xét ở trên.

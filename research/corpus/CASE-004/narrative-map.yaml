@@ -59,7 +59,7 @@ causal_edges:
     label: "Joe's family/bonus stakes illustrate cost of quota dependence"
   - from: S9
     to: S9
-    label: "one out-of-period transaction is excluded, leaving 129; Bob's valid final sale remains counted and pays off opening number"
+    label: "one transaction is excluded from October’s tally (reason not stated), leaving 129; Bob's valid final sale remains counted and pays off opening number"
 unresolved:
   - "Dealer, manufacturer and interview claims not independently corroborated"
   - "Industry-wide margins and job counts require source audit and population context"

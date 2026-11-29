@@ -19,3 +19,7 @@ Mô phỏng kinh tế không phải nghiên cứu thị trường hay tư vấn 
 ## Quyền và truy cập
 
 File được người dùng cung cấp là đầu vào được phép đọc cho yêu cầu này; không suy ra quyền tái phân phối toàn văn, train model hoặc công bố. Không mở rộng sang tài liệu/tài khoản ngoài task. Nguồn công khai không mặc định public domain. Chi tiết [source policy](source-verification-policy.md) và [ethics](research-ethics.md).
+
+## Extension được ủy quyền — Phase 01
+
+Master task mới cho phép Phase 01: corpus refinement, reverse engineering bốn cấp, cross-case patterns, dual evaluation/calibration, EXP-002/003, narration review, playbook thử nghiệm và FLAGSHIP-001. Xem [execution plan](phase-01-execution-plan.md). Quy định “không tự triển khai Phase 01” ở phần Phase 00 chỉ chặn hành động khi chưa được giao; hiện đã có yêu cầu rõ. Vẫn cấm production agents/skills, runtime orchestration, frontend/backend và mọi khâu hình ảnh/âm thanh/sản xuất phim. Dừng sau Phase 01.

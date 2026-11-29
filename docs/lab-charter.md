@@ -23,3 +23,7 @@ Quyết định nhỏ, đảo ngược được: owner xử lý trong scope. Tra
 Một dossier đủ dùng có câu hỏi, phạm vi, nguồn/quyền/trạng thái, findings có locator, phản chứng, claim ledger, hạn chế và bước tiếp theo. Một script đạt bàn giao có causal chain/chronology nhất quán, mọi claim vật chất được hỗ trợ hoặc gắn SIMULATION, đáp ứng brief, có editorial review và không còn critical failure mở. Điểm cao không thay fact-check hoặc business acceptance.
 
 Phase 00 hoàn thành thực thi khi deliverables yêu cầu tồn tại, checks đã chạy được ghi, phần blocked/not-run không bị gọi là pass, báo cáo và Git có thể review. Điều này chưa phải user acceptance. Dừng sau bàn giao.
+
+## Ủy quyền Phase 01
+
+Người dùng đã chấp nhận Foundation tại baseline a0edf29 và giao Phase 01. Mission hiện hành: nghiên cứu nhiều tác giả, kiểm khả năng tự thiết kế hành trình từ dữ liệu mở, đánh giá độ sâu research, biên tập narration và hoàn thành một flagship có critique/revision. Execution plan và acceptance tại [Phase 01](phase-01-execution-plan.md); không tự mở Phase 02. Các mô tả Phase 00 ở trên là phạm vi lịch sử, không thu hồi ủy quyền mới.

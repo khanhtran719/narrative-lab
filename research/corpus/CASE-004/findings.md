@@ -6,7 +6,7 @@
 - **SOURCE | Act Three lines 378–447:** Bob's lead access and misunderstanding of a tacit handoff rule generate a failed sale; narrator frames this as opaque process/experience gap, not only lack of motivation.
 - **SOURCE | Act Four lines 452–454, 596–689:** pay thresholds explain incentives; Jason's drive coexists with stress and relationship cost. Do not generalize these wages or family experiences beyond the case.
 - **SOURCE | Act Five lines 744–799 and 892–1002:** inventory count, inspection, finance and insurance dependencies create compounding failure modes.
-- **SOURCE | Act Ten lines 1543–1738:** near-target count is corrected, deal terms worsen to regain 129, and next-day verification removes one transaction outside the month from an apparent 130, leaving exactly 129. Bob's final valid sale remains counted and helps meet the quota; transcript does not identify Bob as the excluded transaction.
+- **SOURCE | Act Ten lines 1543–1738:** near-target count is corrected, deal terms worsen to regain 129, and next-day verification removes one transaction from October’s tally (reason not stated in the transcript) from an apparent 130, leaving exactly 129. Bob's final valid sale remains counted and helps meet the quota; transcript does not identify Bob as the excluded transaction.
 
 ## Interpretive mechanism to test later
 

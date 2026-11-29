@@ -8,3 +8,5 @@
 - Không có nhân vật/thử nghiệm thật hay source interview; không suy actor motives beyond generalized model.
 - Không suy audience retention, visual/editing/camera/sound from text.
 - Raw rights/redistribution unknown; không commit/publish file.
+
+Bổ sung quan sát văn bản: trong đoạn mô hình (Index108–180), narrator tự nhắc tên kênh Ếch Biết Tuốt. Điều này củng cố attribution do người dùng cung cấp ở mức SOURCE của file, vẫn chưa xác nhận URL video cụ thể, ngày phát hành hoặc alignment với kênh.

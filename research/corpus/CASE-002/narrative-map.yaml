@@ -38,7 +38,7 @@ segments:
   - id: M8
     locators: "Index 863-950; 25:30-28:10"
     function: "five future scenarios, retrospective support and uncertainty disclaimer"
-    unresolved: "forecast horizon, base rate, falsifiers, alternative scenarios"
+    unresolved: "claim-specific measurable criteria within broad stated horizons, base rates, falsifiers, alternative scenarios"
 edges:
   - from: M2
     to: M5

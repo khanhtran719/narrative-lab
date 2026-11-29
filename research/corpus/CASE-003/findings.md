@@ -2,7 +2,7 @@
 
 ## Findings có locator
 
-- **SOURCE | Index 1–29, 00:00–00:55:** mở bằng novelty, cạnh tranh format và câu hỏi; sau đó làm rõ không phải mọi nhà hàng đã biến mất. Đây là cách giảm độ tuyệt đối của title.
+- **SOURCE | Index 1–29, 00:00:00.200–00:00:57.400:** mở bằng novelty, cạnh tranh format và câu hỏi; sau đó làm rõ không phải mọi nhà hàng đã biến mất. Đây là cách giảm độ tuyệt đối của title.
 - **SOURCE | Index 29–60:** giải thích cơ chế phục vụ/lợi thế và nêu conveyor cần đầu tư, vệ sinh, bảo trì. **INTERPRETATION:** benefit được cân sớm với cost.
 - **SOURCE | Index 61–107:** friction được nêu qua access món, seating nhóm, quality/price; không có phỏng vấn khách/survey trong transcript.
 - **SIMULATION | Index 131–180:** mô hình restaurant giả định. Phép tính khớp trong sai số làm tròn: 2,510 khách, gross ~750.49m; sau variable ~43% và fixed 390m còn ~37.8m; giảm 15 weekday customers/ngày tạo khoảng −18.5m.

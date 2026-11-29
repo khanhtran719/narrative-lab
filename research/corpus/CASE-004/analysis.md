@@ -2,7 +2,7 @@
 
 ## Cơ sở
 
-Đọc toàn bộ trang transcript chính thức 1,783 dòng. Publisher nói bản trang hiện là rerun ngày 2025-11-28; bên trong nêu reporting tại đại lý ở Long Island vào tháng 10-2013. Transcript có thể sai; không đối chiếu audio, không suy hiệu quả âm thanh. Locator là line numbers của trang + Act/prologue. Mọi số liệu/diễn biến là transcript claim, không dùng như dữ liệu đại diện toàn ngành.
+Đọc toàn bộ trang transcript chính thức 1,783 dòng. Publisher nói bản trang hiện là rerun ngày 2025-11-28; văn bản nêu reporting tại đại lý ở Long Island vào tháng 10; năm 2013 suy từ thời điểm episode gốc, chưa xác nhận riêng ở dòng transcript. Transcript có thể sai; không đối chiếu audio, không suy hiệu quả âm thanh. Locator là line numbers của trang + Act/prologue. Mọi số liệu/diễn biến là transcript claim, không dùng như dữ liệu đại diện toàn ngành.
 
 ## Macro
 
@@ -11,10 +11,10 @@
 - **POV:** Phóng viên kể/định hướng (Ira Glass, Sarah Koenig, Sean Cole, Brian Reed, Robyn Semien), xen lời trực tiếp từ nhân viên/khách hàng. Producer đôi khi thừa nhận góc nhìn, bias và nguồn gốc câu chuyện. Không phải narrator toàn tri.
 - **Hook:** Prologue giới thiệu Freddie qua lời kể và phản ứng được transcript biểu thị, sau đó đặt quota 129/128 cùng showroom vắng khách vào cuối tuần. Đây là mô tả chữ trên transcript; không suy về âm thanh, delivery hay ý đồ dựng. Mục tiêu cụ thể đặt stakes sớm.
 - **Cấu trúc:** Prologue; Act One dẫn nguồn khởi đầu story bằng coworker mua xe; Act Two giải thích cast và sales practice; Act Three theo Bob, nhân vật ít lead; Act Four dùng board/incentive để giới thiệu Jason; Act Five cho thấy điểm mạnh và giá cá nhân của top-seller; Act Six/Seven đưa deadline, Joe và gia đình; Act Eight theo chuỗi deal/operational failure; Act Nine dùng Manny để giải thích negotiation; Act Ten kết quota, đạt-đếm-sai/đạt lại và Bob có sale cuối.
-- **Act architecture:** Liên tục tăng deadline, từ quota tháng đến hai ngày cuối và ngày cuối; count tưởng đã vượt mục tiêu bị đối soát lại vì một giao dịch khác thuộc tháng trước. Sau đó deal concessions giúp đại lý quay lại quota. Ở đối soát cuối, một sale không thuộc tháng bị loại khỏi 130; Bob vẫn được tính là sale hợp lệ cuối cùng giúp dealer đạt đúng 129. Transcript không nói sale bị loại là của Bob. Đây là structure theo transcript, chưa audio-align.
+- **Act architecture:** Liên tục tăng deadline, từ quota tháng đến hai ngày cuối và ngày cuối; count tưởng đã vượt mục tiêu bị đối soát lại vì một giao dịch khác thuộc tháng trước. Sau đó deal concessions giúp đại lý quay lại quota. Ở đối soát cuối, một sale bị loại khỏi tally tháng 10 (lý do chưa rõ), từ 130 còn 129; Bob vẫn được tính là sale hợp lệ cuối cùng giúp dealer đạt đúng 129. Transcript không nói sale bị loại là của Bob. Đây là structure theo transcript, chưa audio-align.
 - **Conflict architecture:** Company vs quota threshold; dealer vs manufacturer-defined goal; salesperson vs manager/customer/peer; sales volume vs per-unit loss; income/bonus vs time/family; service/process complexity vs promised delivery. Xung đột không thuần villain: incentive khiến cả dealer chạy bán lỗ để đổi lấy aggregate bonus, nhưng chi phí rơi xuống nhiều người.
 - **Emotional progression:** hài/observational → cơ chế sales gây ngạc nhiên và ngờ vực → bối rối/thương Bob và Joe → hào hứng/nôn nóng với Jason → kiệt sức/lo âu khi nhiều deal vỡ → hy vọng quota → hụt bởi board error → cao trào hẹp rồi anticlimax → epilogue irony Bob sale chốt lại đúng 129. Diễn giải từ văn bản; không phải đo khán giả.
-- **Ending architecture:** Đối soát ngày sau gỡ “130” thành 129 vì một sale không thuộc kỳ tháng đó; Bob vẫn là người bán sale hợp lệ cuối giúp count đạt quota. Tension trả payoff bằng irony và reversal, nhưng không xác định Bob là giao dịch bị loại. Closure công việc không giải quyết được cost gia đình hoặc chu kỳ quota tháng tới.
+- **Ending architecture:** Đối soát ngày sau gỡ “130” thành 129 vì một sale bị loại khỏi tally tháng 10, lý do không được transcript nêu; Bob vẫn là người bán sale hợp lệ cuối giúp count đạt quota. Tension trả payoff bằng irony và reversal, nhưng không xác định Bob là giao dịch bị loại. Closure công việc không giải quyết được cost gia đình hoặc chu kỳ quota tháng tới.
 
 ## Characters and simulation
 
