@@ -1,0 +1,55 @@
+schema_version: "1.0"
+case_id: CASE-005
+title: "Tôi làm gì đằng sau ống kính?"
+creator_or_channel: "Người Trong Muôn Nghề (byline); phần giới thiệu ghi Andrew Bay Bổng / A Flying Andrew là người chia sẻ"
+source_url: "https://spiderum.com/bai-dang/Toi-lam-gi-dang-sau-ong-kinh-CRaSMbiy2inw"
+publication_date: "2022-08-25"
+publication_date_basis: "Spiderum page byline metadata"
+genres:
+  - "Vietnamese first-person career essay"
+  - "creative-work process explainer"
+duration_seconds: null
+duration_basis: "not_applicable; this is a written essay, not a video transcript"
+metadata_provenance:
+  - claim: "Title and byline"
+    source: "SRC-005"
+    locator: "page title/byline, web-render lines 7, 13-15"
+  - claim: "Introduction identifies Andrew Bay Bổng / A Flying Andrew as the contributor"
+    source: "SRC-005"
+    locator: "opening ¶P01, web-render line 16"
+transcript:
+  local_path: null
+  origin: null
+  sha256: null
+  bytes: null
+  encoding: null
+  row_count: null
+  time_coverage: null
+  overlaps_or_gaps: null
+  alignment_verified: false
+source_provenance:
+  received_or_accessed_date: "2026-11-29"
+  accessed_content: "Full article body and visible page metadata read on the publisher page; no raw text copied into the dossier."
+  access_failures: []
+rights:
+  status: "public page access observed; redistribution basis unknown"
+  basis: "Spiderum page was publicly readable; this does not establish republication or derivative-work permission."
+  allowed_operations:
+    - "read for this research task"
+    - "brief critical analysis with paragraph locators"
+  redistribution_allowed: false
+research_status: "admitted; full article read"
+analysis_status: "macro, chapter, selected important paragraph and written-language analyses completed; self-reported career and market claims not independently verified"
+findings:
+  - "F005-01"
+  - "F005-02"
+  - "F005-03"
+  - "F005-04"
+limitations:
+  - "L005-01"
+  - "L005-02"
+  - "L005-03"
+review:
+  reviewer: null
+  independence: "not independently reviewed in this task"
+  revision: "researcher draft 2026-11-29"

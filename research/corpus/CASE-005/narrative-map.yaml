@@ -1,0 +1,129 @@
+schema_version: "1.0"
+case_id: CASE-005
+revision: "researcher draft 2026-11-29"
+source_pointer: "https://spiderum.com/bai-dang/Toi-lam-gi-dang-sau-ong-kinh-CRaSMbiy2inw"
+source_sha256: null
+central_question:
+  text: "Một người đi từ sở thích làm nhạc sang nghề sản xuất video thế nào; công việc gồm những gì và người mới có thể bắt đầu ra sao?"
+  evidence_type: INTERPRETATION
+  locators:
+    - "Opening ¶P01-P02"
+    - "Headings and body ¶P03-P34"
+world_rules:
+  - id: WR1
+    text: "Bài tự thuật việc thực hành/vlog tạo cơ hội học kỹ năng và nhận dự án; đây là quan hệ do người kể hồi tưởng, không kiểm định nhân quả."
+    evidence_type: SOURCE
+    locator: "H1, ¶P05-P12"
+    external_verification: "not checked"
+  - id: WR2
+    text: "Một production team theo mô tả gồm khâu khách hàng/pre-production, on-set và hậu kỳ với nhiều vai trò."
+    evidence_type: SOURCE
+    locator: "H2, ¶P13-P26"
+    external_verification: "not checked; treat as this contributor's account, not universal staffing rule"
+  - id: WR3
+    text: "Cường độ và lịch dự án có thể gây mệt; người kể khuyến nghị chủ động giữ ngày nghỉ."
+    evidence_type: SOURCE
+    locator: "H2, ¶P27-P29"
+    external_verification: "not checked"
+  - id: WR4
+    text: "Làm việc tử tế/uy tín được người kể gắn với cơ hội việc làm; mức độ ổn định không được đo."
+    evidence_type: SOURCE
+    locator: "H3, ¶P34"
+    external_verification: "not checked"
+initial_state:
+  time: "Hồi cấp ba, theo tự thuật; không gán năm cụ thể"
+  resources:
+    - "Sở thích âm nhạc và khả năng tự thử quay/dựng, theo lời người kể"
+  knowledge:
+    - "Chưa nhận biết rõ mình thích sản xuất video"
+  goals:
+    - "Muốn âm nhạc được tiếp cận rộng hơn; động cơ được trình bày trong hồi tưởng"
+  constraints:
+    - "Người kể đánh giá mình không thể giỏi âm nhạc bằng nhiều người khác"
+chapters:
+  - id: C0
+    title: "Dẫn nhập"
+    start: "opening ¶P01"
+    end: "opening ¶P02"
+    row_indices: []
+    direct_or_interpreted: "prose paragraphs counted by researcher"
+    question: "Ai kể và vì sao câu chuyện về việc phía sau video đáng mở ra?"
+  - id: C1
+    title: "H1 — career arc"
+    start: "¶P03"
+    end: "¶P12"
+    row_indices: []
+    direct_or_interpreted: "direct source heading; paragraph IDs researcher-assigned"
+    question: "Thử nghiệm, học kỹ năng và cơ hội nào dẫn tới lựa chọn nghề?"
+  - id: C2
+    title: "H2 — workflow explainer"
+    start: "¶P13"
+    end: "¶P29"
+    row_indices: []
+    direct_or_interpreted: "direct source heading; paragraph IDs researcher-assigned"
+    question: "Ai làm gì và tổ chức công việc này có chi phí nào?"
+  - id: C3
+    title: "H3 — advice and risk"
+    start: "¶P30"
+    end: "¶P34"
+    row_indices: []
+    direct_or_interpreted: "direct source heading; paragraph IDs researcher-assigned"
+    question: "Người mới nên chuẩn bị thế nào và mức độ ổn định được lập luận ra sao?"
+transitions:
+  - id: T1
+    chapter: C1
+    before: "Âm nhạc là sở thích chính; làm video ban đầu là phương tiện tự làm nội dung."
+    options: ["tiếp tục chủ yếu làm nhạc", "phát triển năng lực video"]
+    motivation: "Người kể nói mình thích video và có hứng thú tự học liên tục."
+    decision: "Dần chuyển trọng tâm sang YouTube/video."
+    tradeoff: "Bớt làm nhạc; bài không định lượng cơ hội bị bỏ lỡ."
+    consequence: "Vlog và các dự án dần thành kinh nghiệm nghề."
+    after: "Có thêm kỹ năng, portfolio và job theo lời kể."
+    locator: "¶P03-P08"
+    causal_status: "SOURCE retrospective account; not independently tested"
+  - id: T2
+    chapter: C1
+    before: "Có kinh nghiệm video và cơ hội làm dự án ở nhiều môi trường."
+    options: ["ở lại châu Âu theo phương án được cân nhắc", "trở về Việt Nam"]
+    motivation: "Người kể nêu lo ngại an toàn ở Pháp và cảm nhận nhu cầu thương hiệu tại Việt Nam."
+    decision: "Về Việt Nam tháng 6/2019, theo bài."
+    tradeoff: "Bài không ghi so sánh doanh thu, an toàn, hay lựa chọn thay thế."
+    consequence: "Người kể nói team dần ổn định và có dự án quảng cáo/MV."
+    after: "Định vị nghề chuyển từ freelancer cá nhân sang điều phối team theo dự án."
+    locator: "¶P10-P12"
+    causal_status: "SOURCE self-report; rationale and outcome not independently verified"
+  - id: T3
+    chapter: C2
+    before: "Có nhóm cộng tác viên tự do theo dự án."
+    options: ["giao một số khâu cho cộng tác viên", "tự làm/quản lý khâu trong khả năng"]
+    motivation: "Người kể nói muốn bảo đảm chất lượng đầu ra."
+    decision: "Chọn người cho vị trí quan trọng và quản lý các khâu."
+    tradeoff: "Kiểm soát chất lượng đi cùng trách nhiệm điều phối/công việc cá nhân."
+    consequence: "Lịch kết hợp khách hàng, on-set, hậu kỳ và giấy tờ."
+    after: "Sức khỏe và ngày nghỉ thành ràng buộc rõ."
+    locator: "¶P13-P14, ¶P26-P29"
+    causal_status: "SOURCE process account plus INTERPRETATION"
+setup_payoffs:
+  - id: SP1
+    setup_locator: "Opening ¶P01-P02; C1 ¶P03-P08"
+    payoff_locator: "C3 ¶P30-P33"
+    interpretation: "Lời mời thử biến thành lời khuyên trải nghiệm/thực hành; chưa có kiểm tra tác động tới người đọc."
+    alternative: "Có thể đây là cấu trúc phổ biến của bài truyền cảm hứng; case đơn không phân biệt được hiệu quả."
+  - id: SP2
+    setup_locator: "C2 ¶P27-P29"
+    payoff_locator: "C3 ¶P30-P34"
+    interpretation: "Khó nhọc/sức khỏe làm nền cho lời khuyên bền bỉ và phần trấn an rủi ro nghề."
+    alternative: "Kết luận ổn định vẫn không được hỗ trợ bằng dữ liệu rủi ro/thu nhập."
+chronology_checks:
+  - claim_ids: ["F005-01"]
+    calculation: "Order of article sections and self-reported events only; no external chronology audit."
+    result: "Not independently verified"
+    assumptions: "Paragraph sequence follows the publisher page; source dates/events are self-reported unless explicitly page metadata."
+open_questions:
+  - "Các claim về lượt xem, thành tích nền tảng, mức phí job đầu tiên và nhu cầu khách hàng có nguồn độc lập nào không?"
+  - "Mô tả vai trò/team áp dụng cho quy mô và loại dự án nào; biến thiên theo ngân sách ra sao?"
+  - "Mức ổn định được kết luận ở đoạn cuối có dữ liệu thu nhập/việc làm nào hỗ trợ không?"
+limitations:
+  - "Bài là tự thuật của một người, không đại diện nghề quay phim/video producer."
+  - "Không audio/video review; duration không áp dụng."
+  - "Không external verify career, financial, market or platform claims."

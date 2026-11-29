@@ -1,0 +1,46 @@
+{
+  "artifact": "research/corpus/CASE-001/narrative-map.yaml",
+  "baseline": "a0edf29",
+  "date": "2026-11-29",
+  "reason": "Phase01 deeper locator audit detected legacy YAML ranges not always covering maxEnd of overlapping cues; fixed only locator bounds, not narrative interpretation",
+  "oracle": "User CSV Index -> minStart/maxEnd within cited row range",
+  "changes": [
+    {
+      "old": "00:00:42.440–00:01:23.280; Index 21–39",
+      "new": "00:00:42.440–00:01:27.280; Index 21–39"
+    },
+    {
+      "old": "00:07:23.735–00:07:36.695; Index 207–210",
+      "new": "00:07:25.855–00:07:36.695; Index 207–210"
+    },
+    {
+      "old": "00:24:48.067–00:25:09.388; Index 679–687",
+      "new": "00:24:46.148–00:25:09.388; Index 679–687"
+    },
+    {
+      "old": "00:14:45.541–00:15:12.341; Index 410–422",
+      "new": "00:14:45.541–00:15:17.061; Index 410–422"
+    },
+    {
+      "old": "00:18:56.343–00:19:05.463; Index 519–523",
+      "new": "00:18:56.343–00:19:09.903; Index 519–523"
+    },
+    {
+      "old": "00:00:07.680–00:01:06.200; Index 5–30",
+      "new": "00:00:07.680–00:01:08.480; Index 5–30"
+    },
+    {
+      "old": "00:07:23.735–00:07:36.695; Index 207–210",
+      "new": "00:07:25.855–00:07:36.695; Index 207–210"
+    },
+    {
+      "old": "  - {id: CH-09, title: \"Bậc 9, mùa rét\", start: \"00:15:28.941\", end: \"00:18:24.063\", row_indices: \"429–505\", direct_or_interpreted: \"SOURCE division\", question: \"Does seasonal demand support the shop, and at what labor and operating cost?\"}",
+      "new": "  - {id: CH-09, title: \"Bậc 9, mùa rét\", start: \"00:15:28.941\", end: \"00:18:28.383\", row_indices: \"429–505\", direct_or_interpreted: \"SOURCE division\", question: \"Does seasonal demand support the shop, and at what labor and operating cost?\"}"
+    },
+    {
+      "old": "  - {id: CH-11, title: \"Bậc 11, sổ thuế mới\", start: \"00:19:38.903\", end: \"00:21:35.745\", row_indices: \"538–589\", direct_or_interpreted: \"SOURCE division\", question: \"How do narrated tax changes affect the protagonist's reporting choice?\"}",
+      "new": "  - {id: CH-11, title: \"Bậc 11, sổ thuế mới\", start: \"00:19:38.903\", end: \"00:21:32.705\", row_indices: \"538–589\", direct_or_interpreted: \"SOURCE division\", question: \"How do narrated tax changes affect the protagonist's reporting choice?\"}"
+    }
+  ],
+  "protected_exp001_or_rubric_changed": false
+}

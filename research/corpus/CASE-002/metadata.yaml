@@ -1,0 +1,49 @@
+schema_version: "1.0"
+case_id: CASE-002
+title: "Chủ nghĩa tư bản phá hoại xã hội như thế nào?"
+creator_or_channel: "Mèo Giải Thích (external title/channel match; source-theory authorship is separate)"
+source_url: "https://www.youtube.com/watch?v=pCRvPHqaI_o"
+publication_date: "2026-05-06"
+publication_date_basis: "date displayed by YouTube search result; not independently read from video page"
+genres:
+  - "Vietnamese explanatory video"
+  - "economic and social theory adaptation"
+duration_seconds: null
+duration_basis: "supplied CSV spans approximately 00:00:00–00:28:10; exact media runtime unverified"
+metadata_provenance:
+  - "YouTube search result matched title, channel and displayed date"
+  - "video description identifies Predictive History's 'Secret History #2: How Societies Collapse' as source material"
+transcript:
+  local_path: null
+  origin: "user-provided timestamped CSV; filename ChuNghiaTuBanPhaHoaiXaHoiNhuTheNao.Script"
+  sha256: "2f4fa2238ad6090fac2aefd9fb57e4db65b56bb8bf000c3abd5b3b07a07b3c93"
+  bytes: 82772
+  encoding: null
+  row_count: 950
+  time_coverage: "approximately 00:00:00–00:28:10"
+  overlaps_or_gaps: "rows overlap in time/text; index rows are not independent units"
+  alignment_verified: false
+source_provenance:
+  received_or_accessed_date: "2026-11-29"
+  accessed_content: "full supplied CSV read; external search-result metadata checked; video audio not accessed"
+  access_failures: []
+rights:
+  status: "unknown"
+  basis: "user supplied file; no redistribution or derivative rights established"
+  allowed_operations:
+    - "local text analysis for this task"
+  redistribution_allowed: false
+research_status: "admitted for text analysis; source adaptation provenance noted"
+analysis_status: "macro, chapter, paragraph and language analyses completed; factual claims ledgered but not independently verified"
+findings:
+  - "Adaptation disclosure appears in transcript and publisher description; full lineage not verified"
+  - "Theory summary and analogies form the explanatory structure; claims need source-level verification"
+limitations:
+  - "Transcript/audio fidelity unknown"
+  - "Theories, historical examples and forecasts are not independently verified"
+  - "Raw transcript must not be committed or published"
+review:
+  reviewer: null
+  independence: null
+  revision: "initial research dossier"
+locator_policy: "CSV Index + Start/End time; overlapping rows are not independent speech units"

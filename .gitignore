@@ -3,3 +3,7 @@
 /research/corpus/**/raw/
 .DS_Store
 __pycache__/
+
+# Phase01 user-provided raw scripts: local study only, redistribution unresolved
+/ChuNghiaTuBanPhaHoaiXaHoiNhuTheNao.Script
+/ViSaoLauBangChuyenDangDanBienMat.Script

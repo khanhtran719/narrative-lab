@@ -1,0 +1,51 @@
+schema_version: "1.0"
+case_id: CASE-003
+title: "Vì sao lẩu băng chuyền đang dần biến mất?"
+creator_or_channel: "Provisional: user-supplied channel mapping by order suggests Ếch Biết Tuốt; exact video alignment unconfirmed"
+source_url: null
+channel_url_candidate: "https://www.youtube.com/@%E1%BA%BEchBietTuot-g4n"
+publication_date: null
+publication_date_basis: "unknown; exact video identity not confirmed"
+genres:
+  - "Vietnamese explanatory video"
+  - "restaurant business-model analysis"
+duration_seconds: null
+duration_basis: "supplied CSV spans approximately 00:00:00.200–00:10:53.098; exact media runtime unverified"
+metadata_provenance:
+  - "User supplied provisional channel mapping by order"
+  - "Search for exact title + candidate channel did not locate matching canonical video URL"
+transcript:
+  local_path: null
+  origin: "user-provided timestamped CSV; filename ViSaoLauBangChuyenDangDanBienMat.Script"
+  sha256: "5f515f3600278cf9d3239ede25f52097cf71defef3603364d2c7122fd7ca98f0"
+  bytes: 29188
+  encoding: null
+  row_count: 343
+  time_coverage: "00:00:00.200–00:10:53.098"
+  overlaps_or_gaps: "rows overlap in speech/text; index rows are not independent units"
+  alignment_verified: false
+source_provenance:
+  received_or_accessed_date: "2026-11-29"
+  accessed_content: "full supplied CSV read; exact video and audio not located"
+  access_failures:
+    - "canonical video URL, publication date and channel alignment unresolved"
+rights:
+  status: "unknown"
+  basis: "user supplied file; no redistribution or derivative rights established"
+  allowed_operations:
+    - "local text analysis for this task"
+  redistribution_allowed: false
+research_status: "provisionally admitted for text analysis only"
+analysis_status: "macro, chapter, paragraph and language analyses completed; arithmetic checked under hypothetical model inputs; market claims not independently verified"
+findings:
+  - "Transcript frames decline as loss of relative novelty/value while saying the format has not disappeared"
+  - "Illustrative unit-economics arithmetic is internally consistent under stated assumptions, not validated business data"
+limitations:
+  - "Exact video identity and transcript/audio fidelity unknown"
+  - "Market counts, reports and operational claims unresolved"
+  - "Raw transcript must not be committed or published"
+review:
+  reviewer: null
+  independence: null
+  revision: "initial research dossier"
+locator_policy: "CSV Index + Start/End time; overlapping rows are not independent speech units"

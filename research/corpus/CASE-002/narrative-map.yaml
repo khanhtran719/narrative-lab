@@ -1,0 +1,68 @@
+case_id: CASE-002
+source_id: SRC-P01
+locator_basis: "Index + CSV Start/End. Overlapping rows are not independent units."
+evidence_labels:
+  SOURCE: "content asserted by the supplied transcript"
+  INTERPRETATION: "structural reading by researcher"
+  HYPOTHESIS: "possible mechanism for future testing"
+  VERIFIED: "not assigned to theoretical, historical or forecast claims"
+  SIMULATION: "hypothetical investor/factory examples, not real observed person"
+segments:
+  - id: M1
+    locators: "Index 1-26; 00:00-00:43"
+    function: "hook, premise, adaptation disclosure and scope caveat"
+    question: "why modern progress coexists with social distress"
+  - id: M2
+    locators: "Index 27-203; 00:43-05:59"
+    function: "financialization theory plus examples"
+    decision: "SIMULATION: investor chooses between productive investment and financial assets"
+    consequence: "SOURCE claim: financial activity expands relative to real economy"
+  - id: M3
+    locators: "Index 200-335; 05:54-09:52"
+    function: "elite overproduction, rat experiment analogy, application to human status competition"
+    unresolved: "validity limits of animal-to-society analogy and factual input rates"
+  - id: M4
+    locators: "Index 335-524; 09:52-15:27"
+    function: "civilization life-cycle model and village/megacity contrast"
+    unresolved: "historical/social claims about fertility, community ties, urbanization"
+  - id: M5
+    locators: "Index 524-681; 15:27-20:11"
+    function: "synthesis and power-network metaphor"
+  - id: M6
+    locators: "Index 681-760; 20:11-22:32"
+    function: "company allegory for growth/decline and elite conflict"
+  - id: M7
+    locators: "Index 760-863; 22:32-25:30"
+    function: "stages, institution/psychology comparison, Trần dynasty example"
+    unresolved: "historical chronology and causal attribution not verified"
+  - id: M8
+    locators: "Index 863-950; 25:30-28:10"
+    function: "five future scenarios, retrospective support and uncertainty disclaimer"
+    unresolved: "forecast horizon, base rate, falsifiers, alternative scenarios"
+edges:
+  - from: M2
+    to: M5
+    label: "theory-level synthesis link proposed by narrator; not independently tested"
+  - from: M3
+    to: M5
+    label: "status competition contributes to model of elite conflict (SOURCE claim)"
+  - from: M4
+    to: M5
+    label: "social abstraction/civilization cycle adds a third explanatory layer (SOURCE claim)"
+  - from: M5
+    to: M6
+    label: "abstract system translated into company hierarchy analogy"
+  - from: M6
+    to: M7
+    label: "decline mechanism expanded into institutional stages and historical example"
+  - from: M7
+    to: M8
+    label: "past model extrapolated to present/future"
+critical_claims_to_check:
+  - "financialization stages and attribution to Piketty/Marx"
+  - "income growth comparison and missing percentages in transcript around Index 103-118"
+  - "Universe 25 study description and inference to human society"
+  - "elite overproduction theory, admissions statistics and causal predictions"
+  - "Spengler's theory, urban fertility and social ties claims"
+  - "Trần dynasty chronology and causal narrative"
+  - "five forecasts and claimed matching events"

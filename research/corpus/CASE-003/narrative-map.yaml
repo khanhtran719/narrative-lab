@@ -1,0 +1,71 @@
+case_id: CASE-003
+source_id: SRC-P01-CASE003
+identity_status: provisional
+locator_basis: "CSV Index + Start/End; rows overlap; no audio alignment"
+evidence_labels:
+  SOURCE: "claims spoken in the supplied transcript, not independently established facts"
+  INTERPRETATION: "researcher's structural reading"
+  HYPOTHESIS: "candidate mechanism requiring separate test"
+  VERIFIED: "arithmetic only under stated assumptions; not business validity"
+  SIMULATION: "hypothetical store/unit economics, not an observed business"
+segments:
+  - id: S1
+    locators: "Index 1-29; 00:00-00:55"
+    function: "hook, remembered format, title question, narrowing caveat"
+    question: "has conveyor hotpot disappeared, or lost novelty and relative appeal?"
+  - id: S2
+    locators: "Index 29-60; 00:55-01:55"
+    function: "service mechanism, initial advantages, operating requirements"
+    tradeoffs: "self-selection and portion choice versus sanitation, equipment and food safety"
+  - id: S3
+    locators: "Index 61-107; 01:55-03:22"
+    function: "customer friction and competing formats"
+    tension: "choice timing, group seating and perceived value"
+  - id: S4
+    locators: "Index 108-180; 03:22-05:37"
+    function: "SIMULATION: transparent illustrative unit economics and demand sensitivity"
+    consequence: "under assumptions, a small demand decline erases the modeled cushion"
+    limits: "not observed operator data, forecast or validated market benchmark"
+  - id: S5
+    locators: "Index 181-238; 05:37-07:42"
+    function: "operations, waste, labor, freshness and throughput constraints"
+    conflict: "labor/handling savings can create service or quality costs"
+  - id: S6
+    locators: "Index 239-263; 07:42-08:30"
+    function: "store-count claim and population caveat"
+    unresolved: "the stated 748-to-602 group is hotpot/grill chains; source dataset and definitions absent"
+  - id: S7
+    locators: "Index 264-299; 08:30-09:17"
+    function: "adaptation options and changed customer expectations"
+    status: "narrator proposal; outcomes not demonstrated"
+  - id: S8
+    locators: "Index 300-343; 09:17-10:53"
+    function: "startup capital, payback caveat and conditional answer to title"
+    unresolved: "simple capital/cushion division excludes multiple costs and unstable demand"
+edges:
+  - from: S1
+    to: S2
+    label: "defines the service whose former appeal needs explaining"
+  - from: S2
+    to: S3
+    label: "initial advantages are qualified by customer friction"
+  - from: S3
+    to: S4
+    label: "consumer preference discussion moves to operator economics"
+  - from: S4
+    to: S5
+    label: "thin modeled cushion motivates operating-cost detail"
+  - from: S5
+    to: S6
+    label: "operational explanation expands to a SOURCE market-count claim"
+  - from: S6
+    to: S7
+    label: "narrowed decline claim allows adaptation rather than disappearance framing"
+  - from: S7
+    to: S8
+    label: "adaptation discussion closes with capital risk and conditional conclusion"
+critical_claims_to_check:
+  - "source and scope of 2026 store-count trend; Index 239-263"
+  - "evidence behind consumer behavior, novelty and format comparisons; Index 61-107, 264-299"
+  - "realistic local rent, labor, food cost, utilization and ticket assumptions; Index 108-180"
+  - "startup capital and actual payback conditions; Index 300-343"

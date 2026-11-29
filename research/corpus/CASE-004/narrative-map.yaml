@@ -1,0 +1,66 @@
+case_id: CASE-004
+source_id: SRC-P03
+locator_basis: "Official transcript HTML line numbers + Prologue/Act headings"
+evidence_labels:
+  SOURCE: "transcript statement/interview as published; not audio-aligned"
+  INTERPRETATION: "researcher's structural reading"
+  HYPOTHESIS: "future mechanism to test"
+  VERIFIED: "not assigned to business/industry claims"
+segments:
+  - id: S0
+    locator: "Prologue lines 54-176"
+    function: "character intro, quota cliff, month-end stakes"
+    threshold: "129 qualifies; 128 does not, per transcript"
+  - id: S1
+    locator: "Act One lines 177-194"
+    function: "reporting origin and sample limitation"
+  - id: S2
+    locator: "Act Two lines 195-337"
+    function: "cast, negotiation rules and multi-party incentive system"
+  - id: S3
+    locator: "Act Three lines 338-448"
+    function: "Bob's novice perspective, lead distribution and failed handoff"
+  - id: S4
+    locator: "Act Four lines 449-700"
+    function: "pay tiers, Jason's performance, anxiety and work-life cost"
+  - id: S5
+    locator: "Act Five lines 701-1010"
+    function: "two-day countdown and operational failures"
+  - id: S6
+    locator: "Act Six and Act Seven lines 1012-1256"
+    function: "last-day quota plus Joe's family/economic stakes"
+  - id: S7
+    locator: "Act Eight lines 1258-1357"
+    function: "below-cost sales and peer commission cooperation"
+  - id: S8
+    locator: "Act Nine lines 1358-1503"
+    function: "Manny's negotiation approach"
+  - id: S9
+    locator: "Act Ten/end lines 1505-1738"
+    function: "quota recovery, bonus, official count and Bob payoff"
+causal_edges:
+  - from: S0
+    to: S2
+    label: "manufacturer threshold drives discounting and pressure (SOURCE account)"
+  - from: S2
+    to: S3
+    label: "opaque process/lead access creates uneven opportunity"
+  - from: S2
+    to: S4
+    label: "commission tiers reward high output and long hours"
+  - from: S4
+    to: S5
+    label: "quota deadline raises speed and error risk"
+  - from: S5
+    to: S9
+    label: "process failures threaten count and trigger end-stage recovery"
+  - from: S6
+    to: S9
+    label: "Joe's family/bonus stakes illustrate cost of quota dependence"
+  - from: S9
+    to: S9
+    label: "one out-of-period transaction is excluded, leaving 129; Bob's valid final sale remains counted and pays off opening number"
+unresolved:
+  - "Dealer, manufacturer and interview claims not independently corroborated"
+  - "Industry-wide margins and job counts require source audit and population context"
+  - "Audio alignment and transcript errors remain unchecked"

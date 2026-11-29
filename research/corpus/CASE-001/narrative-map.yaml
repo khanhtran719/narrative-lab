@@ -8,23 +8,23 @@ central_question:
   text: "Liệu người giao hàng có thể dùng hiểu biết về lượng xương để mua và vận hành quán đang suy giảm, và cái giá thực của quyết định là gì?"
   evidence_type: "INTERPRETATION"
   locators:
-    - "00:00:42.440–00:01:23.280; Index 21–39"
+    - "00:00:42.440–00:01:27.280; Index 21–39"
     - "00:02:15.812–00:04:17.094; Index 62–116"
 world_rules:
   - id: WR-01
     text: "Transcript uses an approximate ratio of 1kg bones to 10 bowls as a shop-specific operating rule."
     evidence_type: "SOURCE"
-    locator: "00:00:42.440–00:00:56.960; Index 21–25; 00:07:23.735–00:07:36.695; Index 207–210"
+    locator: "00:00:42.440–00:00:56.960; Index 21–25; 00:07:25.855–00:07:36.695; Index 207–210"
     external_verification: "Not verified as a general culinary rule; presented as SOURCE assertion within this narrative."
   - id: WR-02
     text: "In this simulation, cold-weather periods increase pho demand and hot-weather periods reduce it."
     evidence_type: "SOURCE"
-    locator: "00:15:48.541–00:16:01.101; Index 437–440; 00:24:48.067–00:25:09.388; Index 679–687"
+    locator: "00:15:48.541–00:16:01.101; Index 437–440; 00:24:46.148–00:25:09.388; Index 679–687"
     external_verification: "Not externally verified or generalized beyond the story."
   - id: WR-03
     text: "Rent, wages, utilities and other fixed obligations continue to constrain the shop during weak-demand periods."
     evidence_type: "SOURCE"
-    locator: "00:14:45.541–00:15:12.341; Index 410–422; 00:18:56.343–00:19:05.463; Index 519–523"
+    locator: "00:14:45.541–00:15:17.061; Index 410–422; 00:18:56.343–00:19:09.903; Index 519–523"
     external_verification: "Narrative accounting assertion; monthly ledger not supplied."
   - id: WR-04
     text: "Staff, seating, service hours, input prices, food waste and sales channels set capacity and margin constraints."
@@ -32,7 +32,7 @@ world_rules:
     locator: "00:18:24.063–00:19:41.943; Index 506–537; 00:21:29.745–00:26:12.668; Index 590–717"
     external_verification: "Story-specific assertions; legal and market details remain unverified."
 initial_state:
-  time: "00:00:07.680–00:01:06.200; Index 5–30"
+  time: "00:00:07.680–00:01:08.480; Index 5–30"
   resources:
     - "Six years on a 23-shop meat-delivery route"
     - "Delivery ledger with shop-level bone quantities"
@@ -55,9 +55,9 @@ chapters:
   - {id: CH-06, title: "Bậc sáu, bếp đủ điều kiện", start: "00:10:19.018", end: "00:11:53.738", row_indices: "289–330", direct_or_interpreted: "SOURCE division", question: "Can the kitchen meet the stated food-safety and repair requirements?"}
   - {id: CH-07, title: "Bậc bảy, giá của một bát phở", start: "00:11:51.298", end: "00:13:41.619", row_indices: "331–379", direct_or_interpreted: "SOURCE division", question: "How many bowls must the shop sell to cover costs?"}
   - {id: CH-08, title: "Bậc 8, 30 ngày đầu", start: "00:13:39.379", end: "00:15:31.021", row_indices: "380–428", direct_or_interpreted: "SOURCE division", question: "Can the shop survive weak initial demand without abandoning its stated quality standard?"}
-  - {id: CH-09, title: "Bậc 9, mùa rét", start: "00:15:28.941", end: "00:18:24.063", row_indices: "429–505", direct_or_interpreted: "SOURCE division", question: "Does seasonal demand support the shop, and at what labor and operating cost?"}
+  - {id: CH-09, title: "Bậc 9, mùa rét", start: "00:15:28.941", end: "00:18:28.383", row_indices: "429–505", direct_or_interpreted: "SOURCE division", question: "Does seasonal demand support the shop, and at what labor and operating cost?"}
   - {id: CH-10, title: "Bậc 10, Tết Bính Ngọ", start: "00:18:24.063", end: "00:19:41.943", row_indices: "506–537", direct_or_interpreted: "SOURCE division", question: "Can the shop handle holiday closure and a worker no-show?"}
-  - {id: CH-11, title: "Bậc 11, sổ thuế mới", start: "00:19:38.903", end: "00:21:35.745", row_indices: "538–589", direct_or_interpreted: "SOURCE division", question: "How do narrated tax changes affect the protagonist's reporting choice?"}
+  - {id: CH-11, title: "Bậc 11, sổ thuế mới", start: "00:19:38.903", end: "00:21:32.705", row_indices: "538–589", direct_or_interpreted: "SOURCE division", question: "How do narrated tax changes affect the protagonist's reporting choice?"}
   - {id: CH-12, title: "Bậc 12, mùa xăng dầu", start: "00:21:29.745", end: "00:23:26.786", row_indices: "590–640", direct_or_interpreted: "SOURCE division", question: "Can price changes offset input inflation without losing too much demand or quality?"}
   - {id: CH-13, title: "Bậc 13, đoàn kiểm tra", start: "00:23:24.426", end: "00:24:48.067", row_indices: "641–678", direct_or_interpreted: "SOURCE division", question: "How does the shop adapt to compliance and seating constraints?"}
   - {id: CH-14, title: "Bậc 14, mùa nóng", start: "00:24:46.148", end: "00:26:12.668", row_indices: "679–717", direct_or_interpreted: "SOURCE division", question: "Can reduced hours, delivery and a seasonal menu help bridge low demand?"}
@@ -154,7 +154,7 @@ transitions:
 setup_payoffs:
   - id: SP-01
     setup_locator: "00:00:42.440–00:00:56.960; Index 21–25"
-    payoff_locator: "00:07:23.735–00:07:36.695; Index 207–210; 00:27:31.029–00:27:44.069; Index 752–756"
+    payoff_locator: "00:07:25.855–00:07:36.695; Index 207–210; 00:27:31.029–00:27:44.069; Index 752–756"
     interpretation: "Approximate bone-to-bowl ratio returns as operating rule and closing boundary of control."
     alternative: "Could be a repeated explanatory metric rather than a consciously designed payoff."
   - id: SP-02

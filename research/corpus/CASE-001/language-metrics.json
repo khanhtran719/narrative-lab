@@ -1,0 +1,12 @@
+{
+  "method": "Join CSV Text in Index order, remove bracketed cues and >>, split after .!? followed by whitespace; numeric boundary heuristic, not linguistic gold segmentation",
+  "source_sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af",
+  "whitespace_units": 6309,
+  "estimated_sentence_segments": 497,
+  "segment_units_median": 12,
+  "segment_units_mean": 12.69,
+  "segment_units_max": 36,
+  "question_mark_count": 4,
+  "quote_mark_count": 12,
+  "numbers_containing_digits": 398
+}
