@@ -1,0 +1,87 @@
+artifact: FLAGSHIP-001-world-v1
+status: SIMULATION
+scope: "Một tiệm hư cấu tại một khu dân cư Việt Nam; không đại diện ngành."
+research_basis:
+  read_before_development:
+    - topic-brief.md
+    - research-dossier.md
+    - source-register.md
+  source_boundaries:
+    - id: SRC-01
+      locator: "lines 22–24; CLM-01 trong research-dossier.md"
+      label: SOURCE
+      claim: "Apple mô tả AASP kiểm tra rồi đưa ước tính; AASP tự đặt phí."
+      use: "Gợi câu hỏi estimate khác diagnosis; không gán quy trình AASP cho tiệm hư cấu."
+    - id: SRC-07
+      locator: "lines 152–161; CLM-02 trong research-dossier.md"
+      label: SOURCE
+      claim: "Workflow Google yêu cầu thông báo chi phí tăng và nhận chấp thuận."
+      use: "Gợi câu hỏi ai quyết định khi điều kiện đổi; mọi giao tiếp trong chuyện là hư cấu."
+  direct_manufacturer_claims_in_draft: []
+  field_evidence: "Không có phỏng vấn, hóa đơn hay quan sát tiệm."
+setting:
+  place: "Tiệm riêng của Hạnh, khu dân cư không nêu tỉnh/thành."
+  period: "Thứ Năm tới sáng thứ Hai của một tuần hư cấu; không gắn ngày lịch."
+  operation: "Hạnh là chủ và thợ; Thu nhận công việc theo buổi, thứ Sáu là buổi cuối trước việc mới."
+  authority: "Hạnh quyết định nhận việc/giá/vốn; Lan quyết định chi tiêu và cho tiếp tục; Thu quyết định có nhận buổi thêm."
+  repair_limit: "Không mô tả thao tác sửa, pin, bypass, mật khẩu, mode, luật hoặc chính sách hãng."
+repair_case:
+  device: "Điện thoại đời cũ, không nêu hãng/model; triệu chứng hiển thị và cảm ứng chập chờn."
+  initial_scope: "Kiểm tra và thử phương án màn hình; chỉ thay nếu linh kiện đạt kiểm tra trong tình huống hư cấu."
+  diagnosis_status: "Nghi màn hình; chưa hứa thay xong sẽ hết mọi triệu chứng."
+  customer_target: "Có máy trước 09:00 thứ Bảy để nhận việc may sửa cuối tuần."
+  original_return: "Linh kiện gốc được giữ; máy trả lại tình trạng sử dụng chập chờn như lúc nhận, không tuyên bố đã sửa."
+  replacement_failure: "Màn hình đặt về có vùng cảm ứng không đáp ứng trong phép thử của hai thợ; không giải thích nguyên nhân kỹ thuật."
+  supplier_terms: "Một người bán hư cấu nhận hàng về kiểm trước hoàn tiền; chưa cam kết ngày hoàn. Người bán thu xếp nhận trả, không thu thêm phí chuyến trả của tiệm trong tình huống này."
+economics:
+  label: SIMULATION
+  currency: VND
+  unit: "VND trong một ca; số dư là tiền mặt/tài khoản sử dụng được của tiệm, không là lợi nhuận."
+  opening_thursday:
+    cash_total: 2500000
+    rent_reserved_due_monday: 1000000
+    thu_fee_reserved_friday: 250000
+    unrestricted_cash: 1250000
+    caveat: "Một triệu là phần tiền thuê còn phải trả kỳ này; không là giá thuê toàn tháng. Vốn lịch sử không xác định."
+  accepted_quote:
+    customer_total: 1600000
+    deposit: 800000
+    unpaid_balance_if_success: 800000
+    part_cost: 1100000
+    outward_delivery: 50000
+    spread_before_labor_overhead_if_success: 450000
+    formula: "1600000 - 1100000 - 50000 = 450000"
+  alternative_friday:
+    other_part: 1250000
+    delivery: 50000
+    immediate_cash_needed: 1300000
+    cash_outside_rent_and_fee_before_refund: 900000
+    deposit_refund_liability_in_that_cash: 800000
+    cash_after_protecting_refund: 100000
+    purchase_gap_even_if_deposit_used: 400000
+    purchase_gap_if_refund_protected: 1200000
+    earliest_promised_by_other_seller: "Trưa thứ Bảy; không đủ deadline 09:00."
+    additional_risk: "Không có xác nhận linh kiện mới sẽ giải quyết toàn bộ triệu chứng."
+  closing_after_friday:
+    cash_total_after_thu_and_customer_paid: 1100000
+    rent_reserved: 1000000
+    unrestricted_cash: 100000
+    returned_part_claim_pending: 1100000
+    delivery_sunk_cost: 50000
+    thu_paid_fee: 250000
+    customer_service_revenue: 0
+    customer_deposit_liability: 0
+    caveat: "Khoản chờ người bán hoàn chưa là cash. Không lập P&L tiệm hoặc gán cả phí buổi Thu cho riêng ca Lan."
+  monday_after_rent_payment:
+    cash_total: 100000
+    returned_part_claim_pending: 1100000
+  sensitivity:
+    refund_received_early: "Thêm 1100000 tiền tự do nhưng không làm linh kiện khác tới trước 09:00 thứ Bảy và không tước quyền Lan từ chối."
+    customer_prepays_balance: "Thêm 800000 cash, đồng thời thêm nghĩa vụ với khách; chuyển rủi ro chờ sang khách. Hạnh không chọn đề nghị này."
+    use_rent_reserve: "Có thể mua linh kiện khác ngay; đe dọa khoản đến hạn và vẫn trễ nhu cầu Lan."
+    supplier_rejects_return: "Khoản 1100000 có thể không thu hồi; chưa giải quyết trong ending, không tự ghi lỗ chắc chắn hoặc refund chắc chắn."
+data_and_rights:
+  story_people_prices_events: SIMULATION
+  actual_credentials: "Không thu, không nêu."
+  research_redistribution: "Không sao chép nguồn; chỉ các paraphrase ngắn trong hồ sơ."
+  external_realism: "Chưa xác minh kỹ thuật, giá, tập quán hoặc tính đại diện nghề."

@@ -1,0 +1,78 @@
+artifact: FLAGSHIP-001-ledger-v1
+label: SIMULATION
+initial_state:
+  time: "Thứ Năm 10:00"
+  hạnh: "Muốn hoàn thành một ca nghề và đề nghị Thu tiếp tục cộng tác."
+  thu: "Còn một buổi thứ Sáu, tới 11:30; đã nhận việc mới từ thứ Hai."
+  lan: "Máy chập chờn; cần máy dùng trước 09:00 thứ Bảy; chưa chọn sửa."
+  cash_vnd: 2500000
+  reserved_vnd: 1250000
+  unrestricted_vnd: 1250000
+  information: "Chưa xác nhận nguyên nhân; chưa biết linh kiện sẽ không đạt."
+decisions:
+  - id: D01
+    time: "Thứ Năm 10:00–11:00"
+    before: "Lan muốn giữ máy; Hạnh chưa tái hiện đầy đủ triệu chứng."
+    new_information: "Lan nêu nhu cầu thời gian, budget; triệu chứng được quan sát nhưng nguyên nhân còn giả thuyết."
+    alternatives: ["Không nhận ca", "Nhận kiểm và thử phương án màn hình với điều kiện", "Hứa chắc sửa khỏi"]
+    choice: "Nhận có điều kiện; báo tổng 1600000, cọc 800000; hẹn cập nhật thứ Sáu."
+    motivation: "Hạnh muốn việc nghề; Lan muốn tránh phải mua máy khác và chấp nhận giới hạn được nói."
+    tradeoff: "Lan tạm xa máy; Hạnh đưa vốn vào linh kiện, chưa có doanh thu."
+    consequence: "Lan giao máy; Hạnh đặt đúng hạng mục mô phỏng với người bán."
+    after: "Có nghĩa vụ hoàn cọc nếu không sửa; phần còn lại chưa được nhận."
+    economics_vnd: {deposit_in: 800000, cash_after_deposit: 3300000, part_out: 1100000, delivery_out: 50000, cash_after_order: 2150000, cash_outside_rent_and_fee: 900000, refund_liability: 800000, cash_after_protecting_refund: 100000}
+    evidence: "SIMULATION; câu hỏi nhiệm vụ được gợi bởi SRC-01 lines22–24 và SRC-07 lines152–161, không phải factual case."
+  - id: D02
+    time: "Thứ Sáu 08:00–10:00"
+    before: "Có màn hình giao tới; Hạnh hy vọng bàn giao và giữ Thu."
+    new_information: "Phép thử hư cấu cho vùng cảm ứng không đáp ứng; Thu quan sát lại cùng kết quả."
+    alternatives: ["Bàn giao khi chưa đạt", "Thử tiếp không giới hạn", "Dừng với linh kiện này và liên hệ người bán"]
+    choice: "Dừng; gửi mô tả kết quả; giữ linh kiện gốc và nguyên trạng quyền quyết định của khách."
+    motivation: "Không có căn cứ nói ca đã đạt; không muốn khách mang lỗi khác về."
+    tradeoff: "Mất khả năng hẹn đẹp; tiền linh kiện chưa dùng được."
+    consequence: "Người bán đồng ý nhận kiểm, chưa hứa hoàn tiền ngay."
+    after: "1100000 là khoản yêu cầu hoàn đang chờ, không còn là cash."
+    economics_vnd: {cash: 2150000, cash_outside_rent_and_fee: 900000, refund_liability: 800000, cash_after_protecting_refund: 100000, pending_part_claim: 1100000}
+    evidence: "SIMULATION; không nêu quy trình kỹ thuật, nguyên nhân vật lý hoặc supplier practice đại diện."
+  - id: D03
+    time: "Thứ Sáu 10:00–11:30"
+    before: "Ngoài tiền thuê/phí buổi còn900000 cash nhưng800000 đang là nghĩa vụ hoàn cọc; Hạnh muốn đặt linh kiện khác và cần người cùng làm."
+    new_information: "Nguồn khác cần 1300000, tới trưa thứ Bảy; Thu sẽ không ở thêm và không muốn làm chủ."
+    alternatives: ["Dùng tiền thuê còn lại", "Xin khách trả trước 800000 còn thiếu", "Xin Thu dời công/chuyển lịch", "Dừng đặt hàng và báo khách"]
+    choice: "Không lấy tiền đến hạn; không đề nghị khách ứng thêm; trả công Thu đúng buổi."
+    motivation: "Khoản tiền thêm không mua được deadline của Lan; lời từ chối của Thu không thể sửa bằng cơ hội làm chủ."
+    tradeoff: "Hạnh mất cộng sự; ca chưa thể hoàn tất, không thu được 800000 còn lại."
+    consequence: "Thu đi lúc 11:30 với phí đã nhận; Hạnh phải gọi Lan một mình."
+    after: "Hạnh còn1900000 cash, gồm tiền thuê1000000, nghĩa vụ hoàn cọc800000 và100000 còn lại."
+    economics_vnd: {thu_fee_out: 250000, cash_after_fee: 1900000, other_part_and_delivery: 1300000, purchase_gap_even_if_deposit_used: 400000, purchase_gap_if_refund_protected: 1200000}
+    evidence: "SIMULATION; Thu được trả cho cả buổi, không quy toàn bộ phí thành cost riêng ca Lan."
+  - id: D04
+    time: "Thứ Sáu 12:00–18:00"
+    before: "Lan mới biết hẹn cập nhật; Hạnh biết ca lỡ nhu cầu 09:00 thứ Bảy."
+    new_information: "Hạnh nói kết quả không đạt và phương án muộn; Lan có thể mượn máy nhưng không muốn tiếp tục đặt linh kiện."
+    alternatives: ["Lan chờ tới thứ Bảy trưa hoặc lâu hơn", "Lan trả thêm/cấp vốn", "Lan dừng sửa và nhận máy/cọc"]
+    choice: "Lan dừng; Hạnh xác nhận hoàn đủ 800000 và trả máy chưa sửa."
+    motivation: "Lan dùng khoản tiền đó cho lựa chọn khác; Hạnh thôi cố thuyết phục bằng công sức đã bỏ."
+    tradeoff: "Hạnh chịu delivery sunk cost và giờ làm; Lan vẫn phải chuyển cách dùng máy."
+    consequence: "18:00 bàn giao có nói rõ tình trạng; Lan tự kiểm và nhận cọc."
+    after: "Ca Lan đóng không sửa, service revenue0, deposit liability0; supplier claim còn mở."
+    economics_vnd: {deposit_refund_out: 800000, cash_after_refund: 1100000, rent_reserved: 1000000, unrestricted: 100000, pending_part_claim: 1100000}
+    evidence: "SIMULATION; return trạng thái được mô phỏng, chưa xác minh kỹ thuật."
+  - id: D05
+    time: "Thứ Bảy tới sáng thứ Hai"
+    before: "Hạnh một mình, khoản hoàn chưa về, không thể chủ động ôm phụ tùng mới."
+    new_information: "Không có xác nhận refund; người hỏi ca mới đưa triệu chứng chưa đủ xác định."
+    alternatives: ["Hẹn chắc trước khi kiểm", "Đóng nhận việc", "Nhận xem máy và nói phần chưa biết trước khi đặt hàng"]
+    choice: "Trả phần thuê đến hạn; tiếp nhận một yêu cầu xem máy với giới hạn rõ, chưa bán lời hứa sửa xong."
+    motivation: "Tiếp tục làm nghề trong nguồn lực hiện có, dù chưa có bằng chứng tiệm sẽ thành công."
+    tradeoff: "Không có doanh số bù hoặc cộng sự trở lại."
+    consequence: "Câu hỏi giữ khách được trả bằng quyền khách rời đi; việc nghề vẫn tiếp diễn."
+    after: "Cash100000, claim1100000pending; kết quả ca mới và tương lai tiệm để mở."
+    economics_vnd: {rent_balance_out: 1000000, cash_monday_after_rent: 100000, pending_part_claim: 1100000}
+    evidence: "SIMULATION; không thu thêm tiền ở ending."
+checks:
+  cash_witness: "2500000 + 800000 - 1100000 - 50000 - 250000 - 800000 - 1000000 = 100000"
+  deposit_witness: "800000 nhận - 800000 hoàn = 0; 800000 balance không phát sinh."
+  capacity: "Thu làm buổi08:00–11:30 thứ Sáu; không quay lại; không có hai người ở hai nơi cùng lúc."
+  timing: "Thứ Sáu có thông tin linh kiện trưa thứ Bảy; khách cần09:00 nên dù có thêm cash vẫn không đủ hẹn."
+  status: "Author self-check đã chạy arithmetic bằng Python và parse YAML bằng Ruby/Psych; đối chiếu chronology/agency bằng đọc draft. VERIFIED chỉ áp dụng phép tính/parse trong phạm vi oracle đó, không realism nghề hoặc narrative quality."
