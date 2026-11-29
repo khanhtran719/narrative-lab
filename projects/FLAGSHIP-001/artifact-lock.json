@@ -1,0 +1,70 @@
+{
+  "phase": "01",
+  "project": "FLAGSHIP-001",
+  "locked_at": "2026-11-29T16:14:53.520725+00:00",
+  "purpose": "Final artifacts after independent critique, targeted revision, final audit and final dual evaluation; not a benchmark or publication approval",
+  "runtime_provenance": {
+    "author": {
+      "task": "p01_flagship_author",
+      "role": "ai_engineer",
+      "configured_model": "gpt-6.1-sol",
+      "configured_effort": "high",
+      "initial_context": "fork_turns=none",
+      "revision_context": "followup same author"
+    },
+    "editorial_critic": {
+      "task": "p01_blind_reviewer_2",
+      "role": "ai_engineer",
+      "configured_model": "gpt-6.1-sol",
+      "configured_effort": "high",
+      "context": "followup existing reviewer context, different from author; flagship not blind"
+    },
+    "consistency_auditor": {
+      "task": "p01_flagship_audit",
+      "role": "ai_engineer",
+      "configured_model": "gpt-6.1-sol",
+      "configured_effort": "high",
+      "initial_context": "fork_turns=none",
+      "recheck_context": "followup same auditor; did not read editorial final rating"
+    },
+    "researcher": {
+      "task": "p01_case005_career",
+      "role": "research_assistant",
+      "status": "wrote three research files, then usage-limit error; coordinator checked five claim groups before author and auditor checked URLs/two material claims"
+    },
+    "backend_snapshot": "unknown",
+    "seed": "unknown",
+    "temperature": "unknown",
+    "token_usage": "unknown",
+    "generation_latency": "unknown",
+    "cost": "unknown"
+  },
+  "final_status": {
+    "narrative_total": 90.0,
+    "integrity_total": 87.5,
+    "separate_totals": true,
+    "confirmed_cf_open": 0,
+    "material_hold_open": 0,
+    "scope": "internal fiction consistency and editorial text review; no field/market/technical/audience validation"
+  },
+  "sha256": {
+    "projects/FLAGSHIP-001/README.md": "f7dc64737a9de2cc01940d5a2f8017796d1f243fb22be0b85606a30071011ce3",
+    "projects/FLAGSHIP-001/author-record.md": "3b4ae77ad9fc8d8d599648d2703ca08128d29b4b5a8768c1ece286391411b854",
+    "projects/FLAGSHIP-001/chapter-outline.md": "8e986b8ea82c83c5615c9634687449612bd4a6b684e2dc1e4d621f2180603254",
+    "projects/FLAGSHIP-001/character-bible.md": "1b1ec38f7f71eb2378e85cee7542c62445dd1a60ffff87e795a639b2e8818220",
+    "projects/FLAGSHIP-001/draft-v1.md": "bc8e938f3405f8526d4672fa085ac342ef14f3ab91f832a7dd0d9da51f34a13f",
+    "projects/FLAGSHIP-001/editorial-review.md": "154071aeb3f0a3688ef21a97cb9945179ce856a056c87b55023f6709df2360c8",
+    "projects/FLAGSHIP-001/fact-consistency-audit.md": "71a882c5d3a65ee46f6f61c8052fdd78b969930dae0da3ab42f43366d94182cd",
+    "projects/FLAGSHIP-001/final-evaluation.json": "231a70f0860c2dd8ff62f523685dd53476e8b2e9ab7f25443334e3abc01d393c",
+    "projects/FLAGSHIP-001/final-evaluation.md": "29d6c700cc5d98726efcd9e25752914207ed02776dd0ac7fe88f192ae4640b02",
+    "projects/FLAGSHIP-001/final-integrity-recheck.md": "633c4f583237d7c4cb068b405fd16ee8ae4579a361b7bbc7792ee979104ffa61",
+    "projects/FLAGSHIP-001/final-script.md": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+    "projects/FLAGSHIP-001/narrative-ledger.yaml": "9e3debf391a1b1518e25a1e9c4565cc67de6d0ff784f4652677560cb0db2ec56",
+    "projects/FLAGSHIP-001/research-dossier.md": "43c913eb007c60222bd1b5dfba4f355e055749627b3664d48186a16523b32338",
+    "projects/FLAGSHIP-001/revision-log.md": "6d106d279cfc42fb771a4d33a72079df8c944c9e65531701bfb108a39bf7dff6",
+    "projects/FLAGSHIP-001/source-register.md": "633c07c4c13068c7979b2cd93f703548e66427df0b490fa66ebe21c56e9b21b4",
+    "projects/FLAGSHIP-001/story-architecture.md": "bf148927e8edd9c30e984cf2aa765ff1174db7342dc38b3e9972ee7e7689c797",
+    "projects/FLAGSHIP-001/topic-brief.md": "ca4fd0212b38d466c93bcf38e8c020b76b7435cf60062fb4d20de77fb6f844fd",
+    "projects/FLAGSHIP-001/world-model.yaml": "3e07f2a422dc8eeb43ec07868e5973cfb1a09a5c1d3cfbc8584ebc9021e0baa8"
+  }
+}

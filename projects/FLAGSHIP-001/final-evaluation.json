@@ -1,0 +1,77 @@
+{
+  "artifact": "projects/FLAGSHIP-001/final-script.md",
+  "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+  "reviewer": "reviewer-2",
+  "blind": false,
+  "narrative_anchors": [
+    100,
+    100,
+    75,
+    100,
+    75,
+    100,
+    100,
+    75,
+    100,
+    100
+  ],
+  "narrative_total": 90.0,
+  "integrity_anchors": [
+    75,
+    100,
+    100,
+    75,
+    75,
+    100,
+    75,
+    100
+  ],
+  "integrity_total": 87.5,
+  "cf_status": "PASS",
+  "critical_findings": [],
+  "strengths": [
+    {
+      "locator": "P40/P56–P57 ↔ P80–P83",
+      "reason": "Lựa chọn chờ phương án rồi mới gọi đã thành hành vi cụ thể, và ending cho Hạnh thực hiện điều ngược lại khi chưa có kết luận; khách giữ quyền lấy máy. Exemplar P82: “Chị gọi, báo việc đã kiểm và phần chưa có kết luận.”"
+    },
+    {
+      "locator": "P23/P41–P53/P76",
+      "reason": "Thu có giờ đi, hướng học và quyền không làm chủ; lời mời mua rau giữ quan hệ ngoài ca làm, không dùng tình thân để mua thêm giờ. Exemplar P53: “Chị qua thì mua rau nhé.”"
+    },
+    {
+      "locator": "P6/P16–P17/P60–P65/P68–P74",
+      "reason": "Lan cân khoản tiền và công chuyển máy theo nhu cầu riêng; cô dừng ca, nhận cọc và vẫn tiếc chiếc máy, không phải công cụ buộc thợ nhận bài học. Exemplar P71: “Tôi tưởng giữ lại dùng được một thời gian nữa,”"
+    },
+    {
+      "locator": "P19/P34–P36/P52/P69/P75–P79",
+      "reason": "Phần chênh dự kiến, cash có nghĩa vụ, công trả đúng, cọc hoàn đủ và khoản chờ kiểm không bị trộn; không có refund bất ngờ giải cứu ca hoặc làm Thu trở lại."
+    }
+  ],
+  "weaknesses": [
+    {
+      "locator": "P68–P70/P81–P83",
+      "reason": "Các xác nhận chưa sửa, chưa kết luận, chưa phí và chưa đặt là chính xác nhưng dày. P68 và P70 diễn giải lại giới hạn theo giọng hồ sơ; cuối P81 liệt kê cả ba trạng thái chưa phát sinh, làm lời dẫn có cảm giác tự kiểm điều kiện."
+    },
+    {
+      "locator": "P48–P49",
+      "reason": "Thu đã có hướng học rõ hơn v1, nhưng sở thích và ca từng nghĩ sai vẫn được narrator tóm tắt; chưa có một câu hỏi nghề đủ riêng được nghe trong cảnh. Độ cụ thể tăng về mục tiêu, còn mỏng về tiếng nói công việc sống."
+    },
+    {
+      "locator": "P34–P36/P75/P77/P79",
+      "reason": "Tải số đã chia theo khoản dành sẵn rồi cash tự do, nhưng vẫn phải giữ nhiều ngăn tiền. Khoản chờ hoàn và cash được khóa lại qua nhiều mốc cuối, tạo nhịp kiểm sổ lặp."
+    },
+    {
+      "locator": "P24–P33/P66/P68–P70; research-dossier.md CLM-12 và Gaps cần lấp trước script facts",
+      "reason": "Khả năng thử rồi khôi phục nguyên trạng trên máy không nêu model, điều kiện nhận trả linh kiện và vai trò thực của hai thợ đều là hư cấu chưa được thợ/job records xác nhận; hợp lệ trong fiction nhưng chưa đủ làm bằng chứng về nghề hoặc tập quán tiệm Việt Nam."
+    }
+  ],
+  "limitations": [
+    "Đánh giá biên tập bởi reviewer-2 trong context khác author; không blind, đã biết v1, critique và revision log. Không phải human expert nghề; context độc lập không loại bỏ mọi model bias. Chưa đọc final audit của reviewer khác trước khi chấm.",
+    "Đã đọc đủ 83 blocks final gồm title/disclaimer, đối chiếu actual diff v1, critique của mình, revision log, hai rubric frozen, topic brief, research dossier, world và ledger. P trong evaluation chỉ bản final; locator v1 được ghi riêng.",
+    "Hai tổng narrative và integrity giữ riêng, không cộng hoặc lấy trung bình. PASS nghĩa không phát hiện CF material trong scope văn bản/hồ sơ đã đọc; không là publication approval, user acceptance, chứng nhận nghề hoặc thay thế kết luận của auditor khác.",
+    "Không browse nguồn hãng ngoài dossier trong lượt này, không xác minh provenance upstream hoặc đo kiểm thiết bị. Nguồn hãng chỉ giúp đặt câu hỏi; thử/khôi phục máy, supplier terms, giá/cash/giờ và đời sống là SIMULATION, không được nâng thành fact ngành.",
+    "11 phép tính integer khớp input world/ledger và prose. Phép tính đúng chỉ xác nhận quan hệ giả định; không lập P&L toàn tiệm, không gán cả phí buổi Thu cho ca Lan, không coi pending claim là tiền hoặc lợi nhuận chắc chắn.",
+    "3.827 whole units và 3.768 body units là str.split(), không phải số từ ngôn ngữ học. Whole estimated 15,95–19,14 phút; body 15,70–18,84 phút theo giả định 200–240 units/phút. Chưa đọc đo; không có dữ liệu audience, retention hoặc tác động cảm xúc.",
+    "Final là targeted revision có review/audit làm đầu vào; không phải benchmark, holdout hoặc bằng chứng playbook hiệu quả. Không có score v1 khóa để tính mức tăng điểm. Không sửa draft, critique v1, supporting files hoặc EXP frozen."
+  ]
+}
