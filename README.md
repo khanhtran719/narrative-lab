@@ -1,5 +1,7 @@
 # Narrative Lab
 
+Phase 01 hiện được ủy quyền: xem [execution plan](docs/phase-01-execution-plan.md) và [findings tracker](docs/phase-01-findings-tracker.md). Phase 00 đã được người dùng chấp nhận với phạm vi Foundation; các artifact của phase đó được giữ như hồ sơ lịch sử.
+
 Phòng R&D về chất lượng kịch bản: nghiên cứu chuyên ngành → thế giới/nhân vật → quyết định và hệ quả → cấu trúc → viết → phản biện và fact-check.
 
 Phase 00 đặt nền nghiên cứu và thử nghiệm; không phải hệ thống tự động viết kịch bản đã được chứng minh. Không bắt chước tác giả cụ thể. Không có pipeline sản xuất phim.

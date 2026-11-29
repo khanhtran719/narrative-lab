@@ -1,0 +1,28 @@
+{
+  "phase": "01",
+  "baseline_commit": "a0edf29f1c92236b1328b8f0fb0377905d7a29bc",
+  "date": "2026-11-29",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "working_tree_was_clean_before_changes": true,
+  "phase00_acceptance_basis": "User Phase01 master task explicitly accepts Foundation",
+  "protected_sha256": {
+    "experiments/EXP-001/review-prompt.md": "886838395dcfa8a89714f12651c0cdcead130411257713c5b0d0d53673fd804d",
+    "experiments/EXP-001/input-packet.md": "f16bd279877abc8b296abbc4beddbab6613e2ea6c63cf6a26e7986e8c17ee23a",
+    "experiments/EXP-001/development-a.md": "05959e5a53d21900b2b181e7b5118cfbfb0c3b284e7eef9eb398c353ae66394c",
+    "experiments/EXP-001/generation-b.md": "fcfb17e3fd868ac5d2b5219fc5a96c57c4252f72298eb2e4169733977342bee4",
+    "experiments/EXP-001/version-a.md": "b5b7b9c9b2ac2767107f7ccbf1e742ed4c53043691a82b6f624a3508cadc0c47",
+    "experiments/EXP-001/version-b.md": "14179ca778dced20af130c8e9d80ecb8c6f66f3238472e95f78eac7858927872",
+    "experiments/EXP-001/input-freeze.json": "2e35447646b2a138bf36eeb0898aca3b71422beed92904613ef3439b756814f2",
+    "experiments/EXP-001/reproduce.md": "30def89c10dd8c42f9e557cb46233af64a3ec9d152283e46c36c2263359f624a",
+    "experiments/EXP-001/generation-a.md": "5c941b5cf842a1592f59fbf8169d94f82d2cb319d6f2a4b07c03c73b78545a00",
+    "experiments/EXP-001/prompts.md": "f2b09c9dd592c3dc0d233d1a29259f95b46a351e55b8a8f0a20c1a86c54fd035",
+    "experiments/EXP-001/development-b.md": "3070ee5e9e131e9af1fb3b8ec0cdd89435be9b0cd961c8bc69435684fcf4da10",
+    "experiments/EXP-001/evaluation.md": "387a59831123f6d98fadeebdb0eb0b8fc21a60504070e07b4682812391ed77bb",
+    "experiments/EXP-001/protocol.md": "b953e88d3e8918129becf31053651eaceb9ba742c479a480341c7426b416aa90",
+    "experiments/EXP-001/run-manifest.yaml": "a930bf81d19297319841e89b232d949f86044675fb77a89b5551bbe60a4e5c60",
+    "experiments/EXP-001/raw/version-a-initial.md": "b5b7b9c9b2ac2767107f7ccbf1e742ed4c53043691a82b6f624a3508cadc0c47",
+    "experiments/EXP-001/raw/version-b-initial.md": "14179ca778dced20af130c8e9d80ecb8c6f66f3238472e95f78eac7858927872",
+    "benchmarks/script-quality-rubric.md": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+  },
+  "privacy": "Historical EXP001 includes personal workspace paths; retained as frozen provenance, not rewritten; new artifacts use relative paths"
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-29 — Phase 01 bắt đầu
+
+- Người dùng chấp nhận Foundation và ủy quyền Narrative Discovery & Writing Validation.
+- Khóa baseline a0edf29, giữ nguyên EXP-001/rubric v0.1; lập plan và mapping F01–F10.
+
 ## 2026-11-29 — Phase 00
 
 - Khởi tạo governance, phương pháp nghiên cứu, schema corpus và template.
