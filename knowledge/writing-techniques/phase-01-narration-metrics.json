@@ -1,0 +1,176 @@
+{
+  "method": "len(text.split()) whole script incl disclaimer; sentences split by whitespace following .!?… (heuristic: quote punctuation and abbreviations may be missegmented); numeric regex digit groups; no audio or listener measure",
+  "estimator": "200–240 whitespace units/minute assumed for planning, not an empirical standard",
+  "scripts": [
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-A-01",
+      "script_id": "S-93CC",
+      "units": 2160,
+      "estimated_minutes": [
+        9.0,
+        10.8
+      ],
+      "heuristic_sentence_count": 147,
+      "sentence_mean_units": 14.693877551020408,
+      "sentence_median_units": 13,
+      "sentence_max_units": 39,
+      "question_marks": 2,
+      "digit_groups": 0,
+      "longest_sentence": "Máy giặt và máy sấy của cô mỗi máy chỉ nhận tối đa năm ký một mẻ trong tình huống này; chu trình cô dự tính là năm mươi phút giặt, bảy mươi phút sấy, chưa kể tay người."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-B-01",
+      "script_id": "S-F689",
+      "units": 2148,
+      "estimated_minutes": [
+        8.95,
+        10.74
+      ],
+      "heuristic_sentence_count": 181,
+      "sentence_mean_units": 11.867403314917127,
+      "sentence_median_units": 11,
+      "sentence_max_units": 33,
+      "question_marks": 0,
+      "digit_groups": 0,
+      "longest_sentence": "Giờ nhìn lại lịch, bà không thể lấy sức của những năm trước đặt vào ngày mai, cũng như không thể lấy buổi tối của Khôi bù vào một lời hẹn buổi chiều."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-A-02",
+      "script_id": "S-0AA8",
+      "units": 2109,
+      "estimated_minutes": [
+        8.7875,
+        10.545
+      ],
+      "heuristic_sentence_count": 165,
+      "sentence_mean_units": 12.781818181818181,
+      "sentence_median_units": 12,
+      "sentence_max_units": 34,
+      "question_marks": 0,
+      "digit_groups": 0,
+      "longest_sentence": "Chị nhìn cuốn sách nằm lại trong vali, lần đầu hiểu rằng em đã chọn mang gì theo trong lúc chị vẫn đang tính xem em có thể ở lại làm thêm việc gì."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-B-02",
+      "script_id": "S-9F8D",
+      "units": 2134,
+      "estimated_minutes": [
+        8.891666666666667,
+        10.67
+      ],
+      "heuristic_sentence_count": 161,
+      "sentence_mean_units": 13.254658385093167,
+      "sentence_median_units": 12,
+      "sentence_max_units": 35,
+      "question_marks": 3,
+      "digit_groups": 0,
+      "longest_sentence": "Chị chưa nhận ra mình đã dùng sự thong thả của một người để bảo đảm lời hẹn với người khác, trong khi thời gian của Thư vẫn được tính như thể thuộc về tiệm."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-A-01",
+      "script_id": "S-1ED8",
+      "units": 2127,
+      "estimated_minutes": [
+        8.8625,
+        10.635
+      ],
+      "heuristic_sentence_count": 171,
+      "sentence_mean_units": 12.43859649122807,
+      "sentence_median_units": 12,
+      "sentence_max_units": 30,
+      "question_marks": 0,
+      "digit_groups": 0,
+      "longest_sentence": "Cô đề nghị dừng phần kiểm tra ở đây, bàn giao lại những gì đã ghi để bà có thể mang xe tới nơi có khả năng kiểm tra thêm."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-B-01",
+      "script_id": "S-6622",
+      "units": 2163,
+      "estimated_minutes": [
+        9.0125,
+        10.815
+      ],
+      "heuristic_sentence_count": 169,
+      "sentence_mean_units": 12.798816568047338,
+      "sentence_median_units": 12,
+      "sentence_max_units": 35,
+      "question_marks": 8,
+      "digit_groups": 0,
+      "longest_sentence": "Nhưng Duy vẫn hỏi tiếp được: “Vậy chiều anh đi họp, em nhận đến đâu?”\n\nHai người ghi ra những việc Duy có thể tự nhận và những việc cần gọi Lâm trước khi hẹn."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-A-02",
+      "script_id": "S-EE28",
+      "units": 2130,
+      "estimated_minutes": [
+        8.875,
+        10.65
+      ],
+      "heuristic_sentence_count": 155,
+      "sentence_mean_units": 13.741935483870968,
+      "sentence_median_units": 13,
+      "sentence_max_units": 42,
+      "question_marks": 5,
+      "digit_groups": 0,
+      "longest_sentence": "Chị Mai hỏi: “Vậy chạy được rồi hả em?” Liên nhìn chiếc xe vừa kiểm lại, đáp: “Chị đi, có gì quay lại em xem.” Cô không nói mình chưa biết liệu chuyến đi kế tiếp có gặp lại chuyện đó không."
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-B-02",
+      "script_id": "S-C2CD",
+      "units": 2167,
+      "estimated_minutes": [
+        9.029166666666667,
+        10.835
+      ],
+      "heuristic_sentence_count": 169,
+      "sentence_mean_units": 12.822485207100591,
+      "sentence_median_units": 12,
+      "sentence_max_units": 33,
+      "question_marks": 1,
+      "digit_groups": 0,
+      "longest_sentence": "Rồi cô lấy máy tính cộng những khoản dự định: chín mươi triệu tiền dành dụm, sáu mươi triệu cho dụng cụ, mười hai triệu đặt cọc, còn mười tám triệu dự phòng."
+    },
+    {
+      "experiment": "EXP-003",
+      "run_id": "E3-R1-01",
+      "script_id": "S-ABF3",
+      "units": 2155,
+      "estimated_minutes": [
+        8.979166666666666,
+        10.775
+      ],
+      "heuristic_sentence_count": 182,
+      "sentence_mean_units": 11.840659340659341,
+      "sentence_median_units": 11.0,
+      "sentence_max_units": 29,
+      "question_marks": 5,
+      "digit_groups": 0,
+      "longest_sentence": "Trong ngăn kéo, cô để riêng những phiếu khách mới, không phải vì chúng đáng tiền hơn, mà vì không ai trong số họ đến chỉ để tìm mẹ."
+    },
+    {
+      "experiment": "EXP-003",
+      "run_id": "E3-R2-01",
+      "script_id": "S-3A66",
+      "units": 2163,
+      "estimated_minutes": [
+        9.0125,
+        10.815
+      ],
+      "heuristic_sentence_count": 167,
+      "sentence_mean_units": 12.952095808383234,
+      "sentence_median_units": 12,
+      "sentence_max_units": 39,
+      "question_marks": 4,
+      "digit_groups": 0,
+      "longest_sentence": "“Mẹ đi có mấy ngày thôi.”\n\n“Con biết.”\n\n“Mẹ không đòi con nuôi mẹ.”\n\n“Con cũng chưa nói vậy.”\n\nHọ im lặng đủ lâu để Vy nghe rõ mình vừa bảo vệ điều gì: không chỉ một phép tính."
+    }
+  ]
+}
