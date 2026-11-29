@@ -1,0 +1,13 @@
+{
+  "frozen_at": "2026-11-29T15:27:48.044235+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "public_preregistration": false,
+  "generation_started": false,
+  "sha256": {
+    "experiments/EXP-001/input-packet.md": "f16bd279877abc8b296abbc4beddbab6613e2ea6c63cf6a26e7986e8c17ee23a",
+    "experiments/EXP-001/prompts.md": "f2b09c9dd592c3dc0d233d1a29259f95b46a351e55b8a8f0a20c1a86c54fd035",
+    "experiments/EXP-001/protocol.md": "b953e88d3e8918129becf31053651eaceb9ba742c479a480341c7426b416aa90",
+    "benchmarks/script-quality-rubric.md": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+    "research/sources/exp-001-sources.md": "ea7fa5d92b8f75852238403036a9ca3ea7115cf556deb5a9a2dcb5a51b538fea"
+  }
+}

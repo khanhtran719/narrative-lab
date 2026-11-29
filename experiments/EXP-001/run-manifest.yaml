@@ -1,0 +1,100 @@
+schema_version: "1.0"
+experiment_id: "EXP-001"
+run_id: "EXP-001-RUN-001"
+date: "2026-11-29"
+timezone: "Asia/Ho_Chi_Minh"
+status: "drafting_and_independent_unblinded_editorial_review_completed"
+protocol_version: "0.1"
+packet_version: "1.0"
+rubric_version: "0.1"
+execution_mode: "two fresh-context subagents; single draft each; no separate API service"
+freeze_record: "input-freeze.json"
+freeze_was_before_author_invocations: true
+public_preregistration: false
+sample:
+  topics: 1
+  drafts_per_condition: 1
+  topic_status: "development example; not held out"
+common_context:
+  input_files:
+    - "input-packet.md"
+    - "prompts.md"
+    - "protocol.md"
+    - "../../benchmarks/script-quality-rubric.md"
+  governance: "Workspace AGENTS and referenced governance; authors report reading them"
+  full_system_context_controlled: false
+  prompts_expose_both_method_definitions: true
+  other_condition_outputs_allowed: false
+  web_access_during_authoring: false
+runtime_configuration:
+  invoked_named_role: "ai_engineer"
+  role_model_configured: "gpt-6.1-sol"
+  role_effort_configured: "high"
+  evidence: "spawn_agent agent_type=ai_engineer; runtime tool schema fixes this role model/effort; ~/.codex/agents/ai_engineer.toml agrees"
+  exact_backend_snapshot_verified: false
+  model_identity_visible_to_authors: "unknown; coordinator records configured role, not backend attestation"
+  temperature: "unknown"
+  seed: "unknown"
+  max_output_tokens: "unknown"
+  actual_token_usage: "unknown"
+  cost: "unknown"
+  generation_latency: "unknown"
+  full_system_prompt_reproducible: false
+conditions:
+  A:
+    task_identity: "/root/baseline_author_a"
+    method: "Conventional AI Scriptwriting"
+    context_mode: "fork_turns=none"
+    invocation_order: 1
+    runs_started_before_other_final: true
+    exact_invocation: "Condition: a. Workspace: /Users/trankhanh/MyFolder/narrative-lab. Read experiments/EXP-001/prompts.md. Apply orchestration wrapper, Common prompt, and Method corresponding to condition. Input: experiments/EXP-001/input-packet.md; protocol: experiments/EXP-001/protocol.md; rubric: benchmarks/script-quality-rubric.md. Do not read the other method outputs. Fresh context required."
+    development_note: "development-a.md"
+    development_note_whitespace_units: 162
+    raw_initial: "raw/version-a-initial.md"
+    final: "version-a.md"
+    generation_record: "generation-a.md"
+    script_whitespace_units: 564
+    script_sha256: "b5b7b9c9b2ac2767107f7ccbf1e742ed4c53043691a82b6f624a3508cadc0c47"
+    initial_equals_final_bytes: true
+    revisions: 0
+    best_of_selection: false
+  B:
+    task_identity: "/root/baseline_author_b"
+    method: "Research-first Narrative Simulation"
+    context_mode: "fork_turns=none"
+    invocation_order: 2
+    runs_started_before_other_final: true
+    exact_invocation: "Condition: b. Workspace: /Users/trankhanh/MyFolder/narrative-lab. Read experiments/EXP-001/prompts.md. Apply orchestration wrapper, Common prompt, and Method corresponding to condition. Input: experiments/EXP-001/input-packet.md; protocol: experiments/EXP-001/protocol.md; rubric: benchmarks/script-quality-rubric.md. Do not read the other method outputs. Fresh context required."
+    development_note: "development-b.md"
+    development_note_whitespace_units: 157
+    raw_initial: "raw/version-b-initial.md"
+    final: "version-b.md"
+    generation_record: "generation-b.md"
+    script_whitespace_units: 588
+    script_sha256: "14179ca778dced20af130c8e9d80ecb8c6f66f3238472e95f78eac7858927872"
+    initial_equals_final_bytes: true
+    revisions: 0
+    best_of_selection: false
+review:
+  artifact: "evaluation.md"
+  reviewer_task: "/root/independent_editorial_review"
+  reviewer_named_role: "research_assistant"
+  configured_model: "gpt-6-luna"
+  configured_effort: "high"
+  independence: "different subagent from both authors and protocol designer; coordinator integrity checks separate"
+  blinded: false
+  human_raters: 0
+  audience_study: false
+reproducibility:
+  artifact_audit: "possible from committed frozen inputs/outputs, with documented source access limits"
+  bitwise_generation_replay: "not guaranteed; model backend/config unknown"
+  raw_case001_needed_for_experiment: false
+limitations:
+  - "n=1 topic, one draft per condition; no model variance estimate"
+  - "No audience evidence or calibrated inter-rater reliability"
+  - "Same configured role/model; exact serving snapshot and effort actually consumed not observed"
+  - "Parallel start and fresh contexts reduce output leakage; shared filesystem and prompt adherence not OS-enforced isolation"
+  - "Both method definitions in common prompts file, but other outputs not read per author records"
+  - "Same script/note budgets do not establish equal compute/time"
+  - "Small US technical source pack plus fictional business inputs; no Vietnam field research"
+  - "Target 4-5 minutes not read-measured"

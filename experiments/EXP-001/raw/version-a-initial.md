@@ -1,0 +1,13 @@
+Đây là tình huống mô phỏng; toàn bộ số liệu kinh doanh đều giả định. Bạn là Linh, tự vận hành một tiệm giặt sấy. Bạn muốn tiệm trả được công mình và giữ quỹ dự phòng. Cuối ngày, nhìn tiền khách vừa trả, bạn muốn yên tâm. Nhưng bao nhiêu trong đó thực sự còn lại?
+
+Một đơn không quá 5kg, giặt rồi sấy riêng, giá 60.000 đồng, khách trả ngay. Điện, nước, chất giặt và bao gói gộp 20.000 đồng mỗi đơn. Còn 40.000 đồng để trang trải chi phí cố định. Bạn ghi số ấy vào sổ, bên cạnh khoản 12 triệu đồng mỗi tháng: thuê 4 triệu, công bạn 6 triệu, cố định khác 2 triệu. Công mình cũng phải được tính.
+
+Với 12 đơn mỗi ngày trong 30 ngày, tháng bình thường có 360 đơn. Doanh thu 21,6 triệu nghe dễ chịu. Trừ 7,2 triệu biến phí và 12 triệu cố định, tiền dư trước thuế còn 2,4 triệu. Trừ tiếp 2 triệu khấu hao giả định, thặng dư kế toán trước thuế chỉ 400.000 đồng. Khấu hao không lấy thêm tiền khỏi ngăn kéo. Còn 120 triệu máy móc, lắp đặt đã chi trước tháng này, không thể gọi là đã thu hồi.
+
+Bạn nhìn khoảng công suất chưa dùng: tiệm có hai máy giặt, hai máy sấy, giới hạn thực dụng giả định 16 đơn mỗi ngày. Hay giảm giá để có thêm khách? Trong nhánh giả định riêng, tháng không sự cố, giá 50.000 đồng kéo nhu cầu lên 14 đơn mỗi ngày. Bạn sẽ bận hơn, nhưng mỗi đơn chỉ còn 30.000 đồng sau biến phí. Tiền dư trước thuế còn 600.000 đồng, thay vì 2,4 triệu; sau khấu hao là âm 1,4 triệu. Bạn gạch phương án giảm giá. Thêm việc không giúp mục tiêu dự phòng trong phép tính này.
+
+Đầu ngày 11, một máy sấy hỏng. Bạn đã định giữ giá; giờ phải chọn nhận bao nhiêu. Còn một máy sấy, giới hạn nhận giảm xuống tám đơn mỗi ngày, trong khi vẫn có 12 đơn muốn gửi. Bạn nói: “Hôm nay mình nhận tới đây thôi.” Từ chối khó hơn ghi một con số vào sổ. Nhưng nhận thêm là hứa vượt năng lực. Đơn bị từ chối mất đi, không chờ sang hôm sau. Bạn sửa máy, trả ngay 1,2 triệu đồng.
+
+Bốn ngày, từ ngày 11 đến hết ngày 14, mất tổng cộng 16 đơn. Mỗi đơn mất 40.000 đồng phần đóng góp: hụt 640.000 đồng. Đầu ngày 15, máy hoạt động lại. Cả tháng nhận 344 đơn. Lấy 2,4 triệu tiền dư bình thường, trừ 640.000 đồng hụt đóng góp, trừ 1,2 triệu sửa máy: còn 560.000 đồng trước thuế, sau cả công chủ. Sau khấu hao, kết quả kế toán âm 1,44 triệu đồng.
+
+Bạn khép sổ. Tiền mặt từ 10 triệu đầu tháng thành 10,56 triệu; vốn đầu tư vẫn là khoản đã chi, không nằm trong số dư ấy. Tiệm đã trả công bạn theo giả định, quỹ tiền tăng ít, còn kế toán báo lỗ. Bạn chưa có lời hứa thành công để mang về. Chỉ có một câu hỏi rõ hơn: ngoài đời, giá và lượng khách có đúng như vậy không? Tháng mô phỏng này chưa kiểm chứng thị trường, chưa có dữ liệu thuế, chưa tính chi phí cơ hội vốn.
