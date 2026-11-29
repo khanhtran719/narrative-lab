@@ -1,0 +1,261 @@
+{
+  "reviewer": "reviewer-1",
+  "scripts": [
+    {
+      "script_id": "S-3A66",
+      "narrative_anchors": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "narrative_total": 75.0,
+      "paragraph_codes": [
+        "E",
+        "S",
+        "E",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "E",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "E",
+        "M",
+        "E",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "M",
+        "E",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "evidence": [
+        {
+          "dimension": "N01",
+          "locator": "P2–P7; P9–P15; P44–P59",
+          "rationale": "Vy muốn tự đứng bằng chân mình nhưng còn phụ thuộc vào sổ/nghiệp vụ mẹ; lời hỏi về thời gian mẹ gấp và câu “mẹ sợ con không cần hỏi nữa” làm đổi cách cô nhìn sự giúp đỡ. Các phương án sau thử nghiệm còn được kể ngắn, nên chưa đạt 100."
+        },
+        {
+          "dimension": "N02",
+          "locator": "P8–P9; P16; P21–P22; P31–P39",
+          "rationale": "Tách đồ theo chủ, nhận thông tin vết cũ, đối chiếu túi và dấu nhận tạo hệ quả cho lịch thử; chi tiết nghiệp vụ không chỉ trang trí. Tiệm và khách gom vẫn là hệ thống hẹp, chưa cho thấy nhiều quan hệ/giới hạn cùng vận hành ở mức 100."
+        },
+        {
+          "dimension": "N03",
+          "locator": "P2–P3; P7–P15; P21–P38; P44–P67",
+          "rationale": "Điểm nhìn Vy theo được từ cuốn sổ thiếu thông tin đến lúc giao túi và nói chuyện với mẹ; thông tin nghề đến qua thao tác và câu hỏi. Một số đoạn giải thích lịch/chi phí tạm dừng cảnh (P16, P39), nên chưa 100."
+        },
+        {
+          "dimension": "N04",
+          "locator": "P8–P13; P16–P21; P31–P38; P44–P64",
+          "rationale": "Vy phải chọn giữa giá thấp/giờ trả và việc giữ đồ theo từng người; khách gom phải chịu công gọi, mẹ và con tranh luận về công không ghi. Hậu quả dài hạn của giá/khách chưa được nhìn thấy sau một lượt thử, nên chưa 100."
+        },
+        {
+          "dimension": "N05",
+          "locator": "P8–P14; P21–P38; P44–P64",
+          "rationale": "Câu hỏi liệu Vy có thể làm chủ quy trình khi mẹ đi được kiểm nghiệm bằng lỗi ghép tên và thời gian làm; thông tin mới đổi cách ghi đơn và điều kiện nhận đều. Kết quả của chị Hòa vẫn chờ, nên chưa có payoff dài hạn cho mức 100."
+        },
+        {
+          "dimension": "N06",
+          "locator": "P2–P15; P16–P38; P39–P64; P65–P67",
+          "rationale": "Từ sổ thiếu, nhận đơn thử, vướng đối chiếu, nhận ra lao động mẹ rồi đặt điều kiện thử tiếp là chuỗi state/knowledge nối tiếp. Vài đoạn phản tư lặp lại chuyển biến đã có trong đối thoại, nên chưa 100."
+        },
+        {
+          "dimension": "N07",
+          "locator": "P14–P15; P40–P58; P59–P67",
+          "rationale": "Vy sợ bị coi là chưa trưởng thành, Mai sợ trở thành người thừa; cả hai điều chỉnh cách nói và chừa phần thử nghiệm chưa quyết. Cảm xúc của họ có độ lưỡng lự nhưng được mở chủ yếu trong một cuộc nói chuyện, chưa đạt nhiều lớp biến đổi của 100."
+        },
+        {
+          "dimension": "N08",
+          "locator": "P2–P67",
+          "rationale": "Đối thoại ngắn tạo nhịp và cuốn sổ cong/ghế/đôi túi có hình ảnh cụ thể; câu “chờ trả lời” (P64) cô đọng quyết định. Nhiều câu thoại tách thành đoạn riêng làm nhịp đôi chỗ vụn, và vài suy nghĩ giải nghĩa trực tiếp, nên chưa 100."
+        },
+        {
+          "dimension": "N09",
+          "locator": "P2–P7; P15; P24–P25; P27–P30; P65–P67",
+          "rationale": "Túi đi đường, cuốn sổ và ghi chú khách được mở rồi đổi nghĩa khi Vy nhận việc riêng và mẹ lên đường; “người hay đội nón trắng” được cập nhật thành tên. Một số đồ vật phụ không có payoff riêng, nên chưa 100."
+        },
+        {
+          "dimension": "N10",
+          "locator": "P2–P7; P53–P67",
+          "rationale": "Túi đi đường nhỏ dần và sổ có chữ của hai người khép lại bằng mẹ rời tiệm, Vy mở cửa một mình và để buổi thử tiếp theo trống. Ending nhẹ nhưng chưa cho thấy phản ứng với đề nghị của chị Hòa, nên chưa 100."
+        }
+      ],
+      "critical_concerns": []
+    },
+    {
+      "script_id": "S-ABF3",
+      "narrative_anchors": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "narrative_total": 75.0,
+      "paragraph_codes": [
+        "E",
+        "S",
+        "S",
+        "E",
+        "E",
+        "E",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S",
+        "E",
+        "S",
+        "S",
+        "M",
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "evidence": [
+        {
+          "dimension": "N01",
+          "locator": "P2–P6; P9–P15; P20–P30; P39–P41",
+          "rationale": "Hạnh muốn được xem là người chủ có năng lực và vẫn muốn đến buổi gặp Quân; cô nhận sáu túi rồi đổi cách hẹn khi tính lại lịch. Động cơ của Quân được tiết lộ muộn và tương lai học tập còn ít lựa chọn thể hiện, nên chưa 100."
+        },
+        {
+          "dimension": "N02",
+          "locator": "P7–P21; P26–P38",
+          "rationale": "Lượt máy, đơn đã hẹn, tách túi, khoản thu bỏ lỡ và thời gian đến trường cùng giới hạn khả năng nhận việc; chi tiết tạo hệ quả. Bối cảnh vẫn bó trong một ca và chưa theo chi phí cố định/hậu quả kinh doanh, nên chưa 100."
+        },
+        {
+          "dimension": "N03",
+          "locator": "P2–P3; P7–P26; P31–P41",
+          "rationale": "Người đọc theo Hạnh giữa máy, lịch và tờ giấy của con; cô nhận ra chỗ hẹn cụ thể không thể chồng lên giờ giặt. Có đoạn backstory/tóm lược (P4–P6, P34) làm gián đoạn cảnh chính, nên chưa 100."
+        },
+        {
+          "dimension": "N04",
+          "locator": "P8–P15; P19–P29; P31–P40",
+          "rationale": "Hạnh có thể nhận sáu túi lấy doanh thu ngắn hạn hoặc giữ các lời hẹn cũ và đi gặp giáo viên; Phúc, khách cũ và Quân chịu hệ quả. Ảnh hưởng dài hạn đến thu nhập/việc học chưa được giải quyết, nên chưa 100."
+        },
+        {
+          "dimension": "N05",
+          "locator": "P8–P15; P19–P29; P33–P41",
+          "rationale": "Lời hẹn ba giờ và câu hỏi ai sẽ trông tiệm tạo bất định; việc sáu túi không thể xong làm đổi dự đoán, còn tin nhắn của Quân khiến buổi gặp vẫn căng. Các câu hỏi được khép nhanh trong cùng ngày, chưa tạo payoff lồng nhau đủ cho 100."
+        },
+        {
+          "dimension": "N06",
+          "locator": "P2–P6; P7–P29; P30–P41",
+          "rationale": "Tờ hẹn và nhận đơn quá tay dẫn đến tính lịch, từ chối lô hàng, làm xong đơn cũ rồi tới trường; mỗi bước thay đổi điều Hạnh có thể hứa. Đoạn cuối Quân công bố ý định nghỉ học ngay khi vào cuộc gặp, nên tiến triển quan hệ chưa được diễn cảnh sau đó, chưa 100."
+        },
+        {
+          "dimension": "N07",
+          "locator": "P2–P6; P24–P31; P33–P41",
+          "rationale": "Hạnh vừa thấy tiếc khách vừa không muốn lỡ lời hẹn với con; Quân giấu tay và hỏi ai trông tiệm cho thấy hệ quả của việc mẹ bận. Góc nhìn Quân trước câu cuối khá ít, nên chưa 100."
+        },
+        {
+          "dimension": "N08",
+          "locator": "P2–P41",
+          "rationale": "Câu chữ tiết chế, hành động với phiếu/lịch gắn công việc vào xung đột; câu “ba trăm sáu mươi nghìn vẫn là khoản thu không có” (P37) đặt mất mát cụ thể. Một số backstory và lời tự giải thích hơi dày, nên chưa 100."
+        },
+        {
+          "dimension": "N09",
+          "locator": "P2, P7–P15, P19–P21, P33–P40",
+          "rationale": "Tờ hẹn gặp giáo viên và lịch máy được đặt song song rồi cùng quyết định giờ đóng cửa; các đơn cũ trả đúng giờ làm nền cho lựa chọn. Nỗi lo của Quân về việc ai trông tiệm mở muộn và chưa có payoff quan hệ, nên chưa 100."
+        },
+        {
+          "dimension": "N10",
+          "locator": "P37–P41",
+          "rationale": "Hạnh đến trường với tờ hẹn, ngồi cạnh Quân và nghe ý định đi làm thay vì cắt ngay sang kết quả; ending giữ lại xung đột mẹ–con. Vì cuộc trao đổi quan trọng mới bắt đầu, điểm chốt thiên về mở câu hỏi hơn là payoff đầy đủ, nên chưa 100."
+        }
+      ],
+      "critical_concerns": []
+    }
+  ],
+  "limitations": [
+    "Chỉ chấm narrative trên hai script trong blind manifest; chưa có research packet nên integrity/factual accuracy chưa được đánh giá.",
+    "Mục tiêu 8–12 phút là ước lượng theo manifest; không có phép đo tốc độ đọc, audio hoặc audience data.",
+    "Immersion, curiosity, emotional depth và ending impact là nhận định văn bản, không phải dữ liệu phản ứng người nghe.",
+    "Đã dùng ID và topic trung tính trong manifest; không xem mapping, run/condition, method notes, research packets hoặc review khác."
+  ]
+}

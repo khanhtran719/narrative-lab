@@ -1,0 +1,31 @@
+{
+  "experiment": "EXP-003",
+  "rules": "protocol.md frozen before generation; no formal significance or universal efficacy claim",
+  "hypotheses": [
+    {
+      "id": "D1",
+      "disposition": "Not supported",
+      "reason": "N02/N03 deltas zero both raters."
+    },
+    {
+      "id": "D2",
+      "disposition": "Not supported",
+      "reason": "N01/N04 deltas zero both raters."
+    },
+    {
+      "id": "D3",
+      "disposition": "Supported within sample",
+      "reason": "N08 unchanged; E shares lower both raters in this one pair."
+    },
+    {
+      "id": "D4",
+      "disposition": "Supported within sample",
+      "reason": "No confirmed CF or excess material unsupported/contradictions."
+    },
+    {
+      "id": "D5",
+      "disposition": "Not supported",
+      "reason": "N10 deltas zero both raters."
+    }
+  ]
+}

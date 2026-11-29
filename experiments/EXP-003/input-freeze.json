@@ -1,0 +1,21 @@
+{
+  "experiment": "EXP-003",
+  "frozen_at": "2026-11-29T16:25:24.363322+07:00",
+  "before_first_author": true,
+  "internal_registration_not_public": true,
+  "rubric_calibration_status": "executed; material inter-reviewer disagreement remains; not validated",
+  "sha256": {
+    "benchmarks/narrative-quality-rubric.md": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+    "benchmarks/script-quality-rubric.md": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+    "experiments/EXP-003/protocol.md": "26ac9bcd47c58c6e6180fa5bd7bac3c57fc2f82ad5b409905d86986776ef644b",
+    "experiments/phase-01-authoring-common.md": "41f12f7e2109aaa3fea59e2e3dc95e60dd701bd88c638e14caec5d8621e2835d",
+    "experiments/phase-01-input-audit.md": "084cb09aedeba9e547077bf6230ca9382939d3634e1b2cc1d6c384b8883f4e3b",
+    "experiments/prompts/method-a.md": "1095a9de1075eb108f64a21846df26c96efede83df92237cd291ed7b03104682",
+    "experiments/prompts/method-b.md": "bfff0006f687aebb88c0e5d1ac57034675da1eb649a54611338dafbb2019a1c7",
+    "research/sources/phase-01-domain-register.md": "a54dab99e8f3f208a76d55386a1bb0f24719dd584549fbf19bf3008044556c52",
+    "research/packets/phase-01/laundry-basic.md": "225babe0bfc3af8587ab143780e8224b4066b544f5eabc681a08773581937a7a",
+    "experiments/EXP-003/runs/E3-R1-01/assignment.md": "1ed65425c74f82ede6fdf9f33049e0dfb98aa8923ea18cf50f016726c41dc2cd",
+    "research/packets/phase-01/laundry-deep-supplement.md": "61fb028e0f32aee3a3b285113b08773db80c81deb77ee37a1f55326d24191a84",
+    "experiments/EXP-003/runs/E3-R2-01/assignment.md": "2501219c94da7b17abf3a347cea67f74dca1c7507ec0dba9f4a03697226ee67e"
+  }
+}

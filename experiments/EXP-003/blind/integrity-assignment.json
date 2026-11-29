@@ -1,0 +1,16 @@
+{
+  "review_stage": "integrity after narrative scores locked",
+  "do_not_read_condition_mapping": true,
+  "scripts": [
+    {
+      "script_id": "S-3A66",
+      "packet_path": "experiments/phase-01-review-packets/P-190F.md",
+      "script_path": "experiments/EXP-003/blind/S-3A66.md"
+    },
+    {
+      "script_id": "S-ABF3",
+      "packet_path": "experiments/phase-01-review-packets/P-31EC.md",
+      "script_path": "experiments/EXP-003/blind/S-ABF3.md"
+    }
+  ]
+}

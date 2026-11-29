@@ -1,0 +1,44 @@
+{
+  "source": "Actual collaboration.spawn_agent invocations completed for all listed runs",
+  "started_count_at_record": 2,
+  "invocations": [
+    {
+      "run_id": "E3-R1-01",
+      "author_task": "/root/e3_r1_01",
+      "invocation_order": 9,
+      "context": "fork_turns=none",
+      "role": "ai_engineer",
+      "configured_model": "gpt-6.1-sol",
+      "configured_effort": "high",
+      "exact_backend": "unknown",
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md"
+      ],
+      "assignment": "experiments/EXP-003/runs/E3-R1-01/assignment.md",
+      "status": "generation completed; see run-manifest.json and generation.md for actual artifacts"
+    },
+    {
+      "run_id": "E3-R2-01",
+      "author_task": "/root/e3_r2_01",
+      "invocation_order": 10,
+      "context": "fork_turns=none",
+      "role": "ai_engineer",
+      "configured_model": "gpt-6.1-sol",
+      "configured_effort": "high",
+      "exact_backend": "unknown",
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md",
+        "research/packets/phase-01/laundry-deep-supplement.md"
+      ],
+      "assignment": "experiments/EXP-003/runs/E3-R2-01/assignment.md",
+      "status": "generation completed; see run-manifest.json and generation.md for actual artifacts"
+    }
+  ],
+  "telemetry": {
+    "seed": "unknown",
+    "temperature": "unknown",
+    "tokens": "unknown",
+    "generation_latency": "unknown",
+    "cost": "unknown"
+  }
+}
