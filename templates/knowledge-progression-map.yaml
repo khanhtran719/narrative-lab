@@ -1,0 +1,28 @@
+artifact: knowledge-progression-map
+version: '0.1'
+status: experimental_editorial_tool
+purpose: 'Theo dõi tri thức làm thay đổi lựa chọn; không bắt mỗi chương có một bài học.'
+script_id: null
+script_version_sha256: null
+central_narrative_question: null
+narrative_promise: null
+chapters:
+  - chapter_id: null
+    locator: null
+    knowledge_before: []
+    new_discovery: null
+    mechanism: null
+    character_application: null
+    consequence: null
+    knowledge_after: []
+    related_source_or_assumption:
+      - id: null
+        label: null # SOURCE, INTERPRETATION, VERIFIED-arithmetic, SIMULATION, HYPOTHESIS
+        locator: null
+        scope_limit: null
+    remaining_unknown: []
+    deletion_test: null
+    non_knowledge_function: null # Hợp lệ khi chương chỉ đổi quan hệ/nhịp/thông tin cốt truyện.
+limits:
+  - 'Knowledge có trong text không chứng minh người nghe học được; cần listener evidence riêng.'
+  - 'Phép tính đúng không xác minh assumptions là dữ liệu thị trường.'
