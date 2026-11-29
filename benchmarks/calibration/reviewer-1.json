@@ -1,0 +1,14 @@
+{
+  "reviewer": "reviewer-1",
+  "scores": [
+    {"sample_id": "C17", "anchors": [75, 50, 75, 75, 75, 75, 50, 75, 50, 75], "total": 68.75},
+    {"sample_id": "C42", "anchors": [25, 25, 25, 0, 0, 50, 25, 50, 50, 25], "total": 25.0},
+    {"sample_id": "C63", "anchors": [50, 50, 50, 75, 50, 75, 50, 75, 25, 50], "total": 56.25},
+    {"sample_id": "C88", "anchors": [75, 50, 75, 50, 75, 75, 50, 75, 50, 75], "total": 66.25}
+  ],
+  "limitations": [
+    "All four samples are SIMULATION; these scores assess text against the stated brief and candidate rubric only, not factual horticultural accuracy, audience response, retention, or market performance.",
+    "The rubric leaves some judgment at the boundary between a low-stakes educational stake and emotional depth (N07), and between a partial return of an earlier detail and a payoff (N09); scores reflect the observable text and the stated anchors.",
+    "No experiment-condition mapping or author intent was viewed. Condition-guessing is not attempted; integrity rubric and its critical-failure packet were not assessed in this narrative-only calibration."
+  ]
+}

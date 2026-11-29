@@ -1,0 +1,10 @@
+{
+  "stage": "calibration candidate before reviewer dispatch",
+  "date": "2026-11-29",
+  "frozen_at": "2026-11-29T16:01:31.886015+07:00",
+  "sha256": {
+    "benchmarks/narrative-quality-rubric.md": "4104081974e1c1da6e319ad6ae171a76dea7d3a574a90fec0fdbb57b7e7b486d",
+    "benchmarks/calibration/samples.md": "7ac98c9f8015c44eb7512690640c4aceb6d44e46ce656cd8f571781e6d2ae49b",
+    "benchmarks/calibration/protocol.md": "a9e502bff87c4a60f234bf5dd8a44af4dad541c4f7b2a8c9779e0f4358c2eb47"
+  }
+}

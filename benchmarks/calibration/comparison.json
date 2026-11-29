@@ -1,0 +1,153 @@
+{
+  "rounds": {
+    "1": {
+      "records": [
+        {
+          "sample_id": "C17",
+          "reviewer_1_total": 68.75,
+          "reviewer_2_total": 90,
+          "anchor_abs_diff": [
+            0,
+            25,
+            25,
+            0,
+            25,
+            25,
+            25,
+            25,
+            50,
+            25
+          ]
+        },
+        {
+          "sample_id": "C42",
+          "reviewer_1_total": 25.0,
+          "reviewer_2_total": 20,
+          "anchor_abs_diff": [
+            0,
+            0,
+            25,
+            25,
+            0,
+            25,
+            0,
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "sample_id": "C63",
+          "reviewer_1_total": 56.25,
+          "reviewer_2_total": 95,
+          "anchor_abs_diff": [
+            25,
+            50,
+            50,
+            25,
+            50,
+            25,
+            25,
+            25,
+            75,
+            50
+          ]
+        },
+        {
+          "sample_id": "C88",
+          "reviewer_1_total": 66.25,
+          "reviewer_2_total": 95,
+          "anchor_abs_diff": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            50,
+            25,
+            50,
+            25
+          ]
+        }
+      ],
+      "exact_agreement_cells": 8,
+      "denominator": 40
+    },
+    "2": {
+      "records": [
+        {
+          "sample_id": "C17",
+          "reviewer_1_total": 68.75,
+          "reviewer_2_total": 92.5,
+          "anchor_abs_diff": [
+            0,
+            25,
+            25,
+            0,
+            25,
+            25,
+            50,
+            25,
+            50,
+            25
+          ]
+        },
+        {
+          "sample_id": "C42",
+          "reviewer_1_total": 25.0,
+          "reviewer_2_total": 20,
+          "anchor_abs_diff": [
+            0,
+            0,
+            25,
+            25,
+            0,
+            25,
+            0,
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "sample_id": "C63",
+          "reviewer_1_total": 56.25,
+          "reviewer_2_total": 95,
+          "anchor_abs_diff": [
+            25,
+            50,
+            50,
+            25,
+            50,
+            25,
+            25,
+            25,
+            75,
+            50
+          ]
+        },
+        {
+          "sample_id": "C88",
+          "reviewer_1_total": 66.25,
+          "reviewer_2_total": 95,
+          "anchor_abs_diff": [
+            25,
+            25,
+            25,
+            25,
+            25,
+            25,
+            50,
+            25,
+            50,
+            25
+          ]
+        }
+      ],
+      "exact_agreement_cells": 8,
+      "denominator": 40
+    }
+  },
+  "interpretation": "descriptive only; repeated ratings are not new reviewers; calibration did not establish reliability"
+}

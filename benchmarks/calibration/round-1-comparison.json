@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "sample": "C17",
+      "r1": 68.75,
+      "r2": 90,
+      "anchor_abs_differences": [
+        0,
+        25,
+        25,
+        0,
+        25,
+        25,
+        25,
+        25,
+        50,
+        25
+      ]
+    },
+    {
+      "sample": "C42",
+      "r1": 25.0,
+      "r2": 20,
+      "anchor_abs_differences": [
+        0,
+        0,
+        25,
+        25,
+        0,
+        25,
+        0,
+        0,
+        25,
+        0
+      ]
+    },
+    {
+      "sample": "C63",
+      "r1": 56.25,
+      "r2": 95,
+      "anchor_abs_differences": [
+        25,
+        50,
+        50,
+        25,
+        50,
+        25,
+        25,
+        25,
+        75,
+        50
+      ]
+    },
+    {
+      "sample": "C88",
+      "r1": 66.25,
+      "r2": 95,
+      "anchor_abs_differences": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        50,
+        25,
+        50,
+        25
+      ]
+    }
+  ],
+  "exact_agreement_cells": 8,
+  "total_cells": 40,
+  "not_validated_reliability": true
+}

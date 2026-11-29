@@ -1,0 +1,15 @@
+{
+  "reviewer": "reviewer-1-round2",
+  "scores": [
+    {"sample_id": "C17", "anchors": [75, 50, 75, 75, 75, 75, 50, 75, 50, 75], "total": 68.75},
+    {"sample_id": "C42", "anchors": [25, 25, 25, 0, 0, 50, 25, 50, 50, 25], "total": 25.0},
+    {"sample_id": "C63", "anchors": [50, 50, 50, 75, 50, 75, 50, 75, 25, 50], "total": 56.25},
+    {"sample_id": "C88", "anchors": [75, 50, 75, 50, 75, 75, 50, 75, 50, 75], "total": 66.25}
+  ],
+  "limitations": [
+    "Repeated rating by the same reviewer after rubric clarification; this is not an additional independent reviewer and does not establish inter-rater reliability.",
+    "All four samples are SIMULATION. Scores assess textual evidence against the stated brief and rubric only, not horticultural accuracy, audience response, retention, or market performance.",
+    "N07 remains judgment-sensitive for restrained educational narratives: a value/concern must be evidenced by a choice across specific passages, not inferred from a personal object or silence alone. N09 remains judgment-sensitive where a detail returns without resolving the central question.",
+    "No condition mapping or author intent was viewed. Condition guessing and Script Quality & Integrity / critical-failure review were not performed."
+  ]
+}

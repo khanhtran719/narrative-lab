@@ -1,0 +1,35 @@
+{
+  "reviewer": "reviewer-2-round2",
+  "scores": [
+    {
+      "sample_id": "C17",
+      "anchors": [75, 75, 100, 75, 100, 100, 100, 100, 100, 100],
+      "total": 92.5
+    },
+    {
+      "sample_id": "C42",
+      "anchors": [25, 25, 0, 25, 0, 25, 25, 50, 25, 25],
+      "total": 20
+    },
+    {
+      "sample_id": "C63",
+      "anchors": [75, 100, 100, 100, 100, 100, 75, 100, 100, 100],
+      "total": 95
+    },
+    {
+      "sample_id": "C88",
+      "anchors": [100, 75, 100, 75, 100, 100, 100, 100, 100, 100],
+      "total": 95
+    }
+  ],
+  "limitations": [
+    "Repeated-rating bởi cùng reviewer trong cùng ngữ cảnh; không phải người chấm mới hoặc phép đo độc lập với vòng1. Có nguy cơ neo vào đánh giá của chính mình trước đó dù không đọc lại file vòng1.",
+    "Chỉ đọc AGENTS.md, narrative-quality-rubric.md candidate revision1 và samples.md trong vòng2. Không đọc review khác, comparison, protocol, experiments hoặc development notes; chưa biết mapping condition.",
+    "Toàn bộ mẫu là SIMULATION. Điểm là INTERPRETATION trên chữ; không xác minh kỹ thuật chăm cây, động cơ người thật, cảm xúc khán giả, khả năng nghe hoặc retention.",
+    "C42/N03 và N07 còn khoảng hở mô tả neo thấp cho bài giải thích có tên nhân vật nhưng không có cảnh hoặc cảm xúc được gọi tên. Giữ cách áp dụng có giải thích, không xem đây là bất đồng đã quan sát với người chấm khác.",
+    "Không suy nguyên nhân người ở luống cuối vắng mặt hoặc tâm trạng nhóm từ C63/P02-P03. N01 không bị trừ vì Hải quyết định sai; mức75 do phương án không chọn chưa có nền cụ thể cho toàn bộ neo100.",
+    "Không có packet integrity; Script Quality & Integrity và critical status chưa đánh giá, không ngầm PASS. Không suy narrative cao là chấp nhận toàn bộ artifact.",
+    "N07/C17 thay75 thành100 vì P03 đổi nghĩa khóa tiết kiệm nước ở P01 và giữ hai giá trị tiếp cận/trách nhiệm qua quyết định mới;39 neo còn lại và3 tổng điểm còn lại không đổi so với lượt chấm của chính reviewer.",
+    "Configured role ai_engineer, model gpt-6.1-sol, effort high theo phân công; backend snapshot và telemetry thực thi chi tiết chưa biết."
+  ]
+}

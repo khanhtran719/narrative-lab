@@ -1,0 +1,22 @@
+{
+  "stage": "final rubric freeze before main generation",
+  "date": "2026-11-29",
+  "frozen_at": "2026-11-29T16:15:38.367513+07:00",
+  "scoring_changes_after_round2": false,
+  "metadata_only_after_round2": true,
+  "calibration_reliability_validated": false,
+  "sha256": {
+    "benchmarks/narrative-quality-rubric.md": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+    "benchmarks/calibration/samples.md": "7ac98c9f8015c44eb7512690640c4aceb6d44e46ce656cd8f571781e6d2ae49b",
+    "benchmarks/calibration/protocol.md": "a9e502bff87c4a60f234bf5dd8a44af4dad541c4f7b2a8c9779e0f4358c2eb47",
+    "benchmarks/calibration/adjudication.md": "22fea172b974cfd8853271f65192854f6c538c05dbb86ea0fcd8827645210ae0",
+    "benchmarks/calibration/reviewer-1.md": "ce5ff0606413b8d0fbef7f9cdf10d22eada51b1b84cb5f2f57f9390be6d1ca5e",
+    "benchmarks/calibration/reviewer-1.json": "2eaf8930e7bcdb0b8a8b0b560efedcec11228ee26842f0a60324d2e8b2b13551",
+    "benchmarks/calibration/reviewer-1-round2.md": "8204894e62336ae61005875711d1b1c5d472b0db930485bce506380b3826f43f",
+    "benchmarks/calibration/reviewer-1-round2.json": "71fe2e7b958cfbe9a9a35eb9c8fc8067fa479f5d2553bfd170c961a8f70a3ffa",
+    "benchmarks/calibration/reviewer-2.md": "ae3179e5e3723425ff6bf2b30d0f7a064ef7597ba9e03793e10ad265ebd7356c",
+    "benchmarks/calibration/reviewer-2.json": "63c2a90fc4989d387053f2db11aa0c805166ed3d4b237494045766dc6affd24c",
+    "benchmarks/calibration/reviewer-2-round2.md": "06cef4828a6158070c1eed53ac065b9e7e8e5a3dff563c20b5f43086195f2c5c",
+    "benchmarks/calibration/reviewer-2-round2.json": "c77db65fdfb0197922e06acd77b8071c7bc5ab2275ec6ac157c4e41f6c09d054"
+  }
+}
