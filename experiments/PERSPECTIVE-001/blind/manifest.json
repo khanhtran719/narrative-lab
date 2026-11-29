@@ -1,0 +1,17 @@
+{
+  "brief": "Cảnh hư cấu về quyết định tồn kho ở một tiệm sửa máy, đọc actual toànhai bản; không assume bản nào hay hơn.",
+  "scripts": [
+    {
+      "script_id": "X-56D2",
+      "blind_path": "experiments/PERSPECTIVE-001/blind/X-56D2.md",
+      "sha256": "7ea1e7a19ebfb3bd408b4033af0abcb483dbaa0c28fa87d780f7b10b4a1f787a",
+      "units": 323
+    },
+    {
+      "script_id": "X-DB38",
+      "blind_path": "experiments/PERSPECTIVE-001/blind/X-DB38.md",
+      "sha256": "038caf337ba4add7ff12347a028d43f237b98a159030b4eb212d4526e5fcc508",
+      "units": 323
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "locked_at": "2026-11-29T16:53:11.266728+00:00",
+  "before_mapping_reveal_to_reviewer": true,
+  "sha256": {
+    "experiments/PERSPECTIVE-001/review.md": "8096c547bfe1413808e6b3b38f74df5007df43ba21b7150b311f30f02d2cf6e3",
+    "experiments/PERSPECTIVE-001/review.json": "08dd037fb1e3f29036253b9e144fff55290689c499ef444f14ed4460bada24c0"
+  }
+}

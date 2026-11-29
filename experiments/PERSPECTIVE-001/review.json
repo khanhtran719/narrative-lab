@@ -1,0 +1,58 @@
+{
+  "reviewer": "/root/p011_excerpt_reviewer; ai_engineer; independent AI text reviewer",
+  "inputs": [
+    {
+      "script_id": "X-56D2",
+      "sha256": "7ea1e7a19ebfb3bd408b4033af0abcb483dbaa0c28fa87d780f7b10b4a1f787a"
+    },
+    {
+      "script_id": "X-DB38",
+      "sha256": "038caf337ba4add7ff12347a028d43f237b98a159030b4eb212d4526e5fcc508"
+    }
+  ],
+  "dimensions": [
+    {
+      "dimension": "immersion",
+      "choice": "X-56D2",
+      "locator_a": "X-56D2.md:L3,L7,L11",
+      "locator_b": "X-DB38.md:L3,L7,L11",
+      "reason": "INTERPRETATION: Ưu thế nhẹ trong lần đọc này: bạn đặt người đọc trực tiếp vào chuỗi thao tác. Counterevidence: An vẫn cho tiếp cận cùng hành động và bất định; độc giả có thể không đồng thuận với hành vi bị gán cho bạn. Không phải bằng chứng audience effect."
+    },
+    {
+      "dimension": "clarity",
+      "choice": "TIE",
+      "locator_a": "X-56D2.md:L5,L9-L11",
+      "locator_b": "X-DB38.md:L5,L9-L11",
+      "reason": "INTERPRETATION: Cùng số liệu, phân biệt phần còn lại trước công/chi phí với vốn trong hàng và khoản mua hàng với tiền mặt. Quyết định và kết quả rõ ngang nhau."
+    },
+    {
+      "dimension": "naturalness",
+      "choice": "TIE",
+      "locator_a": "X-56D2.md:L5,L7,L9",
+      "locator_b": "X-DB38.md:L5,L7,L9",
+      "reason": "INTERPRETATION: Cả hai liền mạch; bạn chưa biết và An chưa biết đều hợp ngôi kể tương ứng. Không có chỗ gượng riêng đủ mạnh để phân hạng."
+    },
+    {
+      "dimension": "perspective_knowledge_constraints",
+      "choice": "TIE",
+      "locator_a": "X-56D2.md:L5,L7,L11",
+      "locator_b": "X-DB38.md:L5,L7,L11",
+      "reason": "INTERPRETATION: Cả hai bám điều nhân vật biết/kiểm tra và giữ bất định về khách tiếp theo, tiền về, số dư. Không thấy lộ tri thức của người khác; gán trạng thái cho bạn trong cảnh hư cấu chưa đủ tạo vi phạm."
+    }
+  ],
+  "match_findings": [
+    "VERIFIED: SHA-256 hai đầu vào khớp manifest; oracle là phép tính hash trên file được đọc.",
+    "VERIFIED: A và B cùng 323 whitespace-separated units, gồm nhãn hư cấu L1; oracle là len(text.split()).",
+    "VERIFIED: Thay bảy lần bạn/Bạn trong A bằng An cho toàn văn bằng B. Oracle: phép so sánh chuỗi chính xác sau thay thế.",
+    "VERIFIED: Event/info/decision/outcome matched tại cả hai L3-L11, gồm giữ một/gửi hai về kiểm và chưa có tiền hoặc xác nhận số dư. Oracle đối chiếu văn bản; không xác minh giao dịch thực."
+  ],
+  "limitations": [
+    "Chỉ đọc manifest và hai blind_path; không đọc mapping/protocol/development notes/condition directories hoặc review khác.",
+    "Ngôi kể nhìn thấy trực tiếp; ID chỉ che provenance, không phải double-blind.",
+    "SIMULATION: Nhân vật, giá, điều kiện giao dịch hư cấu theo L1 của cả hai bản.",
+    "Một cảnh, một lượt review AI; không đại diện độc giả hay toàn bộ kỹ thuật ngôi kể.",
+    "Ưu thế immersion có counterevidence và có thể đảo chiều giữa độc giả; không suy bản thắng tổng thể.",
+    "Không đo thời gian đọc, phản hồi khán giả, retention hoặc audience effect.",
+    "Artifact khóa bằng hash bàn giao ngoài file trước reveal; reviewer chưa đọc mapping."
+  ]
+}

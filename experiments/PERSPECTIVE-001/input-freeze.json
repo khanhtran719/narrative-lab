@@ -1,0 +1,9 @@
+{
+  "frozen_at": "2026-11-29T16:49:17.395974+00:00",
+  "before_reviewer": true,
+  "sha256": {
+    "experiments/PERSPECTIVE-001/version-p2.md": "7ea1e7a19ebfb3bd408b4033af0abcb483dbaa0c28fa87d780f7b10b4a1f787a",
+    "experiments/PERSPECTIVE-001/version-p3.md": "038caf337ba4add7ff12347a028d43f237b98a159030b4eb212d4526e5fcc508",
+    "experiments/PERSPECTIVE-001/protocol.md": "6897bec583acf4de59851e2bece94a8361d43d0e703e55a5e3dfe04a783c9586"
+  }
+}
