@@ -1,0 +1,186 @@
+schema_version: "1.0"
+case_id: CASE-001
+revision: "1.1"
+source_pointer: "../../../KinhTeQuanPho.Script.csv"
+source_sha256: "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af"
+source_note: "User-supplied CSV; source video, transcript completeness and alignment were not independently verified."
+central_question:
+  text: "Liệu người giao hàng có thể dùng hiểu biết về lượng xương để mua và vận hành quán đang suy giảm, và cái giá thực của quyết định là gì?"
+  evidence_type: "INTERPRETATION"
+  locators:
+    - "00:00:42.440–00:01:23.280; Index 21–39"
+    - "00:02:15.812–00:04:17.094; Index 62–116"
+world_rules:
+  - id: WR-01
+    text: "Transcript uses an approximate ratio of 1kg bones to 10 bowls as a shop-specific operating rule."
+    evidence_type: "SOURCE"
+    locator: "00:00:42.440–00:00:56.960; Index 21–25; 00:07:23.735–00:07:36.695; Index 207–210"
+    external_verification: "Not verified as a general culinary rule; presented as SOURCE assertion within this narrative."
+  - id: WR-02
+    text: "In this simulation, cold-weather periods increase pho demand and hot-weather periods reduce it."
+    evidence_type: "SOURCE"
+    locator: "00:15:48.541–00:16:01.101; Index 437–440; 00:24:48.067–00:25:09.388; Index 679–687"
+    external_verification: "Not externally verified or generalized beyond the story."
+  - id: WR-03
+    text: "Rent, wages, utilities and other fixed obligations continue to constrain the shop during weak-demand periods."
+    evidence_type: "SOURCE"
+    locator: "00:14:45.541–00:15:12.341; Index 410–422; 00:18:56.343–00:19:05.463; Index 519–523"
+    external_verification: "Narrative accounting assertion; monthly ledger not supplied."
+  - id: WR-04
+    text: "Staff, seating, service hours, input prices, food waste and sales channels set capacity and margin constraints."
+    evidence_type: "SOURCE"
+    locator: "00:18:24.063–00:19:41.943; Index 506–537; 00:21:29.745–00:26:12.668; Index 590–717"
+    external_verification: "Story-specific assertions; legal and market details remain unverified."
+initial_state:
+  time: "00:00:07.680–00:01:06.200; Index 5–30"
+  resources:
+    - "Six years on a 23-shop meat-delivery route"
+    - "Delivery ledger with shop-level bone quantities"
+    - "About 11m VND monthly wage as stated in the transcript"
+  knowledge:
+    - "Knows delivery quantities and route patterns"
+    - "States that he does not know how to cook pho"
+  goals:
+    - "Later considers taking over the declining shop and avoiding bank borrowing (SOURCE: 00:03:57.412–00:04:17.094; Index 109–116)"
+  constraints:
+    - "Limited cooking experience"
+    - "Cause of the shop's decline is uncertain"
+    - "Savings and family labor are finite"
+chapters:
+  - {id: CH-01, title: "Bậc một, người quan sát", start: "00:00:00.000", end: "00:02:24.572", row_indices: "1–64", direct_or_interpreted: "SOURCE divisions; function interpreted", question: "What can the delivery ledger reveal about a shop's decline?"}
+  - {id: CH-02, title: "Bậc hai, 10 trang sổ", start: "00:02:22.292", end: "00:04:17.094", row_indices: "65–116", direct_or_interpreted: "SOURCE divisions; function interpreted", question: "Is the location viable, and should the protagonist commit family savings?"}
+  - {id: CH-03, title: "Bậc 3, hai bản hợp đồng", start: "00:04:14.734", end: "00:06:13.135", row_indices: "117–173", direct_or_interpreted: "SOURCE division", question: "Can the asset transfer and new lease be negotiated on survivable terms?"}
+  - {id: CH-04, title: "Bậc bốn, tuần học nấu", start: "00:06:10.695", end: "00:07:44.295", row_indices: "174–213", direct_or_interpreted: "SOURCE division", question: "Can the family reproduce the broth and acquire craft knowledge?"}
+  - {id: CH-05, title: "Bậc năm, giấy tờ ở phường", start: "00:07:41.655", end: "00:10:21.538", row_indices: "214–288", direct_or_interpreted: "SOURCE division", question: "What setup, tax, labor and safety obligations are asserted?"}
+  - {id: CH-06, title: "Bậc sáu, bếp đủ điều kiện", start: "00:10:19.018", end: "00:11:53.738", row_indices: "289–330", direct_or_interpreted: "SOURCE division", question: "Can the kitchen meet the stated food-safety and repair requirements?"}
+  - {id: CH-07, title: "Bậc bảy, giá của một bát phở", start: "00:11:51.298", end: "00:13:41.619", row_indices: "331–379", direct_or_interpreted: "SOURCE division", question: "How many bowls must the shop sell to cover costs?"}
+  - {id: CH-08, title: "Bậc 8, 30 ngày đầu", start: "00:13:39.379", end: "00:15:31.021", row_indices: "380–428", direct_or_interpreted: "SOURCE division", question: "Can the shop survive weak initial demand without abandoning its stated quality standard?"}
+  - {id: CH-09, title: "Bậc 9, mùa rét", start: "00:15:28.941", end: "00:18:24.063", row_indices: "429–505", direct_or_interpreted: "SOURCE division", question: "Does seasonal demand support the shop, and at what labor and operating cost?"}
+  - {id: CH-10, title: "Bậc 10, Tết Bính Ngọ", start: "00:18:24.063", end: "00:19:41.943", row_indices: "506–537", direct_or_interpreted: "SOURCE division", question: "Can the shop handle holiday closure and a worker no-show?"}
+  - {id: CH-11, title: "Bậc 11, sổ thuế mới", start: "00:19:38.903", end: "00:21:35.745", row_indices: "538–589", direct_or_interpreted: "SOURCE division", question: "How do narrated tax changes affect the protagonist's reporting choice?"}
+  - {id: CH-12, title: "Bậc 12, mùa xăng dầu", start: "00:21:29.745", end: "00:23:26.786", row_indices: "590–640", direct_or_interpreted: "SOURCE division", question: "Can price changes offset input inflation without losing too much demand or quality?"}
+  - {id: CH-13, title: "Bậc 13, đoàn kiểm tra", start: "00:23:24.426", end: "00:24:48.067", row_indices: "641–678", direct_or_interpreted: "SOURCE division", question: "How does the shop adapt to compliance and seating constraints?"}
+  - {id: CH-14, title: "Bậc 14, mùa nóng", start: "00:24:46.148", end: "00:26:12.668", row_indices: "679–717", direct_or_interpreted: "SOURCE division", question: "Can reduced hours, delivery and a seasonal menu help bridge low demand?"}
+  - {id: CH-15, title: "Bậc 15, 13 tháng", start: "00:26:09.388", end: "00:28:11.709", row_indices: "718–769", direct_or_interpreted: "SOURCE division; ending function interpreted", question: "What did the first year return after capital, opportunity wage and family labor?"}
+transitions:
+  - id: ST-01
+    chapter: CH-02
+    before: "The shop's bone orders are down; the protagonist suspects broth quality but has not ruled out location."
+    options: ["assume location", "assume broth", "collect more observations"]
+    motivation: "Bone deliveries fall while reported bowl sales remain above 100."
+    decision: "Count visits on five mornings and note nearby competitors."
+    tradeoff: "The observation takes effort and samples only 06:00–09:00 on five mornings."
+    consequence: "The narrator reports about 70 dine-in visits and 20 takeaway bowls per morning; these counts do not identify the cause of decline."
+    after: "More information about sampled traffic, with causal uncertainty still open."
+    locator: "00:02:54.892–00:03:40.612; Index 80–100"
+    causal_status: "SOURCE reports the action and counts; causal diagnosis is INTERPRETATION and not externally verified."
+  - id: ST-02
+    chapter: CH-02
+    before: "Potential buyer has no cooking experience and asks mother to join."
+    options: ["decline", "borrow", "combine family savings without bank borrowing"]
+    motivation: "Observed evidence makes takeover seem plausible; mother asks who will cook."
+    decision: "Mother comes to Hanoi; together they commit the narrated 265m VND."
+    tradeoff: "Family savings and labor are at risk; avoiding a bank loan also limits runway."
+    consequence: "They proceed with the takeover."
+    after: "A family venture with finite stated capital and an unresolved skill gap."
+    locator: "00:03:37.972–00:04:17.094; Index 101–116"
+    causal_status: "SOURCE; 90m + 175m = 265m is VERIFIED arithmetic from narrated amounts."
+  - id: ST-03
+    chapter: CH-03
+    before: "Asking price is 180m VND; old supplier debt is 14m; landlord requires a separate lease."
+    options: ["accept terms", "renegotiate assets and settle supplier debt directly", "walk away"]
+    motivation: "Inspection reveals equipment problems and a new lease is necessary."
+    decision: "Transfer price is negotiated to 115m; 14m supplier debt is paid from proceeds; new lease requires 90m at signing."
+    tradeoff: "Lower asset price but major immediate rent payment and new fixed commitments."
+    consequence: "Narrated account balance is 60m after 265m − 115m − 90m."
+    after: "The protagonist is committed; preparation costs still need to come from limited cash."
+    locator: "00:04:44.014–00:06:13.135; Index 131–173"
+    causal_status: "SOURCE; subtraction is VERIFIED conditional on 115m being total transfer payment including direct debt settlement."
+  - id: ST-04
+    chapter: CH-08
+    before: "Opening demand is weak; old ledger's last bone quantity is 8kg."
+    options: ["reduce broth input", "preserve the stated 1kg/10-bowl ratio", "change price or promotion"]
+    motivation: "The protagonist links the old shop's dilution with its loss of regular customers."
+    decision: "Keep the 1kg to about 10-bowl ratio even on slow days."
+    tradeoff: "Preserves the stated standard but surplus broth is discarded as cash pressure continues."
+    consequence: "First month is narrated as a 17m loss; the protagonist asks the supplier for a week's credit and the shop also orders 8kg."
+    after: "Temporary supplier credit; later recovery cannot be attributed to quality alone from this chronology."
+    locator: "00:14:19.741–00:15:31.021; Index 399–428"
+    causal_status: "SOURCE reports events and arithmetic; effect on customer trust is not verified."
+  - id: ST-05
+    chapter: CH-12
+    before: "Input costs rise; regular bowl is 40k and daily volume is reported around 140."
+    options: ["absorb the cost", "raise prices", "reduce portion", "combine changes"]
+    motivation: "Narrated cost per bowl rises from about 27k to 32k."
+    decision: "Raise regular/special prices; later test a 5g meat reduction, then restore it after a regular customer comments."
+    tradeoff: "Higher prices are followed by fewer bowls; smaller meat portion risks quality perception."
+    consequence: "First-week volume falls to about 115/day; meat portion is restored after feedback."
+    after: "Prices remain higher and meat portion is restored; net effects by product mix are not reported."
+    locator: "00:22:13.865–00:23:05.586; Index 609–631"
+    causal_status: "SOURCE gives chronology; price-caused demand change is not established independently."
+  - id: ST-06
+    chapter: CH-13
+    before: "Inspection finds the new helper lacks a health certificate; later enforcement reduces seating."
+    options: ["remediate documentation", "keep outside seating", "move service inside and adapt takeaway"]
+    motivation: "Inspection and sidewalk enforcement create operating constraints."
+    decision: "Send the helper for the exam and add takeaway boxes with a separate broth compartment."
+    tradeoff: "Remediation and packaging add costs; seating falls from 36 to 28."
+    consequence: "By end of May, nearly one quarter of bowls are takeaway."
+    after: "Sales channel mix shifts; net impact after packaging cost is not reported."
+    locator: "00:23:24.426–00:24:48.067; Index 641–678"
+    causal_status: "SOURCE reports sequence; legal accuracy and causal contribution remain unverified."
+  - id: ST-07
+    chapter: CH-14
+    before: "Summer demand falls; evening service sells few bowls while equipment remains on."
+    options: ["continue evening service", "close evenings", "seek other demand/channel/menu"]
+    motivation: "Narrated June result is about 95 bowls/day and about 1m remaining."
+    decision: "Stop evening service, join a delivery app, set a higher app price and add pho tron."
+    tradeoff: "App commission and packaging reduce margin; fewer hours also remove some sales."
+    consequence: "The narrator says 15–20 app orders/day help use broth otherwise discarded; July/August each leave 8–9m."
+    after: "Adapted operation, but seasonal viability remains unresolved."
+    locator: "00:25:06.908–00:26:12.668; Index 688–717"
+    causal_status: "SOURCE assertions; no channel-level account or counterfactual supplied."
+  - id: ST-08
+    chapter: CH-15
+    before: "At 13 months, full capital has not been recovered and mother has worked without pay."
+    options: ["count shop cash only", "compare wage alternative and family labor", "close or continue"]
+    motivation: "The protagonist calculates delayed return and future rent increase."
+    decision: "Begin paying mother 6m VND/month and record the year-end amounts."
+    tradeoff: "Recognizes family labor and reduces the protagonist's retained share; summer can still be negative."
+    consequence: "Ending records 105m taken back, no supplier bone debt and a current 14kg order, without resolving long-term viability."
+    after: "Qualified, open-ended assessment rather than unambiguous business success."
+    locator: "00:26:42.229–00:28:11.709; Index 731–769"
+    causal_status: "SOURCE; 105m/235m/capital definitions and monthly accounts are not fully reproducible."
+setup_payoffs:
+  - id: SP-01
+    setup_locator: "00:00:42.440–00:00:56.960; Index 21–25"
+    payoff_locator: "00:07:23.735–00:07:36.695; Index 207–210; 00:27:31.029–00:27:44.069; Index 752–756"
+    interpretation: "Approximate bone-to-bowl ratio returns as operating rule and closing boundary of control."
+    alternative: "Could be a repeated explanatory metric rather than a consciously designed payoff."
+  - id: SP-02
+    setup_locator: "00:01:12.760–00:01:27.280; Index 34–39"
+    payoff_locator: "00:15:07.901–00:15:31.021; Index 420–428"
+    interpretation: "Old shop's debt/8kg signal foreshadows the protagonist's near-identical cash-pressure moment."
+    alternative: "Similarity may illustrate a general operating pressure rather than a literal foreshadowing intention."
+chronology_checks:
+  - claim_ids: ["C01", "C02"]
+    calculation: "90 + 175 = 265; 265 − 115 − 90 = 60 (if 115m transfer includes direct 14m settlement)."
+    result: "Arithmetic internally consistent under stated transaction interpretation; source inputs unverified."
+    assumptions: "No other payment at signing included in this subtraction."
+  - claim_ids: ["C03", "C04"]
+    calculation: "2,300 + 15,000 + 4,000 + 1,000 + 1,500 + 3,000 = 26,800; approximate contribution after 1,600 tax is 11,400; 1,200,000 / 11,400 ≈ 105.3 bowls/day."
+    result: "Rounded 27k ingredient/energy cost and more than 100 bowls break-even are arithmetically plausible from narrated inputs."
+    assumptions: "Rounded values, fixed daily expenses 1.2m, 1.6k tax/bowl, mix and omitted expenses not modeled."
+  - claim_ids: ["C05", "C06"]
+    calculation: "78 − 55 − 22 − 18 = −17m; 212 − 133 − 18 − 14 − 6 − 8.3 − 3 = 29.7m."
+    result: "Both stated monthly totals reconcile arithmetically from narrated categories."
+    assumptions: "Categories are not independently documented; cash/accrual and owner labor definitions are not reconciled."
+open_questions:
+  - "Does the supplied transcript match the original video and are its timestamps aligned?"
+  - "What source documents support legal, price, industry and external-event claims?"
+  - "Can the monthly account and 105m/235m/265m capital definitions be reconciled?"
+  - "Would the causal diagnosis change with a longer traffic sample or alternative explanations?"
+limitations:
+  - "Single transcript; observations do not establish universal narrative effect."
+  - "No audience, image, audio or editing data."
+  - "Arithmetic validates only narrated inputs; external claims remain open as listed in claims.md."

@@ -1,0 +1,67 @@
+schema_version: "1.0"
+case_id: CASE-001
+title: "Kinh Tế của Quán Phở"
+creator_or_channel: "Chuyện Lợi"
+source_url: "https://www.youtube.com/watch?v=E98nMOJu9ww"
+publication_date: null
+publication_date_basis: "unknown; source page could not be accessed for independent verification"
+genres:
+  - economic storytelling
+  - business and career drama
+  - immersive life simulation
+  - social drama
+duration_seconds: null
+duration_basis: "unknown; transcript's last timestamp is not confirmed media runtime"
+metadata_provenance:
+  - field: "title, creator_or_channel, source_url"
+    basis: "User-provided task metadata; not independently verified against the source page."
+  - field: "genres"
+    basis: "Researcher classification based on the supplied transcript; interpretive."
+transcript:
+  local_path: "../../../KinhTeQuanPho.Script.csv"
+  origin: "User-supplied local CSV; asserted to be the transcript for the referenced video."
+  sha256: "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af"
+  bytes: 65216
+  encoding: "UTF-8 without BOM; CSV"
+  row_count: 769
+  time_coverage: "00:00:00.000–00:28:11.709 in transcript rows; not confirmed video runtime"
+  overlaps_or_gaps: "All 768 adjacent subtitle interval pairs overlap; no Start value exceeds its own End. Row durations must not be summed. Gap/alignment audit against audio/video was not possible."
+  alignment_verified: false
+source_provenance:
+  received_or_accessed_date: "2026-11-29"
+  accessed_content: "Entire user-supplied CSV was read; YouTube page fetch failed with cache miss, so original media and page metadata were not inspected."
+  access_failures:
+    - "YouTube URL open failed (cache miss) on 2026-11-29; source identity, publication date, runtime and transcript alignment remain unverified."
+rights:
+  status: "unknown"
+  basis: "User supplied a local transcript file; no license or redistribution permission was provided."
+  allowed_operations:
+    - "Local reading and analysis for this requested research task"
+    - "Researcher paraphrase with timestamp and CSV Index locators in this internal dossier"
+  redistribution_allowed: false
+research_status: "transcript_reviewed"
+analysis_status: "reviewed"
+findings:
+  - finding_id: "F-001"
+    summary: "A recurring bone-weight proxy ties observation, business decisions and the ending."
+    locator: "00:00:42.440–00:00:56.960; Index 21–25; 00:27:31.029–00:27:44.069; Index 752–756; 00:28:06.949–00:28:11.709; Index 768–769"
+    evidence_type: "INTERPRETATION based on SOURCE"
+  - finding_id: "F-002"
+    summary: "The protagonist gathers a small observational sample to test a location-versus-broth explanation, but the sample does not establish causality."
+    locator: "00:02:49.532–00:03:40.612; Index 78–100"
+    evidence_type: "SOURCE plus INTERPRETATION"
+  - finding_id: "F-003"
+    summary: "The ending qualifies the business outcome by comparing capital recovery, opportunity wage, family labor and supplier debt; financial definitions remain incomplete."
+    locator: "00:27:02.989–00:27:54.509; Index 740–761"
+    evidence_type: "SOURCE plus INTERPRETATION; arithmetic partly VERIFIED"
+limitations:
+  - "Transcript completeness against original video and subtitle/audio alignment are not verified."
+  - "Source title/channel are user-provided, not independently confirmed; publication date is unknown."
+  - "Transcript assertions about business events, market prices, industry data and law are not thereby fact-checked."
+  - "Arithmetic checks validate only the calculations from narrated inputs, not those inputs."
+  - "A single transcript cannot validate a general narrative technique or audience effect."
+  - "No image, audio, editing or audience-retention data were available."
+review:
+  reviewer: "/root/independent_editorial_review (research_assistant); coordinator integrity checks separate"
+  independence: "Different agent from analyst; sampled evidence check, not complete external fact-check"
+  revision: "1.1; sampled locator/schema review completed on 2026-11-29; external fact checks remain open."
