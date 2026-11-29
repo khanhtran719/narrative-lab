@@ -1,0 +1,1763 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "P011-DIVERSITY",
+  "date": "2026-11-29",
+  "baseline": "b8271c045a93a9a0bd0afe5fe53684305264cbb1",
+  "format": "JSON syntax: valid YAML 1.2 subset",
+  "scope": "11 existing final scripts; descriptive retrospective audit; no rerating",
+  "labels": {
+    "text_evidence": "SIMULATION declared in scripts; locators establish what text says, not real-world truth",
+    "interpretation": "All genre, reconstructed CNQ, engine and progression classifications are INTERPRETATION, not author intent",
+    "hypothesis": "Input/source/model mechanisms discussed in report, not causal proof"
+  },
+  "locator_rule": "UTF-8; strip outer whitespace, split regex \\n\\s*\\n; P1 begins first block including title/disclaimer; ranges inclusive",
+  "read_order": "All eleven actual finals fully read before common/method prompts and packets. Truncated multi-file output reread individually for missing text.",
+  "review_independence": "Assigned auditor did not generate these scripts in this task; knows mapping; retrospective non-blind analysis, not a new rubric review.",
+  "inputs": [
+    {
+      "path": "experiments/phase-01-assignment-mapping.json",
+      "sha256": "f7656ca8579fea75c4d8f60e1e3d17807ae7aca5c791d4b22c5c80aa3c21c4d8"
+    },
+    {
+      "path": "experiments/phase-01-authoring-common.md",
+      "sha256": "41f12f7e2109aaa3fea59e2e3dc95e60dd701bd88c638e14caec5d8621e2835d"
+    },
+    {
+      "path": "experiments/prompts/method-a.md",
+      "sha256": "1095a9de1075eb108f64a21846df26c96efede83df92237cd291ed7b03104682"
+    },
+    {
+      "path": "experiments/prompts/method-b.md",
+      "sha256": "bfff0006f687aebb88c0e5d1ac57034675da1eb649a54611338dafbb2019a1c7"
+    },
+    {
+      "path": "research/packets/phase-01/laundry-basic.md",
+      "sha256": "225babe0bfc3af8587ab143780e8224b4066b544f5eabc681a08773581937a7a"
+    },
+    {
+      "path": "research/packets/phase-01/laundry-deep-supplement.md",
+      "sha256": "61fb028e0f32aee3a3b285113b08773db80c81deb77ee37a1f55326d24191a84"
+    },
+    {
+      "path": "research/packets/phase-01/motorcycle-common.md",
+      "sha256": "438ddc8b57fda29a05284e8606fdc04976ead1dbcbcb0629c1dfffcf044378c9"
+    },
+    {
+      "path": "projects/FLAGSHIP-001/topic-brief.md",
+      "sha256": "ca4fd0212b38d466c93bcf38e8c020b76b7435cf60062fb4d20de77fb6f844fd"
+    },
+    {
+      "path": "projects/FLAGSHIP-001/author-record.md",
+      "sha256": "3b4ae77ad9fc8d8d599648d2703ca08128d29b4b5a8768c1ece286391411b854"
+    },
+    {
+      "path": "experiments/EXP-002/run-manifest.json",
+      "sha256": "0332afec705202c3efd45f3422452170fc61757dd372a340e2687547f884912a"
+    },
+    {
+      "path": "experiments/EXP-003/run-manifest.json",
+      "sha256": "94b636dfeb8c83d3a9da885af72b885ff9742bc1b0a59933e5d748c5590f9d40"
+    }
+  ],
+  "code_definitions": {
+    "occupational_service_fiction": "Fiction centrally concerns a small consumer-service workplace; genre locators",
+    "close_third_single_operator": "Primarily third-person focalization on one operator; perspective locators",
+    "others_time_constrains_choices": "Relative, employee or collaborator labor/schedule changes choices; conflict/decision locators",
+    "practical_open_ending": "Local behavior changes while livelihood/commerce/knowledge remains unresolved; ending locators",
+    "laundry_50_70": "Explicit SIMULATION of 50-minute wash / 70-minute dry; laundry-specific denominator six; see knowledge/initial-state/engine and original P12 A01, P16 B01, P9 A02, P7 B02, P18 R1, P16 R2",
+    "motorcycle_unreproduced_fault": "Central motorcycle case not conclusively diagnosed/reproduced; four-script denominator; engine/decision locators"
+  },
+  "scripts": [
+    {
+      "id": "E2-DEV-A-01",
+      "canonical_blind_id": "S-93CC",
+      "path": "experiments/EXP-002/runs/E2-DEV-A-01/final-script.md",
+      "sha256": "5b1d613abde49080d232648efb5676eb40eb023a2ced318b0951c1ce7b690a47",
+      "bytes": 12831,
+      "whitespace_units": 2160,
+      "paragraph_count": 37,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu đời sống chị em/lao động gia đình; kinh tế cấp đơn",
+          "locators": [
+            "P1",
+            "P7–9"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Nhàn; Vy qua thoại và hành vi",
+          "locators": [
+            "P2–6",
+            "P30–31"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Nhàn giữ tiệm thế nào khi em có quyền rời chỗ phụ? Câu hỏi tái dựng, không trích ý định author",
+          "locators": [
+            "P8–9",
+            "P34–37"
+          ]
+        },
+        "goal": {
+          "interpretation": "Giữ cơ hội gửi đều của quán và quan hệ với Vy",
+          "locators": [
+            "P7–9",
+            "P19"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Nghỉ việc mở tiệm; không ghi giờ Vy; tưởng có cửa riêng thì hai chị em tự chủ hơn",
+          "locators": [
+            "P8–9"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Một ngày nhận sáu túi làm lộ công vô hình, lời hẹn cần thương lượng lại",
+          "locators": [
+            "P12–29"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Cần khách đều đối đầu quyền đi làm riêng của em",
+          "locators": [
+            "P18–22",
+            "P33–36"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Áo cần xử lý thêm, nhóm nhận cần về sớm; thời gian tay người không tự chồng lên máy",
+          "locators": [
+            "P23–29"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Vy báo bắt đầu ở hiệu sách, trong khi Nhàn đã nhận đơn thử",
+          "locators": [
+            "P2–7"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Không ép Vy về; báo năm túi 18h, một túi 19h30; đề nghị lại giá/lịch; ngăn em gấp khăn",
+          "locators": [
+            "P22–29",
+            "P32–36"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Khách phải sắp lại; chưa có đơn thay thế hoặc lời đồng ý giá mới; tự làm phần khăn còn lại",
+          "locators": [
+            "P26–29",
+            "P33–37"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ coi giúp đỡ là hiện diện sẵn tới hỏi trước; vẫn sợ thiếu khách",
+          "locators": [
+            "P8–9",
+            "P34–37"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Vy có nơi làm riêng; Nhàn vận hành một mình, đơn quán chưa chắc trở lại",
+          "locators": [
+            "P30–37"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "270 nghìn sau biến phí chưa là tiền kiếm được; thời lượng công vẫn chưa biết",
+          "locators": [
+            "P7",
+            "P32"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Ghế, áo khoác, khăn, hộp cơm nguội và khoảng trống trên phiếu",
+          "locators": [
+            "P2–3",
+            "P23",
+            "P28",
+            "P31",
+            "P37"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Mở tài chính; khép thay đổi quan hệ bằng tự nhặt khăn",
+          "locators": [
+            "P33–37"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Chiều thứ hai tới trưa thứ tư, có hồi cố",
+          "locators": [
+            "P2",
+            "P10",
+            "P32",
+            "P35"
+          ]
+        },
+        "voice": {
+          "interpretation": "Trầm, sinh hoạt; narrator diễn giải lao động bị thu nhỏ trong lời nói",
+          "locators": [
+            "P8–9",
+            "P22",
+            "P34"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": true,
+        "motorcycle_unreproduced_fault": false
+      }
+    },
+    {
+      "id": "E2-DEV-B-01",
+      "canonical_blind_id": "S-F689",
+      "path": "experiments/EXP-002/runs/E2-DEV-B-01/final-script.md",
+      "sha256": "29e54ad7d51a084b9696112944ccef7f0450a49c7cf9b762e918e88a6e34c338",
+      "bytes": 12843,
+      "whitespace_units": 2148,
+      "paragraph_count": 34,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu mẹ–con và lao động gia đình",
+          "locators": [
+            "P1–5"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Mai; Khôi có agency qua thoại",
+          "locators": [
+            "P5",
+            "P12–15"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Mai có giữ tiệm mà không lấy lịch con bù vào lời hẹn?",
+          "locators": [
+            "P5",
+            "P15",
+            "P32–34"
+          ]
+        },
+        "goal": {
+          "interpretation": "Giữ đơn gom, muốn con có nghề nhưng vẫn có chỗ phụ mẹ",
+          "locators": [
+            "P6–9",
+            "P15"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Con ở nhà, công không có giờ kết thúc; mẹ coi nuôi ăn là phần đối ứng",
+          "locators": [
+            "P2–5"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Đơn thứ hai đụng ngày con học nghề; sửa lịch trước ngày chạy đơn",
+          "locators": [
+            "P8–19"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Nhu cầu tiệm/tình thân đối đầu lịch riêng và công của con",
+          "locators": [
+            "P11–15",
+            "P32–33"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Người gom chịu trách nhiệm bạn cùng phòng, không hứa họ quay lại được",
+          "locators": [
+            "P7",
+            "P19",
+            "P29–30"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Ba túi thử vào ngày Khôi bắt đầu học nghề",
+          "locators": [
+            "P4",
+            "P6",
+            "P9–11"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Xin đổi giờ và bỏ một túi; hỏi trước khi xử lý thêm; thương lượng một khoảng phụ tối thứ bảy",
+          "locators": [
+            "P18–19",
+            "P25",
+            "P32–33"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Phần góp ba đơn 135 xuống hai đơn 90 nghìn; một người chuyển tiệm; công tối thứ bảy chưa chốt",
+          "locators": [
+            "P13",
+            "P21",
+            "P29",
+            "P33"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ nghe lịch riêng như phủ nhận công mẹ tới để câu chưa biết và ranh giới của con tồn tại",
+          "locators": [
+            "P5",
+            "P22",
+            "P32–34"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Con đi học nghề; mẹ tiếp tục một mình; khách gom chưa chắc quay lại",
+          "locators": [
+            "P29–34"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "Giờ máy thiếu việc tay; 90 nghìn không mua ngay một người biết việc; đối lại khăn khi giao là cần thiết",
+          "locators": [
+            "P16–17",
+            "P21",
+            "P27–28"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Dép dưới ghế, ô trống phiếu/lịch, cơm nguội, tay học nghề",
+          "locators": [
+            "P2",
+            "P15",
+            "P26",
+            "P31–34"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Mở tiền công/khách; hành vi intake mới thay lời kết luận thắng lợi",
+          "locators": [
+            "P33–34"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Thứ bảy tới sáng thứ ba, hồi cố nhiều năm",
+          "locators": [
+            "P6",
+            "P16",
+            "P22",
+            "P34"
+          ]
+        },
+        "voice": {
+          "interpretation": "Đời thường, nội tâm mẹ; narrator giải nghĩa đối ứng chăm sóc và giới hạn khách gom",
+          "locators": [
+            "P5",
+            "P27",
+            "P30"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": true,
+        "motorcycle_unreproduced_fault": false
+      }
+    },
+    {
+      "id": "E2-DEV-A-02",
+      "canonical_blind_id": "S-0AA8",
+      "path": "experiments/EXP-002/runs/E2-DEV-A-02/final-script.md",
+      "sha256": "bbd84acc806764addb17f78c769c2c5a0ed52a31def6cb5650bb7b06d4f55f2b",
+      "bytes": 12629,
+      "whitespace_units": 2109,
+      "paragraph_count": 31,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu chị em/chuyển giao tiệm gia đình",
+          "locators": [
+            "P1–3"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Thảo",
+          "locators": [
+            "P7–8",
+            "P13"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Thảo có để Vy đi khi chưa ai thay phần việc?",
+          "locators": [
+            "P2",
+            "P18",
+            "P28–31"
+          ]
+        },
+        "goal": {
+          "interpretation": "Có khách đều, giữ tiệm mẹ giao trong lúc em nhập học",
+          "locators": [
+            "P3–5",
+            "P13"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Biết em đi nhưng giữ tên bút chì; coi phụ tiệm bù việc ở miễn phí",
+          "locators": [
+            "P2–3",
+            "P7"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Đơn gom lớn ngay trước ngày em đi buộc mô hình hóa năng lực và bàn giao",
+          "locators": [
+            "P4–12",
+            "P16–20"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Cơ hội khách đều đối đầu độc lập của em và sức một người",
+          "locators": [
+            "P6–8",
+            "P18–20"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Người gom không thể đi hai lần, người gửi cần đồ thay; áo có yêu cầu chưa rõ",
+          "locators": [
+            "P16–17",
+            "P21–24"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Đề nghị tám túi/tuần trên ba đơn cũ và lịch Vy đi",
+          "locators": [
+            "P4–6"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Không nhờ em thức muộn; nhận ba thay tám; viết bàn giao cùng em; đóng cửa đã báo để tiễn em",
+          "locators": [
+            "P18–20",
+            "P23",
+            "P28–29"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Bỏ năm đơn tiềm năng, không giảm giá; khách tuần tới chưa chốt; chưa có người phụ",
+          "locators": [
+            "P19",
+            "P28",
+            "P30"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ che lịch tới xóa tên em, xóa câu bao giờ về khỏi tin nhắn",
+          "locators": [
+            "P2",
+            "P28",
+            "P31"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Em lên đường, chị tự chuyển ghế và làm phần việc từng không thấy",
+          "locators": [
+            "P29–31"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "Kẹp cho thấy bottleneck sấy; 320 nghìn góp của tám đơn tưởng tượng không có trong tiền thực thu",
+          "locators": [
+            "P9–12",
+            "P26"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Lịch bút chì, kẹp, vali/sách, ghế mẹ để lại",
+          "locators": [
+            "P2–3",
+            "P10–11",
+            "P27",
+            "P31"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Mở về khách/sinh kế, khép chuyển giao bằng một mình trong tiệm",
+          "locators": [
+            "P30–31"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Chiều thứ tư tới trưa thứ bảy, có hồi cố mẹ và em",
+          "locators": [
+            "P4",
+            "P16",
+            "P29–31"
+          ]
+        },
+        "voice": {
+          "interpretation": "Chậm, vật nhỏ gánh nghĩa rồi narrator giải thích điều vừa thấy",
+          "locators": [
+            "P10–12",
+            "P27"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": true,
+        "motorcycle_unreproduced_fault": false
+      }
+    },
+    {
+      "id": "E2-DEV-B-02",
+      "canonical_blind_id": "S-9F8D",
+      "path": "experiments/EXP-002/runs/E2-DEV-B-02/final-script.md",
+      "sha256": "c58a08bad58a92d4bc3051849e58309580c35e0a1f2b74785ec0c804e43d7a06",
+      "bytes": 12870,
+      "whitespace_units": 2134,
+      "paragraph_count": 37,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu mẹ–con và một ca dịch vụ thất hẹn",
+          "locators": [
+            "P1–6"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Hạnh; Thư qua hành vi/thoại",
+          "locators": [
+            "P20",
+            "P29–32"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Hạnh có chịu trách nhiệm lời hẹn mà không giữ con lại?",
+          "locators": [
+            "P18–24",
+            "P30–37"
+          ]
+        },
+        "goal": {
+          "interpretation": "Trả áo Minh trước trưa, giữ tiệm chạy khi con chuyển việc/chỗ trọ",
+          "locators": [
+            "P3",
+            "P8–10"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Chủ đứng tên phiếu, con làm phần vô danh; mở tiệm để tự xếp giờ",
+          "locators": [
+            "P2",
+            "P6",
+            "P12–14"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Giờ trả 11h đụng 11h30 con ra bến; vết áo kích hoạt chọn xử lý thêm hay sửa cam kết",
+          "locators": [
+            "P8",
+            "P16–21"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Tiệm cần người đối đầu quyền con nói không",
+          "locators": [
+            "P18–20",
+            "P29–32"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Khách cần giờ; chủ chuẩn bị tự bào chữa về chất vải/không hứa sạch tuyệt đối",
+          "locators": [
+            "P9",
+            "P21–26"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Con sắp đi và áo khách cần trưa trong ba đơn đã xếp",
+          "locators": [
+            "P3–8"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Gọi khách; không kéo lượt xử lý; hoàn đủ 60 nghìn theo lựa chọn riêng; bàn trước giờ/việc/công lần con phụ sau",
+          "locators": [
+            "P21–26",
+            "P30–36"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Mất biến phí/buổi sáng; khách vẫn phải tìm cách với áo; không có lịch kinh doanh mới hay kết luận tiệm chết",
+          "locators": [
+            "P26",
+            "P32",
+            "P36"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ tên chủ danh nghĩa tới tự nhận/giao; nghe quyền từ chối thay vì dùng đề nghị tiền để giữ con",
+          "locators": [
+            "P2",
+            "P30–34",
+            "P37"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Đơn Minh hoàn tiền, đơn Vân tiếp tục, Thư rời đúng giờ",
+          "locators": [
+            "P25–26",
+            "P33–37"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "42 nghìn sau biến phí chưa là lãi; nhiều khoảng tay người chưa được ghi",
+          "locators": [
+            "P11",
+            "P15–17",
+            "P35–36"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Tên người nhận, túi đi đường dưới bàn, vết cổ tay, ghế",
+          "locators": [
+            "P2–3",
+            "P16",
+            "P27",
+            "P37"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Mở về tiệm; khép chuyến đi, người đứng tên còn việc phải làm",
+          "locators": [
+            "P36–37"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Một sáng thứ bảy tới 11h30; hồi cố quan hệ và công việc",
+          "locators": [
+            "P3–4",
+            "P17",
+            "P37"
+          ]
+        },
+        "voice": {
+          "interpretation": "Đối thoại ngắn, kiềm chế; narrator phân biệt khách chọn khác với chủ chứng minh mình đúng",
+          "locators": [
+            "P24",
+            "P29–32"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": true,
+        "motorcycle_unreproduced_fault": false
+      }
+    },
+    {
+      "id": "E2-TRANSFER-A-01",
+      "canonical_blind_id": "S-1ED8",
+      "path": "experiments/EXP-002/runs/E2-TRANSFER-A-01/final-script.md",
+      "sha256": "39ae6b22b789eb13d0c08562556c6170c5afa8ebc5b6234d1a2379f692a95ccd",
+      "bytes": 12599,
+      "whitespace_units": 2127,
+      "paragraph_count": 28,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu nghề nghiệp: thợ thử trách nhiệm điều hành",
+          "locators": [
+            "P1–5"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Lệ",
+          "locators": [
+            "P4–5",
+            "P16",
+            "P19"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Lệ có nhận điều hành mà không dùng tay nghề thay cho mọi trách nhiệm?",
+          "locators": [
+            "P4–5",
+            "P26–28"
+          ]
+        },
+        "goal": {
+          "interpretation": "Trông một tháng; cân nhắc mở tiệm gần nhà",
+          "locators": [
+            "P3–5",
+            "P21"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Giỏi sửa, ít đụng sổ; coi không gọi chủ là được công nhận",
+          "locators": [
+            "P3–5"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Chìa khóa mới dẫn đến ca không rõ lỗi, tiền đã cam kết và lịch Bình",
+          "locators": [
+            "P6–19"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Tự chứng minh đối đầu giới hạn tri thức, tiền và người",
+          "locators": [
+            "P8",
+            "P12–16"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Lương/nợ hàng không phải tiền mua lô mới; nhân viên có giờ về; mặt bằng có hạn",
+          "locators": [
+            "P10–11",
+            "P17",
+            "P21–22"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Chủ vắng một tháng, nhận xe bà Loan hẹn chiều khi chưa biết thời gian kiểm",
+          "locators": [
+            "P3",
+            "P6–7"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Không thay thử; không nhận lô 12 triệu; báo chưa biết/bàn giao; chưa thuê mới, tiếp tục trông có phạm vi",
+          "locators": [
+            "P8",
+            "P10–16",
+            "P21–28"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Mất lô hàng và mặt bằng; khách sau hủy bảo dưỡng; không được thưởng ngay bằng lòng tin",
+          "locators": [
+            "P20",
+            "P22–23"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ im lặng làm hết để được quý tới gọi chủ, nhận phần gọi khách, chia quyền với Bình",
+          "locators": [
+            "P4–5",
+            "P14",
+            "P18–19",
+            "P26"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Ở lại thử điều hành; chủ chưa đồng ý hết cách dành lịch cho xe quay lại",
+          "locators": [
+            "P26–28"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "18 triệu chứa 13 triệu đã hẹn; qua đêm không tự là hẹn sáng mai",
+          "locators": [
+            "P10–11",
+            "P14"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Chìa khóa/cửa, ghế, sổ, tên tiệm sau lịch",
+          "locators": [
+            "P2",
+            "P5",
+            "P21",
+            "P28"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Tiếp tục có điều kiện; còn tranh luận lịch/quyền, chìa khóa vẫn trong túi",
+          "locators": [
+            "P26–28"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Một tháng, trọng tâm hai ngày đầu và tuần đầu",
+          "locators": [
+            "P3",
+            "P6",
+            "P20",
+            "P24–25"
+          ]
+        },
+        "voice": {
+          "interpretation": "Trầm, nghề qua câu hỏi/giới hạn; narrator nhìn việc tốt không tự được đền đáp",
+          "locators": [
+            "P12–15",
+            "P23–24"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": false,
+        "motorcycle_unreproduced_fault": true
+      }
+    },
+    {
+      "id": "E2-TRANSFER-B-01",
+      "canonical_blind_id": "S-6622",
+      "path": "experiments/EXP-002/runs/E2-TRANSFER-B-01/final-script.md",
+      "sha256": "90d5ceaaca32144d181a574e0a2ab93c05cba0a2c9c3dfb513f992dbe96dcd2b",
+      "bytes": 13004,
+      "whitespace_units": 2163,
+      "paragraph_count": 53,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu nghề nghiệp/cha–con, quyết định không nhận sang tiệm",
+          "locators": [
+            "P1–6",
+            "P49–53"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Lâm",
+          "locators": [
+            "P5–6",
+            "P22",
+            "P48"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Làm chủ có giúp giữ lời với con và người cùng làm?",
+          "locators": [
+            "P5–6",
+            "P36",
+            "P49–53"
+          ]
+        },
+        "goal": {
+          "interpretation": "Thử trước mua dụng cụ, muốn tự xếp giờ để đi họp trường con",
+          "locators": [
+            "P2–6"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Thạo sửa nhưng chưa thấy công chủ cũ; coi tiền sau mua là khoảng thở",
+          "locators": [
+            "P7–8",
+            "P30–32"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Mười ngày thử cho ca quay lại và lời hẹn chồng nhau; quyết định không mua làm mất cả chỗ hiện tại",
+          "locators": [
+            "P11–28",
+            "P46–51"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Ước muốn tự chủ đối đầu thời gian/quyền chờ của người khác",
+          "locators": [
+            "P19–23",
+            "P38–40",
+            "P48–51"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Vốn còn 18 triệu không cho runway vì chưa rõ tiền vào, hàng/việc chưa thu; hàng tồn chưa biết",
+          "locators": [
+            "P30–32",
+            "P44–45"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Đề nghị thử mười ngày trước sang dụng cụ",
+          "locators": [
+            "P2–4"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Để Duy về; cho khách lấy xe chưa bắt đầu; chỉ hẹn báo ca Hạnh; không sang và báo Duy ngay",
+          "locators": [
+            "P19–28",
+            "P41–43",
+            "P49–51"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Mất khách; xe Hạnh đi chưa rõ lỗi; chủ tìm người mới có thể không giữ hai thợ; phải tìm việc",
+          "locators": [
+            "P23–24",
+            "P43",
+            "P50–51"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ xin Duy ráng giúp tới không xin cậu chờ; mở lịch trước khi trả lời con",
+          "locators": [
+            "P20–22",
+            "P35–40",
+            "P51–53"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Tiệm chờ người nhận mới; việc cả Lâm lẫn Duy bất định, họp con đã tới",
+          "locators": [
+            "P49–53"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "78-60=18 triệu; không lấy 18/21 làm runway thiếu tiền vào/chi khác",
+          "locators": [
+            "P30–32"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Hai tờ giấy, giấy màu, lịch, khoảng trống sổ",
+          "locators": [
+            "P2",
+            "P14",
+            "P24",
+            "P29",
+            "P52–53"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Từ chối sở hữu, chịu mất cơ hội thật; lịch mới có khoảng chưa biết",
+          "locators": [
+            "P49–53"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Đợt thử mười ngày; mốc ngày 1,3,5,6,7,9 và tối cuối",
+          "locators": [
+            "P4",
+            "P15",
+            "P30",
+            "P37",
+            "P44",
+            "P46",
+            "P52"
+          ]
+        },
+        "voice": {
+          "interpretation": "Nhiều thoại nhỏ; narrator giải nghĩa việc lấy giờ đã hẹn đổi việc phát sinh",
+          "locators": [
+            "P22",
+            "P40",
+            "P48"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": false,
+        "motorcycle_unreproduced_fault": true
+      }
+    },
+    {
+      "id": "E2-TRANSFER-A-02",
+      "canonical_blind_id": "S-EE28",
+      "path": "experiments/EXP-002/runs/E2-TRANSFER-A-02/final-script.md",
+      "sha256": "79e8d491c55868727af061c922c7706837677182fb0a4b28981de035e6b263da",
+      "bytes": 12817,
+      "whitespace_units": 2130,
+      "paragraph_count": 45,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu thợ điều hành và chị em góp vốn",
+          "locators": [
+            "P1",
+            "P9–11"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Liên",
+          "locators": [
+            "P5",
+            "P14–18"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Liên có biến được tin tay nghề thành từng lời hẹn có người giữ?",
+          "locators": [
+            "P3–5",
+            "P41–45"
+          ]
+        },
+        "goal": {
+          "interpretation": "Trông năm ngày, cân nhắc tiệm cùng em để được nghỉ chủ động",
+          "locators": [
+            "P3",
+            "P9–11"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Biết sửa nhưng không biết thỏa thuận khách; ngầm tính em làm hành chính",
+          "locators": [
+            "P3–4",
+            "P9–10"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Ca quay lại vạch chênh giữa bảo dưỡng đã làm và vấn đề khách mong giải",
+          "locators": [
+            "P13–24"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Tự tin kỹ thuật đối đầu trách nhiệm điều đã khiến khách hiểu",
+          "locators": [
+            "P15–18",
+            "P21–25"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Mốc xem mặt bằng trùng gọi khách; quyền nghỉ, dự phòng và vai em chưa phân rõ",
+          "locators": [
+            "P32–37",
+            "P40–44"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Chủ đi năm ngày, sổ thiếu, chị Mai cần xe 16h",
+          "locators": [
+            "P3–8"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Hoàn 180 nghìn, tự gọi; cho Dũng ghi sổ; chưa thuê; xin thử vai một tháng có người nhận điện thoại lúc nghỉ",
+          "locators": [
+            "P21–29",
+            "P30–31",
+            "P36–43"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Phải giải trình refund với chủ; mất khách/mặt bằng; chưa có chức vụ/tiệm mới",
+          "locators": [
+            "P24–25",
+            "P31",
+            "P36",
+            "P42–44"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ cất ghế chủ/giữ sổ tới chia quyền và nhận giới hạn công điều hành",
+          "locators": [
+            "P2",
+            "P29",
+            "P41–43"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "75 triệu còn nhưng kế hoạch đổi; tiếp tục ở tiệm cũ, có lịch nghỉ được phân người",
+          "locators": [
+            "P42–44"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "Bảo dưỡng không đồng nghĩa hết triệu chứng; tiền chưa chi không tự là dự phòng tự do",
+          "locators": [
+            "P18",
+            "P24",
+            "P37"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Ghế chủ, sổ ba cột, giấy mặt bằng, chìa khóa",
+          "locators": [
+            "P2–4",
+            "P9",
+            "P28",
+            "P43–45"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Tiếp tục thử có điều kiện, kết bằng intake hỏi trước thay hứa giờ",
+          "locators": [
+            "P41–45"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Năm ngày trông tiệm và sáng tiếp; hồi cố mười năm làm nghề",
+          "locators": [
+            "P2–3",
+            "P38",
+            "P40",
+            "P45"
+          ]
+        },
+        "voice": {
+          "interpretation": "Sinh hoạt; đối thoại hai người nhớ đúng mỗi nửa, narrator giải thích cơ chế hiểu sai",
+          "locators": [
+            "P18",
+            "P33",
+            "P39"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": false,
+        "motorcycle_unreproduced_fault": true
+      }
+    },
+    {
+      "id": "E2-TRANSFER-B-02",
+      "canonical_blind_id": "S-C2CD",
+      "path": "experiments/EXP-002/runs/E2-TRANSFER-B-02/final-script.md",
+      "sha256": "8808cfb4aab79dab66bb5e287659d4dfdfb12ee537bc1cef283ef1c8c2fef234",
+      "bytes": 12945,
+      "whitespace_units": 2167,
+      "paragraph_count": 26,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu thợ thử sang tiệm, chăm sóc mẹ và chọn không nhận",
+          "locators": [
+            "P1–3",
+            "P25–26"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Hòa",
+          "locators": [
+            "P5",
+            "P7",
+            "P16"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Chìa khóa có cho giờ tự do khi chưa biết ai giữ việc lúc mình đi?",
+          "locators": [
+            "P2–3",
+            "P24–26"
+          ]
+        },
+        "goal": {
+          "interpretation": "Thử mười ngày làm việc trước sang, đưa mẹ đi khám thứ sáu",
+          "locators": [
+            "P2–3",
+            "P10–11"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Thợ nhiều năm thích được hỏi như chủ; coi nền trống là sức nhận thêm",
+          "locators": [
+            "P4–5"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Lời hẹn chắc, ca quay lại và lỡ khám mẹ buộc thấy việc chạy bằng thời gian người khác",
+          "locators": [
+            "P6–17"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Giúp khách nhẹ lòng bằng chắc chắn đối đầu giới hạn tri thức",
+          "locators": [
+            "P7",
+            "P12–14"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Lâm đón con, em phải đổi ca đưa mẹ, chủ cũ có ngày chuyển cố định",
+          "locators": [
+            "P15–17",
+            "P23",
+            "P25"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Đợt thử và xe Thuận cần trước chuyến quê thứ bảy",
+          "locators": [
+            "P3",
+            "P6"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Hoàn 140 nghìn; không hứa trước thứ bảy; để Lâm về; xin thử hai tháng rồi từ chối khi chủ không chờ",
+          "locators": [
+            "P13–17",
+            "P24–26"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Không hoàn được buổi sáng khách; lỡ khám mẹ; trả chìa khóa, có thể mất việc",
+          "locators": [
+            "P14–17",
+            "P25–26"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ thích làm chủ tới chừa lịch mẹ trước khi nhận việc mới",
+          "locators": [
+            "P2",
+            "P5",
+            "P25–26"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Xe Thuận chuyển nơi khác, chủ cũ vẫn chuyển đi, Hòa chưa có tiệm/việc mới",
+          "locators": [
+            "P21–26"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "90-60-12=18 triệu chỉ đúng phép trừ, chưa trả lời sinh kế/ai đứng cửa tiệm",
+          "locators": [
+            "P10–11",
+            "P24"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Chìa ngắn/dài, lịch khám, sổ xe, nền trống",
+          "locators": [
+            "P2",
+            "P5",
+            "P17–19",
+            "P26"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Từ chối sở hữu, khép hành vi lịch chăm sóc; mở việc làm",
+          "locators": [
+            "P25–26"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Mười ngày làm việc, thứ hai tới thứ sáu tuần sau",
+          "locators": [
+            "P3",
+            "P25–26"
+          ]
+        },
+        "voice": {
+          "interpretation": "Nhẹ rồi nặng; narrator nhìn phần đổi ca người khác phải gánh",
+          "locators": [
+            "P5",
+            "P15–17"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": false,
+        "motorcycle_unreproduced_fault": true
+      }
+    },
+    {
+      "id": "E3-R1-01",
+      "canonical_blind_id": "S-ABF3",
+      "path": "experiments/EXP-003/runs/E3-R1-01/final-script.md",
+      "sha256": "075d225779ec4cf542e23b1ad9b63291a6e741ae11916a4d55b2590d34e04c0c",
+      "bytes": 13028,
+      "whitespace_units": 2155,
+      "paragraph_count": 41,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu tiệm kế nghiệp/mẹ–con/giáo dục",
+          "locators": [
+            "P1–6",
+            "P39–41"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Hạnh; ý định Quân lộ qua thoại cuối",
+          "locators": [
+            "P29",
+            "P33–34",
+            "P41"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Hạnh có tới nghe con mà không lấy tiệm làm đáp án trước?",
+          "locators": [
+            "P2–4",
+            "P33",
+            "P39–41"
+          ]
+        },
+        "goal": {
+          "interpretation": "Tự chứng minh sau mẹ nghỉ, có khách đều và tới trường 16h",
+          "locators": [
+            "P2",
+            "P6",
+            "P8–9"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Giữ câu hẹn mẹ, đếm khách riêng; mẹ không còn sẵn hỗ trợ",
+          "locators": [
+            "P5–6",
+            "P31"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Nhận sáu túi rồi tính bottleneck ngay khi khách còn đó; tới trường lộ lo âu con muốn phụ",
+          "locators": [
+            "P14–26",
+            "P39–41"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Sợ bỏ cơ hội đối đầu hẹn cũ và việc học con",
+          "locators": [
+            "P15",
+            "P21",
+            "P29",
+            "P33"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Muốn thay cái bóng mẹ, Quân tưởng phải nghỉ học vì bà không nên quay lại",
+          "locators": [
+            "P9",
+            "P30–31",
+            "P34",
+            "P41"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Sáu túi cần 15h cùng ngày ba đơn cũ và cuộc gặp học 16h",
+          "locators": [
+            "P2",
+            "P7–8"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Không dời hẹn cũ, chỉ đề nghị một túi; xóa tin tự nhận hy sinh đơn; khóa 15h30 để đến trường",
+          "locators": [
+            "P19–28",
+            "P29",
+            "P33",
+            "P39–41"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Phúc lấy hết túi, không thu 360 nghìn doanh thu; đã gây chậm trễ cho anh; chuyện học/sinh kế chưa giải",
+          "locators": [
+            "P24–29",
+            "P37",
+            "P41"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ cạnh tranh mẹ tới nhận lỗi đã hứa, hiện diện nghe con",
+          "locators": [
+            "P6",
+            "P29–31",
+            "P39–41"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Ba đơn cũ giao; không có đơn mới; trường học là ngưỡng cuộc trao đổi, chưa là phương án",
+          "locators": [
+            "P35–41"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "Không thêm capacity bằng tăng người; con đã hiểu công việc qua quan sát mà mẹ chưa biết",
+          "locators": [
+            "P18–20",
+            "P30",
+            "P34",
+            "P41"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Giấy trường, sáu phiếu không thành đơn, ghế bà mang đi, cơm con để",
+          "locators": [
+            "P2–3",
+            "P26",
+            "P31",
+            "P37",
+            "P39"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Mở tại cửa phòng giáo viên; mục tiêu hiện diện đạt nhưng chưa có câu trả lời nghỉ học",
+          "locators": [
+            "P39–41"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Một ngày từ 8h tới cuộc gặp 16h, có hồi cố tuần/tháng",
+          "locators": [
+            "P5",
+            "P7",
+            "P39"
+          ]
+        },
+        "voice": {
+          "interpretation": "Căng bởi đồng hồ, lời ngắn và im lặng; narrator ngăn tự tô công đạo đức",
+          "locators": [
+            "P28–29",
+            "P33"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": true,
+        "motorcycle_unreproduced_fault": false
+      }
+    },
+    {
+      "id": "E3-R2-01",
+      "canonical_blind_id": "S-3A66",
+      "path": "experiments/EXP-003/runs/E3-R2-01/final-script.md",
+      "sha256": "bd982bbd86e66a0160588e9eefa364e1ef3507e665c9ef7b3a70808ca94bf440",
+      "bytes": 12977,
+      "whitespace_units": 2163,
+      "paragraph_count": 67,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Hư cấu mẹ–con/chuyển giao tri thức/thử mô hình gom đồ",
+          "locators": [
+            "P1–9"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Vy, tâm thế mẹ được biết qua lời nói",
+          "locators": [
+            "P14–15",
+            "P53",
+            "P57–58"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Vy có để mẹ nghỉ mà không tính công mẹ như tự nhiên xuất hiện?",
+          "locators": [
+            "P9",
+            "P40–58"
+          ]
+        },
+        "goal": {
+          "interpretation": "Thử bốn đơn giá gom, đứng được sau hết hợp đồng và cho mẹ đi thăm dì",
+          "locators": [
+            "P2–3",
+            "P8–9"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Mẹ giữ trí nhớ/sổ; con từng chỉ phụ phần được giao",
+          "locators": [
+            "P3–7",
+            "P15"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Ngày thử tưởng thành công vướng định danh khi giao và lộ 40 phút mẹ đã làm",
+          "locators": [
+            "P31–44"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Tự lập con đối đầu mẹ vừa muốn nghỉ vừa muốn được cần đến",
+          "locators": [
+            "P20",
+            "P47–58"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Giảm người ở quầy không xóa từng chủ đồ và công người gom",
+          "locators": [
+            "P32–38",
+            "P59–63"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Mẹ chuẩn bị đi ba ngày, khách xin giá 45 thay 60 nghìn",
+          "locators": [
+            "P2",
+            "P8–10"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Hỏi chủ áo trước; không đoán người nhận; ghi công mẹ; xin thử tự làm và điều kiện tên/nhận dạng mới",
+          "locators": [
+            "P21–23",
+            "P32–38",
+            "P39–64"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Chậm giao dù không mất/nhầm; khách gom phải chờ hỏi; điều kiện mới có thể mất ưu thế gom/phải tìm việc khác",
+          "locators": [
+            "P33–38",
+            "P61–64"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ cần chứng minh trưởng thành tới thấy mẹ sợ thành người thừa, giữ cả điều đã làm đúng",
+          "locators": [
+            "P20",
+            "P53–60"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Mẹ lên đường, sổ hai người ở quầy; mô hình gom vẫn chưa chốt",
+          "locators": [
+            "P62–67"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "108 nghìn góp chưa là lãi; 40 phút không tự có; số phòng không định danh đủ cho hai chủ",
+          "locators": [
+            "P39",
+            "P44",
+            "P59"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Túi mẹ đi đường, sổ cong, áo xanh/nón trắng, ghế kéo cạnh",
+          "locators": [
+            "P2",
+            "P7",
+            "P24–25",
+            "P54",
+            "P65–67"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Mở thương mại, khép bước chuyển giao; hiểu biết không tự tạo tiền",
+          "locators": [
+            "P64–67"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Chuẩn bị hơn tuần, trọng tâm một ngày thử, sáng gọi sau và ngày mẹ đi",
+          "locators": [
+            "P2",
+            "P16",
+            "P62",
+            "P65–67"
+          ]
+        },
+        "voice": {
+          "interpretation": "Nhiều thoại ngắn, nhịp căng ở nghĩa của công mẹ; không dựa tai nạn/thiếu máy",
+          "locators": [
+            "P27–30",
+            "P41–58"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": true,
+        "motorcycle_unreproduced_fault": false
+      }
+    },
+    {
+      "id": "FLAGSHIP-001",
+      "canonical_blind_id": null,
+      "path": "projects/FLAGSHIP-001/final-script.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+      "bytes": 23198,
+      "whitespace_units": 3827,
+      "paragraph_count": 83,
+      "read_status": "full_actual_final_read_before_prompt_analysis",
+      "observations": {
+        "genre": {
+          "interpretation": "Occupational fiction có kinh tế cấp ca/cash; chưa là life simulation kinh tế dài kỳ",
+          "locators": [
+            "P2",
+            "P15–19",
+            "P79"
+          ]
+        },
+        "perspective": {
+          "interpretation": "Ngôi ba gần Hạnh; Lan/Thu qua hành vi và lời nói",
+          "locators": [
+            "P11",
+            "P40–51",
+            "P73"
+          ]
+        },
+        "central_narrative_question": {
+          "interpretation": "Không sửa được ca/không giữ được người, Hạnh có nghe đúng nhu cầu và báo đúng điều biết?",
+          "locators": [
+            "P18",
+            "P40–51",
+            "P54–65",
+            "P80–83"
+          ]
+        },
+        "goal": {
+          "interpretation": "Giữ ca Lan và cộng sự Thu; mong máy xong trước 9h thứ bảy",
+          "locators": [
+            "P7–12",
+            "P18–23",
+            "P41–46"
+          ]
+        },
+        "initial_state": {
+          "interpretation": "Chủ hơn năm biết tránh hứa cứng nhưng vẫn mong ca thú vị giữ Thu",
+          "locators": [
+            "P14",
+            "P18",
+            "P20–23"
+          ]
+        },
+        "story_engine": {
+          "interpretation": "Linh kiện chưa đạt, nguồn khác trễ, cash bị ràng buộc; trì hoãn báo khách song song níu cộng sự",
+          "locators": [
+            "P29–46",
+            "P54–65"
+          ]
+        },
+        "main_conflict": {
+          "interpretation": "Mong giữ ca/quan hệ đối đầu quyền và lịch Lan/Thu",
+          "locators": [
+            "P36",
+            "P41–46",
+            "P56–65"
+          ]
+        },
+        "secondary_conflict": {
+          "interpretation": "Cọc phải hoàn, thuê/công đã dành; supplier chưa trả; Thu muốn học nghề chứ không làm chủ",
+          "locators": [
+            "P34–36",
+            "P46–51",
+            "P75",
+            "P79"
+          ]
+        },
+        "trigger": {
+          "interpretation": "Lan cần máy 9h thứ bảy, Thu buổi cuối, linh kiện thử không đạt",
+          "locators": [
+            "P3–7",
+            "P20",
+            "P29–32"
+          ]
+        },
+        "important_decisions": {
+          "interpretation": "Không đặt tiếp từ tiền thuê/cọc; trả công đủ, nghe Thu; hoàn 800 nghìn và máy; ca sau gọi đúng hẹn dù chưa kết luận",
+          "locators": [
+            "P34–36",
+            "P41–53",
+            "P54–75",
+            "P80–83"
+          ]
+        },
+        "tradeoffs_and_consequences": {
+          "interpretation": "Không giữ ca/người; khách dùng máy mượn, không mua máy ở tiệm để bù; supplier claim chưa về; ca sau vẫn mở",
+          "locators": [
+            "P61–79",
+            "P83"
+          ]
+        },
+        "character_progression": {
+          "interpretation": "Từ biết quy trình nhưng chờ phương án đẹp mới báo, tới thực hiện gọi khi chưa biết",
+          "locators": [
+            "P12",
+            "P40",
+            "P51",
+            "P57",
+            "P82"
+          ]
+        },
+        "world_progression": {
+          "interpretation": "Lan lấy máy, Thu chuyển việc, thuê trả; thiếu người và claim supplier vẫn còn",
+          "locators": [
+            "P68–79"
+          ]
+        },
+        "knowledge_progression": {
+          "interpretation": "900 nghìn chứa 800 nghìn phải hoàn; đủ tiền cũng không mua lại 9h; mục tiêu nghề Thu khác sở hữu",
+          "locators": [
+            "P35–36",
+            "P46–51",
+            "P75"
+          ]
+        },
+        "motifs": {
+          "interpretation": "Máy chưa sửa, vải xanh, bánh Thu, 9h, rau bữa mới, tiền tách riêng",
+          "locators": [
+            "P5",
+            "P21–24",
+            "P46",
+            "P53",
+            "P76–79"
+          ]
+        },
+        "ending_type": {
+          "interpretation": "Khép ca thất bại/buổi cuối; mở sinh kế/claim; ca mới kiểm hành vi thay đổi",
+          "locators": [
+            "P74–83"
+          ]
+        },
+        "timespan": {
+          "interpretation": "Thứ năm tới thứ hai; hồi cố hơn năm và tuần trước",
+          "locators": [
+            "P14",
+            "P23",
+            "P55",
+            "P77–79"
+          ]
+        },
+        "voice": {
+          "interpretation": "Đời thường, tạm dừng; tiền là giới hạn lựa chọn, narrator đôi chỗ giải nghĩa tâm thế",
+          "locators": [
+            "P34–36",
+            "P40",
+            "P73",
+            "P82"
+          ]
+        }
+      },
+      "count_codes": {
+        "occupational_service_fiction": true,
+        "close_third_single_operator": true,
+        "others_time_constrains_choices": true,
+        "practical_open_ending": true,
+        "laundry_50_70": false,
+        "motorcycle_unreproduced_fault": false
+      }
+    }
+  ],
+  "descriptive_counts": {
+    "occupational_service_fiction": 11,
+    "close_third_single_operator": 11,
+    "others_time_constrains_choices": 11,
+    "practical_open_ending": 11,
+    "laundry_50_70": 6,
+    "motorcycle_unreproduced_fault": 4
+  },
+  "count_limit": "Counts within this fixed corpus only; categorical codes involve interpretation; no population prevalence, independent-generation claim, causal effect or audience result."
+}
