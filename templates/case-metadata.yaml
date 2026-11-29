@@ -1,0 +1,39 @@
+# Schema bằng ví dụ trống: thay null bằng dữ liệu có nguồn; không dùng như case đã nhập.
+schema_version: "1.0"
+case_id: null
+title: null
+creator_or_channel: null
+source_url: null
+publication_date: null
+publication_date_basis: "unknown"
+genres: []
+duration_seconds: null
+duration_basis: "unknown; transcript endpoint is not confirmed media runtime"
+metadata_provenance: []
+transcript:
+  local_path: null
+  origin: null
+  sha256: null
+  bytes: null
+  encoding: null
+  row_count: null
+  time_coverage: null
+  overlaps_or_gaps: null
+  alignment_verified: false
+source_provenance:
+  received_or_accessed_date: null
+  accessed_content: null
+  access_failures: []
+rights:
+  status: "unknown"
+  basis: null
+  allowed_operations: []
+  redistribution_allowed: false
+research_status: "intake"
+analysis_status: "not_started"
+findings: []
+limitations: []
+review:
+  reviewer: null
+  independence: null
+  revision: null

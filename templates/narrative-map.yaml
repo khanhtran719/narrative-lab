@@ -1,0 +1,23 @@
+# Map source claims và interpretation; timestamps có thể overlap giữa cue CSV.
+schema_version: "1.0"
+case_id: null
+revision: null
+source_pointer: null
+source_sha256: null
+central_question:
+  text: null
+  evidence_type: "INTERPRETATION"
+  locators: []
+world_rules: [] # mỗi mục: id, text, evidence_type, locator, external_verification
+initial_state:
+  time: null
+  resources: []
+  knowledge: []
+  goals: []
+  constraints: []
+chapters: [] # id, title, start, end, row_indices, direct_or_interpreted, question
+transitions: [] # id, chapter, before, options, motivation, decision, tradeoff, consequence, after, locator, causal_status
+setup_payoffs: [] # id, setup_locator, payoff_locator, interpretation, alternative
+chronology_checks: [] # claim_ids, calculation, result, assumptions
+open_questions: []
+limitations: []
