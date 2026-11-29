@@ -1,0 +1,5 @@
+# Raw user-supplied work: local analysis only; redistribution permission unknown
+/KinhTeQuanPho.Script.csv
+/research/corpus/**/raw/
+.DS_Store
+__pycache__/
