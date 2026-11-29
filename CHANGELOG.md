@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-29 — Phase 01 thực thi xong, chờ review
+
+- Phân tích thêm CASE-002–005 (ba canonical, một provisional), bổ sung CASE-001 và kiểm mẫu độc lập; giữ rights/alignment gaps.
+- Freeze rubric narrative sau calibration hai reviewer; không claim reliability đã validated. EXP-001/rubric cũ nguyên bytes.
+- Chạy EXP-002 tám bản và EXP-003 một cặp; raw generation/review/locks giữ nguyên, báo negative/inconclusive results.
+- Hoàn thành narration guide/metrics/examples và playbook v0.1 có nhãn căn cứ.
+- Hoàn thành flagship “Máy chưa sửa”, critique/audit/revision/recheck/evaluation độc lập; chưa có audience/field validation.
+- Bàn giao báo cáo24mục, findings dispositions và verification receipt; dừng trước Phase02, không push mặc định.
+
 ## 2026-11-29 — Phase 01 bắt đầu
 
 - Người dùng chấp nhận Foundation và ủy quyền Narrative Discovery & Writing Validation.

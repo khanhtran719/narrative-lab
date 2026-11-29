@@ -1,0 +1,282 @@
+{
+  "phase": "01",
+  "checked_at": "2026-11-29T16:26:56.351136+00:00",
+  "git_parent_at_check": "f645eaf44bd7da0aa61cfbbf580ac16acdd88a20",
+  "scope": "Artifact checks before final handover commit; no software runtime tests, upstream-all-URL crawler, human audience or full empirical realism validation. Final Git clean status is checked after commit.",
+  "checks": [
+    {
+      "check": "protected_baseline",
+      "status": "PASS",
+      "detail": {
+        "files": 17,
+        "changed": []
+      }
+    },
+    {
+      "check": "frozen_inputs_and_raw_review_locks",
+      "status": "PASS",
+      "detail": {
+        "benchmarks/calibration/candidate-freeze.json": [],
+        "benchmarks/calibration/final-freeze.json": [],
+        "experiments/EXP-002/input-freeze.json": [],
+        "experiments/EXP-003/input-freeze.json": [],
+        "experiments/phase-01-integrity-input-freeze.json": [],
+        "experiments/narrative-review-lock.json": [],
+        "experiments/integrity-review-lock.json": []
+      }
+    },
+    {
+      "check": "generation_artifacts_and_controls",
+      "status": "PASS",
+      "detail": {
+        "completed_runs": 10,
+        "errors": [],
+        "counts": [
+          {
+            "run": "E2-DEV-A-01",
+            "units": 2160,
+            "note_units": 469,
+            "initial_units": 1875
+          },
+          {
+            "run": "E2-DEV-B-01",
+            "units": 2148,
+            "note_units": 449,
+            "initial_units": 1755
+          },
+          {
+            "run": "E2-DEV-A-02",
+            "units": 2109,
+            "note_units": 412,
+            "initial_units": 1881
+          },
+          {
+            "run": "E2-DEV-B-02",
+            "units": 2134,
+            "note_units": 523,
+            "initial_units": 1844
+          },
+          {
+            "run": "E2-TRANSFER-A-01",
+            "units": 2127,
+            "note_units": 541,
+            "initial_units": 1821
+          },
+          {
+            "run": "E2-TRANSFER-B-01",
+            "units": 2163,
+            "note_units": 460,
+            "initial_units": 1994
+          },
+          {
+            "run": "E2-TRANSFER-A-02",
+            "units": 2130,
+            "note_units": 416,
+            "initial_units": 1852
+          },
+          {
+            "run": "E2-TRANSFER-B-02",
+            "units": 2167,
+            "note_units": 460,
+            "initial_units": 1917
+          },
+          {
+            "run": "E3-R1-01",
+            "units": 2155,
+            "note_units": 600,
+            "initial_units": 1641
+          },
+          {
+            "run": "E3-R2-01",
+            "units": 2163,
+            "note_units": 515,
+            "initial_units": 1855
+          }
+        ]
+      }
+    },
+    {
+      "check": "review_structure_sums_coding",
+      "status": "PASS",
+      "detail": {
+        "script_ratings": 40,
+        "narrative_anchor_ratings": 200,
+        "coded_paragraph_ratings": 798,
+        "two_raters_per_script": true
+      }
+    },
+    {
+      "check": "EXP-002_preregistered_direction_rule_dispositions",
+      "status": "PASS",
+      "detail": {
+        "expected_for_observed_values": {
+          "H1": "Not supported",
+          "H2": "Not supported",
+          "H3": "Inconclusive",
+          "H4": "Supported within sample",
+          "H5": "Inconclusive"
+        },
+        "not_a_statistical_test": true
+      }
+    },
+    {
+      "check": "EXP-003_preregistered_direction_rule_dispositions",
+      "status": "PASS",
+      "detail": {
+        "expected_for_observed_values": {
+          "D1": "Not supported",
+          "D2": "Not supported",
+          "D3": "Supported within sample",
+          "D4": "Supported within sample",
+          "D5": "Not supported"
+        },
+        "not_a_statistical_test": true
+      }
+    },
+    {
+      "check": "relative_markdown_links",
+      "status": "PASS",
+      "detail": {
+        "checked": 203,
+        "unresolved_new_links": [],
+        "frozen_snapshot_exceptions": [
+          [
+            "benchmarks/calibration/rubric-calibration-revision1.md",
+            "calibration/protocol.md"
+          ],
+          [
+            "benchmarks/calibration/rubric-calibration-revision1.md",
+            "script-quality-rubric.md"
+          ],
+          [
+            "benchmarks/calibration/rubric-candidate-v0.1.md",
+            "calibration/protocol.md"
+          ],
+          [
+            "benchmarks/calibration/rubric-candidate-v0.1.md",
+            "script-quality-rubric.md"
+          ]
+        ],
+        "exception_note": "benchmarks/calibration/README.md"
+      }
+    },
+    {
+      "check": "yaml_parse",
+      "status": "PASS",
+      "detail": {
+        "count": "15",
+        "error": ""
+      }
+    },
+    {
+      "check": "json_parse",
+      "status": "PASS",
+      "detail": {
+        "files": 46
+      }
+    },
+    {
+      "check": "raw_transcript_exclusion",
+      "status": "PASS",
+      "detail": {
+        "ignored": [
+          "KinhTeQuanPho.Script.csv",
+          "ChuNghiaTuBanPhaHoaiXaHoiNhuTheNao.Script",
+          "ViSaoLauBangChuyenDangDanBienMat.Script"
+        ],
+        "tracked": [],
+        "rights": "unknown; no republication inferred"
+      }
+    },
+    {
+      "check": "flagship_length",
+      "status": "PASS",
+      "detail": {
+        "units": 3827,
+        "estimated_minutes": [
+          15.945833333333333,
+          19.135
+        ],
+        "measured": false,
+        "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018"
+      }
+    },
+    {
+      "check": "flagship_required_artifacts",
+      "status": "PASS",
+      "detail": {
+        "missing": [],
+        "existence_is_not_quality": true
+      }
+    },
+    {
+      "check": "flagship_narration_body_planning_target",
+      "status": "PASS",
+      "detail": {
+        "body_units_excluding_heading_and_disclaimer": 3768,
+        "estimated_minutes": [
+          15.7,
+          18.84
+        ],
+        "note": "Additional planning clarity; original whole-file control is separate."
+      }
+    },
+    {
+      "check": "flagship_final_artifact_lock",
+      "status": "PASS",
+      "detail": {
+        "changed": [],
+        "files": 18
+      }
+    },
+    {
+      "check": "report_24_sections",
+      "status": "PASS",
+      "detail": {
+        "headings": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24"
+        ]
+      }
+    },
+    {
+      "check": "flagship_final_independent_scores",
+      "status": "PASS",
+      "detail": {
+        "narrative_total": 90.0,
+        "integrity_total": 87.5,
+        "two_totals_separate": true,
+        "blind": false,
+        "quality_and_external_realism_not_proven_by_score": true
+      }
+    },
+    {
+      "check": "generation_telemetry_limits_disclosed",
+      "status": "PASS",
+      "detail": "Configured roles/model/effort recorded; backend/seed/temperature/tokens/cost/latency unknown. No audience or measured narration."
+    }
+  ],
+  "all_required_machine_checks_pass": true
+}

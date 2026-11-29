@@ -27,3 +27,9 @@ Không thể đảm bảo generation mới giống byte-for-byte vì thiếu ful
 ## 3. Flagship
 
 Flagship phát triển sau experiments/playbook, có targeted revisions và topic mới; không đưa vào controlled benchmark hoặc gọi là holdout evidence. Giữ draft-v1, critique, audit, revision-log, finalfile/hash và dual evaluation. Tái kiểm từng sửa với mục đích biên tập, không chọn bản có điểm cao rồi giả nó là generation nguyên thủy.
+
+## 4. Verification receipt và snapshots
+
+`docs/phase-01-verification-receipt.json` ghi output của lần artifact check cuối, kèm Gitparent trước commit bàn giao. Các checks dùng Pythonstdlib và Ruby/Psych đã có; không giả là test runtime hoặc sourcefactualvalidation. Có thể replay từng algorithm ở mục1 từ manifest/rawJSON: hashes dùng SHA-256, lengths dùng `len(text.split())`, score dùng tổng `anchor×weight/100`, coding ghép index của paragraph_units với paragraph_codes.
+
+Riêng candidate-freeze tham chiếu đường dẫn rubric tại thời điểm cũ: hash `benchmarks/narrative-quality-rubric.md` của stagecandidate phải so với snapshot `benchmarks/calibration/rubric-candidate-v0.1.md`, **không** rubricfinal đã sửa sau calibration. Final-freeze và input-freeze main so với rubriccurrent. Hai snapshot giữ bốn relative links theo thư mục nguồn, được giải thích ở benchmarks/calibration/README.md; không sửa bytes frozen để làm links đẹp. Receipt ghi rõ ngoại lệ và phạm vi, không đánh mọi links hoặc checks thành pass mơ hồ.

@@ -16,7 +16,7 @@
 | CASE-002 title exact | YouTube search trả title, channel Mèo Giải Thích, ngày 2026-05-06; description ghi video được chuyển thể từ Predictive History “Secret History #2: How Societies Collapse” | Metadata/title/channel khớp; nguồn gốc luận điểm là adaptation, không gán nội dung nguyên gốc cho Mèo. Không lấy mô tả làm fact-check |
 | CASE-003 title + user-supplied kênh Ếch Biết Tuốt | Không tìm thấy kết quả khớp video cụ thể trong lượt query; nội dung CSV tự xưng kênh Ếch Biết Tuốt, nhưng channel URL không phải video URL | Nhận nội dung như user-provided transcript; giữ video/creator alignment `provisional / unknown` |
 | Spiderum/Người Trong Muôn Nghề | Trang publisher host toàn văn “Tôi làm gì đằng sau ống kính?”, ngày 2022-08-25; phần mở xác định Andrew Bay Bổng/A Flying Andrew | Nhận CASE-005, bài viết chứ không phải transcript |
-| This American Life | Trang transcript chính thức mở toàn văn 1,783 dòng; trang nêu rerun ngày 2025-11-28 và transcript caveat; body nói reporting vào tháng 10/2013 | Nhận CASE-004, chưa đối chiếu audio |
+| This American Life | Trang transcript chính thức mở toàn văn 1,783 dòng; trang nêu rerun ngày 2025-11-28 và transcript caveat; body nêu reporting tháng10; năm2013 suy từ thời điểm episode gốc | Nhận CASE-004, chưa đối chiếu audio |
 
 ## Hồ sơ nguồn được nhận
 
@@ -43,7 +43,7 @@
 ### SRC-P03 — CASE-004, official transcript
 
 - [Official transcript](https://www.thisamericanlife.org/513/transcript), episode #513 “129 Cars”.
-- Trang hiện ghi 2025-11-28; ngay trong transcript người dẫn nói đây là rerun, nội dung đã được report vào tháng 10/2013. Không gọi ngày rerun là ngày phát gốc.
+- Trang hiện ghi 2025-11-28; ngay trong transcript người dẫn nói đây là rerun, body nêu reporting tháng10; năm2013 là suy luận từ thời điểm episode gốc. Không gọi ngày rerun là ngày phát gốc.
 - Transcript page metadata/title/prologue/Acts/end credits truy cập 2026-11-29; full transcript body đã đọc. Nhà sản xuất được trang ghi: Robyn Semien và Ira Glass, cùng Alex Blumberg, Ben Calhoun, Sarah Koenig, Miki Meek, Jonathan Menjivar, Brian Reed, Alissa Shipp, Nancy Updike; senior producer Julie Snyder.
 - Trang cảnh báo văn bản được tạo bằng speech recognition kết hợp human transcriber, có thể lỗi và yêu cầu kiểm audio trước khi trích dẫn. Audio không được đối chiếu trong dossier.
 - Rights: public access observed; reuse/distribution license chưa xác lập. Không lưu transcript.

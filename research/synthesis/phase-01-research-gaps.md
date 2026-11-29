@@ -25,7 +25,7 @@
 
 6. **Analogies increase concreteness but can collapse category boundaries.** CASE-002 maps rat status competition and a company hierarchy onto societies (Index 247–292, 662–760); CASE-003 models restaurant economics through an invented shop (Index 131–171); CASE-004's car-sales scenes are reported episodes rather than hypothetical analogies. Keep these evidence types distinct in future script design.
 
-7. **Endings answer different kinds of questions.** CASE-002 moves from theory synthesis to five forecasts then uncertainty caveat (Index 863–950); CASE-003 resolves the title with a double answer—still exists, novelty alone is insufficient (Index 317–343); CASE-004's reconciliation excludes one out-of-period transaction from an apparent 130, leaving 129, while Bob's last valid sale remains counted (lines 1694–1738). No evidence here establishes audience response or universal effectiveness.
+7. **Endings answer different kinds of questions.** CASE-002 moves from theory synthesis to five forecasts then uncertainty caveat (Index 863–950); CASE-003 resolves the title with a double answer—still exists, novelty alone is insufficient (Index 317–343); CASE-004's reconciliation excludes one transaction from October’s tally (reason not specified) from an apparent 130, leaving 129, while Bob's last valid sale remains counted (lines 1694–1738). No evidence here establishes audience response or universal effectiveness.
 
 8. **All three need a provenance chain before factual reuse.** CASE-002 is an adaptation but the source video is only named in its description; CASE-003's canonical video has not been located; CASE-004's official transcript has an audio-error caveat. Each needs a different provenance fix before claims migrate into a new script.
 

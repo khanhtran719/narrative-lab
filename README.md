@@ -1,6 +1,6 @@
 # Narrative Lab
 
-Phase 01 hiện được ủy quyền: xem [execution plan](docs/phase-01-execution-plan.md) và [findings tracker](docs/phase-01-findings-tracker.md). Phase 00 đã được người dùng chấp nhận với phạm vi Foundation; các artifact của phase đó được giữ như hồ sơ lịch sử.
+Phase 01 đã hoàn tất thực thi để người dùng review: đọc [báo cáo bàn giao](docs/phase-01-final-report.md), [kịch bản “Máy chưa sửa”](projects/FLAGSHIP-001/final-script.md) và [verification receipt](docs/phase-01-verification-receipt.json). Dừng trước Phase 02. Phase 00 đã được chấp nhận với phạm vi Foundation; các artifact cũ giữ như lịch sử.
 
 Phòng R&D về chất lượng kịch bản: nghiên cứu chuyên ngành → thế giới/nhân vật → quyết định và hệ quả → cấu trúc → viết → phản biện và fact-check.
 
@@ -21,10 +21,14 @@ Bắt đầu từ [charter](docs/lab-charter.md), [kế hoạch thực hiện](d
 | templates/ | Biểu mẫu dùng trong intake, phân tích và discovery |
 | experiments/ | Input/prompt/output/config/review theo từng run |
 | benchmarks/ | Rubric và điều kiện không được chấp nhận |
-| projects/ | Hồ sơ kịch bản riêng khi được giao; chưa có dự án Phase 01 |
+| projects/ | FLAGSHIP-001: dossier, draft, critique, audit, revision, final và đánh giá |
 
 Tất cả ngày nghiên cứu dùng Asia/Ho_Chi_Minh, ngày khởi tạo 2026-11-29. Tài liệu tiếng Việt; ID/field giữ tiếng Anh để dễ đối chiếu. Xem [kiểm chứng nguồn](docs/source-verification-policy.md) trước sử dụng lại dữ liệu.
 
 ## Tái kiểm tra
 
 Không cần cài package. Dùng Python 3 tiêu chuẩn để đọc CSV/JSON và Ruby/Psych có sẵn để parse YAML (PyYAML không có, không cài thêm); công thức EXP-001 có bảng oracle để kiểm bằng máy tính độc lập. Mở lần lượt protocol → input → prompts → manifest → output → evaluation. Snapshot/hash lưu trong manifest và [verification record](docs/verification-record.md). Chạy lại model có thể tạo văn bản khác; không hứa bit-for-bit replay.
+
+## Kết quả Phase 01 và giới hạn
+
+EXP-002 không cho thấy Narrative Simulation tốt hơn overall trong mẫu; EXP-003 chưa có gain narrative score ở một cặp. Xem [EXP-002](experiments/EXP-002/comparative-findings.md), [EXP-003](experiments/EXP-003/comparative-findings.md) và [playbook thử nghiệm](frameworks/narrative-writing-playbook-v0.1.md). Flagship có hai tổng riêng: Narrative90/100 và Integrity87,5/100 qua review độc lập, không CF/HOLD mở trong scope kiểm. Không có audience study, đọc đo hoặc field verification nghề; điểm không phải chấp thuận xuất bản. F04/F06/F08/F10 còn partial theo [tracker](docs/phase-01-findings-tracker.md). Không có production agents/skills hoặc pipeline hình/âm thanh.
