@@ -1,0 +1,242 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "generated_at": "2026-11-29T15:42:00.309027+07:00",
+  "kind": "document_and_research_artifact_checks; not software behavior verification",
+  "checks": [
+    {
+      "check": "required_directories",
+      "status": "PASS",
+      "evidence": {
+        "count": 13,
+        "paths": [
+          "docs",
+          "research/corpus",
+          "research/sources",
+          "research/synthesis",
+          "knowledge",
+          "patterns",
+          "frameworks",
+          "agents",
+          "skills",
+          "templates",
+          "experiments",
+          "benchmarks",
+          "projects"
+        ]
+      }
+    },
+    {
+      "check": "required_files",
+      "status": "PASS",
+      "evidence": {
+        "count": 19
+      }
+    },
+    {
+      "check": "yaml_parse",
+      "status": "PASS",
+      "evidence": {
+        "files": [
+          "research/corpus/CASE-001/narrative-map.yaml",
+          "research/corpus/CASE-001/metadata.yaml",
+          "experiments/EXP-001/run-manifest.yaml",
+          "templates/narrative-map.yaml",
+          "templates/case-metadata.yaml"
+        ]
+      }
+    },
+    {
+      "check": "schema_root_keys:research/corpus/CASE-001/metadata.yaml",
+      "status": "PASS",
+      "evidence": {
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "check": "schema_root_keys:research/corpus/CASE-001/narrative-map.yaml",
+      "status": "PASS",
+      "evidence": {
+        "schema_version": "1.0"
+      }
+    },
+    {
+      "check": "narrative_map_shape",
+      "status": "PASS",
+      "evidence": {
+        "transitions": 8,
+        "chapters": 15
+      }
+    },
+    {
+      "check": "source_version",
+      "status": "PASS",
+      "evidence": {
+        "sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af",
+        "bytes": 65216,
+        "has_utf8_bom": false
+      }
+    },
+    {
+      "check": "csv_sequence",
+      "status": "PASS",
+      "evidence": {
+        "content_rows": 769
+      }
+    },
+    {
+      "check": "csv_intervals",
+      "status": "PASS",
+      "evidence": {
+        "invalid": 0,
+        "adjacent_overlaps": 768,
+        "last_end": "00:28:11.709"
+      }
+    },
+    {
+      "check": "markdown_exact_timestamp_index_pairs",
+      "status": "PASS",
+      "evidence": {
+        "pairs_checked": 117,
+        "mismatches": [],
+        "coverage": "Only regex-matched full timestamp + index range pairs; not semantic validation of every claim"
+      }
+    },
+    {
+      "check": "pattern_admission_shape",
+      "status": "PASS",
+      "evidence": {
+        "statuses": [
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Hypothesis",
+          "Candidate"
+        ],
+        "note": "ID/name are headings; field presence is structural, not validation of mechanism"
+      }
+    },
+    {
+      "check": "reference_shortlist",
+      "status": "PASS",
+      "evidence": {
+        "records": 12,
+        "publisher_domains": 4,
+        "not_all_transcripts_verified": true
+      }
+    },
+    {
+      "check": "frozen_input_integrity",
+      "status": "PASS",
+      "evidence": {
+        "frozen_at": "2026-11-29T15:27:48.044235+07:00",
+        "input_hashes": {
+          "experiments/EXP-001/input-packet.md": "f16bd279877abc8b296abbc4beddbab6613e2ea6c63cf6a26e7986e8c17ee23a",
+          "experiments/EXP-001/prompts.md": "f2b09c9dd592c3dc0d233d1a29259f95b46a351e55b8a8f0a20c1a86c54fd035",
+          "experiments/EXP-001/protocol.md": "b953e88d3e8918129becf31053651eaceb9ba742c479a480341c7426b416aa90",
+          "benchmarks/script-quality-rubric.md": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+          "research/sources/exp-001-sources.md": "ea7fa5d92b8f75852238403036a9ca3ea7115cf556deb5a9a2dcb5a51b538fea"
+        }
+      }
+    },
+    {
+      "check": "output_integrity:a",
+      "status": "PASS",
+      "evidence": {
+        "whitespace_units": 564,
+        "note_units": 162,
+        "paragraphs": 7,
+        "sha256": "b5b7b9c9b2ac2767107f7ccbf1e742ed4c53043691a82b6f624a3508cadc0c47",
+        "raw_equals_final": true
+      }
+    },
+    {
+      "check": "output_integrity:b",
+      "status": "PASS",
+      "evidence": {
+        "whitespace_units": 588,
+        "note_units": 157,
+        "paragraphs": 8,
+        "sha256": "14179ca778dced20af130c8e9d80ecb8c6f66f3238472e95f78eac7858927872",
+        "raw_equals_final": true
+      }
+    },
+    {
+      "check": "financial_oracle",
+      "status": "PASS",
+      "evidence": {
+        "normal_cash_vnd": "2400000",
+        "incident_cash_vnd": "560000",
+        "incident_accounting_vnd": "-1440000",
+        "closing_cash_vnd": "10560000",
+        "discount_cash_vnd": "600000",
+        "inputs_are_simulation": true
+      }
+    },
+    {
+      "check": "rubric_weights_and_critical_ids",
+      "status": "PASS",
+      "evidence": {
+        "weights": [
+          20,
+          20,
+          15,
+          10,
+          10,
+          10,
+          10,
+          5
+        ],
+        "total": 100
+      }
+    },
+    {
+      "check": "editorial_score_arithmetic",
+      "status": "PASS",
+      "evidence": {
+        "dimensions": 8,
+        "a_total": 70.0,
+        "b_total": 70.0,
+        "reviewer_unblinded": true
+      }
+    },
+    {
+      "check": "raw_distribution_control",
+      "status": "PASS",
+      "evidence": {
+        "raw_tracked": false,
+        "ignored": true,
+        "raw_copy_in_corpus": false
+      }
+    },
+    {
+      "check": "local_markdown_links",
+      "status": "PASS",
+      "evidence": {
+        "links_checked": 74,
+        "missing": [],
+        "external_web_access_not_implied": true
+      }
+    }
+  ],
+  "outputs": {
+    "a": {
+      "whitespace_units": 564,
+      "paragraphs": 7,
+      "sha256": "b5b7b9c9b2ac2767107f7ccbf1e742ed4c53043691a82b6f624a3508cadc0c47"
+    },
+    "b": {
+      "whitespace_units": 588,
+      "paragraphs": 8,
+      "sha256": "14179ca778dced20af130c8e9d80ecb8c6f66f3238472e95f78eac7858927872"
+    }
+  },
+  "limitations": [
+    "No video alignment, full external fact-check, audience study, measured duration, or exact generation replay",
+    "Machine locator checks establish address ranges, not whether every interpretation is correct",
+    "Independent editorial review is unblinded and sampled for CASE-001"
+  ],
+  "status": "PASS",
+  "markdown_files": 54
+}

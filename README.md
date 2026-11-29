@@ -25,4 +25,4 @@ Tất cả ngày nghiên cứu dùng Asia/Ho_Chi_Minh, ngày khởi tạo 2026-1
 
 ## Tái kiểm tra
 
-Không cần cài package. Dùng Python 3 có sẵn để đọc CSV/YAML bằng parser nếu môi trường hỗ trợ; công thức EXP-001 có bảng oracle để kiểm bằng máy tính độc lập. Mở lần lượt protocol → input → prompts → manifest → output → evaluation. Snapshot/hash lưu trong manifest và [verification record](docs/verification-record.md). Chạy lại model có thể tạo văn bản khác; không hứa bit-for-bit replay.
+Không cần cài package. Dùng Python 3 tiêu chuẩn để đọc CSV/JSON và Ruby/Psych có sẵn để parse YAML (PyYAML không có, không cài thêm); công thức EXP-001 có bảng oracle để kiểm bằng máy tính độc lập. Mở lần lượt protocol → input → prompts → manifest → output → evaluation. Snapshot/hash lưu trong manifest và [verification record](docs/verification-record.md). Chạy lại model có thể tạo văn bản khác; không hứa bit-for-bit replay.
