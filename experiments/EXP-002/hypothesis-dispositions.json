@@ -1,0 +1,31 @@
+{
+  "experiment": "EXP-002",
+  "rules": "protocol.md frozen before generation; no formal significance or universal efficacy claim",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "disposition": "Not supported",
+      "reason": "Journey deltas all zero; causality rater1 negative both briefs, rater2 zero."
+    },
+    {
+      "id": "H2",
+      "disposition": "Not supported",
+      "reason": "World/conflict deltas all zero."
+    },
+    {
+      "id": "H3",
+      "disposition": "Inconclusive",
+      "reason": "N08 unchanged; raters disagree in direction of E-share changes."
+    },
+    {
+      "id": "H4",
+      "disposition": "Supported within sample",
+      "reason": "All B no confirmed CF, material unsupported and contradictions zero, matching A."
+    },
+    {
+      "id": "H5",
+      "disposition": "Inconclusive",
+      "reason": "Only reviewer2 TRANSFER ending has positive delta; others zero."
+    }
+  ]
+}

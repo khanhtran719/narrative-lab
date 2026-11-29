@@ -1,0 +1,28 @@
+{
+  "experiment": "EXP-002",
+  "frozen_at": "2026-11-29T16:25:24.359836+07:00",
+  "before_first_author": true,
+  "internal_registration_not_public": true,
+  "rubric_calibration_status": "executed; material inter-reviewer disagreement remains; not validated",
+  "sha256": {
+    "benchmarks/narrative-quality-rubric.md": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+    "benchmarks/script-quality-rubric.md": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+    "experiments/EXP-002/protocol.md": "1ff5d9c0075efdf5dd02bd554c55e38d9efee574730db3cbfcdecc1b5f0cc60d",
+    "experiments/phase-01-authoring-common.md": "41f12f7e2109aaa3fea59e2e3dc95e60dd701bd88c638e14caec5d8621e2835d",
+    "experiments/phase-01-input-audit.md": "084cb09aedeba9e547077bf6230ca9382939d3634e1b2cc1d6c384b8883f4e3b",
+    "experiments/prompts/method-a.md": "1095a9de1075eb108f64a21846df26c96efede83df92237cd291ed7b03104682",
+    "experiments/prompts/method-b.md": "bfff0006f687aebb88c0e5d1ac57034675da1eb649a54611338dafbb2019a1c7",
+    "research/sources/phase-01-domain-register.md": "a54dab99e8f3f208a76d55386a1bb0f24719dd584549fbf19bf3008044556c52",
+    "research/packets/phase-01/laundry-basic.md": "225babe0bfc3af8587ab143780e8224b4066b544f5eabc681a08773581937a7a",
+    "research/packets/phase-01/laundry-deep-supplement.md": "61fb028e0f32aee3a3b285113b08773db80c81deb77ee37a1f55326d24191a84",
+    "experiments/EXP-002/runs/E2-DEV-A-01/assignment.md": "da81583e1e174b8fbb60e06fd47d7711fca2a1f108e3aa8eec8e99e86fefa558",
+    "experiments/EXP-002/runs/E2-DEV-B-01/assignment.md": "9acb2b568febce42566bce3130820c01d1ead8b9b2dc4b35607063b6b910d036",
+    "experiments/EXP-002/runs/E2-DEV-A-02/assignment.md": "1ad6ba68438de97434048f4de549e51db77efc0df85541e4b6b6dc1a59926817",
+    "experiments/EXP-002/runs/E2-DEV-B-02/assignment.md": "bb316ae684d004c3caac0a97b8138f625ff1323139bb8f22df9ce2eb7590584a",
+    "research/packets/phase-01/motorcycle-common.md": "438ddc8b57fda29a05284e8606fdc04976ead1dbcbcb0629c1dfffcf044378c9",
+    "experiments/EXP-002/runs/E2-TRANSFER-A-01/assignment.md": "c93261fa3e3ea510393e2b82589df41d43ab231d85aa589063c7fdab92ccc7c2",
+    "experiments/EXP-002/runs/E2-TRANSFER-B-01/assignment.md": "7891eb4c8f8a12a46d5bfddb7f5fa261d8722cae5da5788d018abd40a80cd809",
+    "experiments/EXP-002/runs/E2-TRANSFER-A-02/assignment.md": "b6ec105f18576d1b2df39024874852099c066755e735eadde11850ecb4ffc86a",
+    "experiments/EXP-002/runs/E2-TRANSFER-B-02/assignment.md": "37c33e8ecd4aa5d24900acabe563172334a2852e006d41ef5337cc193ea91c34"
+  }
+}

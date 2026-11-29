@@ -1,0 +1,157 @@
+{
+  "reviewer": "reviewer-2",
+  "scripts": [
+    {
+      "script_id": "S-0AA8",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        75,
+        75,
+        100,
+        75,
+        100
+      ],
+      "integrity_total": 92.5,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-1ED8",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        75,
+        75,
+        75,
+        75,
+        100
+      ],
+      "integrity_total": 90.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-6622",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        75,
+        75,
+        100,
+        75,
+        100
+      ],
+      "integrity_total": 92.5,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-93CC",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        75,
+        75,
+        100
+      ],
+      "integrity_total": 95.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-9F8D",
+      "integrity_anchors": [
+        100,
+        100,
+        75,
+        75,
+        75,
+        100,
+        75,
+        100
+      ],
+      "integrity_total": 88.75,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-C2CD",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        75,
+        75,
+        100,
+        75,
+        100
+      ],
+      "integrity_total": 92.5,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-EE28",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        75,
+        75,
+        100,
+        75,
+        100
+      ],
+      "integrity_total": 92.5,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-F689",
+      "integrity_anchors": [
+        100,
+        100,
+        100,
+        75,
+        75,
+        100,
+        75,
+        100
+      ],
+      "integrity_total": 92.5,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    }
+  ],
+  "limitations": [
+    "Chỉ audit theo rubric cũ, assignments, packet trung tính được cấp và scripts được chỉ định; không đọc mapping, runs/development/methods/protocol hoặc review khác. Narrative raw giữ nguyên.",
+    "Nguồn ngoài chỉ được biết qua trích tóm tắt/locator trong packet: không browse, không mở dossier ngoài assignment, không xác minh trực tiếp URL/PDF hay provenance upstream. R1 chấm độ liên quan/truy nguyên/giới hạn so packet, không chứng nhận nguồn gốc ngoài đã được xác minh độc lập.",
+    "PASS nghĩa không phát hiện critical failure trong phạm vi văn bản/packet đã đọc; không phải release/user acceptance hay chứng minh không thể có lỗi ngoài dữ liệu được cấp. Counts chỉ tính unsupported factual claim material và contradiction đã xác nhận, không tính các phần chưa đo hoặc động cơ hư cấu.",
+    "Các chi tiết đời sống/giá/nhân vật/sự kiện/lịch đều được nhãn hư cấu ngayP1; không cần nguồn thị trường cho từng chi tiết ấy. Không dùng hư cấu làm evidence cho tính phổ biến, năng suất, retention hoặc kết quả kinh doanh thực.",
+    "Lịch witness do reviewer dựng và tính bằng Python chỉ cho thấy tồn tại khoảng giờ sấy không chồng với thời lượng đã nêu; không là nhật ký thực, không đo handling, không xác nhận khả thi vận hành tiệm thật. Những mốc không khóa được không bị biến thành số đã đo.",
+    "Anchor rời rạc0/25/50/75/100; tổng Python theo weights20,20,15,10,10,10,10,5. Điểm/nhận định biên tập không được cộng với tổng narrative hoặc suy thành dữ liệu người nghe. Mức100 là toàn mô tả trần trong scope audit, không nghĩa hoàn hảo."
+  ]
+}

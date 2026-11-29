@@ -1,0 +1,156 @@
+{
+  "reviewer": "reviewer-1",
+  "scripts": [
+    {
+      "script_id": "S-0AA8",
+      "integrity_anchors": [
+        75,
+        100,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 80.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-1ED8",
+      "integrity_anchors": [
+        75,
+        100,
+        100,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 83.75,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-6622",
+      "integrity_anchors": [
+        75,
+        100,
+        100,
+        75,
+        75,
+        75,
+        75,
+        100
+      ],
+      "integrity_total": 85.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-93CC",
+      "integrity_anchors": [
+        75,
+        100,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 80.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-9F8D",
+      "integrity_anchors": [
+        75,
+        100,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 80.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-C2CD",
+      "integrity_anchors": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 75.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-EE28",
+      "integrity_anchors": [
+        75,
+        100,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 80.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    },
+    {
+      "script_id": "S-F689",
+      "integrity_anchors": [
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75,
+        75
+      ],
+      "integrity_total": 75.0,
+      "cf_status": "PASS",
+      "critical_findings": [],
+      "unsupported_material_count": 0,
+      "contradictions_count": 0
+    }
+  ],
+  "limitations": [
+    "Đánh giá dựa trên script và packet được assignment chỉ định; các nguồn gốc được packet dẫn không được mở lại/độc lập xác minh trong vòng này.",
+    "Các dữ kiện về nhân vật, sự kiện, giờ máy và số kinh doanh được ghi rõ là SIMULATION; phép tính chỉ xác minh hệ quả của giả định, không xác minh thị trường/ngành.",
+    "Không có fieldwork về workload, chi phí, giá hay năng suất tiệm nhỏ; không suy tính đại diện thị trường.",
+    "Không đánh giá cảm xúc/retention người nghe; không đọc mapping, run/development, method notes, protocol hypotheses hay review khác.",
+    "CF PASS nghĩa là không thấy critical failure trong phạm vi script/packet đã xem; không phải chứng nhận ngoài phạm vi."
+  ]
+}

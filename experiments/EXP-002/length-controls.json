@@ -1,0 +1,37 @@
+{
+  "rule": "same frozen2100–2250range; report actual difference, not exact equality",
+  "pairs": [
+    {
+      "brief": "DEV",
+      "replicate": 1,
+      "A_units": 2160,
+      "B_units": 2148,
+      "absolute_difference": 12,
+      "relative_to_pair_mean_pct": 0.56
+    },
+    {
+      "brief": "DEV",
+      "replicate": 2,
+      "A_units": 2109,
+      "B_units": 2134,
+      "absolute_difference": 25,
+      "relative_to_pair_mean_pct": 1.18
+    },
+    {
+      "brief": "TRANSFER",
+      "replicate": 1,
+      "A_units": 2127,
+      "B_units": 2163,
+      "absolute_difference": 36,
+      "relative_to_pair_mean_pct": 1.68
+    },
+    {
+      "brief": "TRANSFER",
+      "replicate": 2,
+      "A_units": 2130,
+      "B_units": 2167,
+      "absolute_difference": 37,
+      "relative_to_pair_mean_pct": 1.72
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "locked_at": "2026-11-29T09:55:40.772232+00:00",
+  "both_reviewers_all_ten_scripts_complete": true,
+  "narrative_lock_unchanged": true,
+  "sha256": {
+    "experiments/EXP-002/evaluations/reviewer-1-integrity.json": "525c053c919b9e8680055309eebac6f0f738e18c0260db669588f8077d94e969",
+    "experiments/EXP-002/evaluations/reviewer-1-integrity.md": "5d2d22b365d6b1890cf35a56efda63c44d97a4c14e4a20b9c4d222599b0738b9",
+    "experiments/EXP-002/evaluations/reviewer-2-integrity.json": "4e5e760752c8b346d1253dfd7d6cfbe4faa1d5e82597ed8bb36de6328c34d35b",
+    "experiments/EXP-002/evaluations/reviewer-2-integrity.md": "85b860c0ba3be130e9bf0ba50c3bf19ab1f285eab04a9e7b9edb6ed8545e2acf",
+    "experiments/EXP-003/evaluations/reviewer-1-integrity.json": "63f41f3299b6671c4f74168438cc4ff8b9948516d55b751e963ff4e86224582c",
+    "experiments/EXP-003/evaluations/reviewer-1-integrity.md": "77c3bc3dd79c2f67a7b7e0a78b50274eb645eafe967bcac21856db9b4c7632a5",
+    "experiments/EXP-003/evaluations/reviewer-2-integrity.json": "7e77cbe3645fc692b99fe5e642b47ef193813d11c0f207ce2d25cfdca56e0a3b",
+    "experiments/EXP-003/evaluations/reviewer-2-integrity.md": "467b509065b7f3741addc9a8e34ab770e36851ee4f91f15593e8eaac03b88f0a"
+  }
+}

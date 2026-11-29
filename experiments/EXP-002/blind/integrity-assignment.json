@@ -1,0 +1,46 @@
+{
+  "review_stage": "integrity after narrative scores locked",
+  "do_not_read_condition_mapping": true,
+  "scripts": [
+    {
+      "script_id": "S-0AA8",
+      "packet_path": "experiments/phase-01-review-packets/P-190F.md",
+      "script_path": "experiments/EXP-002/blind/S-0AA8.md"
+    },
+    {
+      "script_id": "S-1ED8",
+      "packet_path": "experiments/phase-01-review-packets/P-8672.md",
+      "script_path": "experiments/EXP-002/blind/S-1ED8.md"
+    },
+    {
+      "script_id": "S-6622",
+      "packet_path": "experiments/phase-01-review-packets/P-8672.md",
+      "script_path": "experiments/EXP-002/blind/S-6622.md"
+    },
+    {
+      "script_id": "S-93CC",
+      "packet_path": "experiments/phase-01-review-packets/P-190F.md",
+      "script_path": "experiments/EXP-002/blind/S-93CC.md"
+    },
+    {
+      "script_id": "S-9F8D",
+      "packet_path": "experiments/phase-01-review-packets/P-190F.md",
+      "script_path": "experiments/EXP-002/blind/S-9F8D.md"
+    },
+    {
+      "script_id": "S-C2CD",
+      "packet_path": "experiments/phase-01-review-packets/P-8672.md",
+      "script_path": "experiments/EXP-002/blind/S-C2CD.md"
+    },
+    {
+      "script_id": "S-EE28",
+      "packet_path": "experiments/phase-01-review-packets/P-8672.md",
+      "script_path": "experiments/EXP-002/blind/S-EE28.md"
+    },
+    {
+      "script_id": "S-F689",
+      "packet_path": "experiments/phase-01-review-packets/P-190F.md",
+      "script_path": "experiments/EXP-002/blind/S-F689.md"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "frozen_at": "2026-11-29T16:42:25.808851+07:00",
+  "stage": "neutral integrity packets prepared; dispatch only after both reviewers finish narrative",
+  "sha256": {
+    "experiments/phase-01-review-packets/P-190F.md": "5ea19a59f72a4d0311bc15c491861cf9f93c4b93d16cddc03865c10e1359e578",
+    "experiments/phase-01-review-packets/P-8672.md": "e64c8f693586f25601a1a4937d86481fdc4f54415bcad22a556ce835d67b3532",
+    "experiments/phase-01-review-packets/P-31EC.md": "fae491b5549b1f4fab94d1329e9fc491891efc6dc3f706e039f03c21ccc1c739",
+    "experiments/EXP-002/blind/integrity-assignment.json": "b84f5d018d530598d8ab91a1256de8dd9d64a16c29d16a76270bc46f8f371ebe",
+    "experiments/EXP-003/blind/integrity-assignment.json": "1cb14a46d62793749821722ec2a013ea8f0f8a2e1ff47802c84a2c4701aa82fe",
+    "benchmarks/script-quality-rubric.md": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+  }
+}

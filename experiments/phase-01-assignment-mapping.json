@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-29",
+  "randomization": "Python secrets.SystemRandom shuffle of unique secrets.token_hex neutral IDs; permutation stored; OS entropy seed not exposed",
+  "coordinator_knows_mapping": true,
+  "reviewer_exposure_allowed": false,
+  "runs": [
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-A-01",
+      "brief": "DEV",
+      "method": "A",
+      "replicate": 1,
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md",
+        "research/packets/phase-01/laundry-deep-supplement.md"
+      ],
+      "blind_id": "S-93CC",
+      "directory": "experiments/EXP-002/runs/E2-DEV-A-01"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-B-01",
+      "brief": "DEV",
+      "method": "B",
+      "replicate": 1,
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md",
+        "research/packets/phase-01/laundry-deep-supplement.md"
+      ],
+      "blind_id": "S-F689",
+      "directory": "experiments/EXP-002/runs/E2-DEV-B-01"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-A-02",
+      "brief": "DEV",
+      "method": "A",
+      "replicate": 2,
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md",
+        "research/packets/phase-01/laundry-deep-supplement.md"
+      ],
+      "blind_id": "S-0AA8",
+      "directory": "experiments/EXP-002/runs/E2-DEV-A-02"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-DEV-B-02",
+      "brief": "DEV",
+      "method": "B",
+      "replicate": 2,
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md",
+        "research/packets/phase-01/laundry-deep-supplement.md"
+      ],
+      "blind_id": "S-9F8D",
+      "directory": "experiments/EXP-002/runs/E2-DEV-B-02"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-A-01",
+      "brief": "TRANSFER",
+      "method": "A",
+      "replicate": 1,
+      "packet_paths": [
+        "research/packets/phase-01/motorcycle-common.md"
+      ],
+      "blind_id": "S-1ED8",
+      "directory": "experiments/EXP-002/runs/E2-TRANSFER-A-01"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-B-01",
+      "brief": "TRANSFER",
+      "method": "B",
+      "replicate": 1,
+      "packet_paths": [
+        "research/packets/phase-01/motorcycle-common.md"
+      ],
+      "blind_id": "S-6622",
+      "directory": "experiments/EXP-002/runs/E2-TRANSFER-B-01"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-A-02",
+      "brief": "TRANSFER",
+      "method": "A",
+      "replicate": 2,
+      "packet_paths": [
+        "research/packets/phase-01/motorcycle-common.md"
+      ],
+      "blind_id": "S-EE28",
+      "directory": "experiments/EXP-002/runs/E2-TRANSFER-A-02"
+    },
+    {
+      "experiment": "EXP-002",
+      "run_id": "E2-TRANSFER-B-02",
+      "brief": "TRANSFER",
+      "method": "B",
+      "replicate": 2,
+      "packet_paths": [
+        "research/packets/phase-01/motorcycle-common.md"
+      ],
+      "blind_id": "S-C2CD",
+      "directory": "experiments/EXP-002/runs/E2-TRANSFER-B-02"
+    },
+    {
+      "experiment": "EXP-003",
+      "run_id": "E3-R1-01",
+      "brief": "DEV",
+      "method": "B",
+      "research_condition": "R1",
+      "replicate": 1,
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md"
+      ],
+      "blind_id": "S-ABF3",
+      "directory": "experiments/EXP-003/runs/E3-R1-01"
+    },
+    {
+      "experiment": "EXP-003",
+      "run_id": "E3-R2-01",
+      "brief": "DEV",
+      "method": "B",
+      "research_condition": "R2",
+      "replicate": 1,
+      "packet_paths": [
+        "research/packets/phase-01/laundry-basic.md",
+        "research/packets/phase-01/laundry-deep-supplement.md"
+      ],
+      "blind_id": "S-3A66",
+      "directory": "experiments/EXP-003/runs/E3-R2-01"
+    }
+  ]
+}

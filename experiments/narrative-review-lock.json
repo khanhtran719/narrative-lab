@@ -1,0 +1,14 @@
+{
+  "locked_at": "2026-11-29T09:46:11.973775+00:00",
+  "scope": "Both reviewers all ten narrative reviews locked before integrity dispatch",
+  "sha256": {
+    "experiments/EXP-002/evaluations/reviewer-1-narrative.json": "e22fc39300d56059a9e8f62642eb27e966cb81112cdb7263c37499553c81d6c8",
+    "experiments/EXP-002/evaluations/reviewer-1-narrative.md": "8c6ef91d652ed19526b86b739d022d277640fefa3fdfaeb0d176e25a3983ec4f",
+    "experiments/EXP-002/evaluations/reviewer-2-narrative.json": "f98093ef150289a12ede2fe646c4b2199197e2e4243b7c32c122fbe45f1830bf",
+    "experiments/EXP-002/evaluations/reviewer-2-narrative.md": "c9cb4669a828e2cbf4554a8da29c9238bf609b99cf24d662cd612e48e8c432d1",
+    "experiments/EXP-003/evaluations/reviewer-1-narrative.json": "c332154dad5aec575cf4dc5a3056a80ddacc63ae84e7b9eadbd557dd3930cc5c",
+    "experiments/EXP-003/evaluations/reviewer-1-narrative.md": "255d0e746f9f5d8f5f1bc1727faaeb085318348d039c28937c49ccc76bcb1b79",
+    "experiments/EXP-003/evaluations/reviewer-2-narrative.json": "f301399d27a3d1066fa91341789d718552bab947abe4ed7b79b6c35089723b4d",
+    "experiments/EXP-003/evaluations/reviewer-2-narrative.md": "2bf52258a290352f4aaa49e53e77446469de13bcdfcf1df941e3b3981c8e5588"
+  }
+}
