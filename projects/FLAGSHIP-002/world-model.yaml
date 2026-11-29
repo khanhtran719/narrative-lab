@@ -1,0 +1,161 @@
+artifact: world-model
+version: '0.1'
+script_id: FLAGSHIP-002
+status: proposed_architecture_pending_independent_review
+created: '2026-11-30'
+selected_concept: B
+selection_authority: concept-selection-review.md
+evidence_contract:
+  world_label: SIMULATION
+  scope: 'Mọi người, doanh nghiệp, địa điểm, offer, phản ứng, số ca, giá, giờ và outcome dưới đây đều hư cấu.'
+  source_use: 'Nguồn desk chỉ cho sự tồn tại của public repair/trade-in offers; không xác nhận economics trong world.'
+  verified_limit: 'Chỉ dùng VERIFIED-arithmetic sau replay phép tính; không VERIFIED-industry.'
+  no_fieldwork: true
+  no_real_company_in_fictional_terms: true
+premise:
+  primary_genre: Economic & Occupational Storytelling
+  secondary_genre: Immersive Life Simulation
+  engine_primary: Business Competition
+  engine_secondary: Economic Discovery
+  pov: second_person_limited
+  cnq: 'Một tiệm sửa nhỏ tìm được dịch vụ có người chọn và còn phần bù công bằng cách nào, khi khách cũng có thể đổi máy hoặc không làm gì?'
+  selected_brief_addendum: 'Phần bù công là phép tính của nhóm dịch vụ thử: thu tiền trừ vật tư đã dùng và giá trị giờ trực tiếp đã phát sinh; chưa phải lợi nhuận toàn tiệm hoặc bằng chứng đủ sống.'
+  time_span: 'Sáu tuần liên tiếp, mỗi tuần sáu ngày mở cửa; không gắn tháng/năm hay xu hướng thị trường thật.'
+  place: 'Một khu dân cư Việt Nam hư cấu, không gắn thành phố hoặc khu phố thật.'
+  focal_activity: 'Nhóm kiểm và thay cụm màn hình trong năng lực hiện có; đây là phần thử trong một tiệm đang hoạt động, không toàn bộ doanh thu của tiệm.'
+  story_title_working: 'Giá sửa ở bên này, khoản bù ở bên kia'
+initial_state:
+  protagonist: 'Yến, nhân vật xưng bạn; bốn năm làm việc thường quy, vận hành quầy riêng mười tám tháng.'
+  competence: 'Có thể tiếp nhận, đánh giá trong phạm vi đã định, thay cụm màn phù hợp và kiểm chức năng; không nhận chẩn đoán sâu bo mạch.'
+  motivation: 'Muốn nhóm việc mình đã làm tốt tiếp tục được chọn ở giá có bù công; không có mục tiêu mở chuỗi, sang tiệm hoặc thăng chức.'
+  prior_belief: 'Nếu khoản sửa giảm tới gần khoản khách phải bù để đổi máy, số việc nhận được sẽ bù phần giảm giá.'
+  rival_change: 'Bình, chủ quầy máy đã qua sử dụng gần đó, vừa thêm nhận một số máy lỗi để đổi sang máy khác sau khi kiểm.'
+  resources: 'Dụng cụ và kỹ năng sẵn có; tiền thử tách riêng 5.000.000 VND; một người làm nhóm dịch vụ này.'
+  no_investment_or_debt_plot: true
+service_rules:
+  inquiry:
+    definition: 'Một lượt hỏi mới có ghi nhận cho nhóm thử; một khách chỉ được tính một lượt hỏi cho cùng quyết định.'
+    triage_minutes_each: 6
+    charge_vnd: 0
+    boundary: 'Nghe mô tả, xác định có trong phạm vi và cho biết giá/điều kiện kiểm; không kết luận lỗi từ ảnh hoặc lời kể.'
+  assessment:
+    definition: 'Một lần kiểm trong phạm vi màn hình đã được khách đồng ý; có thể kết thúc không sửa.'
+    minutes_each: 30
+    fee_weeks_1_2_vnd: 0
+    fee_weeks_3_6_vnd: 100000
+    credit_rule: 'Từ tuần 3, phí kiểm được trừ toàn bộ khỏi tổng giá nếu cùng lượt đó được nhận sửa; không thu hai lần.'
+    output_weeks_1_2: 'Tình trạng quan sát, phần có thể nhận sửa và mức tổng tiền.'
+    output_weeks_3_4: 'Thêm bản so phương án sửa của Yến với khoản bù trong offer riêng khách tự cung cấp; không tự định giá máy cũ hoặc kiểm chất lượng máy bên Bình.'
+    output_weeks_5_6: 'Ngừng bán bản so sửa/đổi độc lập. Chỉ nhận kiểm để đánh giá phương án sửa trong phạm vi của quầy; vẫn có thể kết thúc không sửa.'
+    boundary_all_weeks: 'Không chứng nhận toàn máy hoặc đảm bảo mọi dữ liệu/chức năng tương lai; khách có quyền mang kết quả kiểm đi nơi khác.'
+    selection_change_week_5: 'Triage xác định mục đích trước khi nhận: người chỉ muốn bản so khoản bù được giới thiệu offer đổi, không nhận phí để làm bản so nữa. Người cân nhắc sửa/giữ máy được nhận kiểm, không cần cam kết sẽ sửa.'
+  repair:
+    definition: 'Một việc thay cụm màn đã được nhận sau kiểm, trong nhóm giả lập có cùng cơ cấu thời gian/vật tư.'
+    additional_minutes_each: 60
+    total_price_regular_vnd: 900000
+    total_price_week_2_vnd: 750000
+    parts_consumables_per_job_vnd: 500000
+    cost_scope: 'Gộp linh kiện đúng máy và vật tư trực tiếp của việc; cùng mức chỉ là giản lược mô hình, không báo giá theo model thật.'
+    inventory_rule: 'Mua đúng phần đã nhận làm, trả trong tuần, dùng hết cho việc đó; không mở cơ chế tồn kho, credit hoặc chiết khấu lô.'
+    payment_rule: 'Khách trả đủ tổng tiền trước cuối tuần hoàn thành; tuần 3 trở đi phần còn lại sau phí kiểm là 800.000 VND.'
+    delivery: 'Mọi việc được tính hoàn tất đều đã trả máy trong tuần; không dùng ca không sửa được làm engine trung tâm.'
+  aftercare_event:
+    week: 5
+    origin: 'Một máy đã sửa ở tuần 3 cần kiểm lại theo phản hồi sử dụng; Yến thực hiện lượt kiểm lại miễn phí đã đồng ý.'
+    owner_minutes: 60
+    additional_material_cash_vnd: 0
+    scope: 'Một lượt thực tế trong world, không tỷ lệ rework, không claim nguyên nhân kỹ thuật; ghi riêng giờ hỗ trợ đã dùng.'
+    outcome: 'Kết thúc lượt kiểm với khách; không hoàn tiền, không mở lời hứa chữa mọi vấn đề, không phát sinh việc dang dở trong ledger.'
+  exclusions:
+    - 'Không kể thao tác pin nguy hiểm, bypass khóa, quy trình sửa sâu hoặc chuyển dữ liệu.'
+    - 'Không mô phỏng luật bảo hành/thuế; không gán chính sách thật cho tiệm hư cấu.'
+    - 'Không nói không có chi phí hậu mãi tương lai: ledger chỉ tính giờ/tiền đã phát sinh đến hết tuần 6.'
+economic_scope:
+  currency: VND
+  period: week
+  labor_unit: owner_hours_direct
+  owner_hour_target_vnd: 100000
+  target_status: 'SIMULATION: mức Yến tự đặt để so các offer, không mức lương ngành hoặc opportunity cost đã đo.'
+  criterion_declared_early: 'Một offer được giữ để thử tiếp nếu hai tuần cuối có khách trả đúng giá đã công khai và tổng thu trừ vật tư, toàn bộ giờ trực tiếp đã phát sinh còn dương sau mức công tự đặt.'
+  criterion_not_claimed: 'Không đặt số khách tối thiểu để gọi đủ sống; không đặt full-profit hoặc market-share target.'
+  realized_direct_contribution: 'cash collected for this cohort - consumed direct parts/consumables'
+  direct_work_hours: '(inquiries*6 + assessments*30 + repairs*60 + actual aftercare minutes)/60'
+  owner_allowance: 'direct_work_hours * 100000'
+  residual_after_owner_allowance: 'realized_direct_contribution - owner_allowance'
+  cash_model: 'Khoản thử riêng, không phải cash toàn doanh nghiệp; trả vật tư và rút đúng owner_allowance mỗi tuần.'
+  omitted_not_zero:
+    - 'Tiền thuê, điện, thuế, khấu hao dụng cụ, hành chính chung và doanh thu/chi phí những dịch vụ khác.'
+    - 'Chi phí/hỗ trợ phát sinh sau tuần 6, rủi ro vật tư lỗi ngoài event đã viết và biến động cầu tương lai.'
+    - 'Thời gian thay bảng giá và cuộc nói chuyện chiến lược; không đưa vào giờ phục vụ trực tiếp nên không được gọi residual là profit.'
+  future_terms_boundary: 'Script không tuyên bố hết mọi nghĩa vụ. Nếu draft thêm thời hạn/đổi trả/chi phí mới thì phải mở ledger và review lại trước dùng kết luận.'
+competitive_agents:
+  rival:
+    id: CH-BINH
+    goal: 'Bán máy đã qua sử dụng và thu nhận những máy lỗi có thể đánh giá, thay vì mua mọi thiết bị.'
+    initial_offer: 'Kiểm máy để xác định có nhận đổi không; giá máy thay thế và giá nhận máy cũ tách thành hai khoản.'
+    focal_example_week_1: 'Một lựa chọn khách được báo: máy thay thế 1.400.000 VND, nhận máy lỗi 800.000 VND, bù 600.000 VND. Chỉ cho chiếc máy đã kiểm đó.'
+    response_week_4: 'Sau khi thấy khách mang kết quả kiểm của Yến sang so khoản bù, Bình thêm phiếu so hai khoản cho máy có thể nhận, không thu phí kiểm trong offer đổi.'
+    response_information_path: 'Yến đọc bảng chào mới công khai và nghe Bình tự giải thích thay đổi trong cuộc trao đổi trực tiếp.'
+    limits: 'Không narrator xác nhận motives/margins hoặc nói offer của Bình rẻ cho mọi máy. Không đổ lỗi cho Bình vì có khách chọn đổi.'
+  customer_choice:
+    options: ['repair_here', 'exchange_if_eligible', 'do_nothing_or_delay', 'seek_other_provider']
+    preference_boundary: 'Chỉ biết nhu cầu khách tự nói và lựa chọn nhìn thấy; không gán xác suất hoặc utility score.'
+    outcomes_not_tracked: 'Khách đi nơi khác không tự động đã đổi thành công; chỉ khẳng định khi có lời báo lại/biên nhận họ tự cho xem.'
+    substitution_rule: 'Một mức sửa không so trực tiếp với toàn giá máy thay thế khi khách còn có giá nhận máy cũ; phải so khoản bù và điều kiện của từng phương án.'
+stages:
+  - id: S1
+    week: 1
+    offer: 'Giữ giá sửa 900.000; kiểm miễn phí.'
+    prediction: 'Khoản sửa là chỗ lệch dễ tác động nhất.'
+    feedback: 'Một khách cho xem hai khoản trong offer đổi và chọn đổi; khách khác chọn giữ máy dù không rẻ nhất.'
+    decision_next: 'Thử giá 750.000 trong tuần 2, ghi cả lượt hỏi không thành sửa.'
+  - id: S2
+    week: 2
+    offer: 'Sửa 750.000; kiểm vẫn miễn phí.'
+    prediction: 'Nhiều sửa hơn sẽ bù mức giảm giá.'
+    feedback: 'Bốn việc sửa thay vì hai, nhưng 12 lượt kiểm dùng 11,2 giờ trực tiếp; residual âm 120.000.'
+    decision_next: 'Trở lại tổng giá 900.000, tách phí kiểm 100.000 được trừ nếu sửa.'
+  - id: S3
+    week: 3
+    offer: 'Kiểm có giá, thêm bản so sửa/đổi từ offer khách cung cấp; sửa tổng900000, không cộng phí kiểm lần nữa.'
+    prediction: 'Người cần kết luận kiểm sẽ trả cho phần việc này; số hỏi ít hơn vẫn có thể bù công.'
+    feedback: 'Có cả người trả kiểm rồi không sửa; residual 1.000.000, nhưng lợi thế không độc quyền.'
+    decision_next: 'Giữ offer và quan sát phản ứng, không kết luận đã tìm được thị trường bền vững.'
+  - id: S4
+    week: 4
+    offer: 'Yến giữ offer; Bình thêm so khoản bù miễn phí trong giao dịch đổi.'
+    prediction: 'Phiếu kiểm là khác biệt đủ giữ nhu cầu.'
+    feedback: 'Chỉ ba người nhận kiểm có phí; bảy người dừng từ triage. Một người cho biết chỉ cần so khoản bù nên chọn Bình.'
+    decision_next: 'Ngừng bán bản so độc lập, không giảm phí để giữ sản phẩm đã bị offer đổi thay thế; chuyển nhận việc sang kiểm để cân nhắc sửa ở quầy.'
+  - id: S5
+    week: 5
+    offer: 'Giữ giá/kỹ năng, bỏ deliverable bản so sửa/đổi; chỉ nhận kiểm cho người muốn cân nhắc sửa tại quầy, không buộc họ phải sửa.'
+    prediction: 'Đổi phạm vi có thể giữ việc phù hợp dù không giữ mọi lượt hỏi.'
+    feedback: 'Trong ba người dừng trước kiểm có một người muốn mua bản so cũ nhưng được chuyển tới offer phù hợp; ba sửa/hai kiểm không sửa vẫn thực hiện. Một giờ hậu kiểm từ việc cũ được tính riêng, không đổi hướng lựa chọn.'
+    decision_next: 'Giữ cùng giá và phạm vi để kiểm thêm tuần 6; tính cả giờ hỗ trợ thay vì xóa khỏi thành tích.'
+  - id: S6
+    week: 6
+    offer: 'Giữ nguyên để quan sát lặp, không tạo chương trình cứu doanh thu phút cuối.'
+    feedback: 'Bốn sửa, hai kiểm không sửa; hai tuần cuối có bảy việc sửa và residual cộng 1.680.000 trước chi phí chung/tương lai.'
+    ending_decision: 'Giữ nhóm dịch vụ có phạm vi này cho kỳ thử tiếp, bỏ cạnh tranh bằng kiểm miễn phí cho mọi mục đích; không mở rộng hoặc tuyên bố thắng Bình.'
+    ending_payoff: 'Một khách thật trong world chọn sửa ở đúng mức giá trong khi offer đổi vẫn tồn tại; Yến thực hiện và trả máy. Kết bằng giao dịch có lựa chọn và kết quả, không lời mời hỏi tiếp hay vật thể lặng.'
+sources:
+  - id: SRC-11-12
+    pointer: source-register.md
+    locator: 'SRC-11 lines 54–70; SRC-12 lines 108–110'
+    label: SOURCE
+    allowed: 'Một operator công bố giá/coverage theo phạm vi của họ.'
+    disallowed: 'Không lấy giá, giờ hoặc quality claim này làm số mô phỏng hay so chất lượng hai quầy hư cấu.'
+  - id: SRC-14
+    pointer: source-register.md
+    locator: 'lines 227–232, 243–257'
+    label: SOURCE
+    allowed: 'Có published trade-in alternative tùy model/tình trạng/chương trình.'
+    disallowed: 'Không suy mọi máy lỗi được mua hoặc giá máy thật; không khẳng định hành vi khách đã đo.'
+  - id: SRC-18
+    pointer: research-addendum.md
+    locator: 'SRC-18, body line 43'
+    label: SOURCE
+    allowed: 'Gộp CellphoneS/Điện Thoại Vui khi xét source family.'
+    disallowed: 'Không coi hai tên là hai xác nhận thị trường độc lập.'
+draft_boundary: 'Chưa có prose; mọi thông số/cấu trúc chờ independent architecture critique và coordinator genre gate.'

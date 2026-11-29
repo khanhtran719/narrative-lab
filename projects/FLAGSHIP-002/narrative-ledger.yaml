@@ -1,0 +1,246 @@
+artifact: narrative-ledger
+version: '0.1'
+script_id: FLAGSHIP-002
+status: proposed_architecture_self_checked_not_independently_validated
+purpose: 'Replay số tiền và giờ cho nhóm thử; tách khỏi world-model để reviewer kiểm phép tính mà không sửa canon.'
+label: SIMULATION
+units:
+  money: VND
+  time: hours
+  period: 'Một tuần sáu ngày mở cửa; chỉ các lượt thuộc nhóm dịch vụ thử.'
+  owner_hour_target_vnd: 100000
+scope:
+  revenue_recognition: 'Mọi việc ghi nhận đã kết thúc và thu tiền trong cùng tuần; paid assessment credited vào total repair, không cộng đôi.'
+  direct_cost: '500.000 VND vật tư/repair, thanh toán và dùng trong cùng tuần.'
+  owner_allowance: 'Công quy ước, không lương thị trường; chủ rút đúng khoản này khỏi tiền thử để tách phần trả công khỏi residual.'
+  cash_start_vnd: 5000000
+  opening_cash_status: 'Khoản phân bổ từ tiền có sẵn cho nhóm thử, không revenue, debt hoặc toàn bộ vốn tiệm.'
+  zero_by_design: ['receivables', 'supplier_payables', 'end_period_inventory', 'new_capital', 'debt', 'refunds']
+  omitted_not_zero: ['fixed/shop overhead', 'tax', 'tool depreciation', 'general administration', 'offer design time', 'future aftercare or claims', 'other services']
+  profit_claim: prohibited
+rules:
+  inquiries_partition: 'inquiries = assessments + declined_before_assessment'
+  assessments_partition: 'assessments = repairs + assessment_only'
+  free_assessment_only_weeks: [1, 2]
+  credit_rule: 'Weeks 3–6: total repair receipt 900000 includes assessment100000; non-repair assessment pays100000.'
+  collected_vnd: 'repairs * total_repair_price_vnd + assessment_only * assessment_only_fee_vnd'
+  direct_parts_vnd: 'repairs * 500000'
+  direct_hours: 'inquiries*0.1 + assessments*0.5 + repairs*1.0 + actual_aftercare_hours'
+  contribution_before_owner_vnd: 'collected_vnd - direct_parts_vnd'
+  owner_allowance_vnd: 'direct_hours * 100000'
+  residual_vnd: 'contribution_before_owner_vnd - owner_allowance_vnd'
+  cash_end_vnd: 'cash_start_vnd + collected_vnd - direct_parts_vnd - owner_draw_vnd'
+  draw_rule: 'owner_draw_vnd = owner_allowance_vnd, cash transfer; không trừ thêm lần nữa ngoài residual formula.'
+weeks:
+  - week: 1
+    state: S1
+    inquiries: 6
+    declined_before_assessment: 0
+    assessments: 6
+    repairs: 2
+    assessment_only: 4
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 0
+    actual_aftercare_hours: 0
+    triage_hours: 0.6
+    assessment_hours: 3.0
+    repair_hours: 2.0
+    direct_hours: 5.6
+    collected_vnd: 1800000
+    direct_parts_vnd: 1000000
+    contribution_before_owner_vnd: 800000
+    owner_allowance_vnd: 560000
+    residual_vnd: 240000
+    owner_draw_vnd: 560000
+    cash_start_vnd: 5000000
+    cash_end_vnd: 5240000
+  - week: 2
+    state: S2
+    inquiries: 12
+    declined_before_assessment: 0
+    assessments: 12
+    repairs: 4
+    assessment_only: 8
+    total_repair_price_vnd: 750000
+    assessment_only_fee_vnd: 0
+    actual_aftercare_hours: 0
+    triage_hours: 1.2
+    assessment_hours: 6.0
+    repair_hours: 4.0
+    direct_hours: 11.2
+    collected_vnd: 3000000
+    direct_parts_vnd: 2000000
+    contribution_before_owner_vnd: 1000000
+    owner_allowance_vnd: 1120000
+    residual_vnd: -120000
+    owner_draw_vnd: 1120000
+    cash_start_vnd: 5240000
+    cash_end_vnd: 5120000
+  - week: 3
+    state: S3
+    inquiries: 10
+    declined_before_assessment: 4
+    assessments: 6
+    repairs: 4
+    assessment_only: 2
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    actual_aftercare_hours: 0
+    triage_hours: 1.0
+    assessment_hours: 3.0
+    repair_hours: 4.0
+    direct_hours: 8.0
+    collected_vnd: 3800000
+    direct_parts_vnd: 2000000
+    contribution_before_owner_vnd: 1800000
+    owner_allowance_vnd: 800000
+    residual_vnd: 1000000
+    owner_draw_vnd: 800000
+    cash_start_vnd: 5120000
+    cash_end_vnd: 6120000
+  - week: 4
+    state: S4
+    inquiries: 10
+    declined_before_assessment: 7
+    assessments: 3
+    repairs: 2
+    assessment_only: 1
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    actual_aftercare_hours: 0
+    triage_hours: 1.0
+    assessment_hours: 1.5
+    repair_hours: 2.0
+    direct_hours: 4.5
+    collected_vnd: 1900000
+    direct_parts_vnd: 1000000
+    contribution_before_owner_vnd: 900000
+    owner_allowance_vnd: 450000
+    residual_vnd: 450000
+    owner_draw_vnd: 450000
+    cash_start_vnd: 6120000
+    cash_end_vnd: 6570000
+  - week: 5
+    state: S5
+    inquiries: 8
+    declined_before_assessment: 3
+    assessments: 5
+    repairs: 3
+    assessment_only: 2
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    actual_aftercare_hours: 1.0
+    triage_hours: 0.8
+    assessment_hours: 2.5
+    repair_hours: 3.0
+    direct_hours: 7.3
+    collected_vnd: 2900000
+    direct_parts_vnd: 1500000
+    contribution_before_owner_vnd: 1400000
+    owner_allowance_vnd: 730000
+    residual_vnd: 670000
+    owner_draw_vnd: 730000
+    cash_start_vnd: 6570000
+    cash_end_vnd: 7240000
+  - week: 6
+    state: S6
+    inquiries: 9
+    declined_before_assessment: 3
+    assessments: 6
+    repairs: 4
+    assessment_only: 2
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    actual_aftercare_hours: 0
+    triage_hours: 0.9
+    assessment_hours: 3.0
+    repair_hours: 4.0
+    direct_hours: 7.9
+    collected_vnd: 3800000
+    direct_parts_vnd: 2000000
+    contribution_before_owner_vnd: 1800000
+    owner_allowance_vnd: 790000
+    residual_vnd: 1010000
+    owner_draw_vnd: 790000
+    cash_start_vnd: 7240000
+    cash_end_vnd: 8250000
+aggregates:
+  six_weeks:
+    inquiries: 55
+    assessments: 38
+    declined_before_assessment: 17
+    repairs: 19
+    assessment_only: 19
+    paid_assessment_only: 7
+    direct_hours: 44.5
+    collected_vnd: 17200000
+    direct_parts_vnd: 9500000
+    contribution_before_owner_vnd: 7700000
+    owner_allowance_vnd: 4450000
+    residual_vnd: 3250000
+    cash_end_vnd: 8250000
+  criterion_window_weeks_5_6:
+    inquiries: 17
+    assessments: 11
+    declined_before_assessment: 6
+    repairs: 7
+    assessment_only: 4
+    actual_aftercare_hours: 1.0
+    direct_hours: 15.2
+    collected_vnd: 6700000
+    direct_parts_vnd: 3500000
+    contribution_before_owner_vnd: 3200000
+    owner_allowance_vnd: 1520000
+    residual_vnd: 1680000
+    conclusion_scope: 'Có khách chọn đúng giá và realized residual dương trong cửa sổ đã đặt; không phải full-profit, wage benchmark hoặc cầu dài hạn.'
+focal_customer_examples:
+  - id: X1
+    week: 1
+    customer: CH-VAN
+    counted_as: assessment_only
+    observed_information: 'Vân tự cho xem offer đã kiểm: máy thay thế1400000, máy cũ được nhận800000, cần bù600000. So với sửa900000.'
+    formula: '1400000 - 800000 = 600000'
+    choice: 'Vân chọn đổi và sau đó tự báo đã đổi; đây không là kết quả tất cả khách đã rời tiệm.'
+    model_scope: 'Chỉ một máy hư cấu; không cộng600000 vào doanh thu Yến hoặc định giá thị trường.'
+  - id: X2
+    week: 3
+    customer: CH-OANH
+    counted_as: assessment_only
+    collected_by_yen_vnd: 100000
+    choice: 'Trả cho kiểm nhưng giữ nguyên tình trạng máy, không sửa hoặc đổi trong lần này.'
+    scope: 'Một paid non-repair cho thấy người mua có thể mua thông tin; không chứng minh mọi khách chấp nhận phí.'
+  - id: X3
+    week: 4
+    customer: CH-KHACH-W4
+    counted_as: declined_before_assessment
+    collected_by_yen_vnd: 0
+    choice: 'Đã thấy điều kiện phí và nói chỉ cần khoản bù đổi; dùng offer kiểm đổi của Bình.'
+    scope: 'Không nói người này đã hoàn tất đổi nếu không được báo lại; lời tự nói là đường POV.'
+  - id: X4
+    week: 5
+    customer: CH-HUY
+    counted_as: actual_aftercare_hours_only
+    origin: 'Một trong bốn repair tuần3; không thành inquiry/assessment/new repair tuần5.'
+    scope: 'Không đếm đôi việc, không lấy một lượt thành rework rate.'
+  - id: X4B
+    week: 5
+    customer: CH-KHACH-SO
+    counted_as: declined_before_assessment
+    collected_by_yen_vnd: 0
+    choice: 'Nói sẵn sàng trả100000 để lấy bản so như trước, nhưng chỉ muốn quyết khoản bù đổi; Yến không còn bán deliverable ấy và chuyển trước kiểm.'
+    scope: 'Là một trong ba lượt dừng trước kiểm, không thêm inquiry. Lời sẵn sàng trả không là tiền đã thu hoặc willingness-to-pay đã đo.'
+  - id: X5
+    week: 6
+    customer: CH-SON
+    counted_as: repair
+    assessment_paid_vnd: 100000
+    balance_paid_vnd: 800000
+    total_collected_vnd: 900000
+    choice: 'Tự nói muốn dùng chiếc máy quen, nhận phạm vi sửa; đã xem offer đổi riêng nhưng vẫn chọn sửa.'
+    scope: 'Không cần nêu số offer thứ hai; không gán motives khác ngoài điều Sơn nói.'
+verification_plan:
+  arithmetic_oracle: 'Recompute từ counts/rates bằng Decimal; đối chiếu từng tuần và aggregates, rồi cash roll-forward.'
+  chronology_oracle: 'Đối chiếu CH-HUY week3 repair → week5 aftercare; X1/X2/X3/X5 đều nằm trong partition tuần.'
+  independence: self_check_only
+  causal_limit: 'Dãy tuần là world fiction đã thiết kế, không randomized price experiment hoặc causal estimate ngoài đời.'
+  capacity_limit: 'Không dùng giờ trực tiếp thấp để nói tiệm rảnh hay nhận đủ mọi việc: các dịch vụ khác/giờ chung nằm ngoài cohort.'

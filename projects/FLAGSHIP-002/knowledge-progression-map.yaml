@@ -1,0 +1,186 @@
+artifact: knowledge-progression-map
+version: '0.1'
+status: proposed_architecture_pending_independent_review
+purpose: 'Kiểm các discoveries thay thông tin, lựa chọn và state; không ép mỗi chương dạy một ý mới.'
+script_id: FLAGSHIP-002
+script_version_sha256: null
+script_status: not_started
+architecture_pointer: story-architecture.md
+world_pointer: world-model.yaml
+ledger_pointer: narrative-ledger.yaml
+central_narrative_question: 'Một tiệm sửa nhỏ tìm được dịch vụ có người chọn và còn phần bù công bằng cách nào, khi khách cũng có thể đổi máy hoặc không làm gì?'
+narrative_promise: 'Qua offer, lựa chọn khách, kết quả trực tiếp và phản ứng đối thủ, tìm một nhóm dịch vụ được chọn ở giá công khai và còn realized residual sau vật tư/công tự đặt trong hai tuần cuối.'
+evidence_contract:
+  all_story_world: SIMULATION
+  source_vs_world: 'SRC chỉ hỗ trợ sự tồn tại một loại offer; không chứng minh số tiền, động cơ, hành vi hoặc causal relationship của world.'
+  arithmetic: 'Kết quả tính kiểm được trong narrative-ledger.yaml; đúng phép tính không làm inputs thành market facts.'
+  pov: 'Ngôi hai giới hạn; mỗi claim về bên khác cần đường nghe/thấy/được cho xem.'
+chapters:
+  - chapter_id: C1
+    locator: 'chapter-outline.md, C1; world-model.yaml S1; ledger X1'
+    knowledge_before:
+      - 'Yến biết giá sửa900000 và công việc mình thực hiện, chưa đặt cùng khoản khách cần bù khi đổi.'
+      - 'Giả thuyết: giảm chênh tiền có thể đem thêm việc.'
+    new_discovery: 'Giá máy thay thế1400000 trừ giá nhận máy lỗi800000 cho khoản bù600000 trong offer đã kiểm của Vân.'
+    mechanism: 'Substitution so phương án và điều kiện, không chỉ so hai giá niêm yết dịch vụ cùng loại.'
+    information_path: 'Vân tự đưa offer riêng và sau đó tự báo đã đổi; một khách khác tự nói muốn giữ máy.'
+    character_application: 'Thử750000 một tuần; đặt criterion công100000/giờ và cửa sổ hai tuần cuối trước outcome.'
+    consequence: 'Có một hành động giá và cách theo counts để kiểm, không chỉ lời nhận ra.'
+    knowledge_after:
+      - 'Khách có thể đổi/giữ/không làm; một mức giá không mô tả cùng giá trị cho mọi mục đích.'
+      - 'Cần xem số việc cùng chi phí công, không chỉ số người hỏi.'
+    related_source_or_assumption:
+      - id: SRC-14
+        label: SOURCE
+        locator: 'source-register.md, lines227–232/243–257'
+        scope_limit: 'Có trade-in offer tùy điều kiện; không giá thật/nhu cầu đã đo.'
+      - id: X1-S1
+        label: SIMULATION
+        locator: 'narrative-ledger.yaml focal_customer_examples X1; world-model.yaml S1/economic_scope'
+        scope_limit: 'Một máy và một lựa chọn; công tự đặt không wage fact.'
+    remaining_unknown:
+      - 'Liệu giảm giá tăng bao nhiêu việc và có bù công trong world; chưa có giá trị causal ngoài đời.'
+    deletion_test: 'Bỏ discovery thì substitute không tạo thử giá; bỏ early criterion thì payoff cuối có nguy cơ chọn tiêu chuẩn sau kết quả.'
+    non_knowledge_function: 'Đặt động cơ nghề và agency của người chọn đổi, không chê lựa chọn đó.'
+  - chapter_id: C2
+    locator: 'chapter-outline.md, C2; ledger week2'
+    knowledge_before:
+      - 'Giá sửa thấp hơn là một phương án khả thi; chưa biết tổng công của những người không sửa.'
+    new_discovery: 'Bốn repair thu3000000, vật tư2000000; 12 lượt hỏi/kiểm cùng bốn sửa dùng11.2giờ, công quy1120000 lớn hơn1000000 còn lại.'
+    mechanism: 'Giảm contribution mỗi job và công phục vụ non-conversion có thể làm số repair tăng nhưng phần bù công giảm.'
+    information_path: 'Yến thực hiện việc, thu/trả tiền và theo time blocks trong world; không nghe narrator báo cost của tiệm khác.'
+    character_application: 'Trở về tổng900000; chào kiểm100000 được trừ nếu sửa, báo scope trước nhận.'
+    consequence: 'Thay đối tượng có thu tiền từ chỉ kết quả sửa sang cả công kiểm có người đồng ý mua.'
+    knowledge_after:
+      - 'Revenue, tiền sau vật tư và phần còn sau công là ba điều khác nhau.'
+      - 'Không được loại giờ của khách không sửa khỏi chi phí trực tiếp của offer.'
+    related_source_or_assumption:
+      - id: W2-COST
+        label: SIMULATION
+        locator: 'narrative-ledger.yaml rules; weeks[week=2]'
+        scope_limit: 'Counts/rates/time blocks đặt ra, không logs thực; không kết luận giảm giá luôn sai hoặc causal elasticity.'
+      - id: PRICE-SCOPE
+        label: INTERPRETATION
+        locator: 'research-dossier.md, kết luận2; source-register.md SRC-11/12'
+        scope_limit: 'Public price không tự cho cost/profit; không lấy giá operator làm input thế giới.'
+    remaining_unknown:
+      - 'Có ai chấp nhận mua riêng công kiểm trong offer mới không?'
+      - 'Mix khách khác nhau và các yếu tố chưa tách giữa hai tuần.'
+    deletion_test: 'Không có full cost feedback thì paid assessment là ý tưởng tùy chọn, không response từ hypothesis bị thử.'
+    non_knowledge_function: 'Cho thấy việc sửa được làm xong, không chỉ đếm khách rời.'
+  - chapter_id: C3
+    locator: 'chapter-outline.md, C3; ledger week3/X2'
+    knowledge_before:
+      - 'Công kiểm có cost; người mua có chấp nhận trả chưa biết.'
+    new_discovery: 'Oanh trả100000 cho kiểm kèm bản so với offer đổi mình cung cấp rồi chọn giữ hiện trạng; người sửa trả tổng900000, không cộng phí lần nữa.'
+    mechanism: 'Phần kiểm/bản so có thể được mua riêng nhưng value phụ thuộc mục đích; Yến không tự có quyền định giá máy cũ hoặc đánh giá máy thay thế.'
+    information_path: 'Oanh nhận điều kiện trước, trả tiền và tự quyết; Yến thấy kết quả các việc mình thực hiện.'
+    character_application: 'Giữ offer qua tuần4 sau kết quả một tuần, không mở rộng/tuyên bố đủ sống.'
+    consequence: 'Offer được thực thi tạo bản so khách có thể mang sang Bình; không cấm họ dùng thông tin nơi khác.'
+    knowledge_after:
+      - 'Không sửa vẫn có giao dịch kiểm/bản so nếu phần công được đồng ý và thực hiện.'
+      - 'Một tuần có residual tốt chưa chứng minh vị thế độc quyền hoặc bền vững.'
+    related_source_or_assumption:
+      - id: W3-FEE
+        label: SIMULATION
+        locator: 'world-model.yaml service_rules.assessment; narrative-ledger.yaml week3/X2'
+        scope_limit: 'Fictional pricing/credit rule; không legal rule, tiêu chuẩn phí hay hành vi khách chung.'
+    remaining_unknown:
+      - 'Khách khác có trả phí không và đối thủ có phản ứng không?'
+      - 'Các giờ phục vụ sau giao của việc đã làm còn chưa phát sinh.'
+    deletion_test: 'Bỏ giao dịch Oanh/repair thì offer chưa được lựa chọn trong story; phản ứng Bình thiếu nền.'
+    non_knowledge_function: 'Đặt Huy như một việc đã hoàn tất để lượt hỗ trợ sau có chronology; không gieo bí ẩn lỗi kỹ thuật.'
+  - chapter_id: C4
+    locator: 'chapter-outline.md, C4; world-model.yaml S4/rival; ledger week4/X3'
+    knowledge_before:
+      - 'Có người trả kiểm/bản so; Yến nghi bản so là điểm khác đủ giữ nhu cầu.'
+    new_discovery: 'Bình thêm so hai khoản miễn phí trong offer đổi; một khách chỉ cần so khoản bù dừng trước phí của Yến.'
+    mechanism: 'Đối thủ có thể gộp một feature vào offer khác; nhu cầu của một phân đoạn không còn cần mua feature riêng.'
+    information_path: 'Bảng Bình công khai, lời Bình tự giải thích về khách mang kết quả kiểm sang; khách tự nói mục đích rồi dừng.'
+    character_application: 'Dừng deliverable bản so độc lập, không chuyển nó sang miễn phí; chỉ nhận công kiểm gắn cân nhắc sửa ở quầy, không buộc khách phải sửa.'
+    consequence: 'Sản phẩm/điều kiện nhận việc đổi thật cho tuần5; technical scope và giá không giả đổi theo.'
+    knowledge_after:
+      - 'Một discovery làm việc tốt ở tuần3 không khóa được phản ứng của người bán khác.'
+      - 'Có thể phải dừng một deliverable và chọn công việc khác, không chỉ viết bảng rõ hơn hoặc hạ giá.'
+    related_source_or_assumption:
+      - id: RIVAL-RESPONSE
+        label: SIMULATION
+        locator: 'world-model.yaml competitive_agents.rival; narrative-ledger.yaml week4/X3'
+        scope_limit: 'Fictional reaction; lời Bình không là bằng chứng toàn nguyên nhân/doanh số. Không causal estimate từ counts.'
+      - id: SRC-11-12-14
+        label: SOURCE
+        locator: 'source-register.md SRC-11/12/14'
+        scope_limit: 'Chỉ existence/scope published offers; không mô hình đối thủ tự thích nghi đã được desk sources xác minh.'
+    remaining_unknown:
+      - 'Ngừng bản so độc lập để giữ công kiểm-sửa có được chọn và bù công không?'
+    deletion_test: 'Bỏ response này thì engine cạnh tranh mất tác nhân thích nghi; thay phạm vi sau đó không có constraint mới.'
+    non_knowledge_function: 'Giữ Bình là người bán hợp lý, không villain bị lộ sai phạm.'
+  - chapter_id: C5
+    locator: 'chapter-outline.md, C5; ledger week5/X4'
+    knowledge_before:
+      - 'Đã quyết dừng bản so độc lập; chưa có kết quả của sản phẩm/selection mới trong cửa sổ cuối.'
+      - 'Đã biết công kiểm mới phải tính; giờ phục vụ một việc cũ chưa chắc dừng ở lần giao đầu.'
+    new_discovery: null
+    mechanism: 'Ứng dụng định vị/selection đã chọn ởC4; một lượt hậu kiểm chỉ bổ sung minh họa period của cost, không pivot mới.'
+    information_path: 'Một người đề nghị mua bản so cũ, Yến chuyển trước kiểm; những người cân nhắc sửa đồng ý nhận kiểm. Huy trở lại và Yến ghi giờ hỗ trợ.'
+    character_application: 'Thật sự ngừng bán bản so dù có người đề nghị trả, thực hiện công kiểm-sửa còn lại; giữ giá tuần6 và tính giờ hỗ trợ.'
+    consequence: 'Ba sửa/hai kiểm không sửa cùng residual670000; có evidence hoạt động của lựa chọn C4, không chứng minh nó tối ưu hơn offer cũ.'
+    knowledge_after:
+      - 'Định vị thể hiện bằng việc nhận/không nhận sản phẩm nào, không chỉ lời giải thích; chưa biết lựa chọn có bền vững.'
+      - 'Minh họa phụ: cost cũ có thể phát sinh khác tuần, nhưng một giờ này không đảo kết luận.'
+      - 'Có contribution trong một tuần vẫn chưa là profit toàn tiệm hoặc bảo đảm chi phí tương lai.'
+    related_source_or_assumption:
+      - id: W5-SELECTION-AFTERCARE
+        label: SIMULATION
+        locator: 'world-model.yaml service_rules.assessment.selection_change_week_5/service_rules.aftercare_event; narrative-ledger.yaml week5/X4/X4B'
+        scope_limit: 'Một selection hành động và một giờ giả lập; không causal proof, warranty norm hoặc rework rate.'
+    remaining_unknown:
+      - 'Cùng offer có được chọn thêm tuần6 không?'
+      - 'Chi phí sau tuần6 và chi phí chung ngoài cohort không được tính.'
+    deletion_test: 'Bỏ việc dừng bản so thì C4 chưa được thực thi. Bỏ riêng hậu kiểm không đổi strategy/ending, residual cuối tăng100000 thành1780000; chỉ giữ ngắn hoặc cắt và cập nhật model.'
+    non_knowledge_function: 'Ứng dụng/payoff cho quyết định C4 và continuity việc cũ, không buộc một discovery mới.'
+  - chapter_id: C6
+    locator: 'chapter-outline.md, C6; ledger week6/X5'
+    knowledge_before:
+      - 'Offer/phạm vi có điều kiện; một lựa chọn sửa chưa thể suy từ nhu cầu nói miệng.'
+    new_discovery: null
+    mechanism: 'Áp dụng cơ chế substitution và service scope đã học; không cần twist/term mới.'
+    information_path: 'Sơn tự nói muốn dùng máy quen, nhận điều kiện, trả tiền và nhận lại máy đã hoàn tất.'
+    character_application: 'Làm đúng nhóm kỹ năng đã có ở giá công khai, không ưu đãi cứu ending.'
+    consequence: 'Một lựa chọn thực hiện thành paid repair, là một trong bốn việc tuần6.'
+    knowledge_after:
+      - 'Trong world có ít nhất một người chọn sửa ở giá này dù offer đổi vẫn tồn tại; không đại diện preference toàn ngành.'
+    related_source_or_assumption:
+      - id: W6-CHOICE
+        label: SIMULATION
+        locator: 'narrative-ledger.yaml X5; character-bible.md CH-SON'
+        scope_limit: 'Một lời tự nói và giao dịch hoàn tất, không đảm bảo dữ liệu hoặc đo willingness-to-pay của thị trường.'
+    remaining_unknown:
+      - 'Cửa sổ criterion có đủ phần bù công chưa, khi khép mọi giờ đã phát sinh?'
+    deletion_test: 'Bỏ transaction payoff thì narrative dựa hết vào aggregate narrator; có thể gộp thao tác lặp nhưng cần giữ lựa chọn và thực hiện.'
+    non_knowledge_function: 'Ứng dụng/payoff và trải nghiệm nghề; không cố thêm bài học riêng.'
+  - chapter_id: C7
+    locator: 'chapter-outline.md, C7; ledger aggregates.criterion_window_weeks_5_6'
+    knowledge_before:
+      - 'Đã có việc được chọn và thực hiện; chưa đối chiếu kết quả với criterion đặt trước.'
+    new_discovery: 'Hai tuần cuối thu6700000, vật tư3500000, công15.2giờ tương ứng1520000; residual1680000 theo model.'
+    mechanism: 'Khép cùng đơn vị/kỳ/scope để biết một offer còn gì sau phần công trực tiếp, đồng thời phân biệt residual với profit.'
+    information_path: 'Counts/thu chi/giờ Yến có từ chính nhóm thử; không biết economics của Bình hoặc toàn thị trường.'
+    character_application: 'Giữ nhóm dịch vụ này để thử tiếp với giá/phạm vi hiện tại, không mở rộng hoặc tuyên bố đủ sống.'
+    consequence: 'Trả CNQ theo early criterion; giữ lựa chọn đổi của người khác và các unknown về tổng tiệm/tương lai.'
+    knowledge_after:
+      - 'Một offer có thể được chọn và còn phần bù công có điều kiện mà chưa chứng minh là một doanh nghiệp đủ sống.'
+      - 'Nếu cost/time/mix hoặc phản ứng đối thủ đổi, kết luận có thể đổi; số tuần không là causal proof.'
+    related_source_or_assumption:
+      - id: FINAL-WINDOW
+        label: SIMULATION
+        locator: 'narrative-ledger.yaml aggregates.criterion_window_weeks_5_6; world-model.yaml economic_scope'
+        scope_limit: 'Phép tính được replay chỉ xác nhận consistency với assumptions; không market validation hoặc forecast.'
+    remaining_unknown:
+      - 'Toàn chi phí tiệm, công chung, hỗ trợ tương lai, cầu dài hạn và phản ứng tiếp của Bình.'
+    deletion_test: 'Bỏ khép kỳ thì mất nửa kinh tế của CNQ; bỏ limitations thì câu trả lời vượt model; không cần đọc toàn ledger.'
+    non_knowledge_function: 'Kết thúc bằng quyết định có căn cứ và công việc đã hoàn tất, không moral quiet coda.'
+limits:
+  - 'Knowledge có trong thiết kế chưa chứng minh script làm được; script chưa tồn tại.'
+  - 'Văn bản có cơ chế chưa chứng minh người nghe học/nhập vai hoặc nghe tự nhiên; listener evidence NOT RUN.'
+  - 'Không dùng sources của chain như xác nhận độc lập của mọi input; source family correction SRC-18 giữ nguyên.'

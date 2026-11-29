@@ -1,0 +1,47 @@
+{
+  "stage": "architecture arithmetic, before prose",
+  "checked_at": "2026-11-29T17:07:35.758333+00:00",
+  "checker": "coordinator; independent of author, not field validation",
+  "ledger_sha256": "08a1d769bb0e8031e8667afe43ac6d4cfc3c848402aefc20d9c613c04524f571",
+  "oracle": "Decimal recompute counts/partitions, prices, all direct-hours categories, owner draw, residual, cash roll-forward",
+  "weeks": [
+    {
+      "week": 1,
+      "cash_end_vnd": 5240000,
+      "residual_vnd": 240000,
+      "direct_hours": 5.6
+    },
+    {
+      "week": 2,
+      "cash_end_vnd": 5120000,
+      "residual_vnd": -120000,
+      "direct_hours": 11.2
+    },
+    {
+      "week": 3,
+      "cash_end_vnd": 6120000,
+      "residual_vnd": 1000000,
+      "direct_hours": 8.0
+    },
+    {
+      "week": 4,
+      "cash_end_vnd": 6570000,
+      "residual_vnd": 450000,
+      "direct_hours": 4.5
+    },
+    {
+      "week": 5,
+      "cash_end_vnd": 7240000,
+      "residual_vnd": 670000,
+      "direct_hours": 7.3
+    },
+    {
+      "week": 6,
+      "cash_end_vnd": 8250000,
+      "residual_vnd": 1010000,
+      "direct_hours": 7.9
+    }
+  ],
+  "pass": true,
+  "limit": "Assumptions are fiction; actual prose still requires independent reading and arithmetic recheck. Does not establish real industry margins or viability."
+}

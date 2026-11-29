@@ -1,0 +1,24 @@
+{
+  "stage": "before draft-v1",
+  "frozen_at": "2026-11-29T17:17:30.502603+00:00",
+  "decision": "Coordinator authorizes one draft after conditional architecture pass; GA03/04/05 remain prose checks",
+  "sha256": {
+    "projects/FLAGSHIP-002/topic-brief.md": "691553fef76cb3e7a3dc323fe2eed80d14f2d20cd2afc0357f482c65d97a22f5",
+    "projects/FLAGSHIP-002/concept-options.md": "1cd26f783dd0ed3749d859912649bf176c36cc05c1766c4e0e90006da3666c55",
+    "projects/FLAGSHIP-002/concept-selection-review.md": "ff021ef74641faa5595ee04d429da791e5ff9341a29f0a57947000d46508ef4f",
+    "projects/FLAGSHIP-002/research-dossier.md": "1e88a59086b1485015cb9530d082b1cc8f114749a712a33b19ae83d9f3ce1f43",
+    "projects/FLAGSHIP-002/source-register.md": "bf59942390b18e22c2765e2e8de8b91e55a82ce75e98e65876895dec10b82093",
+    "projects/FLAGSHIP-002/research-addendum.md": "dde2492a638a544539574c658dd7fb9071c37fcfc6bbc11099d2fd1990838865",
+    "projects/FLAGSHIP-002/world-model.yaml": "c7719b95d4909a5d19acb9450dbf0bd2955188aa42a9ee354f8e8e71672bccda",
+    "projects/FLAGSHIP-002/character-bible.md": "0bc9983c83b1c6e4dee671985c8b24291c77be304c107f7501e52a6916d75ab6",
+    "projects/FLAGSHIP-002/narrative-ledger.yaml": "e1527c906929a7be92c34aa21b4a2a2ccfa27eba3b72da0628db0a48259c4b0c",
+    "projects/FLAGSHIP-002/story-architecture.md": "5adf1be411106b059ff7e39561e8e0933b5b69afc67ef2e3b9cdbb348264ee85",
+    "projects/FLAGSHIP-002/chapter-outline.md": "0bdbd8b554242b82b73e7be5edb1a70273d6305375908d4f25d9f0f1706dfec4",
+    "projects/FLAGSHIP-002/knowledge-progression-map.yaml": "99ea077ba6d62d6381345ab2b251b523091d9e5cbe0231f5c0817a7f4b9cdb1c",
+    "projects/FLAGSHIP-002/author-record.md": "ac1596b4ec9e4d13b48bf4e7eee359f5d754d3f883d4101f07cc5f51f2090f05",
+    "projects/FLAGSHIP-002/genre-architecture-review.md": "1dc843ef35dba68f5caf1499c3f1cbfa4bff67eae65109c16e39cc98d8c205ea"
+  },
+  "evaluation_definitions": "docs/phase-01.1-evaluation-freeze.json",
+  "generation_instructions": "generation-record.md",
+  "limit": "Version lock, not empirical validation. Architecture status lines retain their historical meaning."
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "before FLAGSHIP002 architecture/draft and comparative dispatch",
+  "frozen_at": "2026-11-29T16:59:17.756810+00:00",
+  "internal_registration_only": true,
+  "validated_reliability": false,
+  "old_rubrics_untouched": true,
+  "sha256": {
+    "benchmarks/genre-fidelity-and-knowledge-value.md": "9329f9b16ef84f566af0f11d7a0349bf7609f0bfdff77cedc389ceada0c48aad",
+    "benchmarks/comparative-editorial-review-protocol.md": "ede01fb2989548a367f5cadf7fe9660d4d6ccfdbcc174d5437959043b3ae833c",
+    "templates/knowledge-progression-map.yaml": "5cf88a9b7459e9994d40634fe5b870c8ecda96d141f64645885d7f083e1cc8f8",
+    "frameworks/genre-aware-story-development-v0.1.md": "e785348f905d5ec1b1e588e94f72e8699d1faf782ff982105e65ba95dd8a0607",
+    "patterns/story-engine-catalog-v0.1.md": "05e5c788233a1c15cb053a60496c6eac465927deacf7532491b2b524b5dfa9f5",
+    "knowledge/writing-techniques/second-person-immersion-v0.1.md": "e94cdff067f29f90c2127e6e6eb05f9338bcbf292a2b15095865a12579cdd8c9"
+  }
+}
