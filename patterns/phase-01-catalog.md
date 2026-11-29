@@ -34,3 +34,9 @@ Một phần đặc trưng CASE001 như tiêu đề “Bậc”, sổ tài chín
 3. Sau Phase01, nếu được giao: isolate recurring metric vs không metric, action-discovery vs narrator-assertion, timing of cost reveal, và ending opportunity comparator cùng dữ kiện/độ dài. Chưa triển khai các thử này.
 
 Chỉ thêm “Experiment-supported” khi một kết quả đúng scope và attributable vào mechanism thực sự được test; báo trade-off/negative evidence. Với main experiments bundled, giữ patterns ở Candidate/Hypothesis trừ khi có bằng chứng khác. Audience effect và production admission vẫn chưa đạt.
+
+## Update sau actual experiments Phase 01
+
+EXP-002 đã chạy8bản: H1/H2 không được hỗ trợ, H3/H5 inconclusive, H4 integrity maintenance chỉ trong mẫu. EXP-003 một cặp: D1/D2/D5 không được hỗ trợ, D3/D4 maintenance trong cặp. Xem comparative findings mỗi EXP và raw ratings; không chỉ đọc tổng.
+
+Không đổi trạng thái sáu patterns: các experiment test bundled planning/depth, không isolate từng cơ chế. Việc mọi story có sổ hoặc lời hẹn không xác nhận PAT001/PAT003; không có chênh journey không chứng minh PAT003 vô dụng. Các detail quan hệ/công cụ vẫn có thể đáng thử, nhưng skill admission cần task lặp, độc lập đánh giá, nhiều brief/runs và counterexamples. Chưa có production admission từ Phase01.
