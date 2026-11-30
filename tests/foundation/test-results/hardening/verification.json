@@ -1,0 +1,315 @@
+{
+  "record_type": "normalized portable summary, not raw executable receipt",
+  "baseline": "2cf366afa5410bf6af10fb8198e5dbdd203ed89b",
+  "implementation_commit": "4ddf092",
+  "risk": "HIGH",
+  "risk_reason": "False readiness at local persisted task/gate boundary; bounded fixtures, no production effects",
+  "claim": "tested",
+  "scope_hashes": {
+    "studio/foundation.py": "78a6b425e0b87772eff4cf8e72d927231014715b01cb5a546c8b3eee391c8553",
+    "studio/contracts.md": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "studio/README.md": "c66431b1cbba1a0f7189305e91c586601b2f9c93124728cd9aa2c0d2ba662612",
+    "studio/skill-contracts.md": "5c27bcad2422123a7ea0076a57af7f252cdc5e7cfa98fe9ef25ff53976472a44",
+    "tests/foundation/test_state.py": "011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "tests/foundation/test_hardening.py": "e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a",
+    "tests/foundation/walkthrough.py": "fd75f73f93b7f53c8aca82bae1582d960024635cfb27b7b06ab929a824e3b46a",
+    "tests/foundation/verify_hardening.py": "fd97564e9b9c250223fd1cc530f019621a9c15e6d6ec4870b8f1b5ffea23faee"
+  },
+  "invariants": {
+    "F77": "Current-task/attempt acceptance binds inputs and outputs",
+    "F78": "Resume startable only; retirement preserves lineage attempts and budget",
+    "F79": "Verdict evidence exact snapshot, history preserved",
+    "F80": "Malformed consumed records rejected before atomic commit",
+    "F81": "Central supported question and unchanged source quota",
+    "F82": "Historical confirmed critical/material review findings cannot vanish",
+    "R": "R1–R4, ownership, concurrency and preserved baseline"
+  },
+  "categories": {
+    "changed-behavior": {
+      "status": "required"
+    },
+    "boundary": {
+      "status": "required"
+    },
+    "failure": {
+      "status": "required"
+    },
+    "authorization": {
+      "status": "required"
+    },
+    "concurrency": {
+      "status": "required"
+    },
+    "recovery": {
+      "status": "required"
+    },
+    "compatibility": {
+      "status": "required"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "acceptance",
+      "invariants": [
+        "F77",
+        "F79"
+      ],
+      "category": "changed-behavior",
+      "technique": "contract",
+      "failure_mode": "acceptance",
+      "oracle": "User §§4,6; old/wrong task/attempt receipt fails; current produced/reused succeeds",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "gate-shapes",
+      "invariants": [
+        "F80"
+      ],
+      "category": "boundary",
+      "technique": "integration",
+      "failure_mode": "gate-shapes",
+      "oracle": "User §7; rejected apply bytes unchanged; actual temp files",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "critical-transfer",
+      "invariants": [
+        "F81",
+        "F82"
+      ],
+      "category": "failure",
+      "technique": "contract",
+      "failure_mode": "critical-transfer",
+      "oracle": "User §§8,9; unsupported central and unresolved historical material finding block gates",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "ownership",
+      "invariants": [
+        "R",
+        "F78"
+      ],
+      "category": "authorization",
+      "technique": "contract",
+      "failure_mode": "ownership",
+      "oracle": "Different owner, self reviewer and concurrent reservation denied; no OS ACL claim",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "two-writers",
+      "invariants": [
+        "R"
+      ],
+      "category": "concurrency",
+      "technique": "concurrency",
+      "failure_mode": "two-writers",
+      "oracle": "Two subprocess apply operations same revision: exactly one commits",
+      "check_ids": [
+        "contracts"
+      ]
+    },
+    {
+      "id": "recover",
+      "invariants": [
+        "F78",
+        "F79"
+      ],
+      "category": "recovery",
+      "technique": "integration",
+      "failure_mode": "recover",
+      "oracle": "Retire/replacement preserve old outputs + 100→200 reservation; receipt supersession requires new assessment; G5 pending",
+      "check_ids": [
+        "contracts",
+        "walkthrough"
+      ]
+    },
+    {
+      "id": "schema",
+      "invariants": [
+        "F80",
+        "R"
+      ],
+      "category": "compatibility",
+      "technique": "contract",
+      "failure_mode": "schema",
+      "oracle": "Schema 1 fail closed without rewrite; original R1–R4 remain; 455 baseline byte comparison",
+      "check_ids": [
+        "contracts",
+        "protection"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "attempt_id": "5158069ea3024d288b03519236c190fc",
+      "exit_code": 0,
+      "outcome": "COMPLETED",
+      "started": "2026-11-30T09:58:36.128344+00:00",
+      "finished": "2026-11-30T09:58:37.071095+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/foundation",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "<repository>",
+      "stdout": "",
+      "stderr": "test_F77_existing_output_and_old_acceptance_are_not_current_work (test_hardening.HardeningTests) ... ok\ntest_F77_produced_and_reused_with_current_acceptance (test_hardening.HardeningTests) ... ok\ntest_F77_snapshot_changes_invalidate_acceptance (test_hardening.HardeningTests) ... ok\ntest_F77_wrong_task_old_attempt_and_unchanged_production (test_hardening.HardeningTests) ... ok\ntest_F78_exhausted_partial_not_offered_as_startable (test_hardening.HardeningTests) ... ok\ntest_F78_positive_but_insufficient_budget_detected_before_dispatch (test_hardening.HardeningTests) ... ok\ntest_F78_retirement_replacement_keeps_attempts_outputs_budget (test_hardening.HardeningTests) ... ok\ntest_F78_running_retirement_rejected_and_pending_replacement_allowed (test_hardening.HardeningTests) ... ok\ntest_F78_stale_pending_not_offered_as_startable (test_hardening.HardeningTests) ... ok\ntest_F79_completed_receipt_supersession_preserves_history_but_reports_stale (test_hardening.HardeningTests) ... ok\ntest_F79_execution_receipt_supersession_requires_new_assessment (test_hardening.HardeningTests) ... ok\ntest_F80_bad_execution_receipt_rejected_before_commit (test_hardening.HardeningTests) ... ok\ntest_F80_malformed_completion_and_resolution_never_commit (test_hardening.HardeningTests) ... ok\ntest_F80_malformed_gate_details_never_commit (test_hardening.HardeningTests) ... ok\ntest_F80_valid_legal_human_and_schema1_fails_closed (test_hardening.HardeningTests) ... ok\ntest_F81_all_noncentral_is_not_research_readiness (test_hardening.HardeningTests) ... ok\ntest_F81_central_partial_and_scoped_peripheral_gap (test_hardening.HardeningTests) ... ok\ntest_F82_critical_or_material_hold_transfer_and_current_resolution (test_hardening.HardeningTests) ... ok\ntest_F82_minor_not_global_blocker_duplicates_conflicts_rejected (test_hardening.HardeningTests) ... ok\ntest_F82_new_review_cannot_erase_old_unresolved_finding (test_hardening.HardeningTests) ... ok\ntest_F82_review_critical_cannot_disappear_in_handoff (test_hardening.HardeningTests) ... ok\ntest_HR1_historical_G2_survives_genre_change_then_requires_recheck (test_hardening.HardeningTests) ... ok\ntest_HR2_malformed_acceptance_never_persists_on_partial_paths (test_hardening.HardeningTests) ... ok\ntest_FND004_initial_valid (test_state.FoundationTests) ... ok\ntest_FND005_cannot_jump_to_accepted (test_state.FoundationTests) ... ok\ntest_FND006_stale_draft_hash (test_state.FoundationTests) ... ok\ntest_FND007_missing_file (test_state.FoundationTests) ... ok\ntest_FND008_financial_selective (test_state.FoundationTests) ... ok\ntest_FND009_typo_preserves_research_but_review_not_reused (test_state.FoundationTests) ... ok\ntest_FND010_critical_blocks (test_state.FoundationTests) ... ok\ntest_FND011_disclosed_hold_blocks (test_state.FoundationTests) ... ok\ntest_FND012_resolution_requires_current_recheck (test_state.FoundationTests) ... ok\ntest_FND013_no_human_acceptance (test_state.FoundationTests) ... ok\ntest_FND014_self_review_rejected (test_state.FoundationTests) ... ok\ntest_FND015_research_context_excludes_corpus (test_state.FoundationTests) ... ok\ntest_FND016_critic_needs_actual_full_script (test_state.FoundationTests) ... ok\ntest_FND018_ownership_conflict (test_state.FoundationTests) ... ok\ntest_FND019_partial_recovery_and_budget_preserved (test_state.FoundationTests) ... ok\ntest_FND020_acknowledgement_not_complete (test_state.FoundationTests) ... ok\ntest_FND021_reservation_not_reset_by_retry (test_state.FoundationTests) ... ok\ntest_FND022_unavailable_reviewer_not_self_fallback (test_state.FoundationTests) ... ok\ntest_FND023_interrupted_active_reconciles (test_state.FoundationTests) ... ok\ntest_FND024_corrupt_json_not_overwritten (test_state.FoundationTests) ... ok\ntest_atomic_failure_preserves_state (test_state.FoundationTests) ... ok\ntest_complete_requires_nonempty_scope_and_acceptance (test_state.FoundationTests) ... ok\ntest_declared_duration_is_not_default (test_state.FoundationTests) ... ok\ntest_fixture_verdict_rejected_in_live_project (test_state.FoundationTests) ... ok\ntest_g4_stale_unrelated_work_does_not_block_current_final (test_state.FoundationTests) ... ok\ntest_init_does_not_overwrite (test_state.FoundationTests) ... ok\ntest_invalid_evidence_shape_fail_closed (test_state.FoundationTests) ... ok\ntest_lite_does_not_bypass_eight_or_coverage (test_state.FoundationTests) ... ok\ntest_path_and_schema_fail_closed (test_state.FoundationTests) ... ok\ntest_resume_reopens_failed_prerequisite_before_human_acceptance (test_state.FoundationTests) ... ok\ntest_resume_reports_superseded_completed_task_without_rewriting_history (test_state.FoundationTests) ... ok\ntest_resume_uses_ready_gate_not_stale_checkpoint_label (test_state.FoundationTests) ... ok\ntest_review_R1_stale_latest_hold_never_revives_old_pass (test_state.FoundationTests) ... ok\ntest_review_R2_actual_draft_owner_cannot_self_review (test_state.FoundationTests) ... ok\ntest_review_R3_gate_artifact_kind_enforced (test_state.FoundationTests) ... ok\ntest_review_R3_kind_identity_cannot_silently_change (test_state.FoundationTests) ... ok\ntest_review_R4_malformed_resolution_is_rejected_without_write (test_state.FoundationTests) ... ok\ntest_stale_writer_and_existing_lock (test_state.FoundationTests) ... ok\ntest_two_concurrent_writers_cannot_both_commit (test_state.FoundationTests) ... ok\nRan 62 tests in 0.811s\nOK",
+      "omitted_lines": null,
+      "id": "contracts",
+      "status": "pass",
+      "receipt_sha256": "89ba5ba74dccdb7bdc5fd6c8d79ebfd58415f2d63dae72310fb8d17ba683eefc",
+      "attempt_history": [
+        {
+          "attempt_id": "3086b48392944d9ea3352eb43816da41",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/3086b48392944d9ea3352eb43816da41/intent.json",
+          "intent_sha256": "821501c11b57d9150c719956b69ea65d7862bc6b14b9fb8fcdd15b02b5b29436",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/3086b48392944d9ea3352eb43816da41/receipt.json",
+          "artifact_sha256": "6654766ba315731f6458a6ab045c1499b2f49f5f3ca9b3245ef76b47a0083b45",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "5158069ea3024d288b03519236c190fc",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/5158069ea3024d288b03519236c190fc/intent.json",
+          "intent_sha256": "f0c3896df9cadbc95bc8b3ccbcd665020d512e45547b5a1c071b20722444fde1",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/5158069ea3024d288b03519236c190fc/receipt.json",
+          "artifact_sha256": "89ba5ba74dccdb7bdc5fd6c8d79ebfd58415f2d63dae72310fb8d17ba683eefc",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "attempt_id": "ea4ba47523a143ff9e751bb96669c0eb",
+      "exit_code": 0,
+      "outcome": "COMPLETED",
+      "started": "2026-11-30T09:58:37.259565+00:00",
+      "finished": "2026-11-30T09:58:37.687267+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "tests/foundation/walkthrough.py",
+        "<fresh-temporary-project>"
+      ],
+      "cwd": "<repository>",
+      "stdout": "",
+      "stderr": "",
+      "omitted_lines": null,
+      "id": "walkthrough",
+      "status": "pass",
+      "receipt_sha256": "a81ea346c4e82db47234b7bb9db635f24a9620000bbce1d9f4599a7fd49179a7",
+      "attempt_history": [
+        {
+          "attempt_id": "c559efc912874476a77d15fa1b570b6e",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/c559efc912874476a77d15fa1b570b6e/intent.json",
+          "intent_sha256": "398465613d88a8af386ad9ea345dc5cb298d281088e93d5192119db390b787f1",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/c559efc912874476a77d15fa1b570b6e/receipt.json",
+          "artifact_sha256": "7f8b71eff36ba06b9a3c9cb56b520afc5f0b576af3d58f5a01d833ef13fdaeea",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "ea4ba47523a143ff9e751bb96669c0eb",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/ea4ba47523a143ff9e751bb96669c0eb/intent.json",
+          "intent_sha256": "55183ca11bb991383f0c710f5f6a69e854a967988f3ac4f5bbc19aae87629d94",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/ea4ba47523a143ff9e751bb96669c0eb/receipt.json",
+          "artifact_sha256": "a81ea346c4e82db47234b7bb9db635f24a9620000bbce1d9f4599a7fd49179a7",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "output_artifact": "walkthrough.json"
+    },
+    {
+      "attempt_id": "22814fc2e15c484b9357caedb1668d06",
+      "exit_code": 0,
+      "outcome": "COMPLETED",
+      "started": "2026-11-30T10:14:22.063328+00:00",
+      "finished": "2026-11-30T10:14:26.774563+00:00",
+      "command": [
+        "python3",
+        "-B",
+        "tests/foundation/verify_hardening.py",
+        "<prepatch-global-snapshot>"
+      ],
+      "cwd": "<repository>",
+      "stdout": "",
+      "stderr": "",
+      "omitted_lines": null,
+      "id": "protection",
+      "status": "pass",
+      "receipt_sha256": "dcb0d32c723bf5fce0ac9700f02ac62a8b0ddabd7163deba7cd804cc627f37ce",
+      "attempt_history": [
+        {
+          "attempt_id": "df8f0f64d27547eda1e207a0dac109c2",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/df8f0f64d27547eda1e207a0dac109c2/intent.json",
+          "intent_sha256": "8bacc176f1056140b202f5f3701887f54ac31d1a2377edeff2ce827e732d8669",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/df8f0f64d27547eda1e207a0dac109c2/receipt.json",
+          "artifact_sha256": "7d5c71a30f7bc3b00ae308e440d250fe133673ab05bc8f8f3abcefc480f6f309",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "b38fc62b0258467196f637b606db880f",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/b38fc62b0258467196f637b606db880f/intent.json",
+          "intent_sha256": "b46943564e28e8867fe3feb37754e9a6dd0d0f55661d56552f5c8e92072edaad",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/b38fc62b0258467196f637b606db880f/receipt.json",
+          "artifact_sha256": "ffb7ac35d69967641d89a6bb0d867a7190c36d1666632a8c5272d4f448726d1b",
+          "status": "fail",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "6d0a1024bae84128875c90537150d1c0",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/6d0a1024bae84128875c90537150d1c0/intent.json",
+          "intent_sha256": "f6c3dd0acc330465ae739b040c0238e48da48da10ff98f42486ed622db070507",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/6d0a1024bae84128875c90537150d1c0/receipt.json",
+          "artifact_sha256": "0b39c1c265f0998ba1baa5337a29163ed16285412ceebd3432d066d093437004",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        },
+        {
+          "attempt_id": "22814fc2e15c484b9357caedb1668d06",
+          "intent": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/22814fc2e15c484b9357caedb1668d06/intent.json",
+          "intent_sha256": "d5d29f4d5310f3ae21aa14a34e104e76689202b88fc0caf59636e596b6dc97b8",
+          "artifact": "check-evidence/72f68ca746a82aacacd78b47aa92f141d77d5ae14c2a680081d65ea931820f32/22814fc2e15c484b9357caedb1668d06/receipt.json",
+          "artifact_sha256": "dcb0d32c723bf5fce0ac9700f02ac62a8b0ddabd7163deba7cd804cc627f37ce",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ],
+      "output_artifact": "protection.json"
+    }
+  ],
+  "validator": {
+    "exit_code": 0,
+    "actual_output": {
+      "status": "pass",
+      "errors": [],
+      "scope": "mechanical evidence contract; not semantic correctness or release approval"
+    }
+  },
+  "unverified": [
+    "Semantic S1–S4 judgments, malicious coordinator/authenticity, real audience/human acceptance, production readiness; no new OS permission enforcement claim"
+  ],
+  "normalization": "Raw receipts remain local, absolute paths omitted; command summaries provided for replay. Each rerun retains prior attempt in local validator record; receipt hashes do not recover missing raw data.",
+  "rerun_reason": "Independent review HR1/HR2 required source/tests/contracts fixes; prior receipts were invalidated and full suite/walkthrough rerun. Protection rerun after report closure; one intermediate protection failure was a link to verification.json before that summary existed, fixed by producing the actual evidence file.",
+  "supplementary_hashes": {
+    "walkthrough.json": "0fe1b4a86ef602e79fe181683d241f463dfc0722ee748471aefc3194c61d28b5",
+    "protection.json": "f76365bb1a2354dbb3b0efc155daffbae3e68a2ca8bb65076ea7e904cb1d1548"
+  }
+}

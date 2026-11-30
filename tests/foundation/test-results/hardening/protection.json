@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "baseline": "2cf366afa5410bf6af10fb8198e5dbdd203ed89b",
+  "baseline_files": 455,
+  "unchanged_count": 449,
+  "exceptions": {
+    "studio/README.md": "Current entrypoint compatibility and patch report",
+    "studio/contracts.md": "Schema 2 lifecycle/evidence/findings contract",
+    "studio/foundation.py": "F77–F82 implementation",
+    "studio/skill-contracts.md": "Structured S3 output transport only; no S3 implementation",
+    "tests/foundation/test_state.py": "Upgrade positive fixtures; preserve original assertions/R1–R4",
+    "tests/foundation/walkthrough.py": "Schema 2 fixtures and recovery/evidence recheck paths"
+  },
+  "unexpected_changes": [],
+  "global_files_compared": 83,
+  "global_changes": [],
+  "global_limit": "Only enumerated 83 config/instruction/skill files; not all runtime state",
+  "document_errors": [],
+  "links_checked": 24
+}

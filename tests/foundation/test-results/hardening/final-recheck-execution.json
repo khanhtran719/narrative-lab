@@ -1,0 +1,35 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 148.348,
+  "limit_seconds": 180,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "sandbox_requested": "read-only",
+  "execution_id": "01a22be9-7386-73e0-8625-4a618a0cde20",
+  "raw_usage_counters": {
+    "input_tokens": 94435,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6466,
+    "reasoning_output_tokens": 0
+  },
+  "input_hashes": {
+    "studio/foundation.py": "78a6b425e0b87772eff4cf8e72d927231014715b01cb5a546c8b3eee391c8553",
+    "studio/contracts.md": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "studio/README.md": "c66431b1cbba1a0f7189305e91c586601b2f9c93124728cd9aa2c0d2ba662612",
+    "studio/skill-contracts.md": "5c27bcad2422123a7ea0076a57af7f252cdc5e7cfa98fe9ef25ff53976472a44",
+    "tests/foundation/test_state.py": "011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "tests/foundation/test_hardening.py": "e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a",
+    "tests/foundation/walkthrough.py": "fd75f73f93b7f53c8aca82bae1582d960024635cfb27b7b06ab929a824e3b46a",
+    "tests/foundation/verify_hardening.py": "fd97564e9b9c250223fd1cc530f019621a9c15e6d6ec4870b8f1b5ffea23faee"
+  },
+  "raw_output_sha256": "3b2bd8714dda83e0f1398e16270c3e4b98606cc0e0dd1c9da0ecc99c3e3ca8e6",
+  "normalized_output_sha256": "05daded774b7f607f32e371b9bbd48a631a9ae8a8f66a5ae2f5a40e1424003fe",
+  "serving_model_verified": false,
+  "role": "Generic independent specialist using code_reviewer instructions; temporary user override requested",
+  "limitations": "Read-only sandbox blocked real temp-file tests; review uses actual source and memory probes. Coordinator runs persistence regressions separately. No human acceptance; requested configuration is not serving telemetry.",
+  "telemetry_limits": "Elapsed monotonic subprocess measurement; usage counters from runtime without billing/cost inference",
+  "observed_outcome": "PARTIAL; HR2 addressed; HR1 not independently closed due truncated source read. No new confirmed material defect; no full-scope acceptance."
+}

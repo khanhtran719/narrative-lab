@@ -1,0 +1,43 @@
+{
+  "outcome": "TIMEOUT",
+  "exit_code": -15,
+  "elapsed_seconds": 240.042,
+  "limit_seconds": 240,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "sandbox_requested": "read-only",
+  "status": "PARTIAL — no final reviewer verdict before timeout",
+  "execution_id": "01a22be4-0725-7c21-9cd8-3059a0db0097",
+  "input_hashes": {
+    "studio/foundation.py": "78a6b425e0b87772eff4cf8e72d927231014715b01cb5a546c8b3eee391c8553",
+    "studio/contracts.md": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "studio/README.md": "c66431b1cbba1a0f7189305e91c586601b2f9c93124728cd9aa2c0d2ba662612",
+    "studio/skill-contracts.md": "5c27bcad2422123a7ea0076a57af7f252cdc5e7cfa98fe9ef25ff53976472a44",
+    "tests/foundation/test_state.py": "011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "tests/foundation/test_hardening.py": "e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a",
+    "tests/foundation/walkthrough.py": "fd75f73f93b7f53c8aca82bae1582d960024635cfb27b7b06ab929a824e3b46a",
+    "tests/foundation/verify_hardening.py": "fd97564e9b9c250223fd1cc530f019621a9c15e6d6ec4870b8f1b5ffea23faee"
+  },
+  "observed_probe_lines": [
+    "PARSE PASS studio/foundation.py",
+    "PARSE PASS tests/foundation/test_hardening.py",
+    "PARSE PASS tests/foundation/verify_hardening.py",
+    "PASS: valid acceptance accepted in all four statuses; state validates",
+    "PASS: valid shape with mismatched task binding downgraded to PARTIAL",
+    "PASS: malformed stored historical attempt rejected",
+    "PASS: superseded acceptance preserves historical COMPLETE and reports stale task",
+    "Earlier positive probe failure explained: evidence=[] makes targets_current false by contract; corrected fixture evidence=[research]. No product defect inferred.",
+    "FINAL_SHA256 studio/foundation.py 78a6b425e0b87772eff4cf8e72d927231014715b01cb5a546c8b3eee391c8553",
+    "FINAL_SHA256 studio/contracts.md f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "FINAL_SHA256 studio/README.md c66431b1cbba1a0f7189305e91c586601b2f9c93124728cd9aa2c0d2ba662612",
+    "FINAL_SHA256 studio/skill-contracts.md 5c27bcad2422123a7ea0076a57af7f252cdc5e7cfa98fe9ef25ff53976472a44",
+    "FINAL_SHA256 tests/foundation/test_state.py 011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "FINAL_SHA256 tests/foundation/test_hardening.py e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a",
+    "FINAL_SHA256 tests/foundation/walkthrough.py fd75f73f93b7f53c8aca82bae1582d960024635cfb27b7b06ab929a824e3b46a",
+    "FINAL_SHA256 tests/foundation/verify_hardening.py fd97564e9b9c250223fd1cc530f019621a9c15e6d6ec4870b8f1b5ffea23faee"
+  ],
+  "raw_runtime_sha256": "0d1447221b0085dd4e7826a8409fec39e717ab73b91fb4761b461da7619c66fc",
+  "limitations": "In-memory/source probes; temp-file suite blocked; no final verdict, not independent acceptance; requested model/effort/tier not serving telemetry",
+  "reconciliation": "Process exited -15 at bounded timeout; no writes authorized and source hashes match. A bounded final-scope closure retry reads actual final files and original findings, not a new review search."
+}

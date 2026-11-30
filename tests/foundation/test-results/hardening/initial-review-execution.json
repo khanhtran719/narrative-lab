@@ -1,0 +1,33 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 362.989,
+  "limit_seconds": 420,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "sandbox_requested": "read-only",
+  "execution_id": "01a22bdd-0f6f-7701-8a6e-35f5067d607a",
+  "raw_usage_counters": {
+    "input_tokens": 1087588,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18278,
+    "reasoning_output_tokens": 0
+  },
+  "input_hashes": {
+    "studio/foundation.py": "53cef1e86d496361f7bb78b5bab0e3349e388c6f079036864875751209fc9d2a",
+    "studio/contracts.md": "b4049d8d8dbac2c4bc05a18bc5b76df4e9f42ef7dc1cd02b50aabeef0bae4fdb",
+    "studio/README.md": "c66431b1cbba1a0f7189305e91c586601b2f9c93124728cd9aa2c0d2ba662612",
+    "studio/skill-contracts.md": "5c27bcad2422123a7ea0076a57af7f252cdc5e7cfa98fe9ef25ff53976472a44",
+    "tests/foundation/test_state.py": "011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "tests/foundation/test_hardening.py": "148d399a3c7914c871c8b30a0a8b910d324ce4be5e75082006e5205d116cf1a4",
+    "tests/foundation/walkthrough.py": "fd75f73f93b7f53c8aca82bae1582d960024635cfb27b7b06ab929a824e3b46a"
+  },
+  "raw_output_sha256": "94e05cabaadeb750e909ab6aaa46ac09ec3d9d032c6b67b3c217bba74fc1fb44",
+  "normalized_output_sha256": "ca0e7ef1a2dbf6e26f6011e811ab9b5e6d838a0c01b71d744b997fad70f96664",
+  "serving_model_verified": false,
+  "role": "Generic independent specialist using code_reviewer instructions; temporary user override requested",
+  "limitations": "Read-only sandbox blocked real temp-file tests; review uses actual source and memory probes. Coordinator runs persistence regressions separately. No human acceptance; requested configuration is not serving telemetry.",
+  "telemetry_limits": "Elapsed monotonic subprocess measurement; usage counters from runtime without billing/cost inference"
+}
