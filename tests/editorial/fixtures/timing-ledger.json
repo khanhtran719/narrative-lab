@@ -1,0 +1,44 @@
+{
+  "simulation": true,
+  "unit": "million VND",
+  "opening": {
+    "cash": "20",
+    "receivables": "0",
+    "payables": "0",
+    "advances": "0",
+    "debt": "0",
+    "assets": "0",
+    "owner_capital": "20"
+  },
+  "owner_labor_cost": null,
+  "events": [
+    {
+      "id": "I1",
+      "date": "2026-06-01",
+      "kind": "invoice",
+      "amount": "100",
+      "basis": "SIM-A earned/accepted work in this isolated financial fixture"
+    },
+    {
+      "id": "C1",
+      "date": "2026-06-02",
+      "kind": "cost",
+      "amount": "60",
+      "basis": "SIM-B materials consumed"
+    },
+    {
+      "id": "P1",
+      "date": "2026-06-10",
+      "kind": "pay",
+      "amount": "60",
+      "basis": "SIM-C due date"
+    },
+    {
+      "id": "R1",
+      "date": "2026-06-30",
+      "kind": "collect",
+      "amount": "100",
+      "basis": "SIM-D payment date"
+    }
+  ]
+}
