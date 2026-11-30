@@ -67,3 +67,9 @@ Author khóa final SHA-256 `142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058
 [Final integrity recheck](final-integrity-recheck.md) khóa SHA-256 `471bae76b6fb4e4829a33241ba1c30bbe990e84baa1e7705dbf2d2ce8ca6edc4`: không confirmedCF/materialHOLD trong scope, replay độc lập ledger mới và mở primarySRC16/17 có mục tiêu. Không field/industry/effectiveness validation. Bản raw auditv1 và tất cả inputs vẫn nguyên, không dùng audit đó thay final check.
 
 Sau integrity gate, giao một evaluation mới theo hai rubric frozen (non-blind, khác author) và hai context mới đọc neutral actualscriptcopies theo own/commonbrief, GF/KV và12preferences. Masked criteria giữ nguyên definitions/anchors, bỏ tool-map usage và worked contrast vì đoạn sau chứa prior artifact judgments/điểm lịch sử. Không sửa supplement gốc. Title/disclaimer/perspective giữ nguyên; không double-blind. Source packets đã chuẩn bị nhưng chưa giao trước khi hai raw textual reviews khóa. Không có old scores trong input review.
+
+## Comparative closure
+
+Cả hai raw textual reviews khóa đủ96profilecells/24preferences trước source release. Tiếp theo hai source addenda mới kiểm neutral packets, không mở primaryURLs, K2=2/K7=3 và rawK2NE/preferences không đổi. Coordinator chỉ reveal mapping trong synthesis sau locks. Một ownG3rationale của reviewer2vượt occupationalfiction brief được hỏi làm rõ/thừa nhận sau rawlock; giữ nguyên raw và ghi disagreement, không chấm lại để tạo đồng thuận. Comparative không overallwinner hoặc causalmethodclaim; [report](comparative-evaluation.md) giữ rõ002mạnh Economic/progression và001mạnh nhập vai/giọng/cảm xúc.
+
+Final002và18newrubricanchors được giữ đúng revision; Narrative77,50/Integrity86,25là hai totals riêng của một nonblind AI evaluator, không source/field/learning validation. Không triển khai transfer, productionagents/skills hoặc Phase02. Human reading vẫn chờ sau bàn giao. Full provenance/limits và phạm vi từng task nằm trong runtime record và final report.

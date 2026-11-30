@@ -1,0 +1,275 @@
+{
+  "phase": "01.1",
+  "checked_at": "2026-11-30T02:26:57.713799+00:00",
+  "git_parent_before_handover": "da263b189e4686ebed7a51cb81b14c1bbab39c6c",
+  "scope": "Artifact verification; no audience/field/technical empirical validation or causal efficacy proof. Git clean checked after commit.",
+  "checks": [
+    {
+      "check": "all_baseline_files_unchanged",
+      "status": "PASS",
+      "details": {
+        "count": 286,
+        "changed": []
+      }
+    },
+    {
+      "check": "new_evaluation_definition_freeze",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "actual_eleven_script_inventory",
+      "status": "PASS",
+      "details": {
+        "scripts": 11,
+        "units": 25283,
+        "paragraphs": 482,
+        "errors": []
+      }
+    },
+    {
+      "check": "matched_excerpt_control",
+      "status": "PASS",
+      "details": {
+        "differences_outside_pronoun": false,
+        "units_each": 323,
+        "provenance_errors": []
+      }
+    },
+    {
+      "check": "matched_review_raw_lock",
+      "status": "PASS",
+      "details": "One reviewer; perspective visible; no audience claim"
+    },
+    {
+      "check": "local_links",
+      "status": "PASS",
+      "details": {
+        "count": 458,
+        "missing": [],
+        "inherited_frozen_exceptions": [
+          [
+            "benchmarks/calibration/rubric-calibration-revision1.md",
+            "calibration/protocol.md"
+          ],
+          [
+            "benchmarks/calibration/rubric-calibration-revision1.md",
+            "script-quality-rubric.md"
+          ],
+          [
+            "benchmarks/calibration/rubric-candidate-v0.1.md",
+            "calibration/protocol.md"
+          ],
+          [
+            "benchmarks/calibration/rubric-candidate-v0.1.md",
+            "script-quality-rubric.md"
+          ]
+        ]
+      }
+    },
+    {
+      "check": "yaml_parse",
+      "status": "PASS",
+      "details": {
+        "count": "21",
+        "error": ""
+      }
+    },
+    {
+      "check": "json_parse",
+      "status": "PASS",
+      "details": {
+        "count": 73
+      }
+    },
+    {
+      "check": "raw_exclusion",
+      "status": "PASS",
+      "details": {
+        "ignored": [
+          "KinhTeQuanPho.Script.csv",
+          "ChuNghiaTuBanPhaHoaiXaHoiNhuTheNao.Script",
+          "ViSaoLauBangChuyenDangDanBienMat.Script"
+        ],
+        "tracked": []
+      }
+    },
+    {
+      "check": "new_flagship_duration_control",
+      "status": "PASS",
+      "details": {
+        "whole_units": 3653,
+        "body_units": 3605,
+        "body_estimated_minutes": [
+          15.020833333333334,
+          18.025
+        ],
+        "measured": false,
+        "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff"
+      }
+    },
+    {
+      "check": "new_flagship_deliverables",
+      "status": "PASS",
+      "details": {
+        "missing": [],
+        "existence_not_quality": true
+      }
+    },
+    {
+      "check": "handover_twenty_sections",
+      "status": "PASS",
+      "details": {
+        "sections": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ]
+      }
+    },
+    {
+      "check": "fourteen_findings_tracked",
+      "status": "PASS",
+      "details": {
+        "ids": [
+          "F04",
+          "F06",
+          "F08",
+          "F10",
+          "F11",
+          "F12",
+          "F13",
+          "F14",
+          "F15",
+          "F16",
+          "F17",
+          "F18",
+          "F19",
+          "F20"
+        ]
+      }
+    },
+    {
+      "check": "projects/FLAGSHIP-002/artifact-lock.json",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "projects/FLAGSHIP-002/comparative-review-lock.json",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "projects/FLAGSHIP-002/input-freeze.json",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "projects/FLAGSHIP-002/draft-review-lock.json",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "projects/FLAGSHIP-002/revision-input-freeze.json",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "projects/FLAGSHIP-002/comparative-integrity-lock.json",
+      "status": "PASS",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "short_revision_preserved",
+      "status": "PASS",
+      "details": "Body2834; retained duration gap before architecture extension, not accepted as final"
+    },
+    {
+      "check": "current_ledger_matches_executed_arithmetic_oracle",
+      "status": "PASS",
+      "details": {
+        "derived_cells": 129,
+        "scope": "Previously executed Decimal129cells; current ledger unchanged. Independent final auditor and neutral reviewer separately replayed; not industry validity."
+      }
+    },
+    {
+      "check": "new_scores_separate_and_critical_gate",
+      "status": "PASS",
+      "details": {
+        "Narrative": 77.5,
+        "Integrity": 86.25,
+        "errors": [],
+        "combined_total": null,
+        "scope": "Formula/version/8CF records checked, not validation of subjective anchors or release approval"
+      }
+    },
+    {
+      "check": "masked_actual_comparison_inputs",
+      "status": "PASS",
+      "details": {
+        "script_copy_errors": [],
+        "rating_definitions_unchanged": true,
+        "redactions": "Omitted non-rating map-tool usage section and worked contrast with prior artifact judgments/historical scores; all rating definitions and anchors retained unchanged.",
+        "titles_perspective_visible": true
+      }
+    },
+    {
+      "check": "two_raw_comparative_records_and_separate_addenda",
+      "status": "PASS",
+      "details": {
+        "profile_cells": 96,
+        "preferences": 24,
+        "same_choices": 9,
+        "dimensions": 12,
+        "same_profile_pairs": 38,
+        "cell_pairs": 48,
+        "errors": [],
+        "overall_winner": null,
+        "scope": "Agreement descriptive, no psychometric validation; ownG3 scope error retained, not silently rescored"
+      }
+    },
+    {
+      "check": "phase_boundary_and_human_limits",
+      "status": "PASS",
+      "details": {
+        "human_data": "NOT RUN; user plans reading after receipt",
+        "optional_transfer": "NOT RUN",
+        "Phase02": "NOT IMPLEMENTED",
+        "production_agents_skills": "NOT CREATED",
+        "evidence": "Scope/boundary records plus preserved baseline; not a software execution test"
+      }
+    }
+  ],
+  "all_machine_checks_pass": true
+}

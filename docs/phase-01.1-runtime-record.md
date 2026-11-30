@@ -28,3 +28,18 @@ Coordinator chọn chuyển sang một draft, giữ GA03–05 cho actual critiqu
 Author đã hoàn thành v0-scope-check rồi phát triển cùng canon thành draft-v1 body3.613units. Coordinator đọc toàn actualv1. `p011_diversity` critique và một context mới `p011_fact_auditor` (ai_engineer/gpt-6.1-sol/high) đọc actualdraft; hai lượt kết thúc bằng usage-limit error sau khi đã lưu report đầy đủ. Coordinator đã khôi phục/đọc hai files, kiểm inputhashes và khóa raw ở draft-review-lock; không ghi agent final status thành successful. Fact audit tự báo đã replay số và mở lại4source material; phạm vi/NOTRUN giữ nguyên trong report. Critic gửi nhận định trước lỗi, coordinator sau đó đồng ý và nêu P51; không coi review này được che ý kiến coordinator.
 
 Sau người dùng yêu cầu tiếp tục ngày30/11, author được followup targeted revision trong cùng context/config. Bản cắt bớt repetition còn2.834bodyunits nên durationgap được ghi thật. Coordinator chọn mở architecture bằng **artifact/version mới**, bổ sung vòng cung ứng–tồn kho; không thay estimator hoặc frozeninputs. Author đang thiết kế addendum/ledger mới; chưa có pass cho bản mở rộng. Đây là phát triển kịch bản trong Phase01.1, không rerunEXP001/002/003 hoặc đổi config ngầm.
+
+## Actual final, scoring và comparative completion
+
+V0.2được p011_diversity bounded genre gate trước prose, root replay129derivedcells; author cùng context khóa final142be…6eff/body3605. p011_fact_auditor followup đọc trọn actualfinal/modelmới, replay và mở primarySRC16/17, tạo final-integrity-recheck mới; rawv1không đổi. p011_diversity đọc actualfinal/currentaudit và chấm riêng hai rubric:77,50Narrative/86,25Integrity; nonblind/familiararchitecture, không đọc comparative trước khóa.
+
+| Fresh comparison task | Actual named role/configured model/effort | Input và thứ tự đọc |
+|---|---|---|
+|p011_comparative_1|ai_engineer / gpt-6.1-sol / high|fork_turns=none; Q-DED0 rồi Q-0F5A; chỉneutralcopies/cards/criteria/task/manifest|
+|p011_comparative_2|research_assistant / gpt-6-luna / high|fork_turns=none; Q-0F5A rồi Q-DED0; cùnginput, khôngreviewerkhác|
+
+Coordinator biết mapping; hai fresh contexts không nhận originalIDs/method/history/oldscores trước rawlock. Worked contrast chứa oldscore bị bỏ khỏi neutralcriteria cùng phần map-tool usage; definitions/anchors là nguyênprefix của supplementfrozen. Title/disclaimer/perspective giữ nên masking có giới hạn. Raw đủ96profilecells/24preferences; sourcepackets chỉ được giao sau cả hai khóa, rồi có addenda mớiK2=2/K7=3, rawK2NEvàpreferences giữ nguyên. Cả hai sourceaddenda chỉ kiểm packet, không mởprimaryURLs; sourceaudit của factauditor không được gán cho họ.
+
+R2ownG3của001dùng luận cứ thiếu generalshopmodel; coordinator hỏi làm rõ sau rawlock, reviewer thừa nhận scopecreep trongaddendum, không chấm lại hoặc xóa raw. Comparativekhôngoverallwinner:002mạnh hơn Economic/progression/commonfit;001được cảhaiưu tiên ở hook/immersion/character/curiosity/naturalness/emotion.9/12choiceagreement không là reliabilityvalidation. Mapping reveal sau raw/addendumlocks; config từ invocation/rolefile là configured, không serving snapshot. R2không tự thấy backendmodel trong context; không suy đó thành bằng chứng một modelkhác đã phục vụ.
+
+Không đổi modelngầm, productionagents/skills, paidAPIservice, fieldwork, audio hoặc Phase02. Humanreading/timing/learning/retention vẫn NOTRUN. Optionaltransfer NOTRUN để tập trung một flagship và review cần thiết, không do giả thiếu công cụ. Coordinator đọc trọn actual11oldfinals, draftv1, final002 và các materialreviewreports; checks cuối có phạm vi artifact/math/source cụ thể trong receipt.
