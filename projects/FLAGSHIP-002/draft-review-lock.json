@@ -1,0 +1,12 @@
+{
+  "stage": "draft and independent reviews before targeted revision",
+  "locked_at": "2026-11-30T01:40:03.430917+00:00",
+  "sha256": {
+    "projects/FLAGSHIP-002/draft-v0-scope-check.md": "a1f9dc13f7197c0707deb2c2a24c105d82680258eef8ad05647f6dd4b342f6e1",
+    "projects/FLAGSHIP-002/draft-v1.md": "e23b85977e814f98d9d3f5ecd76cd968c422608c1d1efe930ea4e4e56c46023d",
+    "projects/FLAGSHIP-002/editorial-review.md": "090685191b70bb2ad9b3cad70434c7ec6db3e7b5968b2ab561bebcf002e8659b",
+    "projects/FLAGSHIP-002/fact-consistency-audit.md": "8c4a10e1f151a41852d5c1ff0708eb0eaa352f635d9b88ae70e25ab3ca3b86b3"
+  },
+  "turn_status_note": "Both review artifacts were fully written before their agent turns ended with a usage-limit error; coordinator recovered and read the saved reports and checked input hashes. No successful final turn status is invented.",
+  "review_scope": "AI editorial and fact/consistency review, not human or field validation"
+}

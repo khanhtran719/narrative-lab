@@ -19,3 +19,25 @@ Nội dung giao việc:
 > Mục tiêu body3600–3900 whitespace units, toàn file aim≤4000, lời dẫn15–20phút ước tính theo200–240units/phút; không measured. Đây là planning band của coordinator, không lý do padding. Nếu scope thực không đủ sau khi cắt lặp, báo architecture gap trước khi tự thay canon. Tự kiểm count/POV/tiền/chronology và giữ đúng một draft-v1 để critic đọc. Báo hash/count và những gì chưa kiểm; không tự chấm quality gate hoặc giả human validation.
 
 Sau giao việc, kết quả và các lệnh revision chỉ được bổ sung khi đã thực hiện. Chưa có human reading data; người dùng dự định đọc/nghe sau bàn giao.
+
+## Self-check độ dài trước handoff
+
+Author báo bản prose đầu có body2.831/toàn file2.873 units, chưa khóa làm draft-v1 cho reviewer. Phạm vi kể đang tóm lược mạnh, không thiếu một input kinh tế mới; author đề nghị thực thi đầy hơn những beat đã có thay vì thêm reflection. Coordinator cho phép cụ thể hóa hành động/đối thoại có chức năng trong canon, không đổi counts/terms hoặc thêm cú sốc. Không có rating, reveal hoặc lựa chọn winner giữa nhiều bản.
+
+Trước mọi sửa, giữ nguyên bytes tại [draft-v0-scope-check.md](draft-v0-scope-check.md), SHA-256 `a1f9dc13f7197c0707deb2c2a24c105d82680258eef8ad05647f6dd4b342f6e1`. Body2.831, title7, disclaimer35, whole2.873 theo author self-count. Author được mở ownership thêm file lưu này; draft-v1 sẽ là prose phát triển từ cùng canon. Nếu phần thêm chỉ lặp giải thích, vẫn phải cắt và ghi gap, không chấp nhận count thay chất lượng.
+
+## Draft-v1 handoff
+
+Author khóa [draft-v1.md](draft-v1.md), SHA-256 `e23b85977e814f98d9d3f5ecd76cd968c422608c1d1efe930ea4e4e56c46023d`: body3.613/toàn file3.655 units, 66 đoạn kể. Estimate body15,05–18,07 phút theo200–240units/phút, chưa đo. Không thay14inputfiles hoặc bản v0. Coordinator đọc toàn actual draft sau handoff; giao critic lời kể và fact auditor khác author, hai người không đọc kết quả của nhau trước khóa. Chưa có kết luận độc lập khi ghi handoff này.
+
+## Khôi phục review đã lưu và giao targeted revision
+
+Hai lượt reviewer kết thúc bằng usage-limit error sau khi đã ghi trọn [editorial review](editorial-review.md) và [fact audit](fact-consistency-audit.md). Coordinator đọc toàn hai report và actual draft; kiểm14inputhashes nguyên trạng, giữ raw reports tại [draft-review lock](draft-review-lock.json). Không giả lượt chạy đã trả final thành công. Critic đã gửi nhận định chính trước lỗi; coordinator đồng ý sau nhận định sơ bộ và nêu ví dụ P51, nên review là khác tác giả nhưng không che ý kiến coordinator. Fact auditor không đọc critique trước khi lưu.
+
+Audit không xác nhận CF hoặc material HOLD trong phạm vi đã đọc; hai lưu ý metadata/support claim được giữ cho addendum mới, không sửa frozen inputs. Critique xác định giọng tự bảo vệ và thủ tục lặp ở đoạn Sơn. Coordinator giao cùng author một targeted revision, không sinh nhiều bản để chọn theo điểm:
+
+> Đọc full editorial-review.md và fact-consistency-audit.md. Ownership mới: final-script.md, revision-log.md, final-development-addendum.md; không sửa v0/v1/raw reviews hoặc14inputs. Sửa R1/R2/R3 trên actual prose: bỏ giải nghĩa tự bảo vệ sau hành động, giảm lặp kiểm–phí–thử–thu ở Sơn, khép kinh tế rõ và gọn. Giữ agency của Oanh/khách muốn mua bản so, phản ứng Bình đã có khoản bù từ đầu, residual tuần4 dương, early criterion và giới hạn toàn tiệm. Không thêm cú sốc hoặc bài học trách nhiệm. Không xóa lời giới hạn duy nhất khiến fiction bị hiểu thành thị trường thật.
+>
+> Ưu tiên chất lượng, không giữ câu thừa vì count. Giữ phạm vi thời lượng15–20phút ước tính và planning200–240units/phút: có thể tái phân bổ dung lượng vào lựa chọn/hành động/chi tiết nghề có chức năng trong các beat đã có; không bù bằng reflection hoặc thủ tục lặp. Nếu sau cắt lặp story scope không đủ, báo architecture gap trước khi mở canon; không đổi estimator để giả đạt. Không tự sửa số/counts/hours/terms.
+>
+> revision-log phải chỉ trước/sau bằng locator/câu, lý do và cái giá. final-development-addendum nối hash final với C1–C7/knowledge map frozen, ghi metadata cũ là lịch sử, và đính chính FC-N02: khách khác tuần1 chưa có báo giá so riêng, không được khẳng định giữ máy dù không rẻ nhất. Không thêm giá giả để chữa câu support. Ghi count/hash/checks thật, không tự chấm final quality hoặc human validation. Không commit/spawn; bàn giao final cho recheck và comparative review.
