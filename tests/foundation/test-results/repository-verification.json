@@ -1,0 +1,16 @@
+{
+  "baseline": "75394888fd172c10b2e97e7cd0137df7fd62fa4f",
+  "unchanged_count": 429,
+  "entrypoint_append_only": true,
+  "unexpected_baseline_changes": [],
+  "document_count": 9,
+  "local_links_checked": 30,
+  "document_errors": [],
+  "global_snapshot": {
+    "status": "PASS",
+    "measured_files": 83,
+    "changed": [],
+    "limitation": "Only enumerated config/instruction/skill files; not all global state or runtime databases"
+  },
+  "status": "PASS"
+}

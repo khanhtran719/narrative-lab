@@ -1,0 +1,173 @@
+{
+  "mode": "synthetic",
+  "result": "PASS_CONTRACT_WALKTHROUGH",
+  "not_claimed": "No actual source/editorial/human validation",
+  "trace": [
+    {
+      "step": "intake_and_profile",
+      "revision": 0,
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "PENDING",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "intake",
+          "reason": "initialized; no writing capability claimed"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "CONFIRM_SCOPE_OR_PLAN_RESEARCH"
+      }
+    },
+    {
+      "step": "interrupted_running_task_requires_reconcile",
+      "revision": 4,
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 1100,
+        "gates": {
+          "G1": "PENDING",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "research",
+          "reason": "Begin synthetic research contract"
+        },
+        "partial_artifacts": [
+          "research"
+        ],
+        "stale_tasks": [],
+        "action": "RECONCILE_RUNNING_TASK",
+        "tasks": [
+          "research"
+        ]
+      }
+    },
+    {
+      "step": "partial_recovery_preserves_work",
+      "revision": 5,
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 1100,
+        "gates": {
+          "G1": "PENDING",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "research",
+          "reason": "Begin synthetic research contract"
+        },
+        "partial_artifacts": [
+          "research"
+        ],
+        "stale_tasks": [],
+        "action": "CONTINUE_PARTIAL",
+        "tasks": [
+          "research"
+        ]
+      }
+    },
+    {
+      "step": "disclosure_does_not_release_hold",
+      "revision": 34,
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 800,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "HOLD",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "final_integrity",
+          "reason": "Final exists, assessment not acceptance"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "RECHECK_FINAL_INTEGRITY"
+      }
+    },
+    {
+      "step": "old_integrity_receipt_stale_after_version_change",
+      "revision": 35,
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 800,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "final_integrity",
+          "reason": "Final exists, assessment not acceptance"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "RECHECK_FINAL_INTEGRITY"
+      }
+    },
+    {
+      "step": "stop_with_G5_pending",
+      "revision": 39,
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 800,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Fixture internal readiness only; no human receipt"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    }
+  ],
+  "final_state_sha256": "63287fb31d50291dc85ccbd3e1ab72c043dd8a1ba55d1a6d55c599526691bc14",
+  "artifact_hashes": {
+    "brief.json": "1764672ab973d5e3c2dbe2ea900908db925a10625a8bc1cfff85bf8881e9fbee",
+    "research-v2.md": "70407f6115291796115fb4f1be150ac680386f65f695f71a08b1e755abf62876",
+    "acceptance-research-v1.md": "329e1f69f063ea9e4bd30cf97831c2a02a95d46c31d042c7fbaa86057b3e7885",
+    "review-G1-v1.md": "8eb4804bb8ee954093e52ca810882b2a93ce71a30f17fdf41cd4dcc58769fbd8",
+    "architecture-v1.md": "2674578f9ac332b3035e8462f47495fb377fd5715bc057ffeea26052b2b9cc56",
+    "acceptance-architecture-v1.md": "329e1f69f063ea9e4bd30cf97831c2a02a95d46c31d042c7fbaa86057b3e7885",
+    "review-G2-v1.md": "ac4560b9ab4a628a747b621ba44a84ced7980211368ca3bf6a40f834eb84f3ce",
+    "draft-v1.md": "1916a31147d05935b96cef3bf53a84ed6b3fe9a40b299e8b58ffbad88df4ca70",
+    "review-G3-v1.md": "73d14b391aedbead84c946bb27ede13c3adc7b6fd052fa9f1f66ca6c89c8c5a2",
+    "acceptance-critique-v1.md": "329e1f69f063ea9e4bd30cf97831c2a02a95d46c31d042c7fbaa86057b3e7885",
+    "final-v2.md": "e4b2bfd214303c9fed5686c3ceb94bffdd32ad31bacc86ff3c9bfb066c7e0f66",
+    "review-G4-v2.md": "e75880ed413dfcd9e61f7193dcb2d34cf799c29732329d47e2736ed2e5b44391"
+  },
+  "stage": "human_acceptance",
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PENDING"
+  },
+  "reserved_seconds": 400
+}
