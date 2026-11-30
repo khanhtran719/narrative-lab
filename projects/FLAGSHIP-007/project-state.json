@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-007",
   "mode": "live",
-  "revision": 13,
+  "revision": 19,
   "profile": "deep",
-  "stage": "drafting",
+  "stage": "review",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -230,9 +230,288 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "architecture": [
+          "narrative"
+        ],
+        "ledger": [
+          "financial"
+        ],
+        "research": [
+          "research"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        }
+      },
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "f007-critic": {
+      "id": "f007-critic",
+      "project_id": "FLAGSHIP-007",
+      "purpose": "Independent full-script editorial critique",
+      "role": "A2",
+      "actor": "f007-critic",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "brief_text": {
+          "version": 1,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+        }
+      },
+      "context": [
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Exact required scope for independent critic",
+          "required": true,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Exact required scope for independent critic",
+          "required": true,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Exact required scope for independent critic",
+          "required": true,
+          "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "critic-report"
+      ],
+      "outputs": [
+        "critic-report"
+      ],
+      "acceptance_criteria": "Read full supplied actual scope; evidence-bound findings or limits; no favorable verdict required",
+      "limit_seconds": 450,
+      "stop_conditions": "450seconds; return PARTIAL if packet truncated or missing",
+      "failure_behavior": "Retain authentic output and receipt; no fabricated review",
+      "escalation": "Return gap to coordinator; no delegation",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+            },
+            "brief_text": {
+              "version": 1,
+              "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "f615f6de16e26b2476f929485a90fa952f5fea7f2d176161e4ca477fa1fa0894"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "1d1be3995b3676db16b0f34ab84b16ba41420ce5f4259b8196bbd92684cd3762"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+            }
+          }
+        }
+      ],
+      "output": null
+    },
+    "f007-audit": {
+      "id": "f007-audit",
+      "project_id": "FLAGSHIP-007",
+      "purpose": "Independent financial/causal/scoped integrity audit",
+      "role": "A3",
+      "actor": "f007-audit",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "brief_text": {
+          "version": 1,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        }
+      },
+      "context": [
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Exact required scope for independent audit",
+          "required": true,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Exact required scope for independent audit",
+          "required": true,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Exact required scope for independent audit",
+          "required": true,
+          "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "reason": "Exact required scope for independent audit",
+          "required": true,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        {
+          "path": "source-register.md",
+          "section": "FULL",
+          "reason": "Exact required scope for independent audit",
+          "required": true,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        },
+        {
+          "path": "ledger.json",
+          "section": "FULL",
+          "reason": "Exact required scope for independent audit",
+          "required": true,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "audit-report"
+      ],
+      "outputs": [
+        "audit-report"
+      ],
+      "acceptance_criteria": "Read full supplied actual scope; evidence-bound findings or limits; no favorable verdict required",
+      "limit_seconds": 450,
+      "stop_conditions": "450seconds; return PARTIAL if packet truncated or missing",
+      "failure_behavior": "Retain authentic output and receipt; no fabricated review",
+      "escalation": "Return gap to coordinator; no delegation",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+            },
+            "brief_text": {
+              "version": 1,
+              "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "f615f6de16e26b2476f929485a90fa952f5fea7f2d176161e4ca477fa1fa0894"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "1d1be3995b3676db16b0f34ab84b16ba41420ce5f4259b8196bbd92684cd3762"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+            }
+          }
+        }
+      ],
+      "output": null
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -398,11 +677,11 @@
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 0
+    "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "drafting",
-    "reason": "Substantive architecture and financial bridge checked before full script"
+    "stage": "review",
+    "reason": "Complete continuous nine-chapter draft frozen for fresh review; 6260 narration units"
   },
   "changes": [
     {
