@@ -1,0 +1,396 @@
+{
+  "actor": "author",
+  "kind": "self-review and stdlib arithmetic",
+  "script_sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060",
+  "ledger_sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26",
+  "narration_units_excluding_heading_and_fiction_note": 6327,
+  "fixed_estimator_units_per_minute": [
+    200,
+    240
+  ],
+  "estimated_minutes": [
+    26.36,
+    31.64
+  ],
+  "checks": [
+    {
+      "check": "Monthly data unchanged",
+      "result": "PASS",
+      "scope": "Final ledger corrects wording and exposes cost split only"
+    },
+    {
+      "check": "Whole cash bridge",
+      "result": "PASS",
+      "scope": "million VND, simulated 30 months"
+    },
+    {
+      "check": "Cash 2022-07",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2022-07",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2022-08",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2022-08",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2022-09",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2022-09",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2022-10",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2022-10",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2022-11",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2022-11",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2022-12",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2022-12",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-01",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-01",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-02",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-02",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-03",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-03",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-04",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-04",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-05",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-05",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-06",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-06",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-07",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-07",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-08",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-08",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-09",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-09",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-10",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-10",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-11",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-11",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2023-12",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2023-12",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-01",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-01",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-02",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-02",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-03",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-03",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-04",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-04",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-05",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-05",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-06",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-06",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-07",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-07",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-08",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-08",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-09",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-09",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-10",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-10",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-11",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-11",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cash 2024-12",
+      "result": "PASS",
+      "scope": "Month end only"
+    },
+    {
+      "check": "AR 2024-12",
+      "result": "PASS",
+      "scope": "Accepted fees, collections and receivable stock"
+    },
+    {
+      "check": "Cost decomposition 2022-07_to_2022-09",
+      "result": "PASS",
+      "scope": "Simulated allocation, no statutory/market assertion"
+    },
+    {
+      "check": "Cost decomposition 2022-10_to_2023-12",
+      "result": "PASS",
+      "scope": "Simulated allocation, no statutory/market assertion"
+    },
+    {
+      "check": "Cost decomposition 2024-01_to_2024-12",
+      "result": "PASS",
+      "scope": "Simulated allocation, no statutory/market assertion"
+    },
+    {
+      "check": "Q4 recovery cash",
+      "result": "PASS",
+      "scope": "Final C8: more than40; cash change, not profit"
+    },
+    {
+      "check": "Owner timing and sum",
+      "result": "PASS",
+      "scope": "Final C7 January2024; 2*6+16*8+12*10=260"
+    },
+    {
+      "check": "Personal reserve",
+      "result": "PASS",
+      "scope": "50 remaining, not company injection"
+    },
+    {
+      "check": "Capital allocation",
+      "result": "PASS",
+      "scope": "Initial capital and personal savings separated"
+    },
+    {
+      "check": "Draft preservation",
+      "result": "PASS",
+      "scope": "Frozen reviewed input unchanged"
+    },
+    {
+      "check": "Ten complete chapters",
+      "result": "PASS",
+      "scope": "Whole final structure and ending"
+    },
+    {
+      "check": "Legacy source wording removed",
+      "result": "PASS",
+      "scope": "IN03 narrow final wording; no cash inputs changed"
+    },
+    {
+      "check": "No conflicting payment timing",
+      "result": "PASS",
+      "scope": "IN01 final timing"
+    },
+    {
+      "check": "Physical vs unpaid",
+      "result": "PASS",
+      "scope": "IN02 wording separated from cash collection"
+    }
+  ],
+  "overall": "PASS_IN_SCOPE",
+  "not_run": [
+    "Measured read-aloud/listener test",
+    "Practitioner review of whole script",
+    "Historical statutory tax/payroll/compliance certification",
+    "Daily liquidity for 29 months outside June2023",
+    "Publication approval and human acceptance"
+  ],
+  "method_note": "Numeric checks replay declared simulation; author also reviewed changed passages against full authored draft and raw critique. Final recheck is self-review, not an independent final review."
+}

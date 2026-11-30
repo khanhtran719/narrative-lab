@@ -1,0 +1,55 @@
+{
+  "task_id": "f005-critic",
+  "actor": "f005-critic",
+  "attempt": 1,
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 186.583,
+  "start_epoch": 1796057279.663271,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "input_hashes": {
+    "skills/narrative-editorial-review/SKILL.md": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "projects/FLAGSHIP-005/brief.md": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c",
+    "projects/FLAGSHIP-005/draft-v1.md": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+  },
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+    },
+    "brief-prose": {
+      "version": 1,
+      "sha256": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+    }
+  },
+  "prompt_sha256": "a9d26ab02b0ae4b691a486e0f4274ed5d5e75b4ce48140af629d2de3d764869e",
+  "timeout_seconds": 450,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22d5b-2eaa-7840-849f-22e1aaad4ae4"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 40453,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17953,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac",
+  "read_scope": "Entire supplied script and prose brief; actual files listed in input_hashes.",
+  "contract_deviation": "Structured brief-v2.json was declared required FULL in task context but not included verbatim in packet. The complete prose brief was included. Coordinator checked semantic alignment; task remains PARTIAL rather than claiming complete context execution. Full-script independent review remains usable within supplied scope.",
+  "source_verification": "No independent web access by reviewer; no human evaluation."
+}

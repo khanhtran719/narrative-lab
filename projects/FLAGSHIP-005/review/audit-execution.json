@@ -1,0 +1,65 @@
+{
+  "task_id": "f005-audit",
+  "actor": "f005-audit",
+  "attempt": 1,
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 247.15,
+  "start_epoch": 1796057283.705647,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "input_hashes": {
+    "skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "projects/FLAGSHIP-005/brief.md": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c",
+    "projects/FLAGSHIP-005/draft-v1.md": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c",
+    "projects/FLAGSHIP-005/research.md": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a",
+    "projects/FLAGSHIP-005/source-register.md": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062",
+    "projects/FLAGSHIP-005/ledger.json": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+  },
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+    }
+  },
+  "prompt_sha256": "2efe8c781249dcd6573776f53bb9476b29fdf5bfdb191256b9c3528a99330e00",
+  "timeout_seconds": 450,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22d5b-3cf8-7171-b1c9-743ff49b7f69"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 49582,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 25125,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "d1122cd4e4a1cd4ae710dfe8104359f5a891a1900be6731a51a89baa56e76722",
+  "read_scope": "Entire supplied script and prose brief; actual files listed in input_hashes.",
+  "contract_deviation": "Structured brief-v2.json was declared required FULL in task context but not included verbatim in packet. The complete prose brief was included. Coordinator checked semantic alignment; task remains PARTIAL rather than claiming complete context execution. Full-script independent review remains usable within supplied scope.",
+  "source_verification": "No independent web access by reviewer; no human evaluation."
+}

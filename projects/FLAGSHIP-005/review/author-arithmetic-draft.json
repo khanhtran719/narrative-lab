@@ -1,0 +1,23 @@
+{
+  "method": "Author Python stdlib recalculation from stored monthly rows; stock-flow and June event bridge; not runtime engineering tests",
+  "errors": [],
+  "rows": 30,
+  "minimum_month_end_cash": 69.4,
+  "minimum_june_event_cash": 169.8,
+  "june_close": 169.8,
+  "all_cash_to_end": 175.2,
+  "owner_work_cash": 260,
+  "revenue_minus_receipts": 30,
+  "draft_narration_units": 6150,
+  "estimated_minutes": [
+    25.62,
+    30.75
+  ],
+  "draft_sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c",
+  "ledger_sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8",
+  "limits": [
+    "No field prices or statutory tax validation",
+    "Other 29 months have monthly resolution only",
+    "No resale value, economic profit, audience listening or human acceptance"
+  ]
+}

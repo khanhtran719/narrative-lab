@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-005",
   "mode": "live",
-  "revision": 19,
+  "revision": 48,
   "profile": "deep",
-  "stage": "review",
+  "stage": "human_acceptance",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -245,6 +245,144 @@
         }
       },
       "history": []
+    },
+    "critic-raw": {
+      "path": "review/critic-raw.md",
+      "kind": "evidence",
+      "owner": "f005-critic",
+      "version": 1,
+      "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "critic-execution": {
+      "path": "review/critic-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6dd972c97f17652844569eebbdc83cf0f9428fb68c7d318cdc5f23803ec1949e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-raw": {
+      "path": "review/audit-raw.md",
+      "kind": "evidence",
+      "owner": "f005-audit",
+      "version": 1,
+      "sha256": "d1122cd4e4a1cd4ae710dfe8104359f5a891a1900be6731a51a89baa56e76722",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-execution": {
+      "path": "review/audit-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7699a7bc4308e9c29cb2d3d21064033d24d87d88ec2272d6a86f9ad4ee80c73b",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger-final": {
+      "path": "ledger-final.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        }
+      },
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger-final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+        }
+      },
+      "history": []
+    },
+    "revision": {
+      "path": "revision-log.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final-verification": {
+      "path": "review/final-verification.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final-integrity": {
+      "path": "review/final-integrity.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
     }
   },
   "tasks": {
@@ -300,7 +438,7 @@
       "stop_conditions": "450 second timeout; return PARTIAL if incomplete; no tool calls or delegation",
       "failure_behavior": "Preserve real output and execution receipt; no fabricated independent review",
       "escalation": "Coordinator reconciles material uncertainty within author revision; no external communication",
-      "status": "RUNNING",
+      "status": "CANCELLED",
       "attempts": [
         {
           "attempt": 1,
@@ -342,10 +480,70 @@
               "version": 1,
               "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
             }
+          },
+          "output": {
+            "status": "PARTIAL",
+            "scope": "Actual full-script review completed; contract context deviation retained",
+            "evidence": [
+              "critic-raw",
+              "critic-execution"
+            ],
+            "gaps": [
+              "Required structured JSON brief was not included verbatim; full prose brief was supplied"
+            ],
+            "unresolved": [],
+            "next_action": "Use completed critique within supplied scope; coordinator checked structured/prose brief equivalence. No silent context-complete claim.",
+            "evidence_inputs": {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+              },
+              "critic-execution": {
+                "version": 1,
+                "sha256": "6dd972c97f17652844569eebbdc83cf0f9428fb68c7d318cdc5f23803ec1949e"
+              }
+            },
+            "actual_outputs": {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+              }
+            }
           }
         }
       ],
-      "output": null
+      "output": {
+        "status": "PARTIAL",
+        "scope": "Actual full-script review completed; contract context deviation retained",
+        "evidence": [
+          "critic-raw",
+          "critic-execution"
+        ],
+        "gaps": [
+          "Required structured JSON brief was not included verbatim; full prose brief was supplied"
+        ],
+        "unresolved": [],
+        "next_action": "Use completed critique within supplied scope; coordinator checked structured/prose brief equivalence. No silent context-complete claim.",
+        "evidence_inputs": {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+          },
+          "critic-execution": {
+            "version": 1,
+            "sha256": "6dd972c97f17652844569eebbdc83cf0f9428fb68c7d318cdc5f23803ec1949e"
+          }
+        },
+        "actual_outputs": {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+          }
+        }
+      },
+      "retirement": {
+        "reason": "Review deliverable sufficient for bounded G3/S4; missing verbatim machine brief has no material difference from prose brief; preserve deviation rather than repeat full review."
+      }
     },
     "f005-audit": {
       "id": "f005-audit",
@@ -419,7 +617,7 @@
       "stop_conditions": "450 second timeout; return PARTIAL if incomplete; no tool calls or delegation",
       "failure_behavior": "Preserve real output and execution receipt; no fabricated independent review",
       "escalation": "Coordinator reconciles material uncertainty within author revision; no external communication",
-      "status": "RUNNING",
+      "status": "CANCELLED",
       "attempts": [
         {
           "attempt": 1,
@@ -461,10 +659,70 @@
               "version": 1,
               "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
             }
+          },
+          "output": {
+            "status": "PARTIAL",
+            "scope": "Actual full-script review completed; contract context deviation retained",
+            "evidence": [
+              "audit-raw",
+              "audit-execution"
+            ],
+            "gaps": [
+              "Required structured JSON brief was not included verbatim; full prose brief was supplied"
+            ],
+            "unresolved": [],
+            "next_action": "Use completed critique within supplied scope; coordinator checked structured/prose brief equivalence. No silent context-complete claim.",
+            "evidence_inputs": {
+              "audit-raw": {
+                "version": 1,
+                "sha256": "d1122cd4e4a1cd4ae710dfe8104359f5a891a1900be6731a51a89baa56e76722"
+              },
+              "audit-execution": {
+                "version": 1,
+                "sha256": "7699a7bc4308e9c29cb2d3d21064033d24d87d88ec2272d6a86f9ad4ee80c73b"
+              }
+            },
+            "actual_outputs": {
+              "audit-raw": {
+                "version": 1,
+                "sha256": "d1122cd4e4a1cd4ae710dfe8104359f5a891a1900be6731a51a89baa56e76722"
+              }
+            }
           }
         }
       ],
-      "output": null
+      "output": {
+        "status": "PARTIAL",
+        "scope": "Actual full-script review completed; contract context deviation retained",
+        "evidence": [
+          "audit-raw",
+          "audit-execution"
+        ],
+        "gaps": [
+          "Required structured JSON brief was not included verbatim; full prose brief was supplied"
+        ],
+        "unresolved": [],
+        "next_action": "Use completed critique within supplied scope; coordinator checked structured/prose brief equivalence. No silent context-complete claim.",
+        "evidence_inputs": {
+          "audit-raw": {
+            "version": 1,
+            "sha256": "d1122cd4e4a1cd4ae710dfe8104359f5a891a1900be6731a51a89baa56e76722"
+          },
+          "audit-execution": {
+            "version": 1,
+            "sha256": "7699a7bc4308e9c29cb2d3d21064033d24d87d88ec2272d6a86f9ad4ee80c73b"
+          }
+        },
+        "actual_outputs": {
+          "audit-raw": {
+            "version": 1,
+            "sha256": "d1122cd4e4a1cd4ae710dfe8104359f5a891a1900be6731a51a89baa56e76722"
+          }
+        }
+      },
+      "retirement": {
+        "reason": "Review deliverable sufficient for bounded G3/S4; missing verbatim machine brief has no material difference from prose brief; preserve deviation rather than repeat full review."
+      }
     }
   },
   "evidence": [
@@ -602,9 +860,453 @@
         "version": 1,
         "sha256": "dc63b93ca0941aad1203ccbbba5c5ae4f85ad0d8692a00ff414b309e67e41853"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "f005-critic",
+      "execution_id": "01a22d5b-2eaa-7840-849f-22e1aaad4ae4",
+      "report": "critic-raw",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+        }
+      },
+      "scope": "Independent fresh context, all ten chapters and complete prose brief; no prior verdict or desired score",
+      "limitations": "AI textual review; no listener data, ledger or original-source read by critic; structured JSON context omission recorded in execution receipt",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Paid trial distinguishes sample skill from group production",
+          "Rework creates lost future slot",
+          "Thu has legitimate income interests",
+          "Ending leaves capacity negotiation open"
+        ],
+        "findings": [
+          {
+            "id": "F005-ED-01",
+            "severity": "Major",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Missing recurring-cost anchor at cash trough and recovery",
+            "locator": "draft-v1 C7–C8"
+          },
+          {
+            "id": "F005-ED-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Explanatory caveats duplicate the scenes",
+            "locator": "draft-v1 C4/C6/C9"
+          }
+        ],
+        "disposition": "Author to revise ED01/02 and audit findings once; COMPLETE critique is not final approval",
+        "execution_receipt": {
+          "critic-execution": {
+            "version": 1,
+            "sha256": "6dd972c97f17652844569eebbdc83cf0f9428fb68c7d318cdc5f23803ec1949e"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "f005-author-final-recheck",
+      "report": "final-integrity",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+        },
+        "final-verification": {
+          "version": 1,
+          "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316"
+        },
+        "revision": {
+          "version": 1,
+          "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+        }
+      },
+      "scope": "Current final; revised financial statements, chronology, simulation/source boundaries, editorial dispositions and linked model",
+      "limitations": "Self-review after independent draft critique; no human/listener/practitioner validation, no comprehensive legal certification, daily liquidity outside June2023 not run",
+      "result": "PASS",
+      "details": {
+        "rechecks": "74 bounded structural/arithmetic assertions in final-verification plus author textual claim review. IN01/02/03 changed or clarified, no numeric rescue. ED01/02 addressed. Frozen draft unchanged.",
+        "claims": "Eight nonlegal source origins; scoped fictional contracts and all model inputs labelled simulation. Final does not claim accounting/economic profit, actual market prices or statutory rates.",
+        "limits": "Cash stock-flow consistency and textual causal coherence only. IN04 acknowledged NOT RUN. Raw model request differs from attested serving identity. Structured brief packet omission retained, tasks not falsely called contract-complete."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "F005-ED-01",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Missing recurring-cost anchor at cash trough and recovery",
+      "locator": "draft-v1 C7–C8",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C7 names65 labor/6rent against69.4 cash; C8 Q4 cash rise41.8 traced, no profit claim.",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21"
+          },
+          "final-verification": {
+            "version": 1,
+            "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F005-ED-01",
+          "severity": "Major",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Missing recurring-cost anchor at cash trough and recovery",
+          "locator": "draft-v1 C7–C8",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F005-ED-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Explanatory caveats duplicate the scenes",
+      "locator": "draft-v1 C4/C6/C9",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Removed overexplaining caveats C4/C6/C9 while retaining fact/fiction and cash distinctions.",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21"
+          },
+          "final-verification": {
+            "version": 1,
+            "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F005-ED-02",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Explanatory caveats duplicate the scenes",
+          "locator": "draft-v1 C4/C6/C9",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "7dc352bfadb8b4a4038aff12330b444f551053bf7fa4199e5e67c2c09a2bf3ac"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F005-IN-01",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Owner payment timing contradicts ledger",
+      "disposition": "resolved",
+      "origins": [],
+      "resolution": {
+        "changed_or_removed_claim": "Final C7 raises owner work pay from January2024, not after midyear; original draft preserved as history.",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21"
+          },
+          "final-verification": {
+            "version": 1,
+            "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F005-IN-01",
+          "severity": "Major",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Owner payment timing contradicts ledger",
+          "disposition": "acknowledged",
+          "origins": []
+        }
+      ]
+    },
+    {
+      "id": "F005-IN-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "ledger"
+      ],
+      "summary": "Inventory note conflates unpaid with unaccepted shipments",
+      "disposition": "resolved",
+      "origins": [],
+      "resolution": {
+        "changed_or_removed_claim": "ledger-final inventory note distinguishes no unaccepted physical work from AR30. Original ledger preserved as draft input.",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21"
+          },
+          "final-verification": {
+            "version": 1,
+            "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+          }
+        },
+        "rechecked": {
+          "ledger": {
+            "version": 1,
+            "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F005-IN-02",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "ledger"
+          ],
+          "summary": "Inventory note conflates unpaid with unaccepted shipments",
+          "disposition": "acknowledged",
+          "origins": []
+        }
+      ]
+    },
+    {
+      "id": "F005-IN-03",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Equipment source described as accumulated trading cash without sufficient bridge",
+      "disposition": "resolved",
+      "origins": [],
+      "resolution": {
+        "changed_or_removed_claim": "Final C4 replaces accumulated-earned-money assertion with operating fund including initial capital. This removes the material source-of-funds ambiguity; reviewed draft remains historical.",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "5608ba50a3df160a2cb39ec29946276da2671f9263ff935ee609492133825f21"
+          },
+          "final-verification": {
+            "version": 1,
+            "sha256": "8bfeda5bb2e3f66d9e572b599cb73375eccef9053ae3e1fb8e30305cfc3dd316"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "df082714697f5678fe97d1378703db2814cbe8fe7fbf32808db5061c63258d26"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F005-IN-03",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Equipment source described as accumulated trading cash without sufficient bridge",
+          "disposition": "acknowledged",
+          "origins": []
+        }
+      ]
+    },
+    {
+      "id": "F005-IN-04",
+      "severity": "Minor",
+      "confirmed": false,
+      "material_hold": false,
+      "affected": [
+        "ledger"
+      ],
+      "summary": "Daily liquidity outside June not checked",
+      "disposition": "acknowledged",
+      "origins": [],
+      "history": []
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
@@ -613,8 +1315,8 @@
     "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "Whole 6284-unit draft frozen for fresh independent critique"
+    "stage": "human_acceptance",
+    "reason": "G4 scoped pass; deliver current final to user. G5 stays pending, no inferred acceptance."
   },
   "changes": [
     {
