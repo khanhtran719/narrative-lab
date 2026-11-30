@@ -1,6 +1,6 @@
 # Narrative Lab foundation — experimental
 
-Điểm vào cho coordinator trong repository. Có intake/routing, task và artifact contracts, state checks và resume. **Chưa có executable S1–S4 hoặc pipeline tự viết kịch bản.** Với một yêu cầu mới, đọc [core identity](core-identity.md) và [intake/context](intake-and-context.md); chỉ nạp [contracts](contracts.md) khi bắt đầu task/state. Người dùng không phải điền một form lớn.
+Điểm vào cho coordinator trong repository. Có intake/routing, task và artifact contracts, state checks và resume. **Có S3/S4 experimental repo-local; S1/S2 và pipeline tự viết kịch bản chưa triển khai.** Với một yêu cầu mới, đọc [core identity](core-identity.md) và [intake/context](intake-and-context.md); chỉ nạp [contracts](contracts.md) khi bắt đầu task/state. Người dùng không phải điền một form lớn.
 
 Ví dụ: “Viết kịch bản khoảng 30 phút về kinh tế của một xưởng may nhỏ.” Coordinator ghi brief ngắn: phần user đã cho, default, assumption và câu hỏi trọng yếu. Nếu địa phương/thời kỳ chưa rõ, vẫn chuẩn bị câu hỏi nghề; không xác nhận luật áp dụng. Giữ ambition/vision/experience gap. Chưa có research/draft thì readiness là chưa đủ, không tạo success giả.
 
@@ -31,3 +31,14 @@ python3 tests/foundation/walkthrough.py /private/tmp/narrative-walkthrough
 Phase 03.1 không thay standards/rubrics cũ. Foundation là công cụ hỗ trợ coordinator đáng tin cậy; không chống người có quyền ghi repo cố tình giả receipt. Read-only role instruction không là sandbox; cần runtime denial đã quan sát nếu muốn claim enforcement.
 
 Hardening dùng schema 2; state v1 fail closed, xem [compatibility policy](contracts.md#schema-compatibility--hardening-patch). Task acceptance cần receipt JSON mới bind task/attempt/inputs/outputs; retire và replacement giữ attempts/budget. [Báo cáo hardening](../docs/phase-03.1-hardening-report.md) lưu bằng chứng mới; không thay receipts lịch sử. Walkthrough hiện hành dùng schema 2 và dừng tại G5 PENDING.
+
+
+## Editorial & Integrity — Phase 03.2
+
+- [S3 — narrative-editorial-review](../skills/narrative-editorial-review/SKILL.md): reviewer độc lập đọc toàn script, giữ strengths, trả findings gắn version/hash. Đây là skill được coordinator nạp bằng đường dẫn, không tự cài global hay tự dispatch.
+- [S4 — narrative-integrity-audit](../skills/narrative-integrity-audit/SKILL.md): audit claim/chronology/financial và phạm vi nguồn; dùng [ledger helper contract](integrity-contract.md) khi cơ chế phù hợp. CLI chỉ kiểm số học mô phỏng, không tự cấp G4.
+- [Ca thử và evidence](../tests/editorial/README.md), [bàn giao](../docs/phase-03.2-final-report.md). Stage/gate/state tiếp tục dùng foundation schema 2; không có orchestrator mới. Human acceptance vẫn cần người thật trên phiên bản hiện hành.
+
+`python3 -m unittest discover -s tests/editorial -p 'test_*.py' -v`
+
+Ví dụ `python3 studio/integrity.py tests/editorial/fixtures/timing-ledger.json` chủ ý exit 1: tiền cuối kỳ dương nhưng đã thiếu 40 ở ngày thanh toán. Đây là fixture lỗi, không lỗi runner.

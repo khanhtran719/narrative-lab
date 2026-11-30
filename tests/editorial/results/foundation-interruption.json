@@ -1,0 +1,22 @@
+{
+  "outcome": "FAILED_CONNECTION",
+  "exit_code": 1,
+  "elapsed_seconds": 248.946530292,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "studio/foundation.py": "78a6b425e0b87772eff4cf8e72d927231014715b01cb5a546c8b3eee391c8553",
+    "studio/contracts.md": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "tests/foundation/test_state.py": "011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "tests/foundation/test_hardening.py": "e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a",
+    "tests/foundation/walkthrough.py": "fd75f73f93b7f53c8aca82bae1582d960024635cfb27b7b06ab929a824e3b46a",
+    "tests/foundation/verify_hardening.py": "fd97564e9b9c250223fd1cc530f019621a9c15e6d6ec4870b8f1b5ffea23faee",
+    "studio/README.md": "c66431b1cbba1a0f7189305e91c586601b2f9c93124728cd9aa2c0d2ba662612",
+    "studio/skill-contracts.md": "5c27bcad2422123a7ea0076a57af7f252cdc5e7cfa98fe9ef25ff53976472a44"
+  },
+  "prompt_sha256": "1584b55ec01f9eddbc533dd9bc9f83a404b1ba53c925f1bc4e9c2fb814f64ab0",
+  "runner_label_note": "old runner labeled process completion COMPLETED despite nonzero exit; no review verdict exists",
+  "error": "Connection interrupted after request accepted; turn.failed; no final verdict.",
+  "historical_review_status": "PARTIAL remains; no full foundation closure"
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "four successful independent CLI executions only; excludes parent session and interrupted foundation run",
+  "usage_fields_summed_as_reported": {
+    "input_tokens": 143255,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 62594,
+    "reasoning_output_tokens": 0
+  },
+  "elapsed_seconds_sum": 624.2789317930001,
+  "cost": null,
+  "serving_model_verified": false,
+  "requested": "gpt-6-astra / ultra / priority",
+  "not_claimed": "end-to-end cost or elapsed wall time; S3 and S4 partly concurrent"
+}

@@ -1,0 +1,38 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 147.168865667,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "studio/integrity-contract.md": "44d394ad294d9935b1840df65f2e2cc5fd5e5b342b1713508b8fe2602988985a",
+    "tests/editorial/fixtures/integrity-input.md": "323bf90d4a0a73538fb4b815628ae183ed1c8c090ec9fd2df6a7bc8508bbf5cf",
+    "tests/editorial/fixtures/timing-ledger.json": "0757e7fb55575b20f54c4f7ad076844a2cbb4d63333298cf6a0241797cfa80dc"
+  },
+  "prompt_sha256": "b23bc64f713a7f72ef2f8ad48a0cd9d178321985f7722567f1da373bb558f77e",
+  "runtime_sha256": "3c74314b0ab4ae4911474d176a84737bcdd9e8ab189cf424efbfa83dafeab04a",
+  "execution_ids": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22c02-cf06-7952-94ac-b3c50bb2a16b"
+    }
+  ],
+  "usage": [
+    {
+      "input_tokens": 33303,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 11042,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "serving_identity": "unverified; requested settings are not serving telemetry",
+  "cost": "not supplied by runtime",
+  "assignment": "Bounded independent skill forward-test; author coordinator, your execution is separate. No filesystem changes. Requested model override gpt-6-astra/ultra/priority.\nAct as a fresh independent S4/A3 integrity auditor. Use supplied skill for the actual six claim passages in I1. Sources are explicitly fictional, not real laws. All raw required artifacts are supplied. No desired verdict. Do not run tools, browse or delegate. Independently calculate the supplied simple ledger, record scope/status/evidence/limitations for every claim. Output Vietnamese, max 1500 words. Do not invent missing transactions or authority.",
+  "output_sha256": "b6199d2159723ab60d815b317f01312c49bc58281af1c0a1ea409319b38ef933",
+  "input_delivery": "complete files embedded verbatim with sha256, in input_hashes insertion order; no coordinator oracle"
+}

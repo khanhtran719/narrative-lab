@@ -1,0 +1,35 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 134.066670042,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-editorial-review/SKILL.md": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "tests/editorial/fixtures/editorial-input.md": "7a8f9d2500fd2e821a9eccfa18ea584fbdc558e5bb712b96504b612627de45cb"
+  },
+  "prompt_sha256": "366f8018e8325a1952d4430c2d6b691ac5248b09fc54897b116ac6b307df0213",
+  "runtime_sha256": "1a38dc0b88f84b5b57f429149dc45345cfa37b048b0e639565426223c0ef8221",
+  "execution_ids": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22c02-67a8-7c91-8a3c-7bcb6f06e53b"
+    }
+  ],
+  "usage": [
+    {
+      "input_tokens": 30359,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 12868,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "serving_identity": "unverified; requested settings are not serving telemetry",
+  "cost": "not supplied by runtime",
+  "assignment": "Bounded independent skill forward-test; author coordinator, your execution is separate. No filesystem changes. Requested model override gpt-6-astra/ultra/priority.\nAct as a fresh independent S3/A2 editorial critic. Use the supplied skill to fulfill the three requests E1/E2/E3. These short scripts are complete as stated. Do not inspect author notes, coordinator oracles or previous reviews. No desired verdict. All needed text is embedded; do not run tools or delegate. Give specific strengths, findings, read scope and limitations. Distinguish COMPLETE review from resolution. Output in Vietnamese, max 1800 words. Do not rewrite the scripts.",
+  "output_sha256": "631aff4e031897692900e1de6e971f14c0066bfdc091e96fab1ff07b487f3a70",
+  "input_delivery": "complete files embedded verbatim with sha256, in input_hashes insertion order; no coordinator oracle"
+}

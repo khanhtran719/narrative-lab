@@ -21,3 +21,8 @@
 ## Current authorization — Phase 03.1
 
 The user has authorized Foundation & Orchestration Engineering on baseline `75394888fd172c10b2e97e7cd0137df7fd62fa4f`. Earlier phase stop rules above are historical, not a revocation of this authorization. For current intake/routing/state work, begin at [studio/README.md](studio/README.md) and load only task-relevant context. Preserve all baseline artifacts except this scoped entrypoint append. No full S1–S4, production agents/skills, new flagship or global configuration changes. Stop after Phase 03.1 handover; Phase 03.2 Editorial & Integrity Engineering requires the user’s next decision.
+
+
+## Current authorization — Phase 03.2
+
+The user subsequently authorized “Hoàn thành phase 03.2 luôn đi”. Phase 03.2 implements **S3 Editorial & S4 Integrity Engineering** on `026da1b1d7df1d8535fa00192732b2760ad024fb`; the 03.1 stop above is historical. Use the two experimental repository-local skills linked from [studio](studio/README.md). No production admission, global install/config changes, S1/S2 implementation, new flagship or automatic Phase 03.3. Preserve baseline artifacts; this scoped entrypoint append and studio navigation updates are the only historical document exceptions. Stop after 03.2 verification and handover.

@@ -1,6 +1,6 @@
-# S1–S4 — implementation contracts, not installed skills
+# S1–S4 — implementation contracts
 
-Use [task/output/state contracts](contracts.md). Preconditions are substantive as well as structural; a JSON PASS cannot replace evidence reading. No new SKILL.md, wrapper, model configuration or production admission. Canonical standards stay linked, not copied into every module.
+Use [task/output/state contracts](contracts.md). Preconditions are substantive as well as structural; a JSON PASS cannot replace evidence reading. Phase 03.1 defined these contracts without SKILL.md implementation. Phase 03.2 now supplies experimental repo-local S3/S4; no model configuration or production admission. Canonical standards stay linked, not copied into every module.
 
 |Bundle|Trigger / responsibility|Preconditions / inputs|Output / acceptance|Context / failure / deferred tests|
 |---|---|---|---|---|
@@ -21,4 +21,9 @@ Use [task/output/state contracts](contracts.md). Preconditions are substantive a
 |Immersive narration|N4|Outline/evidence → actual prose, perspective constraints, rhythm|
 |Open ending|N6/N5 when money matters|Whole journey → concrete gains/costs/options, no forced moral|
 
-These are selective sections of one responsibility, not seven production skills. Do not load all for a local line correction. S3 needs full script regardless of packet size. Domain skills and quality evaluation remain deferred; the foundation establishes transport/ownership/version behavior only.
+These are selective sections of one responsibility, not seven production skills. Do not load all for a local line correction. S3 needs full script regardless of packet size. S1/S2 and domain skills remain deferred; the foundation establishes transport/ownership/version behavior only. S3/S4 forward-test evidence is separate from these transport checks.
+
+
+## Phase 03.2 implementations
+
+[S3](../skills/narrative-editorial-review/SKILL.md) and [S4](../skills/narrative-integrity-audit/SKILL.md) implement the corresponding procedures above. No installation or autonomous dispatch. The earlier table's “Deferred” examples are original intended probes: see [current results](../tests/editorial/results/adjudication.md) for what was actually exercised, and limits still open. Claim-by-claim NOT RUN is preserved in raw audit; foundation only accepts PASS/HOLD/FAIL gate decisions, so a material NOT RUN maps to gate HOLD/PENDING, never to an invented PASS.

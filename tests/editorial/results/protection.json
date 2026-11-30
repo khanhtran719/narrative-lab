@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "baseline": "026da1b1d7df1d8535fa00192732b2760ad024fb",
+  "baseline_files": 469,
+  "unchanged_count": 466,
+  "exceptions": {
+    "AGENTS.md": "append current user authorization",
+    "studio/README.md": "link implemented experimental S3/S4",
+    "studio/skill-contracts.md": "mark current S3/S4 scope, preserve prior contract"
+  },
+  "unexpected_changes": [],
+  "links_checked": 62,
+  "errors": [],
+  "skill_check_scope": "local scalar frontmatter/names/links only; bundled PyYAML validator unavailable; behavioral evidence separate",
+  "global_files_compared": 83,
+  "global_changes": [],
+  "global_scope": "83 enumerated config/instruction/skill files from prior snapshot; not all runtime state"
+}

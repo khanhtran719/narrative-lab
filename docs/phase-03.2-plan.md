@@ -18,3 +18,7 @@ Risk HIGH cho false integrity PASS; MEDIUM cho overflag biên tập. Oracle: EDR
 |Invalid inputs / historical preservation|Shape/unknown operations fail closed, no mutation; scripts/standards/results frozen|Filesystem + all baseline hashes|suite + protection receipt|
 
 Dừng ở bàn giao 03.2, human acceptance do người dùng. Model/config/usage chỉ ghi theo evidence runtime; requested Astra/ultra/priority không là serving identity. Không thay benchmark hoặc claim validated từ một lượt smoke.
+
+## Disposition khi kết thúc
+
+03.2 hoàn tất phạm vi experimental ở [báo cáo](phase-03.2-final-report.md). Lượt full foundation closure bị ngắt; không xem đây là verdict. Review kế tiếp giới hạn ở code mới và HR1/HR2 excerpts, xác nhận hai lỗi mới và kiểm lại sửa đổi. Full foundation review vẫn PARTIAL; không sửa lịch sử để gọi nó complete. Hai independent forward tests + deterministic/integration checks là evidence trực tiếp của S3/S4 trong phase này.

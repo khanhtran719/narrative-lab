@@ -1,0 +1,30 @@
+test_caller_decimal_context_cannot_change_result (test_contract.LedgerContractTests) ... FAIL
+test_cli_exit_status_and_never_rewrites_input (test_contract.LedgerContractTests) ... ok
+test_decimal_arithmetic_matches_integer_cents (test_contract.LedgerContractTests) ... ok
+test_deep_json_returns_blocked_without_traceback (test_contract.LedgerContractTests) ... FAIL
+test_strict_shapes_precision_and_unknown_inputs (test_contract.LedgerContractTests) ... ok
+test_zero_and_upper_precision_no_rounding (test_contract.LedgerContractTests) ... ok
+
+======================================================================
+FAIL: test_caller_decimal_context_cannot_change_result (test_contract.LedgerContractTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REPO/tests/editorial/test_contract.py", line 58, in test_caller_decimal_context_cannot_change_result
+    self.assertEqual('21',result['balances']['cash'])
+AssertionError: '21' != 'Infinity'
+- 21
++ Infinity
+
+
+======================================================================
+FAIL: test_deep_json_returns_blocked_without_traceback (test_contract.LedgerContractTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "REPO/tests/editorial/test_contract.py", line 69, in test_deep_json_returns_blocked_without_traceback
+    self.assertEqual(2,run.returncode)
+AssertionError: 2 != 1
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.164s
+
+FAILED (failures=2)
