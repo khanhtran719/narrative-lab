@@ -22,3 +22,9 @@ Thiết kế trước draft; mọi diễn biến **SIMULATION**. Timeline: vào 
 - Muốn một chỗ của mình J2/J3 → cuối vẫn thuê trọ, có tiệm sống được trong tháng đã kể. Không đổi mục tiêu thành giàu nhanh rồi cho thắng.
 
 Các nhân vật phụ có quyền riêng: Phượng giữ công thức của tiệm và không cấp vốn; Thu phải giữ giá suất ăn và quy trình chi trả; Mai muốn giờ/công rõ, được có sáng kiến; người làm lò cần lịch sản xuất, không chỉ lời hứa mua. Không dùng động cơ nhà cung cấp hay khách mà Hạnh không thể biết.
+
+## Đối chiếu actual final
+
+J1=F01–09; J2=F10–14; J3=F15–20; J4=F21–26; J5=F27–36; J6=F37–44; J7=F45–54; J8=F55–59. Trong actual prose, J5/J6 diễn ra liên tiếp sau khi nhận đơn ở tháng bán thứ ba; **không có mốc xác nhận J6 là tháng4 hay J7 bắt đầu tháng5** như budget thiết kế ở bảng trên. Chỉ các mốc10tháng học việc,2tuần chuẩn bị và tháng bán1/3/8 là canon thời gian tường minh. Phần phục hồi có hơn một tháng thử nguồn khách rồi lược đến tháng8; không gán doanh số hằng tháng vào khoảng lược ấy.
+
+Targeted revision dùng lại mong muốn bếp riêng F09 ở lựa chọn F38–39; Mai đòi đủ buổi F45–47 và vẫn được trả ở F52; thất bại giữ khách có dư âm chứ không reset sau mỗi chương. Gold reference là định hướng phương pháp nối hành trình, không oracle xác nhận pilot tạo trải nghiệm tương đương.

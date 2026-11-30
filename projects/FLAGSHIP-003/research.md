@@ -36,4 +36,21 @@ Toàn bộ Hạnh, cô Phượng, Mai, chị Thu, địa điểm, đối thoại
 
 Không mô tả thuế suất, thủ tục bắt buộc hay phí pháp lý cụ thể vì không có địa điểm/năm để kiểm. Nhân vật hoàn thành việc đăng ký/thuế/điều kiện an toàn với hỗ trợ địa phương trước mở bán; đây là tình tiết fiction, không xác nhận danh mục nghĩa vụ đã đầy đủ. Tiền tạm giữ cho thuế/nghĩa vụ được tách khỏi kết quả khả dụng; số tạm giữ không được gọi là thuế thực phải nộp.
 
-Gap còn lại: chưa có thợ bán bánh đọc soát, chưa kiểm năng suất/ca làm thực, độ ngon/giòn và mức lương, không có chuỗi hóa đơn. Vì vậy kết cục tài chính chỉ của mô hình; không tuyên bố hoàn vốn toàn bộ hoặc chất lượng xuất bản. Review fact/consistency sẽ ghi sau actual draft và final ở cuối file này.
+Gap còn lại: chưa có thợ bán bánh đọc soát, chưa kiểm năng suất/ca làm thực, độ ngon/giòn và mức lương, không có chuỗi hóa đơn. Vì vậy kết cục tài chính chỉ của mô hình; không tuyên bố hoàn vốn toàn bộ hoặc chất lượng xuất bản.
+
+## Fact & consistency review — coordinator, sau targeted revision
+
+Đây là **self-review có phép kiểm**, không phải independent editorial review ở [file riêng](editorial-review.md). Locator `F` đếm paragraph thân bài final, bỏ title/disclaimer và tính cả paragraph thoại. Không nhận claim “mọi factual detail đúng ngoài đời”. Nguồn đã mở ở trên; không cần gọi một lượt search trùng để giả có xác minh độc lập.
+
+|Phần kiểm|Kết quả và oracle|Giới hạn|
+|---|---|---|
+|Tiền gốc, tích lũy, chia vốn; F03/14/16/18/20|28 + 10×3,5 =63 triệu; 18 sinh hoạt +45 tiệm. 45=8cọc+12thiết bị+6sửa/biển+2tồn đầu+3chuẩn bị+14tiền mở bán. Đối chiếu `origin/foundation` ledger.|Giá và tốc độ tích lũy do tác giả đặt; tiền cọc không là chi phí tháng; tháng đầu thuê trả từ14triệu, không tính hai lần.|
+|Tháng bán đầu; F21/26|1.560×22.000=34,32triệu thu; trừ17,16đầu vào,0,78hao hụt,6vận hành,5rút và0,7giữ cho nghĩa vụ →4,68triệu tiền tự do tăng. Vì vậy rút5triệu sau trả thuê4triệu trong6triệu không gây âm tiền theo cửa sổ này.|Không suy lợi nhuận sau công chủ/thuế thật; tháng1 không có Mai.|
+|Tuần hàng chậm tiền; F37–40|5×50×20.000=5triệu. 250×11.000+0,5triệu công tăng thêm+0,25giao=3,5triệu đã ứng. Thu đủ sau7ngày; kỳ sau tạm dừng. Không bad debt, không dòng khoản phải thu tăng vô hạn.|Con số3,5triệu không gồm toàn chi phí chung của tiệm; phần1,5triệu không gọi là lãi ròng. F38 là cân nhắc tiền cho kỳ kế, không một giao dịch đã nhận.|
+|Phòng trọ; F38–39|Gần6triệu là offer cọc/chuyển đồ bị từ chối; quỹ18triệu còn riêng trong canon, không đưa6triệu vào chi phí tiệm.|Đây là đánh đổi tự chọn giữ khoảng an toàn, không bằng chứng không đủ tiền thuê phòng hoặc bị cưỡng ép. Không có sổ cá nhân tháng2–7 để đối soát số dư18triệu; giữ nó là assumption, không gọi VERIFIED.|
+|Chuyến vỏ; F24/51|40mua−28đặt chắc−3dư=9bán lẻ.12ổ đầu cơ bán được9; quyết định có phần rủi ro. Các số của lần thử không phải mix tháng8.|Điều kiện40ổ của lò là SIMULATION. Chất lượng bánh sau chờ ở F32–34 chỉ là cảm nhận của nhân vật.|
+|Tháng8; F55–56|1.800×22.000+600×20.000=51,6triệu. Trừ26,4đầu vào+0,6hao hụt+4,2công Mai+0,6giao+6vận hành=13,8; giữ1cho nghĩa vụ và0,5thiết bị, rút7 →5,3triệu tự do tăng. Phù hợp “hơn51triệu” và “hơn5triệu”.|Không hoàn vốn: thiếu toàn bộ giao dịch tháng2–7; reserve không là thuế chính xác hoặc khấu hao kế toán; rút7triệu không định giá toàn công chủ.|
+|Chronology và quyền biết|10tháng học việc →chuẩn bị→tháng bán1/3/8. Hạnh biết ý khách qua lời nói/thử ở nơi ăn; không biết biên lợi nhuận người bán thay thế. Mai có công/giờ riêng, không cùng Hạnh làm tới9giờ sau khi hết giờ.|Mốc tháng chuyển đoạn có lược thời gian; chưa phải time-use study hay năng suất được đo.|
+|An toàn thực phẩm / pháp lý|Không giữ pate qua đêm ngoài tủ như B05; không lấy mùi làm bằng chứng an toàn; nguyên tắc có B01/B02. F19 không nêu thủ tục, phí hoặc thuế suất cụ thể.|Không đủ quy trình để làm thực phẩm thương mại; không xác nhận tiệm có thật tuân thủ mọi nghĩa vụ.|
+
+Replay 17 đẳng thức gốc bằng Ruby/Psych đọc YAML và Python integer arithmetic, sau đó thêm kiểm40−28−3=9: **18/18 khớp**. Oracle là chính inputs giả định và các phép cộng/trừ/nhân, không website giá. Tái kiểm thủ công được từ bảng và ledger; không có code runtime hoặc bộ test giả cho chất lượng prose. Independent critic đã phát hiện nguy cơ diễn đạt công nợ ở draft; final đổi đúng phạm vi khoảng chờ. Không confirmed contradictory money, invalid chronology hoặc consequence-without-cause trong phạm vi đọc này; đánh giá nhập vai vẫn cần người nghe.

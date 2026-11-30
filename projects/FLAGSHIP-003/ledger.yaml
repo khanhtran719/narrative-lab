@@ -14,6 +14,8 @@ origin:
   accumulated_savings: 63000000
   personal_runway_separate: 18000000
   business_allocation: 45000000
+  declined_room_move_estimate: 6000000
+  declined_room_move_note: Approximate deposit plus moving quote, not spent; no liability or cash transaction.
 foundation:
   refundable_deposit: 8000000
   equipment: 12000000
@@ -101,5 +103,11 @@ operating_rules:
   food: Small protected batches; cold storage and raw/ready-to-eat separation; no smell-only safety test or overnight ambient pate.
   second_bread_delivery_minimum: 40
   second_bread_delivery_note: Fictional negotiated term; prior-day order, no sale-or-return.
+  early_second_delivery_trial:
+    booked_units: 28
+    purchased_units: 40
+    end_unsold: 3
+    retail_units_derived: 9
+    note: Earlier recovery example, not the aggregate month_8 lot mix; 12 speculative units, nine sold, three left.
   ready_sandwich_rule: Make near handover; scenario taste/texture observation not universal shelf-life specification.
   opening_savings_risk: Personal runway is separate; it is not spent on accepted bulk orders in the story.
