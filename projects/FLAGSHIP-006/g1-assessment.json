@@ -1,0 +1,91 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "f006-author-research",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "4cca5ab80ed7883a8d15c5161e1dba88b982b68d41f9e83a0330492945fe2bd4"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "ed7b16091f601d04f8e42588cba2afd5617a49d606a96c296cd76ce533d3740e"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "4ea133c3b710abdf7bebd2ee6968eabb78806e48f166fd87e5f8e97a7d0b4562"
+    }
+  },
+  "scope": "Bounded fictional ordinary dry-goods carrier, 2022–2023, central mechanisms Q1–Q5 and narrow Q6 legal guardrails",
+  "limitations": "No fieldwork, full compliance opinion, market-price validation or human response evidence. Nine source families, some older or outside locale.",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "O1",
+      "O2",
+      "O3",
+      "O4",
+      "O5",
+      "O6",
+      "O7",
+      "O8",
+      "O9"
+    ],
+    "coverage": [
+      {
+        "domain": "matching",
+        "question": "Q1 return-load match versus viable service",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Changes selected service/choice; see corresponding research section",
+        "gap": "Local prices/contracts/timing are explicit simulation, not measured prevalence",
+        "locator": "S01/S03/S04; research Q1"
+      },
+      {
+        "domain": "delivery",
+        "question": "Q2 capacity, receiving windows and documents",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Changes selected service/choice; see corresponding research section",
+        "gap": "Local prices/contracts/timing are explicit simulation, not measured prevalence",
+        "locator": "S08/S03; research Q2"
+      },
+      {
+        "domain": "finance",
+        "question": "Q3 cash versus billings and trip contribution",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Changes selected service/choice; see corresponding research section",
+        "gap": "Local prices/contracts/timing are explicit simulation, not measured prevalence",
+        "locator": "S02/S05; research Q3"
+      },
+      {
+        "domain": "responsibility",
+        "question": "Q4 subcontracted service and damage",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Changes selected service/choice; see corresponding research section",
+        "gap": "Local prices/contracts/timing are explicit simulation, not measured prevalence",
+        "locator": "S08/S09; research Q4"
+      },
+      {
+        "domain": "world",
+        "question": "Q5 changing conditions without industry-wide claim",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Changes selected service/choice; see corresponding research section",
+        "gap": "Local prices/contracts/timing are explicit simulation, not measured prevalence",
+        "locator": "S02/S05/S07; research Q5"
+      }
+    ],
+    "legal": {
+      "applicable": true,
+      "geography": "Hải Dương–Bắc Ninh–Hải Phòng, Việt Nam",
+      "period": "2022–2023",
+      "model": "TNHH ordinary dry road cargo carrier",
+      "official_locator": "S08: Law23/2008 Arts64–67,72–74; Decree10 pp11,13,15–18; Decree47 Arts1,2.1; consolidation21 amendment chronology",
+      "scope_checked": true
+    }
+  }
+}

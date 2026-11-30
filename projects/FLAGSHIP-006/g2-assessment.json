@@ -1,0 +1,39 @@
+{
+  "gate": "G2",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "f006-author-design",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "4cca5ab80ed7883a8d15c5161e1dba88b982b68d41f9e83a0330492945fe2bd4"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "4ea133c3b710abdf7bebd2ee6968eabb78806e48f166fd87e5f8e97a7d0b4562"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "a24ea84d7971cb9dda1fd0e5f763c9acfcb5d730666412e159bf7ede5fe817bd"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "28461ac3e74c55e77f6f445603d4743190c4417d8e02d3a3b7e81292d8a398cc"
+    }
+  },
+  "scope": "Whole selected journey before drafting",
+  "limitations": "Author judgment, invented cash model; no measured listening/practitioner validation",
+  "result": "PASS",
+  "details": {
+    "promise": "Experience the value and cost of reliable cargo service beyond a loaded return",
+    "scope": "Nine stages, two business years plus eight-year accumulation; approx6500 units",
+    "genre": "Second-person immersive business/career/life journey",
+    "causality": "Matched success creates outbound commitments; receiving changes consume return time; subcontracting retains responsibility; downtime exposes unavailable capacity; new offer prices availability",
+    "industry": "Cargo dimensions, receiving windows, proof of delivery, driver time, fuel, vehicle debt and subcontract contracts",
+    "world": "Warehouse shifts and other carriers have their own calendars; wife keeps own career",
+    "ending": "Empty return preserves sold readiness; capital/labor/obligations remain and second truck undecided",
+    "ambition": "Build dependable small-shipment service under own responsibility",
+    "vision": "Initial matching cheapens both ways; later sell reliable windows with priced backup",
+    "experience_gap": "Skilled dispatch versus bearing asset and schedule risk as owner"
+  }
+}

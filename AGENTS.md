@@ -34,3 +34,7 @@ The user authorized completing all remaining Phase 03 and reviewing it together.
 ## Current writing commission — FLAGSHIP-005
 
 The user commissioned an approximately 30-minute script about a small garment subcontract workshop in Vietnam and authorized continuation on baseline `954bfa4`. Use existing S1–S4 and standards within `projects/FLAGSHIP-005/`; this is writing, not Phase 04 engineering. Preserve all historical artifacts, including the pending human acceptance of PILOT-003-01. Locality, period and production model selected by the writer are disclosed assumptions, not user-supplied facts. Stop after this script and supporting evidence for human review; no push or next flagship.
+
+## Current writing commission — FLAGSHIP-006
+
+The user commissioned an approximately 30-minute Vietnamese script about the economics of a transport business and authorized continuation. Use existing S1–S4 in `projects/FLAGSHIP-006/` on baseline `4f96427`; this is writing, not Phase 04 engineering. The author selects the disclosed fictional model/place/period. Preserve all previous artifacts and their pending human acceptance. Stop after this script and supporting evidence for human review; no push, publication or next flagship.

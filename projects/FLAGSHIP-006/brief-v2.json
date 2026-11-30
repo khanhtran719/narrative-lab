@@ -1,0 +1,50 @@
+{
+  "topic": {
+    "value": "Kinh tế của một doanh nghiệp vận tải",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Hải Dương–Bắc Ninh–Hải Phòng, Việt Nam",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "2022–2023; có hồi cố nghề trước đó",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Preserve historical artifacts; no push/publication/next flagship",
+    "Fictional small TNHH ordinary dry-goods road carrier, one owned rigid truck plus licensed subcontract carriers",
+    "No containers, refrigerated/dangerous cargo, passenger or international service",
+    "Independent full-draft critique; human acceptance remains pending"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Author-selected model/place/period/protagonist, not user-provided facts",
+    "All prices, characters, agreements and business results are SIMULATION",
+    "Estimated duration uses 200–240 whitespace units/minute, not measured audio"
+  ],
+  "minimum_source_origins": 8
+}
