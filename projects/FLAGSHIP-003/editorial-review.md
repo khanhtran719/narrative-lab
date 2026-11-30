@@ -121,3 +121,42 @@ Ba sửa đổi lớn nhất là **đưa đời sống riêng vào quan hệ nh�
 Hai giới hạn kiểm tra cần giữ rõ: **P38** có lý do lo thiếu tiền khi trả chậm, nhưng không đủ cơ sở suy rằng khoản chờ thu sẽ tăng vô hạn nếu lịch trả chỉ lệch cố định một tuần; nên diễn đạt quanh khoản thiếu trong khoảng chờ cụ thể. Các mốc 10 tháng học việc, hai tuần chuẩn bị và tám tháng bán chưa có xung đột chronology rõ. Giá, mức công, thủ tục, điều kiện bảo quản và tính khả thi thị trường **chưa được fact-check ngoài đời hoặc trên web**.
 
 Không sửa file, tạo agent/thread, commit/push hay mở phase khác. Dừng sau review này.
+
+---
+
+## Independent final check — raw output
+
+**flagship003_final_check: không thấy lỗi must-fix hoặc căn cứ cần HOLD trong phạm vi textual check này.** Đây là nhận định biên tập độc lập với tác giả, không phải experiment, human validation hay xác nhận tính khả thi ngoài đời.
+
+Đã đọc toàn bộ `final-script.md`, `ledger.yaml`, `editorial-review.md` và `revision-log.md`. Không đọc transcript reference, không sửa file, không mở phase mới. Kịch bản có **59 paragraph, F01–F59**, bỏ title/disclaimer và tính cả các paragraph thoại riêng F02/F42/F46. SHA-256 trước/sau khớp:
+
+`8b6000734bdfb170d7b927062850fb90880829798349904d452460805b7133fa`
+
+**Tiền, chronology, logic và POV:** chưa thấy confirmed contradiction.
+
+Tôi tính lại các số material từ input ledger; đơn vị dưới đây là **triệu đồng**:
+
+- Vốn: `28 + 10 × 3,5 = 63`; chia `18 + 45 = 63`. Chuẩn bị: `8 + 12 + 6 + 2 + 3 = 31`; tiền mở bán `45 − 31 = 14`. Tiền thuê tháng đầu lấy từ 14, không trừ hai lần. Khớp F14–F20.
+- Tháng 1: thu `1.560 × 22.000 = 34,32`; đầu vào hàng bán `17,16`; trừ hao hụt `0,78` và vận hành `6`, còn `10,38`. Rút `5`, chuyển dự phòng `0,7`, tiền tự do tăng `4,68`, cuối kỳ `18,68`. F26 không mâu thuẫn ledger.
+- Tuần đơn xưởng: `5 × 50 = 250` ổ; hóa đơn `5`; chi tăng thêm `2,75 + 0,5 + 0,25 = 3,5`; phần đóng góp trước chi phí chung `1,5`. Thu đủ vào thứ sáu kế tiếp, trễ bảy ngày; kỳ tiếp theo dừng nên không cộng thêm một tuần chưa thu. Khớp F37–F39.
+- Tháng 8: `1.800 + 600 = 2.400` ổ; thu `39,6 + 12 = 51,6`. Trừ đầu vào `26,4`, hao hụt `0,6`, công Mai `4,2`, giao `0,6`, vận hành `6`, còn `13,8`. Trừ rút sinh hoạt `7` và hai dự phòng `1 + 0,5`, tiền tự do tăng `5,3`. Khớp F55.
+- Chuyến thử F51: mua 40, đặt chắc 28, dư cuối buổi 3 → bán lẻ thêm 9. Không mâu thuẫn với kỳ vọng dựa trên những sáng từng bán hơn chục ổ; kỳ vọng ấy đã không đạt. Đề nghị 120 suất giá 18.000 không được nhận, không thành doanh thu.
+
+Đây là **kiểm số học và nhất quán nội bộ với ledger SIMULATION**, không VERIFIED về thị trường. Ledger thiếu toàn bộ tháng 2–7 nên không chứng minh được số dư tích lũy, hoàn vốn hay lợi nhuận kinh tế. Khoản 18 triệu “còn nguyên” ở F38 cũng không có sổ cá nhân đầy đủ để replay; hiện là dữ kiện truyện chưa gặp phản chứng, không phải số dư đã được đối soát.
+
+Mười tháng học việc → hai tuần chuẩn bị → các tháng bán 1/3/8 có thể cùng tồn tại. F45 nhắc “hai tháng đầu” đúng với việc Mai xuất hiện sau đơn tháng ba. Không thấy chuyển POV sang động cơ kín của người khác: thông tin đến qua lời nói, tin nhắn, ảnh hoặc quan sát của Hạnh.
+
+**Các sửa đã có trong actual script, không chỉ trong revision log:**
+
+- **Personal stakes:** F09 đặt mong muốn bếp riêng; F26 cho thấy bất tiện khi mệt; F38–F39 biến nó thành cơ hội cụ thể bị bỏ lỡ; F56 vẫn ở phòng cũ. Phản chứng cần giữ: Hạnh còn tiền và chủ động giữ quỹ sống, không bị chậm thanh toán làm hết tiền. Cái giá ở đây là lựa chọn an toàn và mất cơ hội.
+- **Mai có điều kiện:** F45–F47 yêu cầu giữ đủ buổi để nhận việc khác; F52 thực hiện điều kiện dù lịch thưa. Hạnh còn phải đổi chỗ đứng ở F35. Mai đã có lợi ích riêng tác động trực tiếp đến quyết định của chủ.
+- **Phục hồi có giá:** khách sửa xe từ chối F48; đơn 12 ổ chịu phí chuyến F49; chuyến 40 ổ còn dư F51; khách đổi món, bác khách cũ chưa trở lại và công Mai vẫn phải trả ở F52. Hồi phục không còn chỉ là gom đủ khách rồi thuận lợi.
+- **Bỏ meta voice:** câu bình luận về việc “cộng nợ xấu vào câu chuyện” đã biến mất. F39 dùng tiền về và căn phòng đã có người thuê để thể hiện hậu quả. F42/F46 cũng đã thành thoại trực tiếp.
+
+**Còn chất business case study, nhưng chưa đến mức cần HOLD.** F18–F24 và F48–F56 vẫn thiên về tuần tự giải quyết vấn đề; F55 là đoạn báo cáo tài chính rõ nhất. Phản chứng mạnh là việc áp cách xếp quầy lên Mai rồi phải tự đổi chỗ, cuộc chờ ăn bánh F32–F34, đi quá đường F44 và căn phòng F38–F39: chúng cho nhân vật chịu hậu quả thay vì chỉ phát biểu bài học. Tuy vậy, Hạnh vẫn sửa khá nhanh; chiều sâu giằng co chưa ngang mức chi tiết vận hành. Đây là hạn chế còn lại, không lỗi mới bắt buộc sửa.
+
+Lời dẫn nhìn chung dễ hiểu trên mặt chữ; nhiều đoạn vẫn cùng nhịp hoàn cảnh → thao tác → nhận ra. Chưa đọc thành tiếng nên chưa xác nhận nhịp nghe hay thời lượng. Ending F58 đối ứng tốt với F01: Mai xử lý lỗi, Hạnh tiếp tục cuộc hẹn. F59 còn giải thích lại việc thử bánh và tiệm tiếp tục bán, làm dư âm hơi kín.
+
+**Must-fix:** không phát hiện. **Optional polish:** giảm một ít lời tổng kết vận hành và cân nhắc rút phần giải thích F59; không cần thêm biến cố hay nâng kết quả kinh doanh.
+
+Reviewer là phiên AI hiện tại; không có bằng chứng runtime để xác nhận serving model hoặc cấu hình suy luận, nên không ghi tên model/config.
