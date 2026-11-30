@@ -1,0 +1,38 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 182.78628945900002,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-editorial-review/SKILL.md": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "studio/core-identity.md": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+    "projects/PILOT-003-01/brief.md": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39",
+    "projects/PILOT-003-01/draft-v1.md": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+  },
+  "prompt_sha256": "9018bb88139625ec5b5a84aaac4278ebdb16f0d53626af9fe092e9e80dea70ff",
+  "actor_id": "pilot-critic-recovery",
+  "actual_execution_ordinal": 2,
+  "foundation_task_attempt": 1,
+  "serving_model_verified": false,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22cb4-1cba-7ff1-9df3-e695c05268b3"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 40527,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16707,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca",
+  "scope": "Fresh supplied-packet review; whole eight-chapter draft; reviewer says full_read; no desired verdict"
+}

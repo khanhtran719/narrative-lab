@@ -1,0 +1,81 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 448.084908541,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "studio/core-identity.md": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+    "projects/PILOT-003-01/brief.md": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39",
+    "projects/PILOT-003-01/draft-v1.md": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258",
+    "projects/PILOT-003-01/research.md": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725",
+    "projects/PILOT-003-01/source-register.md": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e",
+    "projects/PILOT-003-01/ledger.json": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+  },
+  "prompt_sha256": "b06d86da4e3857a752836cf34f170ad70e2996459237dd187c10a1616159447b",
+  "actor_id": "pilot-audit",
+  "actual_scope": "Fresh independent CLI execution with complete supplied input packet",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22ca7-6a7c-7e43-9d16-79b3ebe6a526"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 2/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 3/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 4/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 5/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 47092,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20535,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "serving_model_verified": false,
+  "state_dispatch": "NOT REGISTERED: rejected 480s limit exceeded deep profile 450s; outer coordinator incorrectly continued",
+  "raw_runtime_sha256": "230d3350439424cd0736e220e45f1628cd5b7600786aa8fc697f25a24b03b47b",
+  "output_sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+}

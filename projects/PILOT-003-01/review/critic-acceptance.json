@@ -1,0 +1,27 @@
+{
+  "task_id": "pilot-critic-recovery",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 3,
+      "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+    },
+    "brief-note": {
+      "version": 1,
+      "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+    }
+  },
+  "outputs": {
+    "critic-raw": {
+      "version": 1,
+      "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author/coordinator",
+  "method": "Read complete returned review; exact draft hash matches; substantive chapter locators across full script, strengths and two findings; COMPLETE means review performed, not final accepted"
+}

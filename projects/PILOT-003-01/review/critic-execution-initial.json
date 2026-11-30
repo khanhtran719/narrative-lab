@@ -1,0 +1,67 @@
+{
+  "outcome": "TIMEOUT",
+  "exit_code": -15,
+  "elapsed_seconds": 480.01616395800005,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-editorial-review/SKILL.md": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "studio/core-identity.md": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+    "projects/PILOT-003-01/brief.md": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39",
+    "projects/PILOT-003-01/draft-v1.md": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+  },
+  "prompt_sha256": "501686844d0583547b24361102cf8495ece2211e694e672024c33ac2393c2ada",
+  "actor_id": "pilot-critic",
+  "actual_scope": "Fresh independent CLI execution with complete supplied input packet",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22ca7-6cf8-7e61-aa59-af30c31d6669"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 2/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 3/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 4/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... 5/5 (stream disconnected before completion: Connection refused (os error 61))"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    },
+    {
+      "type": "error",
+      "message": "Reconnecting... waiting for network (Connection failed: error sending request)"
+    }
+  ],
+  "serving_model_verified": false,
+  "state_dispatch": "NOT REGISTERED: rejected 480s limit exceeded deep profile 450s; outer coordinator incorrectly continued",
+  "raw_runtime_sha256": "2a9eb45dc07467f7c30ceeb177d95162977735bc9c2c461364d095fc43e9ccf1"
+}

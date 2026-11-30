@@ -2,7 +2,7 @@
   "schema_version": 2,
   "project_id": "PILOT-003-01",
   "mode": "live",
-  "revision": 17,
+  "revision": 26,
   "profile": "deep",
   "stage": "review",
   "author_id": "author",
@@ -274,9 +274,267 @@
         }
       },
       "history": []
+    },
+    "critic-execution-initial": {
+      "path": "review/critic-execution-initial.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9906acfdef001001234edc04685ca621a70829c0a1e009fd0bdb5ce28b35bde1",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-raw": {
+      "path": "review/audit-raw.md",
+      "kind": "evidence",
+      "owner": "pilot-audit",
+      "version": 1,
+      "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-execution-initial": {
+      "path": "review/audit-execution-initial.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "32d4338315d927bcb5169c80af3a033954622c0107e38a0579b91d484aafbbdc",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "critic-raw": {
+      "path": "review/critic-raw.md",
+      "kind": "evidence",
+      "owner": "pilot-critic-recovery",
+      "version": 1,
+      "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "critic-execution-recovery": {
+      "path": "review/critic-execution-recovery.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "372f8b9fc3bddc0cbcde3ab920602679a6bc4cb84d03e0ba41136b1a88a4e196",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "critic-acceptance": {
+      "path": "review/critic-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4e071d59e2bf013aae2b18893eb03525710287f5bc546037d244a9909eca2f2f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "pilot-critic-recovery": {
+      "id": "pilot-critic-recovery",
+      "project_id": "PILOT-003-01",
+      "purpose": "One recovery after external initial critic timeout; actual execution ordinal 2; no further retry authorized by coordinator",
+      "role": "A2",
+      "actor": "pilot-critic-recovery",
+      "inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "required for A2",
+          "required": true
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "EDR1–EDR4",
+          "reason": "required for A2",
+          "required": true
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "required for A2",
+          "required": true
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "critic-raw"
+      ],
+      "outputs": [
+        "critic-raw"
+      ],
+      "acceptance_criteria": [
+        "Full actual script read, strengths and actionable locator-bound critique, truthful limits"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 seconds",
+        "missing full script"
+      ],
+      "failure_behavior": "Preserve partial and stop; initial external timeout plus this run exhaust allowed two executions",
+      "escalation": "Independent review unavailable or material uncertainty",
+      "external_predecessor": {
+        "critic-execution-initial": {
+          "version": 1,
+          "sha256": "9906acfdef001001234edc04685ca621a70829c0a1e009fd0bdb5ce28b35bde1"
+        }
+      },
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 3,
+              "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+            },
+            "brief-note": {
+              "version": 1,
+              "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+            },
+            "g1-report": {
+              "version": 2,
+              "sha256": "9c13b87ada318859dc94e08f678c0974bc39e204300db15784fa613db9b0be5d"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+            },
+            "g2-report": {
+              "version": 1,
+              "sha256": "6cd9f7fb930207e93e345b999b25ae2321ffddc3b028e8c5f2f0d591d2ea8d8c"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+            },
+            "critic-execution-initial": {
+              "version": 1,
+              "sha256": "9906acfdef001001234edc04685ca621a70829c0a1e009fd0bdb5ce28b35bde1"
+            },
+            "audit-raw": {
+              "version": 1,
+              "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+            },
+            "audit-execution-initial": {
+              "version": 1,
+              "sha256": "32d4338315d927bcb5169c80af3a033954622c0107e38a0579b91d484aafbbdc"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Independent complete draft critique; raw strengths/findings retained",
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Author targeted revision, not human acceptance",
+            "evidence": [
+              "critic-raw",
+              "critic-execution-recovery"
+            ],
+            "acceptance": {
+              "evidence": {
+                "critic-acceptance": {
+                  "version": 1,
+                  "sha256": "4e071d59e2bf013aae2b18893eb03525710287f5bc546037d244a9909eca2f2f"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+              },
+              "critic-execution-recovery": {
+                "version": 1,
+                "sha256": "372f8b9fc3bddc0cbcde3ab920602679a6bc4cb84d03e0ba41136b1a88a4e196"
+              }
+            },
+            "actual_outputs": {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Independent complete draft critique; raw strengths/findings retained",
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Author targeted revision, not human acceptance",
+        "evidence": [
+          "critic-raw",
+          "critic-execution-recovery"
+        ],
+        "acceptance": {
+          "evidence": {
+            "critic-acceptance": {
+              "version": 1,
+              "sha256": "4e071d59e2bf013aae2b18893eb03525710287f5bc546037d244a9909eca2f2f"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+          },
+          "critic-execution-recovery": {
+            "version": 1,
+            "sha256": "372f8b9fc3bddc0cbcde3ab920602679a6bc4cb84d03e0ba41136b1a88a4e196"
+          }
+        },
+        "actual_outputs": {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+          }
+        }
+      }
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -395,7 +653,7 @@
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 0
+    "reserved_seconds": 450
   },
   "checkpoint": {
     "stage": "review",
