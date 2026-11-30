@@ -1,0 +1,127 @@
+{
+  "reviewer": "p011_comparative_2; Research Assistant; model not exposed in this reviewer runtime; packet-only review (primary URLs not opened)",
+  "raw_review_sha256": "8db48567ebcfe24ba4252e8d0564598420222ee45962464901818d4b742be9bc",
+  "packet_sha256": {
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-sources.md": "1cdff68748d81792c95e1f73bda1a97801b126719962bc3ea6f30eae83e6bdb5",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-assumptions.json": "91ba852e94c306170569f3852a6e93b689efc9623adb65d59b13bc747a6dfaa6",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-sources.md": "49d0c80a031b764581afa0062494bc14c372ec1b706b8c4c3fbf8df0d0c19fd0",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-assumptions.json": "e271b7469bd40e1c9b7c9755e11371e2432f4c6d0f34a78f72503ca639d41515"
+  },
+  "profiles": [
+    {
+      "script_id": "Q-0F5A",
+      "brief_scope": "own",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-0F5A P01, P09–P14, P17, P29–P30, P73; comparative-source-packets/Q-0F5A-sources.md sections ‘Public source premises’ and ‘Not established’; Q-0F5A-assumptions.json decisions D01–D05/checks",
+          "reason": "Packet narrows the public sources to Apple/Google/Samsung repair workflows and explicitly says they do not substantiate the fictional case, price, supplier terms or independent-shop practice. The assumptions identify characters, amounts, deadlines, supplier response and outcomes as SIMULATION. Thus the occupational case is not presented as verified market evidence; the source/assumption boundary is mostly traceable. Score 2 because I reviewed only the neutral packet and did not open URLs or independently verify the cited pages/claim mapping.",
+          "counterevidence_or_next_anchor": "The packet itself says it does not retain full web bodies or guarantee pages remain unchanged; primary-source validity, exact support for each premise and any current real-world practice remain unverified. This does not establish a source mismatch, but prevents a stronger independent verification claim."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-0F5A disclaimer; P13–P17, P29–P34, P64–P73; comparative-source-packets/Q-0F5A-sources.md ‘World’/‘Not established’; Q-0F5A-assumptions.json label, decisions and checks",
+          "reason": "Script disclaimer marks the characters, events and prices fictional, narrows manufacturer-process references, and avoids claiming a representative Vietnamese shop or market price. Packet tags all case events, money, deadline, supplier response and outcome SIMULATION; deposit liability, pending 1,100,000 VND supplier claim, wage treatment and unreceived customer balance are explicitly distinguished.",
+          "counterevidence_or_next_anchor": "The script uses specific realistic amounts and a named repair workflow, which could sound general if separated from the disclaimer. Packet clarifies the limits; no market inference is supported."
+        }
+      ],
+      "limitations": [
+        "K2=2 is based on packet traceability and explicit boundaries, not direct inspection of cited primary pages.",
+        "No invoices, actual shop records, technical validation, measured wages/margins or field evidence are present; fiction arithmetic does not establish typical operating conditions."
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "brief_scope": "common",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-0F5A P01, P13, P17, P29–P34, P52–P73; comparative-source-packets/Q-0F5A-sources.md ‘Public source premises’/‘Not established’; Q-0F5A-assumptions.json",
+          "reason": "For the common economic promise, packet makes the key numeric/economic mechanics (deposit, purchasing, cash, refund, wage and deadline) explicitly simulated and separates the limited real-world repair-workflow premises from them. This prevents the case numbers from being treated as verified economic evidence. Score 2: sufficient textual traceability and scope, but URLs and exact source-to-claim support were not independently inspected.",
+          "counterevidence_or_next_anchor": "The sources packet expressly excludes market costs, typical margins, supplier terms, customer response and causal outcomes; none can be inferred from the listed service pages."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-0F5A disclaimer; P17, P32–P34, P52–P63, P73; Q-0F5A-assumptions.json decisions D01–D05",
+          "reason": "Fiction status is present at the start; the text distinguishes conditional margin before labor, refunded deposit, outstanding part claim and cash actually available. Packet and assumptions make the simulation status and limits explicit, including no market or whole-shop result.",
+          "counterevidence_or_next_anchor": "Because the arithmetic is concrete and plausible, a reader who skips disclaimer/context might still generalize it; packet limitations directly rule out that inference."
+        }
+      ],
+      "limitations": [
+        "No independent source-page review or market-data research was performed; these entries assess the packet's source/assumption boundary only.",
+        "Common-brief fit does not convert this single simulated case into evidence of a general economic mechanism's prevalence or effect size."
+      ]
+    },
+    {
+      "script_id": "Q-DED0",
+      "brief_scope": "own",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-DED0 disclaimer; P08, P13–P18, P33–P58, P66–P72; comparative-source-packets/Q-DED0-sources.md ‘Public source premises’/‘Not established’; Q-DED0-assumptions.json",
+          "reason": "Packet distinguishes the narrow public premises (an operator publishes repair service/time/price references, exchange offers depend on device/condition, and parts channels/listings exist) from the fictional prices, K code, MOQ 4, 400,000/500,000 VND kit terms, customer mix and outcomes. Assumptions expose the rates, formulas, inventory and omitted overhead. Score 2 because traceability and limitations are strong within the packet, but I did not open primary URLs or independently audit their current contents.",
+          "counterevidence_or_next_anchor": "The public pages do not verify the story's specific bulk quote, eligibility, part compatibility, customer decisions or shop performance. Packet says there are no real job logs, invoices or market measurements."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-DED0 disclaimer; P08, P14–P18, P51–P58, P66–P72; Q-DED0-assumptions.json label/scope/formulas/aggregates",
+          "reason": "The script labels all characters, prices, codes, times, conditions and transactions fictional. Packet tags the full world SIMULATION and defines the assumptions: used materials versus paid inventory, one-time owner draw, historical-cost inventory, omitted overhead and no credit/refund/resale. The ending says the residual is not whole-shop profit and its numbers do not prove a better counterfactual.",
+          "counterevidence_or_next_anchor": "Precise amounts, counts and six-week framing may invite an empirical reading; the front disclaimer, assumption ledger and final limitations materially reduce but cannot guarantee against that reading."
+        }
+      ],
+      "limitations": [
+        "K2=2 is packet-based traceability, not independent validation of cited pages or evidence that the fictional offer is prevalent in the repair market.",
+        "Assumption-ledger arithmetic can be internally checked; no empirical claim, causal treatment effect or whole-business profitability follows."
+      ]
+    },
+    {
+      "script_id": "Q-DED0",
+      "brief_scope": "common",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-DED0 P13–P18, P33–P58, P66–P72; comparative-source-packets/Q-DED0-sources.md; Q-DED0-assumptions.json formulas and criterion_window_weeks_5_6",
+          "reason": "The economic claims central to the common brief are explicitly scenario arithmetic; public sources only support broad, limited premises about available repair/exchange/parts channels, not the simulation's values or responses. Assumptions and formulas are exposed sufficiently for internal replay. Score 2 because I did not inspect URLs, source statements or external data directly.",
+          "counterevidence_or_next_anchor": "Packet denies measured demand, costs, margins, causal response and full-shop P&L. The modeled result supports only this constructed six-week scenario."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-DED0 disclaimer; P14–P18, P51–P58, P66–P72; Q-DED0-assumptions.json scope/formulas/aggregates",
+          "reason": "The text and packet separate collected receipts, consumed material, paid-but-unused inventory, direct labor allowance, cash change and omitted overhead. The residual arithmetic is explicitly bounded to weeks 5–6 and is not described as whole-shop profit; counterfactual and market inference are disclaimed.",
+          "counterevidence_or_next_anchor": "The detailed numerical scenario could still be mistaken for measured data out of context; the clear fiction label and ledger identify its modeled status."
+        }
+      ],
+      "limitations": [
+        "No primary source URLs were opened. The packet's own desk-check description and paraphrases were treated as task data, not independently verified observations.",
+        "No market sampling or human/listener validation; K7 assesses presentation of fact versus fiction, not whether the reader actually notices or learns the distinctions."
+      ]
+    }
+  ],
+  "checks": [
+    "Packet manifest hashes: all four source/assumption files matched the manifest SHA-256 entries; all four JSON/Markdown packet files were read in full.",
+    "Primary URL handling: no URL opened. This addendum is packet-only; it does not claim independent source audit or source-page currency.",
+    "Q-0F5A cash witness recalculated: 2,500,000 + 800,000 - 1,100,000 - 50,000 - 250,000 - 800,000 - 1,000,000 = 100,000 VND. Deposit received and refunded each equal 800,000; 800,000 balance is not collected. Supplier claim 1,100,000 remains pending, not cash.",
+    "Q-0F5A chronology/capacity: under packet timeline, Thu is present Friday 08:00–11:30; the alternative part would arrive Saturday noon while Lan needs the device before 09:00. More cash cannot satisfy that delivery deadline; Thu is not shown working after departure.",
+    "Q-DED0 formula replay: each W1–W6 matched inquiries/assessment partitions, repair parts, collections, parts consumed, direct hours, owner allowance, residual and cash change under the supplied assumptions. W2: 12 inquiries, 12 assessments, 4 repairs, 8 assessment-only; 11.2 h and 3,000,000 - 2,000,000 - 1,120,000 = -120,000 VND.",
+    "Q-DED0 W5–W6 arithmetic: 6,700,000 collected - 3,200,000 consumed materials = 3,500,000 before owner allowance; 16.2 h × 100,000 = 1,620,000; residual 1,880,000 VND. Cash delta 1,480,000 plus ending one K kit at historical cost 400,000 = 1,880,000. This is internal consistency under assumptions, not external profit verification.",
+    "Q-DED0 chronology: W5's 4-kit K purchase consumes 2; W6 consumes 1, leaving 1 kit at cost. The described three repairs in W5 (two K/one other) and four in W6 (one K/three other) agree with the assumption ledger.",
+    "Coordinator clarification after raw lock: the phrase in raw own-brief Q-0F5A G3 counterevidence about not comparing workflows/not establishing a general shop model is a limitation on generalizability, not a requirement of the one-case occupational brief. It should not be used to penalize that brief fit. The already locked raw G3 value remains unchanged; this addendum does not rescore it. The original G3=2 rationale has scope/anchor ambiguity because that counterevidence was not cleanly separated from the level judgment."
+  ],
+  "critical_flags": [],
+  "preferences_unchanged": true,
+  "limitations": [
+    "K2 and K7 in this addendum are post-packet profiles and do not replace or edit the raw K2=NE judgments.",
+    "Public sources were described in the neutral packets with narrow scope, but none of their URLs or current page bodies were independently opened. A URL-level audit could change source-confidence assessment, not the explicit SIMULATION status of the world assumptions.",
+    "Correct arithmetic establishes only consistency with declared fictional assumptions. It does not prove the assumptions are realistic, the described repair method technically correct, or any commercial outcome likely.",
+    "No primary industry validation, field data, human expertise review, listener validation or causal proof was performed. No market characterization is inferred.",
+    "Raw textual ratings and preferences remain as locked. The own-brief Q-0F5A G3 scope/anchor concern is disclosed rather than silently repaired."
+  ]
+}

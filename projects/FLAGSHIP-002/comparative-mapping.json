@@ -1,0 +1,18 @@
+{
+  "randomization": "secrets.SystemRandom shuffle; seed unavailable; not a sampling design",
+  "mapping": [
+    {
+      "script_id": "Q-DED0",
+      "source_path": "projects/FLAGSHIP-002/final-script.md",
+      "review_path": "projects/FLAGSHIP-002/comparative-inputs/Q-DED0.md",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff"
+    },
+    {
+      "script_id": "Q-0F5A",
+      "source_path": "projects/FLAGSHIP-001/final-script.md",
+      "review_path": "projects/FLAGSHIP-002/comparative-inputs/Q-0F5A.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018"
+    }
+  ],
+  "reveal_rule": "After both raw textual reviews lock; sources get separate integrity addenda, no overwrite of raw preferences"
+}

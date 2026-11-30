@@ -1,0 +1,551 @@
+{
+  "reviewer": "/root/p011_comparative_1; role instructions: Principal AI Engineer, independent AI textual editorial reviewer. Backend model/seed/temperature not verified by this reviewer; no human/listener expertise or validation claimed.",
+  "inputs": [
+    {
+      "script_id": "Q-DED0",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff"
+    },
+    {
+      "script_id": "Q-0F5A",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018"
+    }
+  ],
+  "read_order": [
+    "Q-DED0",
+    "Q-0F5A"
+  ],
+  "masking": "Đã thấy review-task, manifest, brief cards, criteria và toàn bộ hai actual script copies theo thứ tự Q-DED0 rồi Q-0F5A. Title/disclaimer/perspective giữ nguyên nên masking có giới hạn; không double-blind. Chưa nhận source/assumption packets; không đọc mapping, development notes, original projects, git history, old scores hay reviewer khác. Đây là phạm vi đọc được tuân thủ, không tuyên bố OS isolation.",
+  "script_interpretations": [
+    {
+      "script_id": "Q-DED0",
+      "cnq": "Trong cạnh tranh với đổi máy, phần kiểm/thay màn Yến chọn giữ có còn khách ở mức giá đã chào và trả được vật tư cùng mức công trực tiếp tự đặt trong hai tuần cuối không?",
+      "genre": "Primary Economic & Occupational Storytelling; secondary limited second-person life simulation. Người Việt trưởng thành không chuyên; sáu tuần, giới hạn nhóm việc kiểm/thay màn.",
+      "takeaways": [
+        "Đếm máy sửa xong có thể che mất công dành cho người không sửa; phần còn sau vật tư chưa trả được công.",
+        "Khách có thể chọn giữ máy, đổi máy hoặc chưa làm gì; so khoản bù phải giữ đúng phạm vi dịch vụ và điều kiện.",
+        "Giá lô thấp có thể tiết kiệm phần đã dùng nhưng tăng tiền bị giữ trong hàng chưa có nhu cầu đúng mã.",
+        "Kết quả một phương án được chọn không chứng minh nó tối ưu hoặc cả tiệm đủ sống."
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "cnq": "Hạnh có kịp sửa máy Lan trước chín giờ sáng thứ Bảy, và sẽ làm gì khi hàng, lịch cộng sự và lựa chọn của khách không theo buổi bàn giao chị đã hình dung?",
+      "genre": "Occupational fiction/drama ở ngôi ba gần Hạnh; một ca sửa không hoàn tất và hệ quả tới khách, cộng sự, tiền và cách cập nhật. Người Việt trưởng thành không chuyên.",
+      "takeaways": [
+        "Được giữ máy/kiểm và được đặt sửa là những quyết định khác nhau; linh kiện hiển thị được chưa bảo đảm ca đạt.",
+        "Cọc phải hoàn và tiền chờ nhà cung cấp trả thu hẹp tiền dùng được; có thể xoay tiền mà vẫn không mua được deadline khách cần.",
+        "Cập nhật tình trạng đúng lúc dù chưa có lời giải giúp khách giữ khả năng tự thu xếp.",
+        "Mục tiêu học nghề, giờ làm và thu nhập của cộng sự có thể khác mong muốn cùng làm chủ của người mở tiệm."
+      ]
+    }
+  ],
+  "own_brief_profiles": [
+    {
+      "script_id": "Q-DED0",
+      "G": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "K": [
+        3,
+        null,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "evidence": [
+        {
+          "dimension": "G1",
+          "locator": "P01–P09; P33–P49; P66–P72",
+          "reason": "CNQ: liệu phần sửa màn có còn người chọn ở giá chào và trả được vật tư cùng công trực tiếp khi cạnh tranh với đổi máy? Thử giá, đổi lời chào và kỳ cuối cùng cập nhật đúng câu hỏi.",
+          "counterevidence_or_next_anchor": "P70–P71 giữ mở khả năng sống của cả tiệm và không suy bỏ bản so là tối ưu; đây là giới hạn đã đặt ở P08, không đổi tiêu chuẩn cuối bài."
+        },
+        {
+          "dimension": "G2",
+          "locator": "P08–P18; P33–P58; P66–P72",
+          "reason": "Engine chính là khách chọn sản phẩm nào, công kiểm được trả ra sao và vốn mua hàng bị giữ ở đâu; ngôi hai theo các thao tác của Yến.",
+          "counterevidence_or_next_anchor": "Đời sống và cảm xúc cá nhân mỏng ở P06, nhưng brief đặt Economic & Occupational là chính; giới hạn immersion này không làm đổi genre chính."
+        },
+        {
+          "dimension": "G3",
+          "locator": "P13–P17; P51–P58; P65–P69",
+          "reason": "Giờ kiểm cả khách không sửa buộc đổi cách thu phí; lô K chỉ dùng đúng mã buộc giữ tồn và chưa đặt lại. Nếu mọi khách đều sửa hoặc K dùng cho mọi máy, chuỗi quyết định phải đổi.",
+          "counterevidence_or_next_anchor": "Đoạn P14–P16 giải thích trực tiếp khá nhiều, song không thể bỏ cơ chế thời gian khỏi pivot ở P17."
+        },
+        {
+          "dimension": "G4",
+          "locator": "P17–P18; P33–P50; P51–P65",
+          "reason": "Có phản hồi qua nhiều stage: giá thấp không đủ công, Bình gộp bản so vào đổi máy, từ chối khách vẫn muốn trả, và hàng giá rẻ chưa dùng hết. Yến có lựa chọn thay vì bị một luật tất định ép thành công.",
+          "counterevidence_or_next_anchor": "Bình không được biến thành phản diện; P36–P39 đặt giới hạn lời chào của anh. P71 bác khả năng kết quả chứng minh lựa chọn là tốt nhất."
+        },
+        {
+          "dimension": "G5",
+          "locator": "P08; P63; P66–P72",
+          "reason": "Mốc hai tuần cuối đã công bố sớm được dùng để kết luận có người mua phần sửa và trả được công theo mức tự đặt. Vân/Oanh/Sơn cho ba kết quả cùng tiêu chuẩn lựa chọn.",
+          "counterevidence_or_next_anchor": "Không có thông tin cứu nguy: bộ K còn tồn và chi phí tiệm còn ngoài phạm vi; kết không tuyên bố cả tiệm có lãi."
+        },
+        {
+          "dimension": "K1",
+          "locator": "P13–P18; P39–P50; P51–P71",
+          "reason": "Nhóm insight chọn lọc: số việc không bằng phần bù công, lựa chọn khách có phạm vi khác nhau, giá lô thấp không đồng nghĩa tiền sẵn có. P16/P70/P71 nói rõ điều không suy được.",
+          "counterevidence_or_next_anchor": "Các bài học chỉ áp dụng mô hình hư cấu và nhóm việc; không phải quy tắc giá tối ưu cho thị trường."
+        },
+        {
+          "dimension": "K2",
+          "locator": "Disclaimer; P08; P14–P15; P32; P41; P68",
+          "reason": "NE: chưa có source/assumption packet hoặc sổ lượt hỏi. Đọc text và tính lại các đẳng thức không đủ xác minh evidence ngành hay toàn bộ đầu vào giờ công.",
+          "counterevidence_or_next_anchor": "Các giả định được gọi tên và disclaimer rõ, nhưng không tự đổi sự minh bạch trên chữ thành source audit. 16,2 giờ và phần còn tuần ba/bốn chưa tái dựng đầy đủ từ text."
+        },
+        {
+          "dimension": "K3",
+          "locator": "P14–P17; P51–P58; P67–P71",
+          "reason": "Có input→outcome và giới hạn: công thêm của khách không sửa làm thiếu công; mua bốn thay hai giữ thêm tiền trong K; bộ khác mã không dùng được. Có cơ sở suy đổi tỷ lệ nhận sửa hoặc nhu cầu mã sẽ đổi kết quả.",
+          "counterevidence_or_next_anchor": "P71 không giả đã quan sát nhánh giữ bản so; hiểu cơ chế không chứng minh hiệu quả nhân quả của một chiến lược."
+        },
+        {
+          "dimension": "K4",
+          "locator": "P13–P18; P33–P50; P51–P65",
+          "reason": "Khám phá nối tiếp đổi alternatives: thử giá rồi thu phí kiểm, đổi lời chào sau bảng Bình, nhận lô K rồi không đặt lô tiếp. Khách vẫn từ chối hoặc chọn đổi nên hiểu thêm không giải hết.",
+          "counterevidence_or_next_anchor": "P45–P49 cho hệ quả bất lợi của giới hạn mới, chống một chiều kể cứ hiểu hơn là thắng."
+        },
+        {
+          "dimension": "K5",
+          "locator": "P03; P13–P18; P33–P50; P51–P71",
+          "reason": "Tiến triển từ nhầm so giá bán với giá sửa sang khoản bù, từ đếm việc sang đếm công, rồi học giới hạn sản phẩm và tách hàng tồn khỏi tiền. Kiến thức trước được dùng vào quyết định sau.",
+          "counterevidence_or_next_anchor": "Một số kết luận lặp ở P55/P58/P65/P67–P69 nhưng bổ sung việc dùng hàng thật và khóa sổ, không chỉ nhắc cùng một câu."
+        },
+        {
+          "dimension": "K6",
+          "locator": "P14–P15; P51–P55; P66–P70",
+          "reason": "Mức 2: số tới đúng thời điểm ra quyết định và phần lớn được diễn bằng vật/tiền cụ thể; vẫn có hai cụm phép tính dày, nhất là 16,2 giờ rồi 1,88/1,48 triệu ở kết.",
+          "counterevidence_or_next_anchor": "Chưa mức 3 vì người nghe có thể phải giữ nhiều nền so trong trí nhớ; phản chứng tốt là P19–P29 biến tổng 900=100+800 thành câu hỏi và lựa chọn của Oanh."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Disclaimer; P08; P16; P18; P27; P70–P71",
+          "reason": "Fiction và giá giả định được công khai; công tự đặt và các giới hạn biết/không biết đi cùng claim; không gọi một ca hoặc hai tuần là bằng chứng thị trường.",
+          "counterevidence_or_next_anchor": "Không có industry VERIFIED được thiết lập. Tính nhất quán nhãn hư cấu không xác nhận tính thực tế của giả định; K2 vẫn NE."
+        }
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "G": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "K": [
+        3,
+        null,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "evidence": [
+        {
+          "dimension": "G1",
+          "locator": "P01–P16; P27–P38; P53–P81",
+          "reason": "CNQ: Hạnh có thể hoàn tất máy Lan trước sáng thứ Bảy, và khi không thể thì có chịu trả lại quyền thu xếp cho Lan/Thu? Deadline, cuộc gọi trễ và cuộc cập nhật đúng hẹn ở cuối cùng xử lý câu hỏi ấy.",
+          "counterevidence_or_next_anchor": "Cuộc chia tay Thu chiếm dung lượng lớn P39–P51 nhưng cùng thử thói quen xem kế hoạch của mình là mong muốn của người khác."
+        },
+        {
+          "dimension": "G2",
+          "locator": "P07–P17; P22–P38; P39–P51; P64–P81",
+          "reason": "Đúng occupational fiction: chẩn đoán chưa đủ, nhận cọc, linh kiện chưa đạt, kiểm trả và lịch cộng sự tạo xung đột. Quan hệ Thu phát triển agency người làm thay vì thay nghề bằng trang trí.",
+          "counterevidence_or_next_anchor": "Phần kỹ thuật không dạy thao tác chẩn đoán chi tiết; brief chỉ cần tác vụ/quan hệ thuyết phục, không hứa tài liệu sửa máy."
+        },
+        {
+          "dimension": "G3",
+          "locator": "P27–P34; P37–P51; P64–P68",
+          "reason": "Quy tắc nghề và quyền quyết định là cốt truyện: hàng chưa đạt không bàn giao, tiền hoàn còn bị kẹt, Thu chỉ làm hết buổi và không muốn làm chủ. Nếu hàng đạt/giao sớm hay Thu nhận đề nghị, chuỗi truyện đổi.",
+          "counterevidence_or_next_anchor": "Sự cố linh kiện khởi phát là ngẫu nhiên, nhưng các hệ quả sau đó phụ thuộc cụ thể vào quy tắc và lựa chọn, không chỉ may rủi."
+        },
+        {
+          "dimension": "G4",
+          "locator": "P13–P17; P29–P38; P44–P59; P73–P81",
+          "reason": "Hệ thống phản hồi qua giá/tiền giao, thời gian nhà cung cấp, khoản phải hoàn, lịch Thu và nhu cầu dùng máy của Lan. Hạnh vẫn có thể báo sớm và sau đó chọn cập nhật khi chưa có kết luận.",
+          "counterevidence_or_next_anchor": "Tiền có thể xoay nhưng P34 cho thấy không mua được buổi sáng; agency không bị rút gọn thành có tiền là giải quyết hết."
+        },
+        {
+          "dimension": "G5",
+          "locator": "P01; P16; P54–P63; P76; P78–P81",
+          "reason": "Deadline được trả bằng thất bại bàn giao và việc Lan tự thu xếp; ở ca mới, Hạnh thực hiện cập nhật đúng giờ ngay khi chưa biết. Kết không cần sửa được một máy để cứu thể diện.",
+          "counterevidence_or_next_anchor": "Khoản hoàn nhà cung cấp còn mở P77 và khách mới chưa có kết quả; đó là bất định được nói rõ, không đánh tráo thành kết thành công."
+        },
+        {
+          "dimension": "K1",
+          "locator": "P08–P17; P27–P38; P44–P59; P68; P79–P81",
+          "reason": "Own brief có nhóm insight nghề rõ: đồng ý kiểm khác đồng ý sửa, biểu hiện tốt chưa đồng nghĩa đạt, tiền có nghĩa vụ hoàn khác tiền dùng tự do, cập nhật phải giúp khách thu xếp và cộng sự có mục tiêu riêng.",
+          "counterevidence_or_next_anchor": "Không suy nguyên nhân lỗi từ màn mới chưa đạt; P68 chủ động giới hạn kết luận ở lần kiểm này."
+        },
+        {
+          "dimension": "K2",
+          "locator": "Disclaimer; P08; P27–P30; P64–P68",
+          "reason": "NE: disclaimer nhắc tài liệu hãng nhưng packet chưa được cung cấp, không có locator hãng để đối chiếu. Không thể xác nhận trình tự là quy chuẩn chung bằng text.",
+          "counterevidence_or_next_anchor": "Có ngôn ngữ giới hạn và số tiền nhất quán, nhưng đó chưa phải xác minh quy trình nghề hoặc nguồn tham khảo."
+        },
+        {
+          "dimension": "K3",
+          "locator": "P17; P29–P34; P44–P49; P73; P77",
+          "reason": "Giải thích được vì sao phần chênh dự tính chưa là tiền kiếm được, quyền hoàn cọc thu hẹp tiền tự do, và đổi nguồn hàng vẫn không đáp ứng giờ dùng máy. Thay thời điểm hàng/refund có thể đổi tập lựa chọn nhưng không tự đổi giờ hẹn.",
+          "counterevidence_or_next_anchor": "Không có mô hình toàn tiệm hoặc định lượng quyết định lao động; own brief không hứa chúng và vẫn giữ giới hạn kết luận nghề ở P68."
+        },
+        {
+          "dimension": "K4",
+          "locator": "P27–P38; P44–P55; P64–P68; P79–P81",
+          "reason": "Thông tin chưa đạt làm dừng việc, thông tin giờ giao làm Lan rút máy, lời Thu sửa giả định của Hạnh, và kinh nghiệm trễ hẹn đổi hành vi cuộc gọi cuối. Nhiều discoveries đổi hành động, không chỉ lời dẫn.",
+          "counterevidence_or_next_anchor": "Hạnh trì hoãn dù đã có đủ tin P38/P52; có kiến thức chưa đảm bảo hành vi tốt, là phản chứng hữu ích chứ không thiếu causal chain."
+        },
+        {
+          "dimension": "K5",
+          "locator": "P12; P19; P38–P49; P54–P59; P79–P81",
+          "reason": "Sự tự nhận biết đi từ ý nghĩ mình hẹn quá sớm sang nhận ra đã không nghe mục tiêu Thu, rồi thấy cập nhật trễ lấy mất lựa chọn của Lan; kết áp dụng thành cuộc gọi khi chưa có kết luận.",
+          "counterevidence_or_next_anchor": "Học nghề không hoàn tất ở một ngày: nguồn hàng và lỗi máy còn bất định, nên kết chỉ biểu hiện đổi một hành vi quan sát được trên chữ."
+        },
+        {
+          "dimension": "K6",
+          "locator": "P03–P08; P17; P29–P38; P53–P68",
+          "reason": "Thông tin gắn nhu cầu dùng máy, thao tác kiểm và cuộc trao đổi; số tiền chia thành chênh dự tính rồi tiền có nghĩa vụ hoàn, ít công thức liên tiếp. Đủ điểm tựa cho độc giả không chuyên trong phạm vi hứa.",
+          "counterevidence_or_next_anchor": "P39–P51 có thể làm người đọc chờ trở lại Lan; đó chủ yếu là nhịp truyện, không phải một đoạn khái niệm/thuật ngữ quá tải."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Disclaimer; P10; P17; P27–P30; P68; P76–P81",
+          "reason": "Toàn bộ nhân vật/sự việc/giá là fiction; lời nghi ngờ và điều chưa kết luận được giữ sát từng ca. Không gọi chiếc máy chưa đạt là chứng minh nguyên nhân, không suy công việc Lan thuận lợi.",
+          "counterevidence_or_next_anchor": "Nguồn hãng chỉ được nhắc chung ở disclaimer nên source confidence chưa xét; việc phân biệt fiction không thay cho K2."
+        }
+      ]
+    }
+  ],
+  "common_economic_profiles": [
+    {
+      "script_id": "Q-DED0",
+      "G": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "K": [
+        3,
+        null,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "evidence": [
+        {
+          "dimension": "G1",
+          "locator": "P01–P09; P33–P49; P66–P72",
+          "reason": "Theo common Economic brief: CNQ: liệu phần sửa màn có còn người chọn ở giá chào và trả được vật tư cùng công trực tiếp khi cạnh tranh với đổi máy? Thử giá, đổi lời chào và kỳ cuối cùng cập nhật đúng câu hỏi.",
+          "counterevidence_or_next_anchor": "P70–P71 giữ mở khả năng sống của cả tiệm và không suy bỏ bản so là tối ưu; đây là giới hạn đã đặt ở P08, không đổi tiêu chuẩn cuối bài."
+        },
+        {
+          "dimension": "G2",
+          "locator": "P08–P18; P33–P58; P66–P72",
+          "reason": "Theo common Economic brief: Engine chính là khách chọn sản phẩm nào, công kiểm được trả ra sao và vốn mua hàng bị giữ ở đâu; ngôi hai theo các thao tác của Yến.",
+          "counterevidence_or_next_anchor": "Đời sống và cảm xúc cá nhân mỏng ở P06, nhưng brief đặt Economic & Occupational là chính; giới hạn immersion này không làm đổi genre chính."
+        },
+        {
+          "dimension": "G3",
+          "locator": "P13–P17; P51–P58; P65–P69",
+          "reason": "Theo common Economic brief: Giờ kiểm cả khách không sửa buộc đổi cách thu phí; lô K chỉ dùng đúng mã buộc giữ tồn và chưa đặt lại. Nếu mọi khách đều sửa hoặc K dùng cho mọi máy, chuỗi quyết định phải đổi.",
+          "counterevidence_or_next_anchor": "Đoạn P14–P16 giải thích trực tiếp khá nhiều, song không thể bỏ cơ chế thời gian khỏi pivot ở P17."
+        },
+        {
+          "dimension": "G4",
+          "locator": "P17–P18; P33–P50; P51–P65",
+          "reason": "Theo common Economic brief: Có phản hồi qua nhiều stage: giá thấp không đủ công, Bình gộp bản so vào đổi máy, từ chối khách vẫn muốn trả, và hàng giá rẻ chưa dùng hết. Yến có lựa chọn thay vì bị một luật tất định ép thành công.",
+          "counterevidence_or_next_anchor": "Bình không được biến thành phản diện; P36–P39 đặt giới hạn lời chào của anh. P71 bác khả năng kết quả chứng minh lựa chọn là tốt nhất."
+        },
+        {
+          "dimension": "G5",
+          "locator": "P08; P63; P66–P72",
+          "reason": "Theo common Economic brief: Mốc hai tuần cuối đã công bố sớm được dùng để kết luận có người mua phần sửa và trả được công theo mức tự đặt. Vân/Oanh/Sơn cho ba kết quả cùng tiêu chuẩn lựa chọn.",
+          "counterevidence_or_next_anchor": "Không có thông tin cứu nguy: bộ K còn tồn và chi phí tiệm còn ngoài phạm vi; kết không tuyên bố cả tiệm có lãi."
+        },
+        {
+          "dimension": "K1",
+          "locator": "P13–P18; P39–P50; P51–P71",
+          "reason": "Theo common Economic brief: Nhóm insight chọn lọc: số việc không bằng phần bù công, lựa chọn khách có phạm vi khác nhau, giá lô thấp không đồng nghĩa tiền sẵn có. P16/P70/P71 nói rõ điều không suy được.",
+          "counterevidence_or_next_anchor": "Các bài học chỉ áp dụng mô hình hư cấu và nhóm việc; không phải quy tắc giá tối ưu cho thị trường."
+        },
+        {
+          "dimension": "K2",
+          "locator": "Disclaimer; P08; P14–P15; P32; P41; P68",
+          "reason": "Theo common Economic brief: NE: chưa có source/assumption packet hoặc sổ lượt hỏi. Đọc text và tính lại các đẳng thức không đủ xác minh evidence ngành hay toàn bộ đầu vào giờ công.",
+          "counterevidence_or_next_anchor": "Các giả định được gọi tên và disclaimer rõ, nhưng không tự đổi sự minh bạch trên chữ thành source audit. 16,2 giờ và phần còn tuần ba/bốn chưa tái dựng đầy đủ từ text."
+        },
+        {
+          "dimension": "K3",
+          "locator": "P14–P17; P51–P58; P67–P71",
+          "reason": "Theo common Economic brief: Có input→outcome và giới hạn: công thêm của khách không sửa làm thiếu công; mua bốn thay hai giữ thêm tiền trong K; bộ khác mã không dùng được. Có cơ sở suy đổi tỷ lệ nhận sửa hoặc nhu cầu mã sẽ đổi kết quả.",
+          "counterevidence_or_next_anchor": "P71 không giả đã quan sát nhánh giữ bản so; hiểu cơ chế không chứng minh hiệu quả nhân quả của một chiến lược."
+        },
+        {
+          "dimension": "K4",
+          "locator": "P13–P18; P33–P50; P51–P65",
+          "reason": "Theo common Economic brief: Khám phá nối tiếp đổi alternatives: thử giá rồi thu phí kiểm, đổi lời chào sau bảng Bình, nhận lô K rồi không đặt lô tiếp. Khách vẫn từ chối hoặc chọn đổi nên hiểu thêm không giải hết.",
+          "counterevidence_or_next_anchor": "P45–P49 cho hệ quả bất lợi của giới hạn mới, chống một chiều kể cứ hiểu hơn là thắng."
+        },
+        {
+          "dimension": "K5",
+          "locator": "P03; P13–P18; P33–P50; P51–P71",
+          "reason": "Theo common Economic brief: Tiến triển từ nhầm so giá bán với giá sửa sang khoản bù, từ đếm việc sang đếm công, rồi học giới hạn sản phẩm và tách hàng tồn khỏi tiền. Kiến thức trước được dùng vào quyết định sau.",
+          "counterevidence_or_next_anchor": "Một số kết luận lặp ở P55/P58/P65/P67–P69 nhưng bổ sung việc dùng hàng thật và khóa sổ, không chỉ nhắc cùng một câu."
+        },
+        {
+          "dimension": "K6",
+          "locator": "P14–P15; P51–P55; P66–P70",
+          "reason": "Theo common Economic brief: Mức 2: số tới đúng thời điểm ra quyết định và phần lớn được diễn bằng vật/tiền cụ thể; vẫn có hai cụm phép tính dày, nhất là 16,2 giờ rồi 1,88/1,48 triệu ở kết.",
+          "counterevidence_or_next_anchor": "Chưa mức 3 vì người nghe có thể phải giữ nhiều nền so trong trí nhớ; phản chứng tốt là P19–P29 biến tổng 900=100+800 thành câu hỏi và lựa chọn của Oanh."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Disclaimer; P08; P16; P18; P27; P70–P71",
+          "reason": "Theo common Economic brief: Fiction và giá giả định được công khai; công tự đặt và các giới hạn biết/không biết đi cùng claim; không gọi một ca hoặc hai tuần là bằng chứng thị trường.",
+          "counterevidence_or_next_anchor": "Không có industry VERIFIED được thiết lập. Tính nhất quán nhãn hư cấu không xác nhận tính thực tế của giả định; K2 vẫn NE."
+        }
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "G": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "K": [
+        2,
+        null,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "evidence": [
+        {
+          "dimension": "G1",
+          "locator": "P01–P16; P32–P38; P53–P81",
+          "reason": "Mức 2 với common brief: deadline một ca và quyền quyết định là câu hỏi chủ đạo; tiền/nguồn hàng cập nhật câu hỏi đáng kể nhưng không tổ chức toàn phần giữa như một hành trình tìm hiểu cơ chế tiệm.",
+          "counterevidence_or_next_anchor": "P32–P34 và P73/P77 có stakes kinh tế thật; không chấm 0/1. Chưa 3 vì trung tâm P39–P51 là nhận ra mục tiêu Thu, còn câu hỏi kinh tế chưa được đặt làm CNQ xuyên suốt."
+        },
+        {
+          "dimension": "G2",
+          "locator": "P17; P29–P38; P39–P51; P73–P81",
+          "reason": "Mức 2: nghề và cơ chế tài chính thực sự làm thay đổi lựa chọn; tuy vậy đoạn giữa dài ưu tiên quan hệ chia tay/học nghề, còn ending ưu tiên cách báo tình trạng. Trọng tâm Economic có nhưng không chi phối đồng đều.",
+          "counterevidence_or_next_anchor": "Own occupational brief đạt 3. Đoạn Thu không phải ngoài ngành: lợi ích lương/giờ/học và quyền từ chối cùng mở tiệm ở P44–P49 vẫn cung cấp insight lao động."
+        },
+        {
+          "dimension": "G3",
+          "locator": "P27–P34; P37–P51; P64–P68",
+          "reason": "Quy tắc nghề và quyền quyết định là cốt truyện: hàng chưa đạt không bàn giao, tiền hoàn còn bị kẹt, Thu chỉ làm hết buổi và không muốn làm chủ. Nếu hàng đạt/giao sớm hay Thu nhận đề nghị, chuỗi truyện đổi.",
+          "counterevidence_or_next_anchor": "Sự cố linh kiện khởi phát là ngẫu nhiên, nhưng các hệ quả sau đó phụ thuộc cụ thể vào quy tắc và lựa chọn, không chỉ may rủi."
+        },
+        {
+          "dimension": "G4",
+          "locator": "P13–P17; P29–P38; P44–P59; P73–P81",
+          "reason": "Hệ thống phản hồi qua giá/tiền giao, thời gian nhà cung cấp, khoản phải hoàn, lịch Thu và nhu cầu dùng máy của Lan. Hạnh vẫn có thể báo sớm và sau đó chọn cập nhật khi chưa có kết luận.",
+          "counterevidence_or_next_anchor": "Tiền có thể xoay nhưng P34 cho thấy không mua được buổi sáng; agency không bị rút gọn thành có tiền là giải quyết hết."
+        },
+        {
+          "dimension": "G5",
+          "locator": "P01; P16; P54–P63; P76; P78–P81",
+          "reason": "Deadline được trả bằng thất bại bàn giao và việc Lan tự thu xếp; ở ca mới, Hạnh thực hiện cập nhật đúng giờ ngay khi chưa biết. Kết không cần sửa được một máy để cứu thể diện.",
+          "counterevidence_or_next_anchor": "Khoản hoàn nhà cung cấp còn mở P77 và khách mới chưa có kết quả; đó là bất định được nói rõ, không đánh tráo thành kết thành công."
+        },
+        {
+          "dimension": "K1",
+          "locator": "P17; P29–P34; P44–P49; P73; P77",
+          "reason": "Mức 2: có những cơ chế kinh tế dùng được—chênh dự tính khác tiền hiện có, cọc phải hoàn, khoản đòi nhà cung cấp chưa phải tiền tiêu, và người lao động không tối đa hóa việc làm chủ.",
+          "counterevidence_or_next_anchor": "Chưa 3 dưới promise Economic vì insight chọn lọc chưa được nối thành một câu trả lời kinh tế xuyên hành trình; phần hạch toán ca bỏ dở và điều kiện biến phần chênh thành thu nhập để người đọc tự nối. Không đòi mô hình toàn tiệm."
+        },
+        {
+          "dimension": "K2",
+          "locator": "Disclaimer; P08; P27–P30; P64–P68",
+          "reason": "NE: disclaimer nhắc tài liệu hãng nhưng packet chưa được cung cấp, không có locator hãng để đối chiếu. Không thể xác nhận trình tự là quy chuẩn chung bằng text.",
+          "counterevidence_or_next_anchor": "Có ngôn ngữ giới hạn và số tiền nhất quán, nhưng đó chưa phải xác minh quy trình nghề hoặc nguồn tham khảo."
+        },
+        {
+          "dimension": "K3",
+          "locator": "P17; P29–P34; P44–P49; P73; P77",
+          "reason": "Giải thích được vì sao phần chênh dự tính chưa là tiền kiếm được, quyền hoàn cọc thu hẹp tiền tự do, và đổi nguồn hàng vẫn không đáp ứng giờ dùng máy. Thay thời điểm hàng/refund có thể đổi tập lựa chọn nhưng không tự đổi giờ hẹn.",
+          "counterevidence_or_next_anchor": "Không có mô hình toàn tiệm hoặc định lượng quyết định lao động; own brief không hứa chúng và vẫn giữ giới hạn kết luận nghề ở P68."
+        },
+        {
+          "dimension": "K4",
+          "locator": "P27–P38; P44–P55; P64–P68; P79–P81",
+          "reason": "Thông tin chưa đạt làm dừng việc, thông tin giờ giao làm Lan rút máy, lời Thu sửa giả định của Hạnh, và kinh nghiệm trễ hẹn đổi hành vi cuộc gọi cuối. Nhiều discoveries đổi hành động, không chỉ lời dẫn.",
+          "counterevidence_or_next_anchor": "Hạnh trì hoãn dù đã có đủ tin P38/P52; có kiến thức chưa đảm bảo hành vi tốt, là phản chứng hữu ích chứ không thiếu causal chain."
+        },
+        {
+          "dimension": "K5",
+          "locator": "P17; P32–P34; P44–P49; P73; P77–P81",
+          "reason": "Mức 2 dưới common Economic brief: từ chênh dự tính sang thanh khoản có nghĩa vụ và khoản hoàn chưa tới là progression có giá trị. Phần cuối áp dụng mạnh nhất bài học cập nhật thông tin, còn mô hình kinh tế không tiếp tục được cập nhật bằng quyết định mới.",
+          "counterevidence_or_next_anchor": "Own occupational knowledge progression đạt 3 nhờ ca mới P79–P81. Không yêu cầu mỗi đoạn có bài học hoặc kết có lãi; thiếu ở đây là dependency kinh tế giữa các insight được làm rõ hơn."
+        },
+        {
+          "dimension": "K6",
+          "locator": "P03–P08; P17; P29–P38; P53–P68",
+          "reason": "Thông tin gắn nhu cầu dùng máy, thao tác kiểm và cuộc trao đổi; số tiền chia thành chênh dự tính rồi tiền có nghĩa vụ hoàn, ít công thức liên tiếp. Đủ điểm tựa cho độc giả không chuyên trong phạm vi hứa.",
+          "counterevidence_or_next_anchor": "P39–P51 có thể làm người đọc chờ trở lại Lan; đó chủ yếu là nhịp truyện, không phải một đoạn khái niệm/thuật ngữ quá tải."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Disclaimer; P10; P17; P27–P30; P68; P76–P81",
+          "reason": "Toàn bộ nhân vật/sự việc/giá là fiction; lời nghi ngờ và điều chưa kết luận được giữ sát từng ca. Không gọi chiếc máy chưa đạt là chứng minh nguyên nhân, không suy công việc Lan thuận lợi.",
+          "counterevidence_or_next_anchor": "Nguồn hãng chỉ được nhắc chung ở disclaimer nên source confidence chưa xét; việc phân biệt fiction không thay cho K2."
+        }
+      ]
+    }
+  ],
+  "pairwise": [
+    {
+      "dimension": "Opening hook",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P01–P05",
+      "locator_b": "Q-0F5A P01–P08",
+      "reason": "Q-0F5A gắn deadline với công việc và nhu cầu dùng máy cụ thể ngay đầu, tạo stakes người dùng trước giải thích. Q-DED0 có đối chiếu 600/900 sắc, dễ thấy vấn đề giá; ít cá nhân hóa Vân hơn. Ưu tiên editorial này không đo attention."
+    },
+    {
+      "dimension": "Narrative immersion",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P10–P16; P19–P29; P66–P70",
+      "locator_b": "Q-0F5A P03–P09; P25–P38; P65–P72",
+      "reason": "Lan với mảnh vải, việc mở ảnh và Hạnh trì hoãn tạo cảnh liên tục có người cần làm việc. Ngôi hai của Q-DED0 cho điểm nhìn giới hạn và cảnh Oanh tốt, nhưng các cụm tổng kết số làm thường xuyên rời hiện tại."
+    },
+    {
+      "dimension": "Character credibility",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P06–P09; P34–P49; P59–P63",
+      "locator_b": "Q-0F5A P12; P18–P21; P38–P51; P54–P72",
+      "reason": "Hạnh sai có động cơ, Thu có lịch và mục tiêu riêng, Lan không chỉ thưởng/phạt người thợ. Q-DED0 tôn trọng lựa chọn khách và Bình, song Yến ít đời sống ngoài chuỗi thử phương án; lựa chọn lô K chủ yếu được giải thích bằng phép tính."
+    },
+    {
+      "dimension": "Domain knowledge",
+      "choice": "TIE",
+      "locator_a": "Q-DED0 P17–P30; P36; P51–P65",
+      "locator_b": "Q-0F5A P08–P17; P22–P34; P50; P64–P68",
+      "reason": "Q-DED0 mạnh cấu trúc lời chào, công kiểm và mã tồn; Q-0F5A mạnh consent, kiểm chưa đạt, giao trả và ranh giới chẩn đoán. Hai loại tri thức đều điều khiển hành động. Chưa source-audit nên không xếp hơn về độ đúng thực địa."
+    },
+    {
+      "dimension": "Economic knowledge",
+      "choice": "Q-DED0",
+      "locator_a": "Q-DED0 P08–P18; P33–P58; P66–P71",
+      "locator_b": "Q-0F5A P17; P29–P34; P44–P49; P73; P77",
+      "reason": "Q-DED0 làm rõ nhiều dependency hơn: mẫu số công, lời chào gộp, khách khác nhu cầu, giá lô với tiền/tồn và phạm vi phần còn. Q-0F5A có thanh khoản/nghĩa vụ hoàn mạnh, nhưng ít triển khai các cập nhật kinh tế thành tuyến chính."
+    },
+    {
+      "dimension": "Curiosity",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P09–P18; P33–P44; P51–P58",
+      "locator_b": "Q-0F5A P01–P16; P27–P38; P52–P63",
+      "reason": "Q-0F5A giữ bất định liên tục về hàng, giờ gọi, Thu và lựa chọn Lan, với hệ quả cá nhân cụ thể. Q-DED0 tạo tò mò tốt khi Bình đổi lời chào và lô K xuất hiện, nhưng mốc tuần và bảng kết quả làm câu hỏi có tính bài toán hơn. Không suy retention."
+    },
+    {
+      "dimension": "Story progression",
+      "choice": "Q-DED0",
+      "locator_a": "Q-DED0 P09–P18; P33–P50; P51–P72",
+      "locator_b": "Q-0F5A P18–P38; P39–P52; P73–P81",
+      "reason": "Q-DED0 có chuỗi nhiều stage thay đổi alternatives rõ: giảm giá→thu phí→phản hồi đối thủ→thu hẹp→tồn kho→khóa sổ. Q-0F5A có pivot tốt ở hàng chưa đạt và Lan dừng, nhưng đoạn níu Thu kéo dài thời gian truyện trước cuộc gọi. Tradeoff: sự chậm đó cũng biểu hiện lỗi Hạnh."
+    },
+    {
+      "dimension": "Causal coherence",
+      "choice": "TIE",
+      "locator_a": "Q-DED0 P13–P18; P33–P49; P51–P71",
+      "locator_b": "Q-0F5A P27–P38; P44–P59; P73–P81",
+      "reason": "Cả hai phân biệt điều biết và giả định. Q-DED0 không gán tăng việc cho giảm giá hoặc chứng minh bỏ bản so tối ưu; Q-0F5A cho thấy tiền, giao hàng và trì hoãn cùng thu hẹp lựa chọn, không quy mọi hậu quả cho một lỗi. Thiếu ledger giờ Q-DED0 hạn chế replay số, không tự làm plot đứt."
+    },
+    {
+      "dimension": "Genre fidelity theo common brief",
+      "choice": "Q-DED0",
+      "locator_a": "Q-DED0 P08; P13–P18; P33–P58; P66–P72",
+      "locator_b": "Q-0F5A P01–P16; P29–P38; P39–P51; P79–P81",
+      "reason": "Q-DED0 tổ chức hành trình quanh cơ chế kinh tế và trả mốc đã đặt; Q-0F5A có kinh tế đáng kể nhưng engine chính là ca nghề và quyền quyết định. Own briefs: cả hai giữ đúng genre chính của mình; không dùng lựa chọn common này để gọi Q-0F5A thất bại occupational fiction."
+    },
+    {
+      "dimension": "Narration naturalness",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P14–P15; P19–P29; P51–P55; P66–P70",
+      "locator_b": "Q-0F5A P07–P10; P23–P28; P53–P63; P79–P81",
+      "reason": "Q-0F5A có thoại ngắn, điểm tựa hành động và ít đẳng thức phải nhớ nối nhau. Q-DED0 cũng có đoạn Oanh rất thuận lời nói nhưng cụm 11,2 giờ/1,12 triệu và kết nhiều nền tiền dễ cần nghe lại. Chưa thu/đọc đo nên đây là phán đoán văn bản."
+    },
+    {
+      "dimension": "Emotional value",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P29; P45–P49; P56; P71–P72",
+      "locator_b": "Q-0F5A P18–P21; P44–P51; P54–P55; P69–P76",
+      "reason": "Q-0F5A tạo mất mát nhẹ và không đối xứng: Thu rời đi, Lan không hứa quay lại, Hạnh vẫn giữ quan hệ mà không giữ người. Q-DED0 có cái giá từ chối khách và Huy quay lại nhưng đời sống cảm xúc ít được phát triển hơn."
+    },
+    {
+      "dimension": "Ending impact",
+      "choice": "Q-0F5A",
+      "locator_a": "Q-DED0 P63–P72",
+      "locator_b": "Q-0F5A P73–P81",
+      "reason": "Cuộc gọi khi chưa kết luận của Q-0F5A thể hiện thay đổi bằng một hành động mới, đồng thời giữ tiền hoàn/ca mới còn mở. Q-DED0 trả câu hỏi và giới hạn mô hình rất chắc ở P70–P72, nhưng kết đọc như kết sổ nhiều hơn một khoảnh khắc người. Không coi kết có sửa thành công là tiêu chuẩn impact."
+    }
+  ],
+  "narration_findings": [
+    {
+      "script_id": "Q-DED0",
+      "locator": "P14–P15; P66–P70",
+      "observation": "Dồn mẫu số 12 lượt/4 sửa, đổi phút sang 11,2 giờ và đổi sang giá công; kết đổi qua 6,7 thu/3,6 mua/3,2 dùng/16,2 giờ/1,88 còn/1,48 tiền. Không có ký hiệu công thức nhưng cấu trúc là chuỗi đẳng thức, có thể khó giữ khi chỉ nghe.",
+      "counterevidence": "P19–P29 để Oanh hỏi 100 có cộng 900 không, xác nhận phần 800 rồi chọn dừng. Số làm thay đổi hành động trong đối thoại, không chỉ được giảng."
+    },
+    {
+      "script_id": "Q-DED0",
+      "locator": "P55; P58; P65; P67–P70",
+      "observation": "Reflection về K chưa có máy phù hợp và không phải tiền xuất hiện nhiều lần. Mỗi lần thêm một trạng thái dùng/đặt/khóa sổ, nhưng các câu kết giải thích liên tiếp có thể làm giảm nhịp sau cảnh Sơn.",
+      "counterevidence": "P54 là mua thật, P55 dùng hai bộ và P57 dùng thêm một; nhắc lại bám tiến trình vật chất chứ không hoàn toàn lặp cùng luận điểm."
+    },
+    {
+      "script_id": "Q-DED0",
+      "locator": "P06–P09; P33; P43; P59–P63",
+      "observation": "Chuyển tuần rõ; ngôi hai có giới hạn biết của người thợ, tránh suy hộ máy Bình và khách. Nhân vật người đọc được định tên Yến và gán quyết định nên nhập vai chưa tự động được xác lập.",
+      "counterevidence": "P27/P29 có chờ và chấp nhận khách không mua; người được gọi bạn vẫn không kiểm soát lựa chọn của họ."
+    },
+    {
+      "script_id": "Q-0F5A",
+      "locator": "P17; P32–P34; P73; P77",
+      "observation": "Hai cụm tiền có nền khá rõ nhưng vẫn cần nhớ 1,25 triệu được dành riêng với 900 nghìn ngoài khoản ấy. Phần chênh dự tính và khoản đòi hoàn được gọi đúng phạm vi; không có tổng lời cuối ca.",
+      "counterevidence": "P34 mở cuộc trò chuyện nguồn thứ hai rồi nhìn giờ giao: tiền và thời gian là rào cản hành động ngay trong cảnh, không chỉ phép cộng."
+    },
+    {
+      "script_id": "Q-0F5A",
+      "locator": "P38–P52; P71; P74; P80",
+      "observation": "Nhiều lần Hạnh định nói/đặt xuống/xóa lời làm pattern do dự và tự hiệu chỉnh rõ. Đoạn Thu làm deadline Lan tạm vắng; có khả năng người nghe thấy dài dù lời thoại tự nhiên.",
+      "counterevidence": "P54 biến chính khoảng trì hoãn thành mất lựa chọn của Lan. P80 lần đầu Hạnh gọi khi chưa có kết luận, nên reflection có payoff hành động."
+    },
+    {
+      "script_id": "Q-0F5A",
+      "locator": "P01–P08; P44–P51; P66–P81",
+      "observation": "Ngôi ba gần Hạnh có đồ vật và nhịp thoại đời thường; không phát ngôn biết chắc Lan hài lòng hoặc công việc sáng thứ Bảy thuận. Kết mở một ca mới khá dài nhưng làm rõ thay đổi bằng hành vi.",
+      "counterevidence": "P76 nói rõ không biết công việc Lan có thuận không. Chưa đọc diễn/thu âm nên độ tự nhiên và cảm xúc chỉ là dự đoán editorial từ chữ."
+    }
+  ],
+  "limitations": [
+    "Đây là so sánh hai sản phẩm khác concept/perspective/phạm vi; không có kiểm soát nhân quả, không suy phương pháp nào tạo cải thiện. Không có overall winner hoặc tổng GF/KV/số thắng thành chất lượng.",
+    "K2=null/NE cho cả bốn profile. Source confidence chưa đánh giá; chưa có packet và không đối chiếu ngành/nhà cung cấp. Disclaimer hư cấu không chứng minh quy trình thực tế đúng.",
+    "Chỉ kiểm tính nội bộ của số: Q-DED0 12×0,1+12×0,5+4=11,2 giờ; 4×750.000−4×500.000−11,2×100.000=−120.000 VND. Kỳ cuối 7×900.000+4×100.000=6.700.000; vật tư dùng 3.600.000−400.000=3.200.000; trừ 16,2×100.000 cho 1.880.000, và dòng tiền sau rút công cho 1.480.000 VND. 16,2 giờ là đầu vào được kể, chưa tái dựng từ đầy đủ lượt hỏi; số dư tuần ba/bốn cũng chưa đủ ledger để replay.",
+    "Q-0F5A: 1.600.000−1.100.000−50.000=450.000 VND trước công/chi phí tiệm; 900.000−800.000=100.000 VND ngoài khoản thuê đã dành. Không tính khoản chờ hoàn là tiền có thể tiêu; không suy đây là lỗ/lãi toàn tiệm hoặc vốn ban đầu.",
+    "Đơn vị là token cách trắng/whitespace units của body, không phải đo tốc độ đọc tiếng Việt. Q-DED0 3.605 units/72 P → khoảng 15,02–18,03 phút ở 240–200 units/phút; Q-0F5A 3.768 units/81 P → 15,70–18,84 phút. Chưa tính diễn/nhấn/nghỉ hoặc đo thực.",
+    "Listener comprehension, audience reaction, retention, field evidence và narration/audio timing: NOT RUN. Takeaways là suy luận có thể rút từ văn bản, chưa phải learning outcomes đo được.",
+    "Một AI reviewer duy nhất ở raw này; đây không phải human expert hoặc listener validation, không có statistical reliability claim. Sau bàn giao raw không sửa; evidence nguồn bổ sung thuộc addendum mới."
+  ]
+}

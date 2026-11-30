@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-30T02:06:05.640803+00:00",
+  "scripts": [
+    {
+      "script_id": "Q-DED0",
+      "file": "Q-DED0.md",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff",
+      "whole_units": 3653,
+      "body_units": 3605
+    },
+    {
+      "script_id": "Q-0F5A",
+      "file": "Q-0F5A.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+      "whole_units": 3827,
+      "body_units": 3768
+    }
+  ],
+  "body_locator": "P01 starts after title/disclaimer; split blank blocks; dialogue block has its own P",
+  "masking": "Methods, revision history, original project IDs and old scores withheld. Titles/disclaimers/visible perspectives retained; not double-blind.",
+  "criteria_source_sha256": "9329f9b16ef84f566af0f11d7a0349bf7609f0bfdff77cedc389ceada0c48aad",
+  "criteria_copy_sha256": "6eab856ed80fca42e48b8ef72f856d9e90919831f86b39f93f6af8052673c50c",
+  "criteria_redaction": "Omitted non-rating map-tool usage section and worked contrast with prior artifact judgments/historical scores; all rating definitions and anchors retained unchanged.",
+  "brief_cards_sha256": "247010937390b4286ae26b2f477dbb9dbeba7dfd8433e6de704e5658fbbcba07",
+  "source_packet": "Not supplied until both textual raw reviews are locked. K2 may be null/NE; no external source verification implied."
+}

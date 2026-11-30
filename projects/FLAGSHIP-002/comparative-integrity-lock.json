@@ -1,0 +1,13 @@
+{
+  "locked_at": "2026-11-30T02:18:38.912562+00:00",
+  "stage": "Post-packet integrity addenda locked; raw preferences unchanged; mapping now revealed in synthesis",
+  "sha256": {
+    "projects/FLAGSHIP-002/comparative-integrity-1.md": "5f69ab6785ebf86c6da5931b4446ea95f834af773bd453c1efbee0b598de24fd",
+    "projects/FLAGSHIP-002/comparative-integrity-1.json": "11ea14a03f8d540733e00ddc6e6b6c3905620272551f655e320601e365f49be5",
+    "projects/FLAGSHIP-002/comparative-integrity-2.md": "17dd3690fd48a93e3d975ba3eb41893441d6d0e08b1f0698726e53fc9725a7ac",
+    "projects/FLAGSHIP-002/comparative-integrity-2.json": "f36505bc8facb55f7a2f2a92eeda1e5ef7ea8b9802e9ec913b4414973adc0435"
+  },
+  "raw_lock_sha256": "428a3b263c927d842931c606b0fe6c55eee096582f136aaa276ad7fe14fa3d30",
+  "source_packet_manifest_sha256": "210a55e182872a4d23218f8121fe708fa0c273179d529f9a15058b9e8b8fdc9c",
+  "scope": "Both reviewers used packets and did not open primary URLs. Final fact auditor separately checked material primary pages."
+}

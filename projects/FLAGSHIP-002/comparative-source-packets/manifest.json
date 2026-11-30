@@ -1,0 +1,27 @@
+{
+  "prepared_at": "2026-11-30T02:08:16.860108+00:00",
+  "release_rule": "After both textual raw reviews locked; do not overwrite raw preferences",
+  "packets": [
+    {
+      "script_id": "Q-DED0",
+      "files": [
+        "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-sources.md",
+        "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-assumptions.json"
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "files": [
+        "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-sources.md",
+        "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-assumptions.json"
+      ]
+    }
+  ],
+  "sha256": {
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-sources.md": "1cdff68748d81792c95e1f73bda1a97801b126719962bc3ea6f30eae83e6bdb5",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-assumptions.json": "91ba852e94c306170569f3852a6e93b689efc9623adb65d59b13bc747a6dfaa6",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-sources.md": "49d0c80a031b764581afa0062494bc14c372ec1b706b8c4c3fbf8df0d0c19fd0",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-assumptions.json": "e271b7469bd40e1c9b7c9755e11371e2432f4c6d0f34a78f72503ca639d41515"
+  },
+  "exclusions": "Artifact/version/status/revision-comparison/self-check-verdict metadata removed from assumption copies; numerical rules/data retained. No historical quality scores or development-method labels."
+}

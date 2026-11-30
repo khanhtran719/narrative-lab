@@ -1,0 +1,500 @@
+{
+  "reviewer": {
+    "id": "/root/p011_diversity",
+    "review_id": "F002-FE-01",
+    "date": "2026-11-30",
+    "role": "assigned independent editorial evaluator, different from script author",
+    "human_or_field_expert": false
+  },
+  "script_sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff",
+  "conditions": {
+    "blinding": "nonblind; familiar with own diversity audit, architecture gates and draft critique",
+    "scope": "actual final hash above, full72bodyblocks; two frozen rubrics separately; no GF/KV profile in this evaluation",
+    "locator_rule": "P01–P72: split blank blocks, remove title and disclaimer; standalone dialogue counts",
+    "read_actual_full": true,
+    "comparative_or_fresh_GFKV_outputs_read": false,
+    "body_whitespace_units": 3605,
+    "whole_whitespace_units": 3653,
+    "duration": "body3605/240..3605/200 =15.02–18.03min; whole15.22–18.27min; estimated, not read measured",
+    "rubrics": [
+      {
+        "path": "benchmarks/narrative-quality-rubric.md",
+        "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73"
+      },
+      {
+        "path": "benchmarks/script-quality-rubric.md",
+        "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+      }
+    ],
+    "context_hashes": [
+      {
+        "path": "projects/FLAGSHIP-002/architecture-addendum-v0.2.md",
+        "sha256": "c02ac75fe2e15c060e365e9a0c39d8773fbbf7ce11e7f6e541c7ad95032b2f63"
+      },
+      {
+        "path": "projects/FLAGSHIP-002/narrative-ledger-v0.2.yaml",
+        "sha256": "da65821f94ffeeb83a57590bcfc1f395108670bf83400b7ba1fd451b794d50ad"
+      },
+      {
+        "path": "projects/FLAGSHIP-002/final-development-addendum.md",
+        "sha256": "36872fc7be50edb3d01dd4aad003174379c929bf3a5c80dae75abf067e7f0ac9"
+      },
+      {
+        "path": "projects/FLAGSHIP-002/revision-log.md",
+        "sha256": "255fd6622f9169d5dc97a583948f60fe89d1bedffb066bceb07ef6218951ffc4"
+      },
+      {
+        "path": "projects/FLAGSHIP-002/final-integrity-recheck.md",
+        "sha256": "471bae76b6fb4e4829a33241ba1c30bbe990e84baa1e7705dbf2d2ce8ca6edc4"
+      },
+      {
+        "path": "projects/FLAGSHIP-002/source-register.md",
+        "sha256": "bf59942390b18e22c2765e2e8de8b91e55a82ce75e98e65876895dec10b82093"
+      },
+      {
+        "path": "projects/FLAGSHIP-002/research-addendum.md",
+        "sha256": "dde2492a638a544539574c658dd7fb9071c37fcfc6bbc11099d2fd1990838865"
+      }
+    ],
+    "research_confidence": "Provenance scoped; prices/MOQ/time/compatibility/customer behavior are SIMULATION; no VERIFIED-industry claim."
+  },
+  "narrative": [
+    {
+      "id": "N01",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P06–09",
+          "observation": "Yến có nghề/kỹ năng sẵn, muốn nhóm việc được chọn và bù công; tự đặt công/window trước thử."
+        },
+        {
+          "locator": "P41–49,P51–54",
+          "observation": "Biết offer cũ còn người mua, chọn tập trung; nhận hai việcK rồi mới chọn trả cho lô bốn."
+        }
+      ],
+      "counterevidence": [
+        "P43/P53 giải thích động cơ trực tiếp; Yến chủ yếu là người kiểm giả thuyết kinh tế, nét riêng ngoài nhiệm vụ còn mỏng. Chưa đáp ứng đầy đủ100: khác biệt riêng và đổi nhận thức không cần giải thích lại động cơ."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N02",
+      "weight": 10,
+      "anchor": 100,
+      "points": 10.0,
+      "evidence": [
+        {
+          "locator": "P18–29,P33–40",
+          "observation": "Sản phẩm kiểm/bản so có người mua; người bán khác phản ứng qua cách chào, thay lựa chọn thực tế của khách."
+        },
+        {
+          "locator": "P51–58,P62–69",
+          "observation": "MãK ràng buộc công việc; giảm unit cost đồng thời tạo cash outflow/tồn, rồi mix mới vẫn buộc mua mã khác. Một chi tiết phục vụ quyết định, giới hạn nghề và phép khép."
+        }
+      ],
+      "counterevidence": [
+        "Thế giới là mô hình thu gọn với rates/time blocks hư cấu, không toàn hệ sinh thái tiệm. Đây là giới hạn scope/real-world confidence, không counterevidence vật chất cho tính phản hồi hệ thống trong brief nhỏ đã hứa."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N03",
+      "weight": 15,
+      "anchor": 75,
+      "points": 11.25,
+      "evidence": [
+        {
+          "locator": "P01–05,P19–29",
+          "observation": "Thông tin tới qua ảnh Vân, báo đã đổi, Oanh hỏi/đồng ý/thử/chọn; POV không biết máy bên kia tốt xấu."
+        },
+        {
+          "locator": "P51–54,P57–64",
+          "observation": "Yến hỏi giá sau khi biết hai việcK, nhận hàng rồi dùng; mixW6 chỉ được biết qua máy mới thực nhận."
+        }
+      ],
+      "counterevidence": [
+        "P14–16/P66–70 vẫn tạm dừng trải nghiệm để tổng hợp số. Quan hệ chủ yếu có chức năng giao dịch; chi tiết cảm giác/quan hệ chưa làm đổi cách hiểu lựa chọn đủ cho toàn neo100. Không suy ngôi hai tự tạo immersion."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N04",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P17,P41–49",
+          "observation": "Giữ giá thấp, thu kiểm hoặc giữ/bỏ bản so đều có lý; bỏ dịch vụ thật sự mất một khách muốn trả."
+        },
+        {
+          "locator": "P52–58,P64–65",
+          "observation": "Giảm giá nhập đổi bằng trả thêm600nghìn trước mắt và kit chưa có việc; không dùng K cho ba mã khác để xóa ràng buộc."
+        }
+      ],
+      "counterevidence": [
+        "P53–69 cái giá tiền/tồn có thật nhưng chưa ép một lựa chọn sau vào khó khăn cụ thể về nguồn lực; cash vẫn đủ và nhánh cung ứng không làm mất một job. Chưa toàn100 về hệ quả trước làm khó lựa chọn sau; không cần thêm khủng hoảng giả để nâng neo."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N05",
+      "weight": 15,
+      "anchor": 75,
+      "points": 11.25,
+      "evidence": [
+        {
+          "locator": "P02–09,P13–17",
+          "observation": "Vì sao sửa900không được chọn khi đổi bù600, rồi bốn sửa có bù được giảm giá/công12kiểm không? Phản hồi đổi câu hỏi."
+        },
+        {
+          "locator": "P32–40,P52–58,P64–69",
+          "observation": "Offer kiểm có giữ khác biệt khi Bình gộp vào chào đổi? Lô rẻ có tiêu được khi mix khác mã? Payoff trong phạm vi đã đặt."
+        }
+      ],
+      "counterevidence": [
+        "P39/P43/P55/P65 thường giải nghĩa kết quả ngay sau hành động; các local questions có closure rõ nhưng thời gian chờ và payoff chưa đều tương xứng để đáp ứng toàn100. Đây là textual curiosity judgment, không đo retention."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N06",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P09–17,P18–40",
+          "observation": "Giảm giá→nhìn công nonrepair→bán kiểm/bản so→phản ứng Bình; không đảo tự do được các bước cốt lõi."
+        },
+        {
+          "locator": "P44–55,P57–72",
+          "observation": "Ngừng deliverable thực thi bằng khách bị chuyển; procurement→stock→mix khác→chưa reorder→khép criterion."
+        }
+      ],
+      "counterevidence": [
+        "Nhánh mua lô P51 mở từ một offer supplier mới sau khi Yến hỏi; nối hợp lý với phần bù công nhưng có thể triển khai thành module cost/inventory tương đối độc lập với việc dừng bản so. Chưa toàn100 về mọi bước phát triển tích lũy không thay thế tùy ý."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N07",
+      "weight": 10,
+      "anchor": 50,
+      "points": 5.0,
+      "evidence": [
+        {
+          "locator": "P45–49",
+          "observation": "Khách vẫn muốn trả làm hiện cái giá của việc Yến giữ phạm vi nghề, thay vì chỉ tuyên bố có ranh giới."
+        },
+        {
+          "locator": "P52–54",
+          "observation": "Đặt hai phiếu cạnh báo giá rồi chi cho cả lô cho thấy điều Yến muốn giữ và rủi ro chấp nhận."
+        }
+      ],
+      "counterevidence": [
+        "P43/P53/P65/P72 nêu ý nghĩa lựa chọn khá trực tiếp; phản ứng chủ yếu đơn tuyến theo tính toán. Chưa đủ sắc thái/quan hệ và khoảng trống diễn giải cho toàn75; không trừ vì thiếu bi kịch hay quá khứ gia đình ngoài brief."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N08",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P19–29,P45–49",
+          "observation": "Thoại hỏi phí/quyền không sửa và khách muốn trả đều có mục đích; cử chỉ chờ/đưa phiếu làm rõ việc đang diễn ra."
+        },
+        {
+          "locator": "P51–64",
+          "observation": "Kit/mã/giá đi cùng hỏi–đặt–nhận–dùng; số được chia theo thời điểm cần quyết."
+        }
+      ],
+      "counterevidence": [
+        "P66–69 dồn thu, mua, tiêu dùng, công, cashdelta và tồn trong chuỗi khép; vẫn cần chú ý khi chỉ nghe. P50 còn nhắc quyền không sửa đã rõ. Chưa đủ toàn100 về đoạn khó không cần nhìn bảng và không còn giải thích lặp."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N09",
+      "weight": 5,
+      "anchor": 100,
+      "points": 5.0,
+      "evidence": [
+        {
+          "locator": "P08→P66–70",
+          "observation": "Criterion/công/scope được đặt sớm, kết khép đúng window và giữ chi phí ngoài phạm vi."
+        },
+        {
+          "locator": "P51–55→P57–65/P67–69",
+          "observation": "Lô4rẻ theo bộ ban đầu có lý, rồi mã/jobmix khiến bộ rẻ còn nằm lại; payoff biến ý nghĩa tiết kiệm đơn vị thành trade-off cash/tồn."
+        },
+        {
+          "locator": "P30→P56",
+          "observation": "Huy đã được làm/xác nhận kiểm lại từ trước; một giờ sau xuất hiện đúng chronology, không pivot cứu kết."
+        }
+      ],
+      "counterevidence": [
+        "Cặp Huy/hậu kiểm là phụ và có thể rút nếu đổi model; neo100 dựa payoff chính criterion và lôK, không đòi mọi chi tiết thành biểu tượng."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "N10",
+      "weight": 5,
+      "anchor": 100,
+      "points": 5.0,
+      "evidence": [
+        {
+          "locator": "P64–72",
+          "observation": "Offer có người chọn/làm xong, có phần bù công nhưng còn hàng và thiếu full-shop costs; giữ giá, chưa reorder. Kết quả không là thắng Bình."
+        },
+        {
+          "locator": "P01–09→P72",
+          "observation": "Câu hỏi ban đầu về một mức giá được nhìn lại qua ba người chọn khác nhau và phần việc thực tế nuôi công, không bằng lời khuyên sửa hay đổi luôn đúng."
+        }
+      ],
+      "counterevidence": [
+        "Kết có một đoạn tổng hợp kinh tế cần cho brief; không tạo triết lý đạo đức hoặc giải hết tương lai. Dày số ở P66–69 được xét ởN08, không tự phủ nhận câu trả lời/giới hạn của ending."
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "integrity": [
+    {
+      "id": "I01",
+      "weight": 20,
+      "anchor": 75,
+      "points": 15.0,
+      "evidence": [
+        {
+          "locator": "P01–08,P18–29; source-register.md SRC11/12/14; research-addendum.md SRC16/17",
+          "observation": "Nguồn cho sự tồn tại repair/trade-in/parts channels; rates, terms và choices của fiction truy nguyên qua canon, không lấy retailprice làm cost."
+        },
+        {
+          "locator": "P51–70; architecture-addendum-v0.2.md K2-A–D; narrative-ledger-v0.2.yaml; final-integrity-recheck.md",
+          "observation": "Những inputs mới có label/locator, số/cash/stock được independent auditor replay; scope và counterpaths được công khai."
+        }
+      ],
+      "counterevidence": [
+        "Research có câu hỏi/nguồn liên quan và đi vào decisions, nhưng lý do khách, cost-to-serve/terms/compatibility và tác nhân thích nghi vẫn do model đặt. Chưa có evidence nghề/choice thực để xử lý sâu các góc nhìn cạnh tranh của domain cho toàn100. Đây cap research-depth confidence, không CF của fiction minh bạch."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I02",
+      "weight": 20,
+      "anchor": 100,
+      "points": 20.0,
+      "evidence": [
+        {
+          "locator": "P06–17,P33–49",
+          "observation": "Mục tiêu→thử giá→giờ không thu→đổi offer→Bình chào lại→chọn bỏ sản phẩm dù còn khách; alternatives được giữ."
+        },
+        {
+          "locator": "P51–65",
+          "observation": "Hai job trước mua, trả đủ mới dùng, jobmix mới cần mã khác, tồn dẫn chưa reorder. Đổi mua lẻ thay lô sẽ đổi cash/tồn theo cơ chế đã đặt."
+        }
+      ],
+      "counterevidence": [
+        "Supplier offer là event hư cấu có đường thông tin từ yêu cầu đặt hai kit, không nguồn xác nhận hiệu quả ngoài đời. Nhánh có thể tách về pacing (N06) nhưng không có causal gap hoặc cứu nguy tùy tiện trong actual chain."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I03",
+      "weight": 15,
+      "anchor": 100,
+      "points": 15.0,
+      "evidence": [
+        {
+          "locator": "P08,P17/P21/P30/P61–63",
+          "observation": "Công tự đặt, cohort scope và phí credit nhất quán; không thu đôi100nghìn."
+        },
+        {
+          "locator": "P52–55,P64/P67–70; final-integrity-recheck.md replay/CF02–03–05–08",
+          "observation": "Mua/dùng/tồn, giờ procurement/aftercare, cashdraw và reconciliation kiểm được; recheck có cash bound và counterfactual, chưa đánh tráo tồn với cash/profit."
+        }
+      ],
+      "counterevidence": [
+        "100 chỉ trong model có assumption minh bạch và edge checks liên quan; không xác minh fixed time/cost/quality/skill/compatibility thực hoặc future stock value. Những giới hạn này được actual text giữ, không hidden assumptions cứu kết."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I04",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P01–17,P18–49",
+          "observation": "Hook, price trial, paid check và counteroffer làm đổi trạng thái trước mỗi quyết định lớn."
+        },
+        {
+          "locator": "P51–72",
+          "observation": "Vòng mua–dùng–mix–khép có chức năng, ending trả CNQ; không thêm lỗi khó hoặc người cứu tiền."
+        }
+      ],
+      "counterevidence": [
+        "P51–69 khiến phần cuối chuyển trọng lượng sang mô hình tồn/cash; P50/P58/P65 có thể gọn mà vẫn giữ choice. Chưa toàn100 về phân bổ dung lượng theo tầm quan trọng và không còn phần lặp; các chức năng chính vẫn đạt75."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I05",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P02–09,P13–17",
+          "observation": "Có câu hỏi giá so substitute và sốjob so công; bất định do quyết định, không giật gân/giấu answer đã biết."
+        },
+        {
+          "locator": "P33–40,P52–69",
+          "observation": "Rival response và mix không theo tồn cập nhật câu hỏi về offer/đầu vào; kết trả phần bù công có điều kiện."
+        }
+      ],
+      "counterevidence": [
+        "Khối suy luận thường có kết luận được nói ngay P39/P43/P55/P65; có động lực theo cơ chế nhưng payoff/microtension chưa đều cho toàn100. Không quy điểm thành khả năng giữ chân người nghe."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I06",
+      "weight": 10,
+      "anchor": 100,
+      "points": 10.0,
+      "evidence": [
+        {
+          "locator": "P08→P66–70",
+          "observation": "Early criterion/window/công trở lại đúng scope."
+        },
+        {
+          "locator": "P18–29→P33–40/P45–49",
+          "observation": "Bản so có khách mua và mang đi, sau đó Bình đổi cách chào, Yến bỏ sản phẩm và chịu mất một người vẫn muốn mua."
+        },
+        {
+          "locator": "P51–55→P57–69",
+          "observation": "Điều kiện lô/mã đã có trước khi việc tăng mà vẫn còn kit; không thêm điều kiện mới ở ending."
+        }
+      ],
+      "counterevidence": [
+        "Một giờHuy là callback phụ, không đủ tự bảo đảm chất lượng setup. Payoffs lớn được xét theo đúng các điều kiện đã đặt, không novelty toàn cầu."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I07",
+      "weight": 10,
+      "anchor": 75,
+      "points": 7.5,
+      "evidence": [
+        {
+          "locator": "P19–29,P45–49",
+          "observation": "Lời hỏi về phí/quyền chọn có mục đích thực; từ vựng quen và hành động cụ thể giữ POV."
+        },
+        {
+          "locator": "P51–55/P57–64",
+          "observation": "Thông tin đầu vào gắn với làm việc, không có jargon kỹ thuật hoặc thao tác nguy hiểm."
+        }
+      ],
+      "counterevidence": [
+        "P66–69 còn nặng số và có nhắc quy tắc/phạm vi; P50 lặp điều người đọc đã biết. Chưa toàn100 về chi tiết chọn lọc/nhịp/cảm xúc qua hành động; đây phán đoán đọc trên chữ, chưa human read-aloud."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "I08",
+      "weight": 5,
+      "anchor": 75,
+      "points": 3.75,
+      "evidence": [
+        {
+          "locator": "P07/P25–29/P45–49",
+          "observation": "Được chọn không đồng nghĩa mọi người mua cùng một thứ; nhận tiền cho việc nào là lựa chọn có cái giá."
+        },
+        {
+          "locator": "P52–65/P70–72",
+          "observation": "Giá rẻ từng bộ cạnh tranh với vốn giữ trong hàng; có phần bù công không xóa các nhu cầu khác/chi phí toàn tiệm."
+        }
+      ],
+      "counterevidence": [
+        "Các cách hiểu được thể hiện bằng trade-off, nhưng chủ yếu dưới dạng lý giải kinh tế được tổng hợp ở P65/P71–72. Chưa đủ toàn100 về ending tạo cách hiểu mới ở lớp giá trị mà không cần tổng kết; không đòi thêm moral drama."
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "narrative_total": 77.5,
+  "integrity_total": 86.25,
+  "critical_status": {
+    "overall": "no_confirmed_CF01_08_or_material_HOLD_within_reviewed_scope",
+    "independent_recheck": "projects/FLAGSHIP-002/final-integrity-recheck.md",
+    "independent_recheck_sha256": "471bae76b6fb4e4829a33241ba1c30bbe990e84baa1e7705dbf2d2ce8ca6edc4",
+    "basis": "Read full current recheck for this final; no carryover of draft-v1 audit pass; each CF examined against actual final. No release/user acceptance asserted.",
+    "items": [
+      {
+        "id": "CF-01",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "disclaimer; P51–55; final-integrity-recheck.md CF01/source scope",
+        "basis": "Không thấy nguồn/quote thật bị bịa trong script; provenance external kiểm có mục tiêu, không universal-source audit."
+      },
+      {
+        "id": "CF-02",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "P14–17/P52–55/P64/P66–69",
+        "basis": "Independent recheck replay v0.2 khớp stock/cash/consumed/draw; evaluator đối chiếu các anchors actual, không chạy lại full money audit."
+      },
+      {
+        "id": "CF-03",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "P08/P30/P51–57/P61–66",
+        "basis": "Criterion sớm, hai jobK trước mua, mixW6 đến sau; Huy không newjob."
+      },
+      {
+        "id": "CF-04",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "disclaimer; P08/P16/P51–55/P70–71",
+        "basis": "Giá/terms/mix là fiction; không claim efficacy/industry/đủ sống hoặc causalprice effect."
+      },
+      {
+        "id": "CF-05",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "P44/P48–50/P55/P57–65",
+        "basis": "Khách kiểm vẫn được không sửa; K không dùng cho mã khác; không bỏ quy tắc để đạt ending."
+      },
+      {
+        "id": "CF-06",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "P06–09/P13–17/P41–49/P51–53",
+        "basis": "Quyết định nối mục tiêu và thông tin đã có, không cần lựa chọn phải tối ưu."
+      },
+      {
+        "id": "CF-07",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "P33–40/P52–69",
+        "basis": "Bình có đường nói/board; tồn/cash đến từ mua và jobmix, không trợ cấp hoặc resale cứu kết."
+      },
+      {
+        "id": "CF-08",
+        "status": "no_confirmed_failure_or_material_hold_in_reviewed_scope",
+        "locator": "disclaimer; P08/P67–71",
+        "basis": "Labels và scope tại kết giữ model khác real evidence; stockcost400k không cash/resale."
+      }
+    ]
+  },
+  "limitations": [
+    "One model-based reviewer, nonblind and familiar with its own earlier critique; not independent of development history or human audience.",
+    "Scores are ordinal editorial anchors, not validated measurement/statistically reliable estimate or causal workflow result.",
+    "No fresh comparative or GF/KV outputs read; no score comparison or rerating of FLAGSHIP-001/old experiments.",
+    "Source/technical/field realism confidence remains limited; independent auditor rechecked selected source pages, not every context/reuse source. Evaluator did not re-browse them.",
+    "Independent arithmetic replay belongs to fact auditor; evaluator checked meaning/scope and text anchors, not a duplicated full ledger execution.",
+    "No human timing/listening, retention, comprehension, market/customer data, full-shop P&L or future demand/aftercare validation.",
+    "Counts verify file scope and planning duration only, not writing quality or actual audience outcomes."
+  ]
+}

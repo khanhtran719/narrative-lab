@@ -1,0 +1,117 @@
+{
+  "mapping": {
+    "Q-DED0": "FLAGSHIP-002",
+    "Q-0F5A": "FLAGSHIP-001",
+    "TIE": "Tương đương",
+    "INSUFFICIENT": "Không đủ căn cứ"
+  },
+  "same_pairwise_choices": 9,
+  "pairwise_dimensions": 12,
+  "pairwise_disagreements": [
+    {
+      "dimension": "Domain knowledge",
+      "r1": "TIE",
+      "r2": "Q-0F5A",
+      "reason1": "Q-DED0 mạnh cấu trúc lời chào, công kiểm và mã tồn; Q-0F5A mạnh consent, kiểm chưa đạt, giao trả và ranh giới chẩn đoán. Hai loại tri thức đều điều khiển hành động. Chưa source-audit nên không xếp hơn về độ đúng thực địa.",
+      "reason2": "Q-0F5A spends more of its case on symptom testing, mismatch, part return and the limits of diagnosis. Q-DED0 tracks repair workflow plausibly but gives less diagnostic detail; source validity is not assessed here."
+    },
+    {
+      "dimension": "Causal coherence",
+      "r1": "TIE",
+      "r2": "Q-DED0",
+      "reason1": "Cả hai phân biệt điều biết và giả định. Q-DED0 không gán tăng việc cho giảm giá hoặc chứng minh bỏ bản so tối ưu; Q-0F5A cho thấy tiền, giao hàng và trì hoãn cùng thu hẹp lựa chọn, không quy mọi hậu quả cho một lỗi. Thiếu ledger giờ Q-DED0 hạn chế replay số, không tự làm plot đứt.",
+      "reason2": "Q-DED0 more explicitly connects observed counts and constraints to subsequent offer and inventory decisions. Q-0F5A's chain is coherent at case level but relies on contingent part failure and delayed communication; neither script establishes real-world causality."
+    },
+    {
+      "dimension": "Ending impact",
+      "r1": "Q-0F5A",
+      "r2": "INSUFFICIENT",
+      "reason1": "Cuộc gọi khi chưa kết luận của Q-0F5A thể hiện thay đổi bằng một hành động mới, đồng thời giữ tiền hoàn/ca mới còn mở. Q-DED0 trả câu hỏi và giới hạn mô hình rất chắc ở P70–P72, nhưng kết đọc như kết sổ nhiều hơn một khoảnh khắc người. Không coi kết có sửa thành công là tiêu chuẩn impact.",
+      "reason2": "Q-0F5A's quiet coda and new callback commitment carry human resonance but soften the initial case's finality; Q-DED0 gives a tighter economic synthesis and clear boundaries but is less emotionally resonant. These are different kinds of impact with no shared decisive criterion in the supplied brief."
+    }
+  ],
+  "same_profile_cell_pairs": 38,
+  "profile_cell_pairs": 48,
+  "profile_disagreements": [
+    {
+      "brief": "Own",
+      "script": "Q-DED0",
+      "dimension": "G2",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Own",
+      "script": "Q-0F5A",
+      "dimension": "G2",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Own",
+      "script": "Q-0F5A",
+      "dimension": "G3",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Own",
+      "script": "Q-0F5A",
+      "dimension": "K1",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Own",
+      "script": "Q-0F5A",
+      "dimension": "K3",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Own",
+      "script": "Q-0F5A",
+      "dimension": "K5",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Common Economic",
+      "script": "Q-0F5A",
+      "dimension": "G1",
+      "r1": 2,
+      "r2": 3
+    },
+    {
+      "brief": "Common Economic",
+      "script": "Q-0F5A",
+      "dimension": "G3",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Common Economic",
+      "script": "Q-0F5A",
+      "dimension": "K3",
+      "r1": 3,
+      "r2": 2
+    },
+    {
+      "brief": "Common Economic",
+      "script": "Q-0F5A",
+      "dimension": "K4",
+      "r1": 3,
+      "r2": 2
+    }
+  ],
+  "post_packet_K2": 2,
+  "post_packet_K7": 3,
+  "overall_winner": null,
+  "causal_inference": false,
+  "limitations": [
+    "Two AI reviewers, not human validation",
+    "R2 acknowledged off-brief generalization criterion in own G3 for FLAGSHIP-001; raw unchanged",
+    "No psychometric reliability claim; agreement counts not comparable to prior calibration",
+    "Titles/perspectives visible; methods/history/old scores withheld"
+  ]
+}

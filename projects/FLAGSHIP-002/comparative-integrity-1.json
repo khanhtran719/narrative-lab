@@ -1,0 +1,215 @@
+{
+  "reviewer": "/root/p011_comparative_1; Principal AI Engineer role instructions; independent AI reviewer. Backend model/seed/temperature not verified; no human/field claim.",
+  "raw_review_sha256": "e68dbbaff5d08daa3c33135276c951421589c9dd3584da0d536243815eec37d1",
+  "packet_sha256": {
+    "projects/FLAGSHIP-002/comparative-source-packets/manifest.json": "210a55e182872a4d23218f8121fe708fa0c273179d529f9a15058b9e8b8fdc9c",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-sources.md": "1cdff68748d81792c95e1f73bda1a97801b126719962bc3ea6f30eae83e6bdb5",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-DED0-assumptions.json": "91ba852e94c306170569f3852a6e93b689efc9623adb65d59b13bc747a6dfaa6",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-sources.md": "49d0c80a031b764581afa0062494bc14c372ec1b706b8c4c3fbf8df0d0c19fd0",
+    "projects/FLAGSHIP-002/comparative-source-packets/Q-0F5A-assumptions.json": "e271b7469bd40e1c9b7c9755e11371e2432f4c6d0f34a78f72503ca639d41515"
+  },
+  "profiles": [
+    {
+      "script_id": "Q-DED0",
+      "brief_scope": "own",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-DED0-assumptions.json: scope, parts_rules, formulas, weeks[0..5], aggregates; Q-DED0-sources.md: World / Public source premises / Not established; actual script P08/P14–P15/P32/P41/P51–P71",
+          "reason": "Post-packet mức 2: các giá, mã K, MOQ, mức công, lượt hỏi, thời gian và outcomes có assumption explicit; 171 assertions tính từ primitives khớp ledger và lời kết. K2 không còn thiếu ledger như raw. Phần nguồn công khai có URL và scope riêng, nhưng chưa được reviewer đối chiếu primary body.",
+          "counterevidence_or_next_anchor": "Chưa mức 3 cho toàn gói evidence vì các premise công khai chỉ được kiểm qua mô tả packet, không xác minh source-match/locator trực tiếp. Điều này không phải phát hiện số giả định sai; không thể dùng packet để chứng nhận mức giá, lợi nhuận hoặc thực hành thị trường."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-DED0-sources.md: World / Public source premises / Not established; Q-DED0-assumptions.json: label, scope.omitted_not_zero, scope.zero_by_design, parts_rules.lot_k.compatibility; actual script disclaimer/P08/P16/P27/P70–P71",
+          "reason": "Post-packet mức 3: tất cả điều kiện định lượng và tương thích được ghi SIMULATION, nguồn chỉ đỡ premise tồn tại offer/channel; owner draw được tách một lần, hàng tồn theo cost không là cash/resale guarantee, residual không gọi full-shop profit. Cùng cách giới hạn claim của raw text.",
+          "counterevidence_or_next_anchor": "VERIFIED ở addendum chỉ dành cho phép tính/reconciliation theo primitives đã khai, không gán cho world thực. Không cộng confidence từ hai trang cùng publisher hoặc từ hai thương hiệu cùng family."
+        }
+      ],
+      "limitations": [
+        "K2=2 là đánh giá traceability và phạm vi của evidence được giao; public premise source-match chưa kiểm trực tiếp. Không có market/technical/field verification.",
+        "Ledger mới giải được 16,2 giờ và số dư tuần ba/bốn; raw ghi thiếu đầu vào vẫn được giữ nguyên vì phản ánh đúng evidence lúc khóa.",
+        "Các khoản overhead, thiết kế lời chào, depreciation, hỗ trợ tương lai và dịch vụ khác là omitted, không phải zero; opening trial cash 5.000.000 VND là vốn của mô phỏng, không phải thu/lợi nhuận."
+      ]
+    },
+    {
+      "script_id": "Q-DED0",
+      "brief_scope": "common",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-DED0-assumptions.json: scope, parts_rules, formulas, weeks[0..5], aggregates; Q-DED0-sources.md: World / Public source premises / Not established; actual script P08/P14–P15/P32/P41/P51–P71",
+          "reason": "Post-packet mức 2: các giá, mã K, MOQ, mức công, lượt hỏi, thời gian và outcomes có assumption explicit; 171 assertions tính từ primitives khớp ledger và lời kết. K2 không còn thiếu ledger như raw. Phần nguồn công khai có URL và scope riêng, nhưng chưa được reviewer đối chiếu primary body.",
+          "counterevidence_or_next_anchor": "Chưa mức 3 cho toàn gói evidence vì các premise công khai chỉ được kiểm qua mô tả packet, không xác minh source-match/locator trực tiếp. Điều này không phải phát hiện số giả định sai; không thể dùng packet để chứng nhận mức giá, lợi nhuận hoặc thực hành thị trường."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-DED0-sources.md: World / Public source premises / Not established; Q-DED0-assumptions.json: label, scope.omitted_not_zero, scope.zero_by_design, parts_rules.lot_k.compatibility; actual script disclaimer/P08/P16/P27/P70–P71",
+          "reason": "Post-packet mức 3: tất cả điều kiện định lượng và tương thích được ghi SIMULATION, nguồn chỉ đỡ premise tồn tại offer/channel; owner draw được tách một lần, hàng tồn theo cost không là cash/resale guarantee, residual không gọi full-shop profit. Cùng cách giới hạn claim của raw text.",
+          "counterevidence_or_next_anchor": "VERIFIED ở addendum chỉ dành cho phép tính/reconciliation theo primitives đã khai, không gán cho world thực. Không cộng confidence từ hai trang cùng publisher hoặc từ hai thương hiệu cùng family."
+        }
+      ],
+      "limitations": [
+        "K2=2 là đánh giá traceability và phạm vi của evidence được giao; public premise source-match chưa kiểm trực tiếp. Không có market/technical/field verification.",
+        "Ledger mới giải được 16,2 giờ và số dư tuần ba/bốn; raw ghi thiếu đầu vào vẫn được giữ nguyên vì phản ánh đúng evidence lúc khóa.",
+        "Các khoản overhead, thiết kế lời chào, depreciation, hỗ trợ tương lai và dịch vụ khác là omitted, không phải zero; opening trial cash 5.000.000 VND là vốn của mô phỏng, không phải thu/lợi nhuận."
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "brief_scope": "own",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-0F5A-assumptions.json: initial_state, decisions D01–D05/economics_vnd, checks; Q-0F5A-sources.md: World / Public source premises / Not established; actual script P13–P17/P29–P34/P50/P64–P68/P73–P81",
+          "reason": "Post-packet mức 2: initial cash 2.500.000 và tiền dành 1.250.000 VND giải thích nền số; 20 assertions tính độc lập khớp các bước cọc, mua, công Thu, hoàn cọc, thuê và claim pending. Tất cả supplier/deposit/return terms là world assumptions.",
+          "counterevidence_or_next_anchor": "Chưa mức 3 cho toàn gói evidence: chưa mở primary URLs; D01.evidence còn viện SRC-01 lines22–24/SRC-07 lines152–161 nhưng neutral source table không map ID/line đó. Đây là gap provenance phần cảm hứng câu hỏi, không tự chứng minh factual failure của ca hư cấu."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-0F5A-sources.md: World / Public source premises / Not established; Q-0F5A-assumptions.json: label, decisions D02/D04/D05; actual script disclaimer/P10/P17/P27/P68/P76–P81",
+          "reason": "Post-packet mức 3: ca, giá, deadline, phản hồi nhà bán đều là SIMULATION; công Thu là cả buổi, không gán hết cho ca Lan; balance chưa thu không là revenue, claim pending không là cash. Apple/Google/Samsung chỉ giữ phạm vi hãng/vùng/chương trình, không phổ quát thành quyền mọi tiệm.",
+          "counterevidence_or_next_anchor": "Không xác minh vật lý linh kiện hoặc quy trình tháo/lắp. Nhận hàng chưa đạt không được đổi thành kết luận lỗi toàn máy, phù hợp giới hạn P68; chronology có trình tự không chứng minh tính thực tế nghề."
+        }
+      ],
+      "limitations": [
+        "K2=2 vì phần lớn assumptions/traceability kiểm được nhưng source-match và mapping SRC-ID/line chưa đủ trong packet. Chưa kiểm bằng primary URLs.",
+        "Không tính cả 250.000 VND công Thu thành chi phí riêng ca Lan; chưa đủ cơ sở kết lãi/lỗ toàn tiệm hoặc đo lợi ích kinh tế của cập nhật sớm.",
+        "D01–D05 là chronology hư cấu có cửa sổ thời gian; kiểm tính tương thích với text không xác nhận người thật đã làm những việc đó."
+      ]
+    },
+    {
+      "script_id": "Q-0F5A",
+      "brief_scope": "common",
+      "K2": 2,
+      "K7": 3,
+      "evidence": [
+        {
+          "dimension": "K2",
+          "locator": "Q-0F5A-assumptions.json: initial_state, decisions D01–D05/economics_vnd, checks; Q-0F5A-sources.md: World / Public source premises / Not established; actual script P13–P17/P29–P34/P50/P64–P68/P73–P81",
+          "reason": "Post-packet mức 2: initial cash 2.500.000 và tiền dành 1.250.000 VND giải thích nền số; 20 assertions tính độc lập khớp các bước cọc, mua, công Thu, hoàn cọc, thuê và claim pending. Tất cả supplier/deposit/return terms là world assumptions.",
+          "counterevidence_or_next_anchor": "Chưa mức 3 cho toàn gói evidence: chưa mở primary URLs; D01.evidence còn viện SRC-01 lines22–24/SRC-07 lines152–161 nhưng neutral source table không map ID/line đó. Đây là gap provenance phần cảm hứng câu hỏi, không tự chứng minh factual failure của ca hư cấu."
+        },
+        {
+          "dimension": "K7",
+          "locator": "Q-0F5A-sources.md: World / Public source premises / Not established; Q-0F5A-assumptions.json: label, decisions D02/D04/D05; actual script disclaimer/P10/P17/P27/P68/P76–P81",
+          "reason": "Post-packet mức 3: ca, giá, deadline, phản hồi nhà bán đều là SIMULATION; công Thu là cả buổi, không gán hết cho ca Lan; balance chưa thu không là revenue, claim pending không là cash. Apple/Google/Samsung chỉ giữ phạm vi hãng/vùng/chương trình, không phổ quát thành quyền mọi tiệm.",
+          "counterevidence_or_next_anchor": "Không xác minh vật lý linh kiện hoặc quy trình tháo/lắp. Nhận hàng chưa đạt không được đổi thành kết luận lỗi toàn máy, phù hợp giới hạn P68; chronology có trình tự không chứng minh tính thực tế nghề."
+        }
+      ],
+      "limitations": [
+        "K2=2 vì phần lớn assumptions/traceability kiểm được nhưng source-match và mapping SRC-ID/line chưa đủ trong packet. Chưa kiểm bằng primary URLs.",
+        "Không tính cả 250.000 VND công Thu thành chi phí riêng ca Lan; chưa đủ cơ sở kết lãi/lỗ toàn tiệm hoặc đo lợi ích kinh tế của cập nhật sớm.",
+        "D01–D05 là chronology hư cấu có cửa sổ thời gian; kiểm tính tương thích với text không xác nhận người thật đã làm những việc đó."
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "PACKET-HASH",
+      "script_id": "BOTH",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "comparative-source-packets/manifest.json: sha256; four listed files",
+      "method": "Tính SHA-256 byte-level cả bốn file và so manifest; hash manifest cũng được ghi lại.",
+      "observation": "Bốn hash khớp, đã đọc đầy đủ cả hai sources.md và assumptions.json, không có output truncation.",
+      "limits": "Hash xác định đúng bytes được giao, không xác nhận mệnh đề hoặc nguồn ngoài."
+    },
+    {
+      "id": "DED-LEDGER",
+      "script_id": "Q-DED0",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "Q-DED0-assumptions.json: scope, formulas, weeks[0..5], aggregates",
+      "method": "171 assertions bằng Decimal: partitions, tiền thu, mua/dùng vật tư, tồn, giờ, công/rút công, cash continuity/reconciliation, tổng sáu tuần và kỳ W5–W6; kiểm cash đầu tuần đủ trả toàn mua+công trước thu.",
+      "observation": "Giờ sáu tuần 5,6 / 11,2 / 8 / 4,5 / 7,8 / 8,4; cash cuối tương ứng 5.240.000 / 5.120.000 / 6.120.000 / 6.570.000 / 6.590.000 / 8.050.000 VND. Tất cả so khớp fields và partitions đã khai.",
+      "limits": "Oracle là primitives/rates của SIMULATION; không evidence thời gian/cost thực hoặc hoạt động toàn tiệm."
+    },
+    {
+      "id": "DED-162-RESOLVED",
+      "script_id": "Q-DED0",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "Q-DED0-assumptions.json: weeks[4..5]; aggregates.criterion_window_weeks_5_6; actual script P56/P64/P66–P70",
+      "method": "Tái dựng trực tiếp: (8+9)×0,1 + (5+6)×0,5 + (3+4)×1 + 1 hậu kiểm + (0,5+0,5) nhận/đối chiếu.",
+      "observation": "17 lượt hỏi, 11 kiểm, 7 sửa, 1 giờ hậu kiểm và 1 giờ procurement = 16,2 giờ. Thu 6.700.000 − vật tư dùng 3.200.000 − công 1.620.000 = residual 1.880.000; tiền tăng 1.480.000 + tồn tăng 400.000 = residual. Giải được gap đã nêu trong raw.",
+      "limits": "Đủ replay sau packet; độc giả text thuần vẫn không thấy đủ 17 lượt hỏi. Không sửa K6 hoặc preference theo thông tin mới."
+    },
+    {
+      "id": "DED-W3-W4-RESOLVED",
+      "script_id": "Q-DED0",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "Q-DED0-assumptions.json: weeks[2..3]; actual script P31–P32/P41",
+      "method": "W3: 10×0,1+6×0,5+4=8 giờ; 4×900.000+2×100.000−4×500.000−8×100.000. W4: 10×0,1+3×0,5+2=4,5 giờ; 2×900.000+100.000−2×500.000−4,5×100.000.",
+      "observation": "Residual lần lượt 1.000.000 và 450.000 VND, khớp số kể. Raw thiếu ledger lúc khóa, nay đã giải được bằng primitive packet.",
+      "limits": "Không chứng minh tăng/giảm người mua do giá hoặc bảng Bình; không so được nhánh counterfactual giữ bản so."
+    },
+    {
+      "id": "DED-LOT-CHRONOLOGY",
+      "script_id": "Q-DED0",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "Q-DED0-assumptions.json: parts_rules.lot_k, direct_procurement_hours, weeks[4..5]; actual script P51–P65",
+      "method": "Đọc chéo chuỗi mua/trả tiền/nhận/dùng/còn và tuần Huy quay lại.",
+      "observation": "W5 mua 4 K, dùng 2, còn 2; W6 dùng 1, còn 1; các việc OTHER không được thay bằng K. Hậu kiểm của job W3 phát sinh actual time W5; procurement 0,5 giờ mỗi W5/W6 chỉ cộng một lần. Không thấy xung đột chronology trong phạm vi này.",
+      "limits": "Không kiểm tương thích phần cứng thực; K là mã mô phỏng. Không có daily transaction log, nhưng cash-start mỗi tuần dư cho toàn mua+công nên không cần giả tín dụng để ledger đứng."
+    },
+    {
+      "id": "0F-CASH",
+      "script_id": "Q-0F5A",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "Q-0F5A-assumptions.json: initial_state, decisions D01–D05.economics_vnd; actual script P17/P32–P34/P50/P67/P73/P77",
+      "method": "20 assertions số học/state từ primitive initial cash và giao dịch; không dùng trường cash_witness làm oracle duy nhất.",
+      "observation": "2.500.000 + 800.000 − 1.100.000 − 50.000 = 2.150.000; trừ reserved 1.250.000 còn 900.000, bảo toàn nghĩa vụ hoàn 800.000 còn 100.000. Trả Thu 250.000 còn 1.900.000; hoàn cọc còn 1.100.000; trả thuê 1.000.000 còn 100.000 VND. Khoản supplier claim 1.100.000 không nhập cash; cọc 800.000 vào/ra triệt tiêu.",
+      "limits": "Phần chênh 450.000 chỉ là giả định ca đạt trước công/chi phí; ca dừng revenue0, không được gọi phần chênh là lãi đã kiếm. Công Thu cho cả buổi."
+    },
+    {
+      "id": "0F-TIMING",
+      "script_id": "Q-0F5A",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "Q-0F5A-assumptions.json: D01–D05.time, checks.capacity/timing; actual script P16/P21/P30/P37/P50–P63/P75–P81",
+      "method": "Đối chiếu cửa sổ thứ Năm nhận/đặt, thứ Sáu 08:00–11:30 Thu làm, gọi sau Thu về, trả 18:00, nguồn thay trưa thứ Bảy, deadline09:00 và thuê thứ Hai.",
+      "observation": "Nguồn tới trưa thứ Bảy trễ hơn deadline09:00 dù có thêm tiền. Thu rời đúng buổi, không quay lại cứu ca; Lan có thể dừng thứ Sáu. Ca mới thứ Hai chưa thu/đặt hàng. Không thấy chronology contradiction material.",
+      "limits": "Các cửa sổ không phải timestamp sự kiện thật; D01 gộp nhiều bước trong một block giả định, không có log từng phút."
+    },
+    {
+      "id": "SOURCES-ONLY-PACKET",
+      "script_id": "BOTH",
+      "status": "PARTIAL",
+      "label": "SOURCE",
+      "locator": "Q-DED0-sources.md and Q-0F5A-sources.md: Public source premises / Not established; Q-0F5A-assumptions.json: D01.evidence",
+      "method": "Chỉ đọc scope/paraphrase/URL trong packet. Không mở primary URLs, không web research hoặc kiểm thực địa.",
+      "observation": "Packet tự giới hạn publisher nói về offer/quy trình riêng, không xác nhận chất lượng/prevalence/cost/terms của plot. Điện Thoại Vui và CellphoneS được packet khai cùng family; hai Vietfones cùng publisher, không cộng thành bằng chứng độc lập. Q-0F5A còn SRC-ID/line chưa nối được với neutral table.",
+      "limits": "Ngày desk-read 29/11 và kiểm 30/11/2026 là SOURCE packet tự báo, không là lượt truy cập tôi đã thực hiện. Không xác nhận ownership hoặc nội dung trang hiện tại; không dùng gap này để đoán identity/method."
+    },
+    {
+      "id": "RAW-LOCK",
+      "script_id": "BOTH",
+      "status": "PASS",
+      "label": "VERIFIED",
+      "locator": "comparative-reviewer-1.md; comparative-reviewer-1.json; comparative-inputs/Q-DED0.md; comparative-inputs/Q-0F5A.md",
+      "method": "So SHA-256 raw với hash đã bàn giao, và script copies với hash inputs ban đầu.",
+      "observation": "Raw Markdown 3a24aabd2164f5b095dd608d806c842bef85f5013bb95ce8e8530f988c7f29fd; raw JSON e68dbbaff5d08daa3c33135276c951421589c9dd3584da0d536243815eec37d1. Hai script copies cũng giữ hash đầu vào.",
+      "limits": "48 textual cells và 12 preferences không đổi; K2=2/K7=3 ở đây chỉ là profile post-packet riêng, không ghi đè raw NE."
+    }
+  ],
+  "critical_flags": [],
+  "preferences_unchanged": true,
+  "limitations": [
+    "Đây là post-packet integrity addendum; không chấm lại narrative cells, không đổi preferences, không tổng GF/KV hoặc causal/method verdict. Own/common có cùng factual profile vì cùng phạm vi factual claims; không suy hai brief có cùng genre fit.",
+    "K2=2 phản ánh assumptions traceable và phép tính kiểm được nhưng còn gap direct source-match; không phải critical failure được xác nhận. Không phát hiện critical factual flag trong phạm vi kiểm đã nêu; không tuyên bố đã loại trừ mọi rủi ro.",
+    "Chỉ kiểm packet, không mở bất kỳ primary URL. Các public premise/date/family relationship vẫn là nội dung SOURCE do packet cung cấp, chưa thành industry VERIFIED của reviewer.",
+    "Primitives/rates, vốn, mã, supplier terms, timing, preferences và outcomes là SIMULATION. VERIFIED chỉ áp dụng số học/trạng thái/chronology consistency nội bộ với oracle cụ thể ở checks.",
+    "Không có fieldwork, invoices/job logs thực, mẫu thị trường, thực nghiệm nhân quả, technical inspection, human listener test, measured narration hoặc retention; các hạng mục này NOT RUN.",
+    "Không đọc mapping, historical scores/reports hoặc reviewer khác; raw review/script copies không đổi. Chỉ viết hai addendum files được giao."
+  ]
+}
