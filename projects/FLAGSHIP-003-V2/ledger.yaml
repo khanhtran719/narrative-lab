@@ -1,0 +1,543 @@
+---
+id: FLAGSHIP-003-V2
+evidence_status: SIMULATION
+currency: VND
+period: 2024-01-01 through 2024-12-31
+units: All money integer VND; stock/AR/AP are month-end stocks, not expenses.
+limits:
+- Fictional model, not observed business records or investment advice.
+- Monthly continuity plus June stress bridge; does not prove every daily cash balance.
+- Tax classification and eligibility are assumptions grounded in R11/R12; not an accepted
+  tax return.
+- Payroll is total employer cash budget including modeled wage, training, meals and
+  employer obligations; exact legal employment treatment not independently verified.
+- Do not infer economic profit from owner withdrawals.
+origin:
+  age_at_2023_03: 26
+  initial_savings: 28000000
+  apprenticeship_months: 10
+  monthly_wage: 7000000
+  monthly_living: 3500000
+  accumulated_savings: 63000000
+  personal_reserve: 18000000
+  initial_business_capital: 45000000
+foundation:
+  refundable_lease_deposit: 8000000
+  equipment: 12000000
+  fitout_nonrecoverable: 6000000
+  opening_inventory: 2000000
+  preopening_trial_admin_other_expensed: 3000000
+  opening_bank_cash: 14000000
+  rent_first_month: Paid from January cash, included in overhead; not paid twice.
+  lease: 12 operating months in 2024; future 2025 offer is not accepted liability;
+    return deposit subject to contract.
+definitions:
+  direct_cost: Bread, fillings, vegetables, sauce and packaging consumed in sold units.
+    Includes composite modeled input tax; no separate input VAT deduction.
+  waste: Extra cost of discarded/unsold supplies, not already in sold-unit cost. Includes
+    product tests/replacements; not all wasted units have full filling cost.
+  inventory: Safe stock of consumables/ingredients at cost. No assumption fresh meat
+    remains unprotected or for a whole month.
+  revenue: Modeled taxable sales consideration after applicable invoice treatment,
+    paid or unpaid; no discounts/refunds outside rows.
+  prudence: 4.5% revenue cash allocation = 3.9% modeled tax accrual plus 0.6% voluntary
+    cushion. Allocation is not an extra expense.
+  owner_draw: Cash transferred for personal living; not wage expense, not labelled
+    repayment of capital.
+  payroll: Total employer budget; Mai paid hourly above relevant floor, paid training
+    and agreed sessions. No unpaid wage at year-end.
+  overhead:
+    rent: 4000000
+    utilities: 1000000
+    bookkeeping_documents: 700000
+    cleaning_wastewater: 500000
+    routine_maintenance: 300000
+    other_operating_and_administrative: 1000000
+financial_rules:
+  tax:
+    base_vat_percent: 3
+    income_tax_percent: 1.5
+    eligible_vat_factor: 0.8
+    modeled_combined_percent: 3.9
+    cash_allocation_percent: 4.5
+    sources:
+    - R11
+    - R12
+    method: Fictional voluntary declaration, quarterly settlement in following month.
+      Q4 not yet paid at year-end. Other obligations included within setup/overhead/payroll
+      budgets; full regulatory classification remains limited.
+    no_claim: Not a universal tax rate for all shops or for 2026.
+  payroll_scenario:
+    march: Training and limited shifts, total 1.8m.
+    april_july: Grows to 4.8m total, incl 5h x 26 days at 28000/h wage illustration
+      for full month and other employer costs.
+    august_september: Reduced agreed hours; total 3.8m.
+    october_november: 4h x 26 days at 32000/h illustrated base wage 3.328m; total
+      employer 4.4m.
+    december: 4.6m total including agreed extra cover; no unpaid personal overtime
+      by Mai assumed.
+  owner_hours: 'Scenario: about 260h/month early, 300h/month at peak, 250h/month later.
+    Not measured, not substituted for payroll.'
+formulas:
+- revenue = retail_units*retail_price + group_units*group_price
+- purchases = cost_of_sold_units + waste_cost + inventory_close - inventory_open
+- supplier_cash_paid = purchases + payables_open - payables_close
+- cash_received = revenue + receivables_open - receivables_close
+- bank_close = bank_open + cash_received + capital_added - supplier_cash_paid - payroll_total
+  - delivery - overhead - tax_cash_paid - owner_draw - equipment_added
+- reserved_cash_close = reserved_cash_open + prudence_allocation - tax_cash_paid
+- unrestricted_cash_close = bank_close - reserved_cash_close
+- operating_surplus = revenue - cost_of_sold_units - waste_cost - payroll_total -
+  delivery - overhead - modeled_tax_accrual
+months:
+- month: 2024-01
+  selling_days: 26
+  retail_units: 1560
+  retail_price: 22000
+  group_units: 0
+  group_price: 20000
+  direct_cost_per_sold_unit: 11000
+  revenue: 34320000
+  cost_of_sold_units: 17160000
+  waste_cost: 780000
+  inventory_close: 2000000
+  purchases: 17940000
+  payables_close: 0
+  supplier_cash_paid: 17940000
+  receivables_close: 0
+  cash_received: 34320000
+  payroll_total: 0
+  delivery: 0
+  overhead: 7500000
+  modeled_tax_accrual: 1338480
+  tax_cash_paid: 0
+  prudence_allocation: 1544400
+  reserved_cash_close: 1544400
+  owner_draw: 5000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 7541520
+  bank_open: 14000000
+  bank_close: 17880000
+  unrestricted_cash_close: 16335600
+- month: 2024-02
+  selling_days: 18
+  retail_units: 1040
+  retail_price: 22000
+  group_units: 0
+  group_price: 20000
+  direct_cost_per_sold_unit: 11000
+  revenue: 22880000
+  cost_of_sold_units: 11440000
+  waste_cost: 900000
+  inventory_close: 2000000
+  purchases: 12340000
+  payables_close: 0
+  supplier_cash_paid: 12340000
+  receivables_close: 0
+  cash_received: 22880000
+  payroll_total: 0
+  delivery: 0
+  overhead: 7500000
+  modeled_tax_accrual: 892320
+  tax_cash_paid: 0
+  prudence_allocation: 1029600
+  reserved_cash_close: 2574000
+  owner_draw: 3000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 2147680
+  bank_open: 17880000
+  bank_close: 17920000
+  unrestricted_cash_close: 15346000
+- month: 2024-03
+  selling_days: 26
+  retail_units: 1560
+  retail_price: 22000
+  group_units: 500
+  group_price: 20000
+  direct_cost_per_sold_unit: 11000
+  revenue: 44320000
+  cost_of_sold_units: 22660000
+  waste_cost: 800000
+  inventory_close: 2000000
+  purchases: 23460000
+  payables_close: 0
+  supplier_cash_paid: 23460000
+  receivables_close: 2000000
+  cash_received: 42320000
+  payroll_total: 1800000
+  delivery: 500000
+  overhead: 7500000
+  modeled_tax_accrual: 1728480
+  tax_cash_paid: 0
+  prudence_allocation: 1994400
+  reserved_cash_close: 4568400
+  owner_draw: 5000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 9331520
+  bank_open: 17920000
+  bank_close: 21980000
+  unrestricted_cash_close: 17411600
+- month: 2024-04
+  selling_days: 26
+  retail_units: 1500
+  retail_price: 22000
+  group_units: 1000
+  group_price: 20000
+  direct_cost_per_sold_unit: 11500
+  revenue: 53000000
+  cost_of_sold_units: 28750000
+  waste_cost: 800000
+  inventory_close: 2000000
+  purchases: 29550000
+  payables_close: 0
+  supplier_cash_paid: 29550000
+  receivables_close: 4000000
+  cash_received: 51000000
+  payroll_total: 3600000
+  delivery: 1000000
+  overhead: 7500000
+  modeled_tax_accrual: 2067000
+  tax_cash_paid: 3959280
+  prudence_allocation: 2385000
+  reserved_cash_close: 2994120
+  owner_draw: 6000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 9283000
+  bank_open: 21980000
+  bank_close: 21370720
+  unrestricted_cash_close: 18376600
+- month: 2024-05
+  selling_days: 26
+  retail_units: 1300
+  retail_price: 22000
+  group_units: 1600
+  group_price: 20000
+  direct_cost_per_sold_unit: 11500
+  revenue: 60600000
+  cost_of_sold_units: 33350000
+  waste_cost: 1200000
+  inventory_close: 3500000
+  purchases: 36050000
+  payables_close: 2000000
+  supplier_cash_paid: 34050000
+  receivables_close: 12000000
+  cash_received: 52600000
+  payroll_total: 4800000
+  delivery: 1600000
+  overhead: 7500000
+  modeled_tax_accrual: 2363400
+  tax_cash_paid: 0
+  prudence_allocation: 2727000
+  reserved_cash_close: 5721120
+  owner_draw: 6000000
+  capital_added: 0
+  equipment_added: 8000000
+  operating_surplus_before_owner_labor_depreciation: 9786600
+  bank_open: 21370720
+  bank_close: 12020720
+  unrestricted_cash_close: 6299600
+- month: 2024-06
+  selling_days: 26
+  retail_units: 1250
+  retail_price: 22000
+  group_units: 1600
+  group_price: 20000
+  direct_cost_per_sold_unit: 12000
+  revenue: 59500000
+  cost_of_sold_units: 34200000
+  waste_cost: 1400000
+  inventory_close: 3500000
+  purchases: 35600000
+  payables_close: 6000000
+  supplier_cash_paid: 31600000
+  receivables_close: 28000000
+  cash_received: 43500000
+  payroll_total: 4800000
+  delivery: 1600000
+  overhead: 7500000
+  modeled_tax_accrual: 2320500
+  tax_cash_paid: 0
+  prudence_allocation: 2677500
+  reserved_cash_close: 8398620
+  owner_draw: 4000000
+  capital_added: 6000000
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 7679500
+  bank_open: 12020720
+  bank_close: 12020720
+  unrestricted_cash_close: 3622100
+- month: 2024-07
+  selling_days: 26
+  retail_units: 1100
+  retail_price: 22000
+  group_units: 800
+  group_price: 20000
+  direct_cost_per_sold_unit: 12000
+  revenue: 40200000
+  cost_of_sold_units: 22800000
+  waste_cost: 1600000
+  inventory_close: 2000000
+  purchases: 22900000
+  payables_close: 0
+  supplier_cash_paid: 28900000
+  receivables_close: 4000000
+  cash_received: 64200000
+  payroll_total: 4800000
+  delivery: 1000000
+  overhead: 7500000
+  modeled_tax_accrual: 1567800
+  tax_cash_paid: 6750900
+  prudence_allocation: 1809000
+  reserved_cash_close: 3456720
+  owner_draw: 3000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 932200
+  bank_open: 12020720
+  bank_close: 24269820
+  unrestricted_cash_close: 20813100
+- month: 2024-08
+  selling_days: 26
+  retail_units: 1000
+  retail_price: 24000
+  group_units: 300
+  group_price: 22000
+  direct_cost_per_sold_unit: 12500
+  revenue: 30600000
+  cost_of_sold_units: 16250000
+  waste_cost: 900000
+  inventory_close: 2000000
+  purchases: 17150000
+  payables_close: 0
+  supplier_cash_paid: 17150000
+  receivables_close: 0
+  cash_received: 34600000
+  payroll_total: 3800000
+  delivery: 500000
+  overhead: 7500000
+  modeled_tax_accrual: 1193400
+  tax_cash_paid: 0
+  prudence_allocation: 1377000
+  reserved_cash_close: 4833720
+  owner_draw: 2000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 456600
+  bank_open: 24269820
+  bank_close: 27919820
+  unrestricted_cash_close: 23086100
+- month: 2024-09
+  selling_days: 26
+  retail_units: 1250
+  retail_price: 24000
+  group_units: 350
+  group_price: 22000
+  direct_cost_per_sold_unit: 12500
+  revenue: 37700000
+  cost_of_sold_units: 20000000
+  waste_cost: 700000
+  inventory_close: 2000000
+  purchases: 20700000
+  payables_close: 0
+  supplier_cash_paid: 20700000
+  receivables_close: 0
+  cash_received: 37700000
+  payroll_total: 3800000
+  delivery: 500000
+  overhead: 7500000
+  modeled_tax_accrual: 1470300
+  tax_cash_paid: 0
+  prudence_allocation: 1696500
+  reserved_cash_close: 6530220
+  owner_draw: 3000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 3729700
+  bank_open: 27919820
+  bank_close: 30119820
+  unrestricted_cash_close: 23589600
+- month: 2024-10
+  selling_days: 26
+  retail_units: 1450
+  retail_price: 24000
+  group_units: 450
+  group_price: 22000
+  direct_cost_per_sold_unit: 12500
+  revenue: 44700000
+  cost_of_sold_units: 23750000
+  waste_cost: 700000
+  inventory_close: 2000000
+  purchases: 24450000
+  payables_close: 0
+  supplier_cash_paid: 24450000
+  receivables_close: 0
+  cash_received: 44700000
+  payroll_total: 4400000
+  delivery: 600000
+  overhead: 7500000
+  modeled_tax_accrual: 1743300
+  tax_cash_paid: 4231500
+  prudence_allocation: 2011500
+  reserved_cash_close: 4310220
+  owner_draw: 4000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 6006700
+  bank_open: 30119820
+  bank_close: 29638320
+  unrestricted_cash_close: 25328100
+- month: 2024-11
+  selling_days: 26
+  retail_units: 1650
+  retail_price: 24000
+  group_units: 500
+  group_price: 22000
+  direct_cost_per_sold_unit: 12500
+  revenue: 50600000
+  cost_of_sold_units: 26875000
+  waste_cost: 700000
+  inventory_close: 2000000
+  purchases: 27575000
+  payables_close: 0
+  supplier_cash_paid: 27575000
+  receivables_close: 0
+  cash_received: 50600000
+  payroll_total: 4400000
+  delivery: 700000
+  overhead: 7500000
+  modeled_tax_accrual: 1973400
+  tax_cash_paid: 0
+  prudence_allocation: 2277000
+  reserved_cash_close: 6587220
+  owner_draw: 6000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 8451600
+  bank_open: 29638320
+  bank_close: 34063320
+  unrestricted_cash_close: 27476100
+- month: 2024-12
+  selling_days: 26
+  retail_units: 1800
+  retail_price: 24000
+  group_units: 600
+  group_price: 22000
+  direct_cost_per_sold_unit: 12500
+  revenue: 56400000
+  cost_of_sold_units: 30000000
+  waste_cost: 700000
+  inventory_close: 2000000
+  purchases: 30700000
+  payables_close: 0
+  supplier_cash_paid: 30700000
+  receivables_close: 0
+  cash_received: 56400000
+  payroll_total: 4600000
+  delivery: 800000
+  overhead: 7500000
+  modeled_tax_accrual: 2199600
+  tax_cash_paid: 0
+  prudence_allocation: 2538000
+  reserved_cash_close: 9125220
+  owner_draw: 7000000
+  capital_added: 0
+  equipment_added: 0
+  operating_surplus_before_owner_labor_depreciation: 10600400
+  bank_open: 34063320
+  bank_close: 39863320
+  unrestricted_cash_close: 30738100
+totals:
+  revenue: 534820000
+  cost_of_sold_units: 287235000
+  waste_cost: 11180000
+  purchases: 298415000
+  supplier_cash_paid: 298415000
+  cash_received: 534820000
+  payroll_total: 40800000
+  delivery: 8800000
+  overhead: 90000000
+  modeled_tax_accrual: 20857980
+  tax_cash_paid: 14941680
+  prudence_allocation: 24066900
+  owner_draw: 54000000
+  capital_added: 6000000
+  equipment_added: 8000000
+  operating_surplus_before_owner_labor_depreciation: 75947020
+june_bridge:
+  opening_free_cash: 6299600
+  cash_collected: 43500000
+  suppliers_paid: 31600000
+  payroll: 4800000
+  delivery: 1600000
+  overhead: 7500000
+  new_prudence_reserve: 2677500
+  owner_draw: 4000000
+  additional_personal_capital: 6000000
+  closing_free_cash: 3622100
+  closing_if_no_injection: -2377900
+  interpretation: Negative counterfactual without injection even after 6m supplier
+    payable. This is a monthly bridge, not a claimed daily bank trace.
+  collections_story: Prior 12m AR settled late in June; 4m additional group receipts.
+    June ends with 28m uncollected current group revenue, not all overdue. July collects
+    June 28m and 12m of July group revenue, leaving 4m; August clears it. No bad debt.
+  terms: May changes from weekly cycles to negotiated monthly cycle with partial payments.
+    Forecast 80/day is not a minimum purchase guarantee.
+year_end:
+  all_bank_cash: 39863320
+  restricted_for_tax_and_cushion: 9125220
+  unrestricted_cash: 30738100
+  unpaid_q4_tax: 5916300
+  voluntary_cushion_not_liability: 3208920
+  receivables: 0
+  supplier_payables: 0
+  unpaid_wages: 0
+  loans: 0
+  inventory_at_cost: 2000000
+  lease_deposit_conditional: 8000000
+  equipment_historical_cost: 20000000
+  equipment_depreciation_model: 5777778
+  equipment_book_value_model: 14222222
+  fitout_book_value_model: 0
+  equipment_resale_scenario: 10000000
+  exit_cost_scenario: 2000000
+  liquidation_cash_scenario_after_known_obligations: 51947020
+  liquidation_limit: Not a market quote. Assumes stock recoverable at cost, deposit
+    returned, no unknown liabilities; resale ±4m directly changes result ±4m.
+  initial_plus_added_capital: 51000000
+  owner_draws: 54000000
+  net_resources_to_owner_if_exit_scenario: 54947020
+  cash_capital_return_separately_designated: 0
+profit_and_opportunity_cost:
+  operating_surplus_before_owner_labor_depreciation: 75947020
+  equipment_depreciation_model: 5777778
+  fitout_expense_model: 6000000
+  preopening_expense_model: 3000000
+  accounting_style_result_before_owner_labor: 61169242
+  accounting_limit: Illustrative accrual model, not statutory financial statements;
+    depends on asset lives and tax/payroll assumptions.
+  wage_counterfactual_per_month: 7000000
+  wage_counterfactual_12_months: 84000000
+  economic_result_after_owner_labor_proxy: -22830758
+  economic_limit: Before capital risk/interest premium. Wage job at 7m for all 12
+    months is hypothetical, not a guaranteed offer. Different hours/benefits not monetized.
+  no_payback_prediction: No reliable future payback period from one fictional year;
+    owner draws cover work and living, no clean separation of capital repayment.
+personal_cash:
+  opening_reserve: 18000000
+  owner_draws: 54000000
+  extra_business_contribution: 6000000
+  regular_living_12_months: 48000000
+  mother_visit_extra_cost: 2400000
+  closing_personal_cash: 15600000
+  housing: Move not made. Future deposit quote is not paid or booked.
+  apprenticeship: 63m accumulation assumes 3.5m saving each of 10 full paid months;
+    initial28m already personal property.
+cross_checks:
+  funding_allocation: true
+  personal_reconcile: true
+  ending_equity_reconcile: true
+  no_annual_AR_AP_change: true

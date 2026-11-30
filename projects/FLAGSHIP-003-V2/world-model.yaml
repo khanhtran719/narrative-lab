@@ -1,0 +1,86 @@
+id: FLAGSHIP-003-V2
+status: SIMULATION
+setting: "TP Thủ Đức, TP.HCM; 03/2023–12/2024. Địa chỉ/xưởng/công trình hư cấu."
+legal_frame: "Hộ cố định, tự chọn kê khai; phạm vi và gaps R10–R13 tại research.md."
+knowledge_rule: "Ngôi hai chỉ biết qua hành động, giấy tờ, lời người khác; không thấy lợi nhuận đối thủ hoặc tài chính nội bộ xưởng."
+domains:
+  - domain: market_customers_competition
+    initial: "Khách đi ca và cư dân có xôi, đồ ăn tự mang, quầy khác; người qua đường chưa là khách."
+    change: "Một phần khách lẻ chuyển thói quen sau nhiều buổi phải chờ đơn nhóm."
+    trigger: "Hạnh ưu tiên đơn lớn trong giờ cao điểm; người mua vẫn phải kịp giờ."
+    timing: "03–06/2024; mất mát còn sau khi dừng đơn lớn."
+    direct: "Retail units giảm từ1560 tháng3 xuống1250 tháng6."
+    indirect: "Tiệm phụ thuộc hơn vào khách trả chậm; quay về bán lẻ không tức khắc phục hồi."
+    knowledge: "Biết vài khách nói lý do; không biết mọi người biến mất vì giá hay chờ."
+    responses: ["Tách quầy", "Giới hạn đơn nhóm", "Giữ giờ đặt trước", "Chấp nhận bỏ lỡ một số đơn"]
+    residual: "Một số khách không quay lại; không hứa lấy lại thị phần."
+  - domain: supply_chain_economy
+    initial: "Mua vỏ mỗi ngày, nhân theo lô có nguồn, trả theo thỏa thuận."
+    change: "Nhà nhân đổi bảng giá; lô lớn được giảm nhưng phải nhận đủ và giữ đúng điều kiện."
+    trigger: "Giá đầu vào của nhà cung cấp fiction thay đổi; có bối cảnh R08, không quy cùng tỷ lệ."
+    timing: "04–08/2024, không một cú tăng giá đủ giải thích mọi việc."
+    direct: "Giá vốn bán được11k →11.5k →12k →12.5k; bảng ledger."
+    indirect: "Mua tủ8m; stock2m →3.5m; nghĩa vụ trả nhà cung cấp tăng."
+    knowledge: "Hạnh thấy báo giá/điều khoản, chưa biết lãi của nhà cung cấp."
+    responses: ["Lô nhỏ đắt hơn", "Thử nguồn khác", "Giảm lượng đặt", "Đổi giá công khai"]
+    residual: "Tủ còn, chi phí đã trả, phải thử lại quy cách nguồn thay thế."
+  - domain: institutional_payment
+    initial: "Thử đơn50/ngày, có chứng từ giao nhận; chốt tuần."
+    change: "Khối lượng dự kiến80/ngày, kỳ chốt tháng, thanh toán có độ trễ; không bảo đảm số lượng tối thiểu."
+    trigger: "Xưởng gom quy trình mua; Hạnh chấp nhận và tiếp tục giao sau lần chậm."
+    timing: "05–07/2024."
+    direct: "AR cuối tháng5=12m; tháng6=28m, không phải toàn bộ quá hạn."
+    indirect: "Nguồn cung không chờ cùng kỳ; lấy thêm6m tiền cá nhân."
+    knowledge: "Chị Thu không có quyền ký chi; Hạnh biết hồ sơ và ngày nhận, không biết chắc ngày ngân hàng trả."
+    responses: ["Tạm dừng", "Xin trả từng phần", "Giới hạn nợ", "Góp thêm vốn"]
+    residual: "Tiền về đủ đến tháng8, nhưng khoản đã mất cho thiết bị/khách không tự quay lại."
+  - domain: production_employment
+    initial: "Xưởng đặt bữa cho ca sớm; chị Thu có quyền gom nhu cầu, không tạo ngân sách."
+    change: "Xưởng giảm số bữa tài trợ và đổi giờ một tổ."
+    trigger: "Lịch sản xuất/đơn hàng riêng của xưởng fiction; không suy suy thoái toàn ngành."
+    timing: "Có dấu hiệu cuối tháng6; áp dụng tháng7."
+    direct: "Nhóm còn40/ngày thay80; khách lẻ cùng cụm cũng thưa."
+    indirect: "Các khách tưởng đa dạng cùng phụ thuộc một địa bàn."
+    knowledge: "Thông báo nhận được và lịch ca; không thông tin phá sản."
+    responses: ["Nhận lượng mới", "Tìm nhóm ngoài cụm", "Giảm lịch nhập"]
+    residual: "Công suất dư, tủ thêm không biến mất, Mai đã được hẹn giờ."
+  - domain: physical_environment
+    initial: "Khách dừng được trong phần thuê; người đi bộ qua lối phụ."
+    change: "Sửa thoát nước chuyển lối đi, mưa làm đường vòng bất tiện."
+    trigger: "Công trình địa phương hư cấu có thông báo trước; chậm bàn giao một đoạn."
+    timing: "Thông báo tháng6, rào tháng7–9; tháo rào chưa đồng nghĩa khách trở lại."
+    direct: "Ít người đi ngang; giao chậm hơn nếu giữ tuyến cũ."
+    indirect: "Khó tách nguyên nhân mất khách khỏi tăng giá/đổi ca."
+    knowledge: "Biết thông báo và đường hiện tại, không biết chắc ngày hoàn tất."
+    responses: ["Hẹn điểm nhận hợp lệ", "Thử giao nhóm nhỏ", "Tự đi đường vòng", "Giảm chuyến lò"]
+    residual: "Khách hình thành đường đi/thói quen khác."
+  - domain: labor
+    initial: "Mai biết bán nhưng chưa quen tiệm; Hạnh muốn tự kiểm mọi phần."
+    change: "Mai có năng lực xử lý khách và cần lịch/công rõ; Hạnh cần vắng quầy."
+    trigger: "Đơn lớn tạo nhu cầu thuê; thực hành và bàn giao tạo năng lực."
+    timing: "03–12/2024; không nhảy từ người mới sang người cứu tiệm."
+    direct: "Chi phí training, payroll, phối hợp và trả đúng buổi."
+    indirect: "Tự chủ của chủ phụ thuộc vào quyền ra quyết định của người phụ."
+    knowledge: "Hạnh quan sát Mai và nghe phản hồi, không đọc suy nghĩ."
+    responses: ["Thống nhất ngưỡng thay bánh", "Tách nhiệm vụ", "Thỏa thuận giờ mới", "Chấp nhận cách đặt dụng cụ khác"]
+    residual: "Hạnh vẫn chịu trách nhiệm, Mai không làm thay mọi việc."
+  - domain: regulation
+    initial: "Chuẩn bị cơ sở trước mở, chọn kê khai, rà điều kiện với người hỗ trợ."
+    change: "Chứng từ và nghĩa vụ có kỳ riêng; mức tối thiểu giờ thay từ1/7/2024."
+    trigger: "R10–R13; yêu cầu nhận hàng riêng của khách là hợp đồng fiction."
+    timing: "Xuyên suốt, không dựng một đợt phạt không có căn cứ."
+    direct: "Sửa bố trí/nguồn nước, giữ giấy nguồn hàng, budget thuế và nhân công."
+    indirect: "Chi phí tồn tại cả khi khách chưa trả tiền; người làm không chỉ đứng bán."
+    knowledge: "Không suy đăng ký hộ thay tất cả nghĩa vụ."
+    responses: ["Làm hồ sơ trước mở", "Rà loại cơ sở", "Giữ chứng từ", "Tách tiền nghĩa vụ"]
+    residual: "Q4 còn đến hạn năm sau; compliance toàn diện chưa được lab xác nhận."
+  - domain: family_personal
+    initial: "28m tiết kiệm từng dành đổi phòng có bếp; mẹ có lịch khám định kỳ ở thành phố."
+    change: "Hạnh phải góp thêm vốn rồi đưa mẹ đi khám trong giờ bán."
+    trigger: "Thanh khoản thấp và lịch chăm sóc đã có từ trước, không tai nạn cứu plot."
+    timing: "Mục tiêu phòng từ2023; vốn tháng6; mẹ lên tháng10; xem lại phòng cuối năm."
+    direct: "Personal reserve giảm do6m góp và2.4m chuyến đi; tăng yêu cầu bàn giao."
+    indirect: "Đánh giá tự chủ bằng buổi có thể vắng, không chỉ doanh thu."
+    knowledge: "Biết lịch hẹn và chi phí thực trong fiction; không claim y tế."
+    responses: ["Nhờ Mai ca đã thỏa thuận", "Giảm nhận đơn hôm ấy", "Giữ nơi ở cũ", "Xem lại thuê phòng"]
+    residual: "Chưa có bếp riêng; việc chăm sóc và tiền thuê vẫn còn sau ending."
