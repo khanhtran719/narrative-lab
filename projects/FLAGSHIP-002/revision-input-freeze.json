@@ -1,0 +1,15 @@
+{
+  "stage": "before prose expansion v0.2",
+  "locked_at": "2026-11-30T01:54:00.162532+00:00",
+  "sha256": {
+    "projects/FLAGSHIP-002/architecture-addendum-v0.2.md": "c02ac75fe2e15c060e365e9a0c39d8773fbbf7ce11e7f6e541c7ad95032b2f63",
+    "projects/FLAGSHIP-002/narrative-ledger-v0.2.yaml": "da65821f94ffeeb83a57590bcfc1f395108670bf83400b7ba1fd451b794d50ad",
+    "projects/FLAGSHIP-002/genre-architecture-review-v0.2.md": "a184ca941474b549eb6665eae5a59b6629eca4d5138fa3e5251ddf40261a06a9",
+    "projects/FLAGSHIP-002/architecture-v0.2-arithmetic-check.json": "3490e83a55be0ff828b685009365a35d88655d71e74e1d28f4e4fc984bab0e7c",
+    "projects/FLAGSHIP-002/revision-v1-short.md": "596e12829499848cbf5c18e9418b457cc92b76c3ccbfee092207fd4678be070a"
+  },
+  "original_inputs": "input-freeze.json; all remain unchanged",
+  "original_draft_reviews": "draft-review-lock.json; all remain unchanged",
+  "coordinator_decision": "Authorize prose following independent bounded genre gate and 129-cell Decimal replay",
+  "history": "New model changes realized material/cash/inventory/time assumptions openly; old audit applies only to original draft. No old result is corrected to favor the new version."
+}

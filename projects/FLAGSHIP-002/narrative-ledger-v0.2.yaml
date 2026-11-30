@@ -1,0 +1,303 @@
+artifact: narrative-ledger
+version: '0.2'
+script_id: FLAGSHIP-002
+status: proposed_extension_pending_independent_gate
+created: '2026-11-30'
+architecture_pointer: architecture-addendum-v0.2.md
+supersedes_in_limited_scope: narrative-ledger.yaml
+label: SIMULATION
+scope:
+  currency: VND
+  period: week
+  time_unit: owner_hours
+  owner_hour_target_vnd: 100000
+  opening_trial_cash_vnd: 5000000
+  opening_inventory_units_k: 0
+  opening_inventory_cost_vnd: 0
+  trial_not_whole_shop: true
+  unchanged: 'Inquiries/assessments/repairs/nonrepair-fees/receipts/repair and assessment hours/Huy aftercare from v0.1.'
+  overrides: 'W5–6 parts purchases vs consumption, end stock, additional procurement/stock work0.5hour per week, owner allowance and cash/residual aggregates.'
+  omitted_not_zero: ['rent', 'utilities', 'tax', 'tool depreciation', 'general administration', 'offer design time', 'future support', 'other services']
+  no_new_credit_returns_or_resale: true
+  zero_by_design: ['receivables', 'payables', 'new capital', 'debt', 'refunds', 'inventory writeoffs']
+  valuation: 'Historical purchase cost; unsold/unconsumed kit is not cash, resale value or future sale.'
+parts_rules:
+  normal:
+    unit_cost_vnd: 500000
+    meaning: 'Các kit đúng việc khácK và mọi kitW1–4; gộp linh kiện/vật tư trực tiếp, mua và dùng cùng tuần.'
+    end_inventory: 0
+  lot_k:
+    unit_cost_vnd: 400000
+    minimum_units: 4
+    purchase_week: 5
+    purchase_units: 4
+    purchase_cash_vnd: 1600000
+    terms: 'Trả đủ khi nhận trongW5; không credit/refund/resale được mô phỏng.'
+    compatibility: 'K là nhóm mã kit hư cấu, không tương thích với các việc được xếp OTHER; không taxonomy/model hoặc hướng dẫn kỹ thuật ngoài đời.'
+    consumed_week5_units: 2
+    consumed_week6_units: 1
+    end_week5_units: 2
+    end_week6_units: 1
+  direct_procurement_hours:
+    week5: 0.5
+    week6: 0.5
+    scope: 'W5 nhận/đối chiếu lô; W6 đối chiếu mã/việc/tồn. Thêm ngoài giờ sửa/kiểm cũ; không định mức nghề thực.'
+formulas:
+  inquiry_partition: 'inquiries = assessments + declined_before_assessment'
+  assessment_partition: 'assessments = repairs + assessment_only'
+  repair_parts_partition: 'repairs = normal_consumed_units + k_consumed_units'
+  collected_vnd: 'repairs*total_repair_price_vnd + assessment_only*assessment_only_fee_vnd'
+  assessment_credit: 'W3–6 repair total900000 includes paid assessment100000; balance800000, không cộng thêm.'
+  parts_cash_paid_vnd: 'normal_purchased_units*500000 + k_purchased_units*400000'
+  consumed_materials_vnd: 'normal_consumed_units*500000 + k_consumed_units*400000'
+  ending_k_units: 'opening_k_units + k_purchased_units - k_consumed_units'
+  inventory_cost_end_vnd: 'ending_k_units*400000'
+  direct_hours: 'inquiries*0.1 + assessments*0.5 + repairs*1 + actual_aftercare_hours + direct_procurement_hours'
+  contribution_before_owner_vnd: 'collected_vnd - consumed_materials_vnd'
+  owner_allowance_vnd: 'direct_hours*100000'
+  owner_draw_vnd: 'owner_allowance_vnd; transfercash, không trừ hai lần'
+  residual_vnd: 'collected_vnd - consumed_materials_vnd - owner_allowance_vnd'
+  cash_end_vnd: 'cash_start_vnd + collected_vnd - parts_cash_paid_vnd - owner_draw_vnd'
+  reconciliation: 'cash_delta_vnd + inventory_cost_end_vnd - inventory_cost_start_vnd = residual_vnd'
+weeks:
+  - week: 1
+    inquiries: 6
+    assessments: 6
+    declined_before_assessment: 0
+    repairs: 2
+    assessment_only: 4
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 0
+    normal_purchased_units: 2
+    normal_consumed_units: 2
+    opening_k_units: 0
+    k_purchased_units: 0
+    k_consumed_units: 0
+    ending_k_units: 0
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 0
+    parts_cash_paid_vnd: 1000000
+    consumed_materials_vnd: 1000000
+    actual_aftercare_hours: 0
+    direct_procurement_hours: 0
+    direct_hours: 5.6
+    collected_vnd: 1800000
+    contribution_before_owner_vnd: 800000
+    owner_allowance_vnd: 560000
+    owner_draw_vnd: 560000
+    residual_vnd: 240000
+    cash_start_vnd: 5000000
+    cash_delta_vnd: 240000
+    cash_end_vnd: 5240000
+  - week: 2
+    inquiries: 12
+    assessments: 12
+    declined_before_assessment: 0
+    repairs: 4
+    assessment_only: 8
+    total_repair_price_vnd: 750000
+    assessment_only_fee_vnd: 0
+    normal_purchased_units: 4
+    normal_consumed_units: 4
+    opening_k_units: 0
+    k_purchased_units: 0
+    k_consumed_units: 0
+    ending_k_units: 0
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 0
+    parts_cash_paid_vnd: 2000000
+    consumed_materials_vnd: 2000000
+    actual_aftercare_hours: 0
+    direct_procurement_hours: 0
+    direct_hours: 11.2
+    collected_vnd: 3000000
+    contribution_before_owner_vnd: 1000000
+    owner_allowance_vnd: 1120000
+    owner_draw_vnd: 1120000
+    residual_vnd: -120000
+    cash_start_vnd: 5240000
+    cash_delta_vnd: -120000
+    cash_end_vnd: 5120000
+  - week: 3
+    inquiries: 10
+    assessments: 6
+    declined_before_assessment: 4
+    repairs: 4
+    assessment_only: 2
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    normal_purchased_units: 4
+    normal_consumed_units: 4
+    opening_k_units: 0
+    k_purchased_units: 0
+    k_consumed_units: 0
+    ending_k_units: 0
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 0
+    parts_cash_paid_vnd: 2000000
+    consumed_materials_vnd: 2000000
+    actual_aftercare_hours: 0
+    direct_procurement_hours: 0
+    direct_hours: 8.0
+    collected_vnd: 3800000
+    contribution_before_owner_vnd: 1800000
+    owner_allowance_vnd: 800000
+    owner_draw_vnd: 800000
+    residual_vnd: 1000000
+    cash_start_vnd: 5120000
+    cash_delta_vnd: 1000000
+    cash_end_vnd: 6120000
+  - week: 4
+    inquiries: 10
+    assessments: 3
+    declined_before_assessment: 7
+    repairs: 2
+    assessment_only: 1
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    normal_purchased_units: 2
+    normal_consumed_units: 2
+    opening_k_units: 0
+    k_purchased_units: 0
+    k_consumed_units: 0
+    ending_k_units: 0
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 0
+    parts_cash_paid_vnd: 1000000
+    consumed_materials_vnd: 1000000
+    actual_aftercare_hours: 0
+    direct_procurement_hours: 0
+    direct_hours: 4.5
+    collected_vnd: 1900000
+    contribution_before_owner_vnd: 900000
+    owner_allowance_vnd: 450000
+    owner_draw_vnd: 450000
+    residual_vnd: 450000
+    cash_start_vnd: 6120000
+    cash_delta_vnd: 450000
+    cash_end_vnd: 6570000
+  - week: 5
+    inquiries: 8
+    assessments: 5
+    declined_before_assessment: 3
+    repairs: 3
+    assessment_only: 2
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    normal_purchased_units: 1
+    normal_consumed_units: 1
+    opening_k_units: 0
+    k_purchased_units: 4
+    k_consumed_units: 2
+    ending_k_units: 2
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 800000
+    parts_cash_paid_vnd: 2100000
+    consumed_materials_vnd: 1300000
+    actual_aftercare_hours: 1.0
+    direct_procurement_hours: 0.5
+    direct_hours: 7.8
+    collected_vnd: 2900000
+    contribution_before_owner_vnd: 1600000
+    owner_allowance_vnd: 780000
+    owner_draw_vnd: 780000
+    residual_vnd: 820000
+    cash_start_vnd: 6570000
+    cash_delta_vnd: 20000
+    cash_end_vnd: 6590000
+  - week: 6
+    inquiries: 9
+    assessments: 6
+    declined_before_assessment: 3
+    repairs: 4
+    assessment_only: 2
+    total_repair_price_vnd: 900000
+    assessment_only_fee_vnd: 100000
+    normal_purchased_units: 3
+    normal_consumed_units: 3
+    opening_k_units: 2
+    k_purchased_units: 0
+    k_consumed_units: 1
+    ending_k_units: 1
+    inventory_cost_start_vnd: 800000
+    inventory_cost_end_vnd: 400000
+    parts_cash_paid_vnd: 1500000
+    consumed_materials_vnd: 1900000
+    actual_aftercare_hours: 0
+    direct_procurement_hours: 0.5
+    direct_hours: 8.4
+    collected_vnd: 3800000
+    contribution_before_owner_vnd: 1900000
+    owner_allowance_vnd: 840000
+    owner_draw_vnd: 840000
+    residual_vnd: 1060000
+    cash_start_vnd: 6590000
+    cash_delta_vnd: 1460000
+    cash_end_vnd: 8050000
+aggregates:
+  six_weeks:
+    inquiries: 55
+    assessments: 38
+    declined_before_assessment: 17
+    repairs: 19
+    assessment_only: 19
+    paid_assessment_only: 7
+    normal_purchased_units: 16
+    normal_consumed_units: 16
+    k_purchased_units: 4
+    k_consumed_units: 3
+    ending_k_units: 1
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 400000
+    actual_aftercare_hours: 1.0
+    direct_procurement_hours: 1.0
+    direct_hours: 45.5
+    collected_vnd: 17200000
+    parts_cash_paid_vnd: 9600000
+    consumed_materials_vnd: 9200000
+    contribution_before_owner_vnd: 8000000
+    owner_allowance_vnd: 4550000
+    owner_draw_vnd: 4550000
+    residual_vnd: 3450000
+    cash_start_vnd: 5000000
+    cash_delta_vnd: 3050000
+    cash_end_vnd: 8050000
+  criterion_window_weeks_5_6:
+    inquiries: 17
+    assessments: 11
+    declined_before_assessment: 6
+    repairs: 7
+    assessment_only: 4
+    normal_purchased_units: 4
+    normal_consumed_units: 4
+    k_purchased_units: 4
+    k_consumed_units: 3
+    ending_k_units: 1
+    inventory_cost_start_vnd: 0
+    inventory_cost_end_vnd: 400000
+    actual_aftercare_hours: 1.0
+    direct_procurement_hours: 1.0
+    direct_hours: 16.2
+    collected_vnd: 6700000
+    parts_cash_paid_vnd: 3600000
+    consumed_materials_vnd: 3200000
+    contribution_before_owner_vnd: 3500000
+    owner_allowance_vnd: 1620000
+    owner_draw_vnd: 1620000
+    residual_vnd: 1880000
+    cash_start_vnd: 6570000
+    cash_delta_vnd: 1480000
+    cash_end_vnd: 8050000
+comparison_with_v0_1:
+  status: 'Counterfactual theo hai models đặt ra, không causal study hoặc field estimate.'
+  final_window_consumption_savings_vnd: 300000
+  extra_owner_allowance_vnd: 100000
+  final_window_residual_gain_vnd: 200000
+  final_cash_difference_vnd: -200000
+  ending_inventory_difference_vnd: 400000
+  conclusion: 'Discount thật trongworld nhưng cash thấp hơn và tồn chưa biết dùng lúc nào; không gọi tối ưu hay thất bại.'
+verification:
+  intended_oracle: 'Ruby/Psych parse; Decimal recompute partitions, consumption/purchases/stock, hours, owner allowance, residual, cash and aggregates from rates/counts.'
+  source_scope: 'SRC16–17 chỉ existence B2B/parts/quote channel. Các rates/MOQ/terms/compatibility đềuSIMULATION.'
+  independent_review: pending
+  human_field_validation: not_run
