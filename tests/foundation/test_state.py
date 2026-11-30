@@ -252,9 +252,74 @@ class FoundationTests(unittest.TestCase):
         self.assertEqual([0,2], sorted(p.returncode for p in procs))
         self.assertEqual(1,f.load(self.root)['revision'])
 
+    def test_review_R1_stale_latest_hold_never_revives_old_pass(self):
+        self.ready()
+        self.artifact('hold-report',kind='evidence')
+        r=copy.deepcopy(self.s['evidence'][-1]);r.update(report='hold-report',result='HOLD')
+        f.add_evidence(self.s,self.root,r)
+        self.assertEqual('HOLD',f.gates(self.s,self.root)['G4'])
+        self.artifact('hold-report','new unassessed report version',kind='evidence',impact='editorial',reason='report revised')
+        self.assertNotEqual('PASS',f.gates(self.s,self.root)['G4'])
+
+    def test_review_R2_actual_draft_owner_cannot_self_review(self):
+        self.ready('G3')
+        self.s['artifacts']['draft']['owner']='writer-x'
+        r=self.s['evidence'][-1];r['actor_id']='writer-x';r['execution_id']='writer-x'
+        self.assertNotEqual('PASS',f.gates(self.s,self.root)['G3'])
+
+    def test_review_R3_gate_artifact_kind_enforced(self):
+        self.ready();self.s['artifacts']['final']['kind']='research'
+        self.assertNotEqual('PASS',f.gates(self.s,self.root)['G4'])
+        self.s['artifacts']['final']['kind']='script';self.s['artifacts']['draft']['kind']='other'
+        self.assertNotEqual('PASS',f.gates(self.s,self.root)['G3'])
+
+    def test_review_R3_kind_identity_cannot_silently_change(self):
+        self.artifact('draft',kind='script')
+        with self.assertRaises(f.ContractError): self.artifact('draft',kind='research')
+
+    def test_review_R4_malformed_resolution_is_rejected_without_write(self):
+        self.ready();r=self.finding(True);r['disposition']='resolved';r['resolution']=['not an object']
+        f.atomic_write(self.root/'project-state.json',self.s)
+        before=(self.root/'project-state.json').read_bytes()
+        with self.assertRaises(f.ContractError):f.apply(self.root,{'op':'finding','record':r},0)
+        self.assertEqual(before,(self.root/'project-state.json').read_bytes())
+        self.s['findings']=[r]
+        self.assertTrue(f.validate(self.s,self.root))
+        self.assertEqual('BLOCKED',f.resume(self.s,self.root)['status'])
+
     def test_init_does_not_overwrite(self):
         before=(self.root/'brief.json').read_bytes()
         with self.assertRaises(f.ContractError): f.initialize(self.root,'OTHER','overwrite')
         self.assertEqual(before,(self.root/'brief.json').read_bytes())
+
+    def test_g4_stale_unrelated_work_does_not_block_current_final(self):
+        self.ready()
+        self.artifact('discarded-option', status='STALE')
+        self.assertEqual('PASS', f.gates(self.s, self.root)['G4'])
+        self.s['artifacts']['final']['dependencies']['discarded-option'] = ['financial']
+        self.assertEqual('HOLD', f.gates(self.s, self.root)['G4'])
+
+    def test_resume_reports_superseded_completed_task_without_rewriting_history(self):
+        self.artifact('research'); self.artifact('acceptance', kind='evidence')
+        tid = self.task(); f.start(self.s, self.root, tid)
+        f.finish(self.s, self.root, tid, {'status':'COMPLETE', 'scope':'synthetic synthesis',
+            'gaps':[], 'unresolved':[], 'next_action':'readiness', 'evidence':['research'],
+            'acceptance':{'checked_by':'author', 'method':'content read', 'evidence':'acceptance'}})
+        old_output = copy.deepcopy(self.s['tasks'][tid]['output'])
+        self.artifact('research', 'additional controlled finding', impact='research', reason='new evidence')
+        self.assertEqual([tid], f.resume(self.s, self.root)['stale_tasks'])
+        self.assertEqual('COMPLETE', self.s['tasks'][tid]['status'])
+        self.assertEqual(old_output, self.s['tasks'][tid]['output'])
+        self.assertEqual(100, self.s['budget']['reserved_seconds'])
+
+    def test_resume_reopens_failed_prerequisite_before_human_acceptance(self):
+        self.ready()
+        self.s['stage'] = 'human_acceptance'
+        self.artifact('final', 'revised ending', kind='script', status='FROZEN',
+                      impact='editorial', reason='new final requires current integrity receipt')
+        result = f.resume(self.s, self.root)
+        self.assertEqual('RECHECK_FINAL_INTEGRITY', result['action'])
+        self.assertEqual('BLOCKED', result['status'])
+        self.assertEqual('human_acceptance', self.s['stage'])
 
 if __name__=='__main__': unittest.main()

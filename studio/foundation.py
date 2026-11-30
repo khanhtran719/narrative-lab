@@ -130,6 +130,7 @@ def register(s, root, key, path, kind, owner, status='READY', dependencies=None,
             need(safe_path(root, record['path']) != p, 'artifact path alias')
     if old:
         need(old['owner'] == owner, 'owner change requires explicit handoff outside helper')
+        need(old['kind'] == kind, 'artifact kind is stable; use a new identity')
     deps = copy.deepcopy(dependencies if dependencies is not None else (old or {}).get('dependencies', {}))
     for dep, labels in deps.items():
         need(dep in s['artifacts'] and dep != key and labels and set(labels) <= IMPACTS, 'invalid dependency')
@@ -252,10 +253,11 @@ def add_evidence(s, root, record):
 def valid_evidence(s, root, gate, required):
     for r in reversed(s['evidence']):
         if r['gate'] != gate: continue
-        if r['kind'] == 'fixture' and s['mode'] != 'synthetic': continue
-        if not set(required) <= set(r['targets']): continue
-        if not targets_current(s, root, r['targets']): continue
-        if not targets_current(s, root, {r['report']: r['report_input']}): continue
+        # The newest decision supersedes older decisions even when its evidence goes stale.
+        if r['kind'] == 'fixture' and s['mode'] != 'synthetic': return None
+        if not set(required) <= set(r['targets']): return None
+        if not targets_current(s, root, r['targets']): return None
+        if not targets_current(s, root, {r['report']: r['report_input']}): return None
         return r
     return None
 
@@ -268,6 +270,16 @@ def unresolved_finding(s, root, finding):
                 and fresh(s, root, resolution.get('evidence', ''))
                 and set(finding['affected']) <= set(resolution.get('rechecked', {}))
                 and targets_current(s, root, resolution.get('rechecked', {})))
+
+
+def dependency_closure(s, roots):
+    pending = list(roots); seen = set()
+    while pending:
+        key = pending.pop()
+        if key not in seen:
+            seen.add(key)
+            pending.extend(s['artifacts'][key]['dependencies'])
+    return seen
 
 
 def gates(s, root):
@@ -301,15 +313,18 @@ def gates(s, root):
             ok = all(d.get(k) for k in keys)
         elif gate == 'G3':
             # Execution receipt may be the normalized report itself, never just a boolean.
-            ok = (r['actor_id'] != s['author_id'] and r['execution_id'] != s['author_id']
+            producer_ids = {s['author_id'], s['artifacts']['draft']['owner']}
+            ok = (r['actor_id'] not in producer_ids and r['execution_id'] not in producer_ids
                   and r['kind'] in {'independent_review','fixture'} and d.get('full_read') is True
-                  and s['artifacts']['draft']['status'] == 'FROZEN' and bool(d.get('strengths'))
+                  and s['artifacts']['draft']['status'] == 'FROZEN'
+                  and s['artifacts']['draft']['kind'] == 'script' and bool(d.get('strengths'))
                   and isinstance(d.get('findings'), list) and bool(d.get('disposition'))
                   and fresh(s, root, d.get('execution_receipt', '')))
         elif gate == 'G4':
-            ok = (bool(d.get('rechecks')) and bool(d.get('claims')) and bool(d.get('limits'))
+            ok = (s['artifacts']['final']['kind'] == 'script' and s['artifacts']['final']['status'] == 'FROZEN'
+                  and bool(d.get('rechecks')) and bool(d.get('claims')) and bool(d.get('limits'))
                   and all(not unresolved_finding(s, root, f) for f in s['findings'])
-                  and all(a['status'] != 'STALE' for a in s['artifacts'].values()))
+                  and all(fresh(s, root, key) for key in dependency_closure(s, r['targets'])))
         elif gate == 'G5':
             ok = (r['kind'] == 'human_acceptance' and r['actor_id'] in s['designated_humans']
                   and r['actor_id'] != s['author_id'] and bool(d.get('external_reference'))
@@ -381,9 +396,19 @@ def validate(s, root):
                 need(isinstance(d.get('coverage'),list) and all(isinstance(x,dict) for x in d['coverage']) and isinstance(d.get('legal'),dict), 'invalid coverage/legal shape')
         for finding in s['findings']:
             need(all(k in finding for k in ['id','severity','confirmed','material_hold','disposition','affected','resolution']), 'incomplete finding')
-            need(finding['severity'] in {'Critical','Major','Minor'} and finding['affected'], 'finding severity/scope')
+            need(finding['severity'] in {'Critical','Major','Minor'} and isinstance(finding['affected'], list)
+                 and finding['affected'] and all(isinstance(x,str) and x in s['artifacts'] for x in finding['affected']), 'finding severity/scope')
+            need(isinstance(finding['confirmed'],bool) and isinstance(finding['material_hold'],bool), 'finding boolean flags')
+            resolution=finding['resolution']
+            need(resolution is None or isinstance(resolution,dict), 'invalid resolution shape')
+            if resolution is not None:
+                need(isinstance(resolution.get('changed_or_removed_claim'),str) and bool(resolution['changed_or_removed_claim'])
+                     and isinstance(resolution.get('evidence'),str) and bool(resolution['evidence']), 'resolution claim/evidence')
+                targets=resolution.get('rechecked')
+                need(isinstance(targets,dict) and bool(targets) and all(isinstance(v,dict) and isinstance(v.get('version'),int)
+                     and isinstance(v.get('sha256'),str) for v in targets.values()), 'resolution recheck snapshots')
         return []
-    except (KeyError, TypeError, ValueError, OSError, RecursionError) as exc:
+    except (KeyError, TypeError, ValueError, OSError, RecursionError, AttributeError) as exc:
         return [str(exc) or type(exc).__name__]
 
 
@@ -407,7 +432,11 @@ def resume(s, root):
                 'note':'Preserve bytes; reconcile before retry. No automatic repair.'}
     remaining = s['budget']['limit_seconds'] - s['budget']['reserved_seconds']
     result = {'status':'PENDING','remaining_seconds':remaining,'gates':gates(s, root),
-              'checkpoint':s['checkpoint'],'partial_artifacts':[i for i,a in s['artifacts'].items() if a['status']=='PARTIAL']}
+              'checkpoint':s['checkpoint'],'partial_artifacts':[i for i,a in s['artifacts'].items() if a['status']=='PARTIAL'],
+              # COMPLETE remains a historical outcome; superseded snapshots need scope assessment, not automatic rerun.
+              'stale_tasks':[i for i,t in s['tasks'].items() if t['status']=='COMPLETE' and
+                             (not targets_current(s, root, t['inputs']) or
+                              not targets_current(s, root, t['output']['actual_outputs']))]}
     running = [i for i,t in s['tasks'].items() if t['status']=='RUNNING']
     if running: result.update(action='RECONCILE_RUNNING_TASK', tasks=running); return result
     stale = [i for i,a in s['artifacts'].items() if a['status']=='STALE']
@@ -415,19 +444,25 @@ def resume(s, root):
     incomplete = [i for i,t in s['tasks'].items() if t['status'] in {'PARTIAL','FAILED','BLOCKED','PENDING'}]
     if remaining <= 0 and incomplete: result.update(action='BUDGET_EXHAUSTED',tasks=incomplete); return result
     if incomplete: result.update(action='CONTINUE_PARTIAL',tasks=incomplete); return result
+    prerequisites = [('G1','architecture','COMPLETE_RESEARCH_READINESS'),
+                     ('G2','drafting','ASSESS_ARCHITECTURE'),
+                     ('G3','revision','OBTAIN_INDEPENDENT_REVIEW'),
+                     ('G4','human_acceptance','RECHECK_FINAL_INTEGRITY'),
+                     ('G5','accepted','RECHECK_ACCEPTANCE')]
+    for gate, stage, action in prerequisites:
+        if STAGES.index(s['stage']) >= STAGES.index(stage) and result['gates'][gate] != 'PASS':
+            result.update(status='BLOCKED', action=action)
+            return result
     defaults = {'intake':'CONFIRM_SCOPE_OR_PLAN_RESEARCH','research':'COMPLETE_RESEARCH_READINESS',
                 'architecture':'ASSESS_ARCHITECTURE','drafting':'WRITE_AND_FREEZE_DRAFT',
                 'review':'OBTAIN_INDEPENDENT_REVIEW','revision':'REVISE_TARGETED',
                 'final_integrity':'RECHECK_FINAL_INTEGRITY','human_acceptance':'AWAIT_DESIGNATED_HUMAN',
                 'accepted':'STOP_ACCEPTED_SCOPE'}
-    if s['stage']=='accepted' and result['gates']['G5']!='PASS':
-        result.update(status='BLOCKED',action='RECHECK_ACCEPTANCE')
-    else:
-        result['action']=defaults[s['stage']]
-        next_actions={'G1':('research','DESIGN_ARCHITECTURE'), 'G2':('architecture','WRITE_AND_FREEZE_DRAFT'),
-                      'G3':('review','REVISE_TARGETED'), 'G4':('final_integrity','AWAIT_DESIGNATED_HUMAN')}
-        for gate,(stage,action) in next_actions.items():
-            if s['stage']==stage and result['gates'][gate]=='PASS': result['action']=action
+    result['action']=defaults[s['stage']]
+    next_actions={'G1':('research','DESIGN_ARCHITECTURE'), 'G2':('architecture','WRITE_AND_FREEZE_DRAFT'),
+                  'G3':('review','REVISE_TARGETED'), 'G4':('final_integrity','AWAIT_DESIGNATED_HUMAN')}
+    for gate,(stage,action) in next_actions.items():
+        if s['stage']==stage and result['gates'][gate]=='PASS': result['action']=action
     return result
 
 
@@ -499,7 +534,7 @@ def main():
             if errors:
                 print(json.dumps(out,ensure_ascii=False,indent=2));return 2
         print(json.dumps(out,ensure_ascii=False,indent=2));return 0
-    except (ContractError,OSError,KeyError,TypeError) as exc:
+    except (ValueError,OSError,KeyError,TypeError,AttributeError) as exc:
         print(json.dumps({'status':'BLOCKED','error':str(exc)},ensure_ascii=False));return 2
 
 
