@@ -17,3 +17,15 @@
 Giữ cảnh thử bánh lúc người ta ăn (C4), bất định nguyên nhân giảm khách sau tăng giá (C7), Mai xử lý lỗi khi Hạnh ở nơi khám (C9). Không thêm tai họa hoặc subplot để đáp ứng findings. Tổng doanh thu534.82m, vốn51m, rút sống54m và số dư cuối năm giữ nguyên; thay thời điểm/chỉ rõ phân loại, không sửa số để tạo câu chuyện thắng.
 
 Bản gửi recheck:6.575đơn vị cách trắng lời dẫn,76đoạn,10chương;27,40–32,88phút ở200–240đơn vị/phút. Chưa đo giọng đọc thật. Phần kết vẫn có exposition về tiền; độ dài và sự tự nhiên cần người dùng đọc/nghe.
+
+## Sau final critique và financial audit
+
+Bản6.575units trên được bảo toàn ở `0f03f65`; không kéo kết luận cũ sang bản sửa mà không ghi phiên bản. Critic Astra yêu cầu gọi rõ chủ thể nợ/tháng của khoản4m: C6 ghi xưởng đã trả tháng5, tiệm nợ mối6m; C7 thêm12m tháng7 đã nhận trước4m cuối. C10 bỏ suy luận từ việc tiền đã chi cho sinh hoạt, thay bằng việc chưa tách công chủ khỏi kết quả vốn và phải xét tài sản còn lại. C9 nối phục hồi với tiền về ngay/lượng nhập ít nằm chờ; C4 dùng quan sát ruột/giấy và Thu đặt tiếp thay cho khẳng định người ăn đã hiểu.
+
+Audit chỉ ra giờ trả công, đầu tháng7, policy khấu hao, kỳ đo và claim tiền chuyến. Đã xử lý như [disposition](editorial-review.md): khai báo lịch bổ sung minh bạch, không thay aggregate năm, không thêm nguồn tiền; tách whole-investment/2024; C8 bỏ claim profitability thiếu input. Các ý kiến raw vẫn nguyên vẹn. Hai timestamps gold trong critique được ghi erratum, không sửa lời reviewer.
+
+**Bản chốt:**6.664bodyunits,76đoạn,10chương; **27,77–33,32phút ước tính**. SHA-256 `e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6`. Thêm dung lượng để rõ cơ chế và trạng thái, không chứng minh narration đã hay hơn. Human read-aloud vẫn NOT RUN.
+
+## Chốt sau kiểm tra sửa đổi độc lập
+
+Reviewer độc lập đọc toàn final và ledger, xác nhận bảy điểm sửa PASS trong phạm vi recheck; không nhận diện lỗi phải sửa thêm trong lời dẫn. Advisory duy nhất là ghi rõ bridge 1–3/7 ở phần giới hạn ledger. Đã sửa mô tả đó, không đổi số liệu/công thức hoặc final script. Xem raw và provenance tại [editorial review](editorial-review.md). Nhận xét không thay xác nhận thực địa, pháp lý hoặc người nghe.

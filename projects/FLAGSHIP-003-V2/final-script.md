@@ -64,7 +64,7 @@ Lượt đầu giao đủ. Đến hơn chín giờ, chị Thu nhắn bánh mềm
 
 Một tổ được nghỉ trước, tổ còn lại chờ làm hết mẻ. Chị Thu giữ bánh để phát cùng, khỏi đếm người hai lần. Bạn ngồi tới lượt cuối, mở túi của chính mình. Ruột chạm xốt đã mềm, giấy phía trong ẩm. Đây không còn là ổ người ta cắn ngay tại cổng khi thử mẫu. Một anh nhìn bạn, hỏi có đổi món tuần sau không. Bạn chưa trả lời; bạn muốn biết tổ của anh thường được ăn lúc nào.
 
-Hai giờ nghỉ cách nhau hơn nửa tiếng. Giao muộn hết thì tổ đầu phải đợi. Giao sớm hết thì tổ sau vẫn ăn bánh nằm lâu trong thùng. Người giao còn chuyến khác, không đứng ở xưởng chờ bạn giải bài toán ấy. Bạn cùng chị Thu chia phần theo tổ, kẹp gần giờ xe tới, để xốt riêng cho phần phải chờ và thử lại đúng quãng đường, đúng giờ ăn. Nguyên liệu chỉ lấy từng phần khỏi chỗ bảo quản khi cần làm. Vỏ vẫn không giòn như ở quầy, nhưng lần này người ăn biết mình nhận món gì.
+Hai giờ nghỉ cách nhau hơn nửa tiếng. Giao muộn hết thì tổ đầu phải đợi. Giao sớm hết thì tổ sau vẫn ăn bánh nằm lâu trong thùng. Người giao còn chuyến khác, không đứng ở xưởng chờ bạn giải bài toán ấy. Bạn cùng chị Thu chia phần theo tổ, kẹp gần giờ xe tới, để xốt riêng cho phần phải chờ và thử lại đúng quãng đường, đúng giờ ăn. Nguyên liệu chỉ lấy từng phần khỏi chỗ bảo quản khi cần làm. Bạn mở thử phần dành cho tổ nghỉ muộn. Vỏ vẫn không giòn như ở quầy, nhưng ruột không còn bết vào giấy như lần trước. Chị Thu nhận lịch tiếp, dặn vẫn chia rõ theo hai tổ.
 
 Trong lúc bạn tới xưởng, Mai phải nhận cả khách lẻ. Một bác quen bỏ sang mua xôi sau khi hỏi ổ của mình còn phải chờ bao lâu. Mai kể lại, chỉ mấy túi đã xếp trong thùng. Bạn định nói đơn ấy có giờ giao. Rồi bạn nhớ bác cũng có giờ vào làm. Hai người đổi chỗ: Mai giữ quầy lẻ, bạn làm phần giao; xấp giấy trở về bên trái. Bạn không còn đưa tay kiểm mọi ổ, chỉ giữ những điểm đã thống nhất phải kiểm trước khi gói.
 
@@ -100,11 +100,11 @@ Chiều đó, chị Thu báo hồ sơ đã đủ, kỳ chi vào thứ sáu kế 
 
 Nhà cung cấp cũng báo giá mới. Giữ lô lớn thì được giảm một phần, nhưng lịch nhận phải giữ. Bạn thử cân lại lượng nhân của một ổ. Muốn giữ vị như cũ, tiền nguyên liệu và gói đã gần mười hai nghìn trên giá giao hai mươi nghìn. Bạn đặt khay lên cân thêm lần nữa, không bớt phần nhân để đưa nó về con số cũ. Xe giao và công Mai còn nằm ngoài đó.
 
-Ngày mười bốn, mười hai triệu về đủ. Bạn chuyển ngay bốn triệu trả bớt mối nhân rồi mới nhận chuyến tiếp; chiều còn kỳ công và tiền xe. Khoản nợ cũ hết quá hạn, nhưng đơn đang chạy đã tạo một khoản mới. Bạn đề nghị xưởng chuyển một phần trước ngày chốt, không đợi toàn bộ bảng tháng. Lần này họ đồng ý bốn triệu, hẹn cuối tháng. Bạn giữ lịch giao đến hết tháng sáu, chưa nhận thêm tổ.
+Ngày mười bốn, mười hai triệu về đủ. Bạn chuyển ngay bốn triệu trả bớt mối nhân rồi mới nhận chuyến tiếp; chiều còn kỳ công và tiền xe. Xưởng đã trả hết phần còn nợ của tháng năm, nhưng tiền hàng tháng sáu vẫn đang nằm ở xưởng. Bạn đề nghị xưởng chuyển một phần trước ngày chốt, không đợi toàn bộ bảng tháng. Lần này họ đồng ý bốn triệu, hẹn cuối tháng. Bạn giữ lịch giao đến hết tháng sáu, chưa nhận thêm tổ.
 
 Một buổi ra đầu đường nhận vỏ, bạn thấy bảng báo sắp sửa thoát nước cạnh lối phụ. Người giao hỏi có vào được nữa không. Bạn nhìn khoảng dành cho người đi bộ trên thông báo, bảo chắc vẫn còn lối. Anh nói xe chở hàng phải tính đường khác. Bạn chụp bảng gửi cho anh, rồi vội mang vỏ về cho Mai; ở quầy đang có người chờ.
 
-Bốn triệu của xưởng về trong tuần cuối. Đến ngày chốt, tiền hàng tháng sáu còn hai mươi tám triệu, hạn trả ở đầu tháng sau. Nó chưa quá hạn, nhưng cũng chưa mua được hàng. Bạn rút bốn triệu cho tiền sống, giữ riêng phần nghĩa vụ và để lại tiền quay vòng. Phần có thể dùng còn hơn ba triệu rưỡi; mối nhân vẫn còn sáu triệu phải nhận. Tiền công đã trả, hàng đã giao, mà sáu triệu của căn phòng chưa có đường trở lại tài khoản riêng.
+Bốn triệu của xưởng về trong tuần cuối. Đến ngày chốt, tiền hàng tháng sáu còn hai mươi tám triệu, hạn trả ở đầu tháng sau. Nó chưa quá hạn, nhưng cũng chưa mua được hàng. Bạn rút bốn triệu cho tiền sống, giữ riêng phần nghĩa vụ và để lại tiền quay vòng. Phần có thể dùng còn hơn ba triệu rưỡi; tiệm vẫn nợ mối nhân sáu triệu. Tiền công đã trả, hàng đã giao, mà sáu triệu của căn phòng chưa có đường trở lại tài khoản riêng.
 
 Tối ấy, cô chủ trọ báo căn có bếp riêng sắp trống. Bạn xin để người khác xem trước. Sáng hôm sau, chị Thu nhắn lịch tuần tới, rồi nhắn thêm rằng tổ bên kia có thể giảm ca. Bạn mở lại đơn đã gửi cho lò, chờ số chốt trước khi sửa. Chiếc tủ mới vẫn chạy trong góc, chứa đúng phần hàng bạn đang phải cân nhắc có nên nhận tiếp hay không.
 
@@ -122,13 +122,13 @@ Bảng giá nhân tiếp tục thay. Bạn mua thử một loại rẻ hơn có 
 
 Một bác vẫn mua như cũ. Một chị đổi sang hai ngày mỗi tuần. Người bảo vệ gọi trước nhưng nhờ bạn để sát giờ thay ca, không lấy cùng đợt giao. Bạn nhận từng thay đổi, không lấy một người quay lại để kết luận cả quầy đã qua khó. Có hôm khách đông hơn vì một lối được mở tạm; hôm sau máy lại chắn chỗ ấy. Người giao phải gọi bạn ra đầu đường nhận vỏ, mất thêm quãng quay vào.
 
-Ngay cuối tháng bảy, bạn và Mai thỏa thuận lịch ngắn hơn từ tháng tám, giữ các buổi đã nhận. Mai hỏi phần chuẩn bị nào vẫn cần cô làm, để biết có nhận được việc khác vào trưa không. Bạn không thể hẹn cô đứng chờ khách có thể tới. Bốn triệu cuối của hợp đồng về đầu tháng tám. Những đơn nhóm nhận sau đó là khách khác, trả trước hoặc lấy rồi trả ngay. Cuối tháng, bạn chỉ rút được hai triệu cho mình; tiền phòng, ăn và xe vẫn gần bốn triệu. Bạn lấy phần thiếu từ quỹ sinh hoạt đã mỏng đi sau lần góp vốn. Những buổi quầy vắng, bạn bắt đầu đi tìm khách ở phía bên kia cụm xưởng.
+Ngay cuối tháng bảy, bạn và Mai thỏa thuận lịch ngắn hơn từ tháng tám, giữ các buổi đã nhận. Mai hỏi phần chuẩn bị nào vẫn cần cô làm, để biết có nhận được việc khác vào trưa không. Bạn không thể hẹn cô đứng chờ khách có thể tới. Xưởng đã chuyển mười hai triệu trong tháng bảy; bốn triệu còn lại của tháng ấy về đầu tháng tám. Những đơn nhóm nhận sau đó là khách khác, trả trước hoặc lấy rồi trả ngay. Cuối tháng, bạn chỉ rút được hai triệu cho mình; tiền phòng, ăn và xe vẫn gần bốn triệu. Bạn lấy phần thiếu từ quỹ sinh hoạt đã mỏng đi sau lần góp vốn. Những buổi quầy vắng, bạn bắt đầu đi tìm khách ở phía bên kia cụm xưởng.
 
 ## 8. Những đơn nhỏ
 
 Từ cuối tháng tám, bạn dùng vài buổi sau khi đóng quầy đem mẫu tới một tiệm sửa xe. Anh chủ ăn hết, bảo thợ ở đây thường mua ổ rẻ hơn, ai ăn nhiều thì mua hai. Bạn hỏi nếu làm phần nhỏ hơn họ có lấy đều không. Anh nói phải hỏi từng người. Lần sau bạn mang mẫu đã thử với vỏ khác, có người mua, tuần kế chỉ còn ba người đặt. Chuyến giao riêng vẫn mất bằng ấy thời gian. Bạn xin đổi sang lúc anh có người đi lấy, rồi đơn đó thưa dần.
 
-Ở kho đóng hàng, người phụ trách không muốn ứng tiền như chị Thu từng làm. Cô chuyển thông tin, ai ăn thì trả trước, chốt một loại để khỏi chia quá nhiều yêu cầu. Mười hai ổ đầu không bù được một chuyến xe riêng theo giá bạn tính. Bạn đi giao, trở về mới thấy phần quầy đã bỏ lỡ trong lúc ấy. Hai bên chuyển sang ngày có người của kho ghé qua. Có người thôi đặt vì lịch mới, số còn lại không lớn như bạn mong.
+Ở kho đóng hàng, người phụ trách không muốn ứng tiền như chị Thu từng làm. Cô chuyển thông tin, ai ăn thì trả trước, chốt một loại để khỏi chia quá nhiều yêu cầu. Đơn đầu chỉ có mười hai ổ. Bạn chưa muốn trả riêng một chuyến xe, tự đi giao rồi trở về mới thấy phần quầy đã bỏ lỡ trong lúc ấy. Hai bên chuyển sang ngày có người của kho ghé qua. Có người thôi đặt vì lịch mới, số còn lại không lớn như bạn mong.
 
 Trong một buổi quầy vắng, bạn nhận lời mang vài phần đến nhóm làm muộn. Họ ăn gần chín giờ. Bạn không đem bánh đã kẹp từ bảy giờ; hỏi giờ trước rồi xếp lượt riêng sau cao điểm. Mai chuẩn bị phần được giao, bạn hoàn tất khi gần tới giờ nhận. Nhóm đầu có mười sáu người. Hôm tăng lên hai mươi, bạn vẫn hỏi lại lịch hôm sau, không nhân hai mươi với cả tháng.
 
@@ -150,7 +150,7 @@ Bạn giao lại cả những việc trước đây cô phải gọi: ổ rách 
 
 Đợi mẹ xong, bạn đưa bà ăn trưa. Hai người không phải mang mâm lên giường hôm ấy. Mẹ hỏi tiệm có đông không, bạn kể Mai đang đứng được một mình những lúc quầy chưa dồn đơn. Bà hỏi vậy chiều về có ngủ được không. Bạn nhìn giờ nhận hàng, nhắn đổi sang sau bữa ăn, rồi đặt điện thoại xuống. Buổi vắng ấy có phần hàng đã từ chối, có công phải trả, có việc sẽ làm muộn hơn. Nó vẫn là một buổi bạn có thể đi cùng mẹ.
 
-Tháng mười một, bạn rút được sáu triệu. Quầy có thêm vài khách mới đi từ phía đường đã mở, các nhóm nhỏ không tăng đều từng tuần. Có hôm Mai xin đổi buổi để lo việc nhà, bạn phải xếp lại nhận đơn. Có hôm chính bạn về sớm hơn, cô làm phần chuẩn bị cuối. Cách đặt giấy và kẹp không còn giống ngày khai trương; người đứng bên nào giữ khoảng làm việc bên ấy. Bạn biết mình vẫn phải kiểm hàng, nhưng không còn cần cầm từng ổ mới tin quầy đang chạy.
+Tháng mười một, bạn rút được sáu triệu. Quầy có thêm vài khách mới đi từ phía đường đã mở, các nhóm nhỏ không tăng đều từng tuần. Tiền của họ về ngay, lượng nhập cũng bớt nằm chờ trong tủ. Cuối tháng, sau khi trả hàng, công và rút cho mình, phần tiền quay vòng vẫn còn hơn lúc đầu tháng. Có hôm Mai xin đổi buổi để lo việc nhà, bạn phải xếp lại nhận đơn. Có hôm chính bạn về sớm hơn, cô làm phần chuẩn bị cuối. Cách đặt giấy và kẹp không còn giống ngày khai trương; người đứng bên nào giữ khoảng làm việc bên ấy. Bạn biết mình vẫn phải kiểm hàng, nhưng không còn cần cầm từng ổ mới tin quầy đang chạy.
 
 ## 10. Trước một chữ ký
 
@@ -162,7 +162,7 @@ Cùng ngày, chị Thu hỏi giá cho một đợt làm sớm mới. Bạn hỏi
 
 Bạn gọi cô Phượng hỏi công việc phụ quầy cô từng nhắc còn không. Cô đang cần hai buổi một tuần, chưa có một chỗ làm cả tháng. Bạn cảm ơn, hẹn khi rõ lịch sẽ gọi lại. Mức lương bảy triệu ngày trước hiện lên rất dễ: làm đều một năm là tám mươi bốn triệu. Chỉ có việc đều cả năm không nằm trong lời cô vừa nói. Muốn quay lại làm thuê, bạn cũng phải tìm một công việc cụ thể.
 
-Năm nay, tiệm bán hơn nửa tỷ đồng; tiền bạn rút về sống cộng lại năm mươi bốn triệu. Vốn đã bỏ vào là năm mươi mốt, tính cả lần thêm tiền phòng. Hai khoản gần bằng nhau, nhưng bạn chưa có một năm sống miễn phí để coi tất cả tiền rút là vốn đã lấy lại. Những ngày cao điểm bắt đầu trước bốn giờ; hết bán còn nhận hàng, rửa khay và tìm chữ ký. Có hôm lên giường, bạn vẫn bật dậy vì nhớ chưa sửa số vỏ cho sáng mai.
+Năm nay, tiệm bán hơn nửa tỷ đồng; tiền bạn rút về sống cộng lại năm mươi bốn triệu. Vốn đã bỏ vào là năm mươi mốt, tính cả lần thêm tiền phòng. Trong năm mươi bốn triệu ấy, bạn chưa tách bao nhiêu là tiền công của mình, bao nhiêu là kết quả của khoản đầu tư. Muốn cân vốn đã trở về bao nhiêu, còn phải nhìn tiền và tài sản đang giữ trong tiệm. Những ngày cao điểm bắt đầu trước bốn giờ; hết bán còn nhận hàng, rửa khay và tìm chữ ký. Có hôm lên giường, bạn vẫn bật dậy vì nhớ chưa sửa số vỏ cho sáng mai.
 
 Nếu thôi thuê, tiệm cũng không biến thành tay trắng. Tám triệu cọc có thể lấy lại khi bàn giao đúng thỏa thuận. Hai tủ, quầy và dụng cụ còn dùng được. Người thu đồ cũ nghe bạn tả chỉ nhắm chừng khoảng mười triệu, hẹn tới xem mới báo chắc. Phần sửa tường và đường thoát thì ở lại đây. Bạn hỏi thêm tiền tháo và chuyển đồ, kiểm những việc còn phải chốt trước khi rút tiền ra. Con số bán lại chưa được ghi vào tài khoản đang có.
 

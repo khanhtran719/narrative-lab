@@ -7,7 +7,8 @@ units: All money integer VND; stock/AR/AP are month-end stocks, not expenses.
 limits:
 - Fictional model, not observed business records or investment advice.
 - Monthly continuity for all 12 months; explicit June daily scenario including pre-retail
-  payments. No daily trace for the other 11 months; no real bank records.
+  payments and a July 1-3 opening cash bridge. No complete daily trace for the other
+  11 months, including July after day 3; no real bank records.
 - Tax classification and eligibility are assumptions grounded in R11/R12; not an accepted
   tax return.
 - Payroll is total employer cash budget including modeled wage, training, meals and
@@ -33,7 +34,9 @@ foundation:
   opening_bank_cash: 14000000
   rent_first_month: Paid from January cash, included in overhead; not paid twice.
   lease: 12 operating months in 2024; future 2025 offer is not accepted liability;
-    return deposit subject to contract.
+    return deposit subject to contract. Original rent due by day3 each month; June
+    payment made early on day1; July paid day2 after customer receipt. The unaccepted
+    2025 offer instead requests first-day quarterly payment.
   preopening_trial_detail:
     status: SIMULATION; three authorized trials in November 2023, part of 45m capital
       already committed before lease.
@@ -530,14 +533,22 @@ year_end:
   owner_draws: 54000000
   net_resources_to_owner_if_exit_scenario: 54947020
   cash_capital_return_separately_designated: 0
+  depreciation_policy:
+    status: SIMULATION author convention, not useful-life appraisal or statutory accounts
+    method: Straight line, zero modeled residual,36 months for both equipment batches;
+      full month included when put in service. Original12m in service January2024,
+      extra8m May2024.
+    formula: 12000000*12/36 + 8000000*8/36; round combined value to nearest VND =5777778.
+      Resale10m is a separate exit scenario, not depreciation residual.
 profit_and_opportunity_cost:
   operating_surplus_before_owner_labor_depreciation: 75947020
   equipment_depreciation_model: 5777778
   fitout_expense_model: 6000000
   preopening_expense_model: 3000000
   accounting_style_result_before_owner_labor: 61169242
-  accounting_limit: Illustrative accrual model, not statutory financial statements;
-    depends on asset lives and tax/payroll assumptions.
+  accounting_limit: Field accounting_style_result_before_owner_labor is whole-investment
+    result through2024 including3m preparation costs in2023, not operating-year2024-only
+    statutory profit. Asset lives, tax and payroll remain modeling assumptions.
   wage_counterfactual_per_month: 7000000
   wage_counterfactual_12_months: 84000000
   economic_result_after_owner_labor_proxy: -22830758
@@ -545,6 +556,13 @@ profit_and_opportunity_cost:
     months is hypothetical, not a guaranteed offer. Different hours/benefits not monetized.
   no_payback_prediction: No reliable future payback period from one fictional year;
     owner draws cover work and living, no clean separation of capital repayment.
+  operating_year_2024_result_before_owner_labor: 64169242
+  economic_operating_year_2024_after_owner_proxy: -19830758
+  comparison_boundaries: Whole-investment view starts before November2023 trials,
+    includes3m preparation expense; wage counterfactual84m is2024 earnings,2023 apprenticeship
+    earnings common to both alternatives. Preparation labor/capital risk/benefits
+    not fully valued. If decision starts Jan1 after3m sunk, use64.169242m minus84m=-19.830758m
+    instead; do not mix boundaries.
 personal_cash:
   opening_reserve: 18000000
   owner_draws: 54000000
@@ -584,10 +602,13 @@ june_daily_scenario:
   status: SIMULATION revised from preserved draft; not a backdated bank trace.
   operating_calendar: '26 retail days: closed June2/9/16/23; open Sunday30. 20 group
     days Monday-Friday.'
-  ordering: Capital/old customer transfers credited before supplier payment on relevant
+  ordering: 'Capital/old customer transfers credited before supplier payment on relevant
     dates; morning rent and suppliers before retail receipts. Retail receipts then
     evening payroll/delivery/draw/other overhead and reserve allocation. No overnight
-    overdraft, loans or use of reserved balance.
+    overdraft, loans or use of reserved balance. Exception June7: the full modeled
+    employer payroll instalment1.2m is paid before retail receipts, conservatively
+    covering the morning wage transfer described in C6; later Friday payments remain
+    after retail. No double payment.'
   supply_detail: Inventory held at3.5m cost, daily replenishment equals consumption
     plus modeled waste. Credit applied only to an eligible portion of supplies, not
     all vendors. Stock at month-end does not imply fresh food kept a whole month.
@@ -729,7 +750,7 @@ june_daily_scenario:
     delivery_paid: 400000
     owner_draw: 0
     prudence_added: 119520
-    free_before_retail: 6316020
+    free_before_retail: 5116020
     free_close: 5652500
     payables_close: 3800000
     receivables_close: 20000000
@@ -1170,6 +1191,8 @@ june_daily_scenario:
     free_close: 3622100
     payables_close: 6000000
     receivables_close: 28000000
+  payroll_before_retail_days:
+  - 7
 lease_and_housing_options:
   status: SIMULATION, unaccepted future options; no 2025 revenue projected or obligation
     booked.
@@ -1182,3 +1205,72 @@ lease_and_housing_options:
     answer
   housing: Room visit only; no deposit or moving expense booked, cost within existing
     personal living envelope subject to actual offer. Longer commute remains a tradeoff.
+july_opening_bridge:
+  status: SIMULATION added for V2F-02; only July1-3, not full July daily validation.
+  ordering: Rent due by day3 under original fictional lease. July2 collection14m received
+    before paying old supplier6m, rent4m and current supplies. July1 supplies paid
+    from opening cash; no use of reserved funds. Retail receipts then reserve each
+    day; other July operating outflows scheduled after day3 within monthly budgets.
+  inventory: 3.5m retained for first3days; each purchases=(44+40)*12000+50000. Remaining
+    reduction to2m reflected later in monthly row.
+  days:
+  - day: 1
+    retail_units: 44
+    group_units: 40
+    purchases: 1058000
+    waste_in_purchases: 50000
+    old_customer_cash_received: 0
+    supplier_old_debt_paid: 0
+    rent_paid: 0
+    prudence_added: 79560
+    free_before_retail: 2564100
+    free_close: 3452540
+    bank_close: 11930720
+    reserve_close: 8478180
+    receivables_close: 28800000
+    payables_close: 6000000
+  - day: 2
+    retail_units: 44
+    group_units: 40
+    purchases: 1058000
+    waste_in_purchases: 50000
+    old_customer_cash_received: 14000000
+    supplier_old_debt_paid: 6000000
+    rent_paid: 4000000
+    prudence_added: 79560
+    free_before_retail: 6394540
+    free_close: 7282980
+    bank_close: 15840720
+    reserve_close: 8557740
+    receivables_close: 15600000
+    payables_close: 0
+  - day: 3
+    retail_units: 44
+    group_units: 40
+    purchases: 1058000
+    waste_in_purchases: 50000
+    old_customer_cash_received: 0
+    supplier_old_debt_paid: 0
+    rent_paid: 0
+    prudence_added: 79560
+    free_before_retail: 6224980
+    free_close: 7113420
+    bank_close: 15750720
+    reserve_close: 8637300
+    receivables_close: 16400000
+    payables_close: 0
+  minimum_free_cash: 2564100
+  remaining_july_flows_after_day3:
+    retail_units: 968
+    group_units: 680
+    purchases: 19726000
+    supplier_cash_paid: 19726000
+    cash_received: 47296000
+    payroll: 4800000
+    delivery: 1000000
+    other_overhead: 3500000
+    tax_cash_paid: 6750900
+    owner_draw: 3000000
+    prudence_added: 1570320
+  limit: If early July2 collection delays, this bridge no longer establishes liquidity;
+    no permission to use tax reserve or fictitious extra funding.
