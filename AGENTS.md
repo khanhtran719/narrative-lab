@@ -17,3 +17,7 @@
 - Giữ phạm vi sửa của từng người/agent riêng; không ghi đè công việc khác. Không tạo thêm chuỗi quản lý. Review độc lập phải thật sự khác người sinh output.
 - Mỗi sub-phase kiểm tra gate theo execution plan của phase hiện hành; [plan Phase 00](docs/execution-plan.md) là lịch sử. Commit nhỏ và có chủ đề; không stage raw nguồn hoặc secrets. Không push/publish mặc định.
 - Không có code runtime trong Phase 00. Tài liệu kiểm tra bằng đọc chéo, link/schema, phép tính và replay thủ công; không tạo test giả cho prose.
+
+## Current authorization — Phase 03.1
+
+The user has authorized Foundation & Orchestration Engineering on baseline `75394888fd172c10b2e97e7cd0137df7fd62fa4f`. Earlier phase stop rules above are historical, not a revocation of this authorization. For current intake/routing/state work, begin at [studio/README.md](studio/README.md) and load only task-relevant context. Preserve all baseline artifacts except this scoped entrypoint append. No full S1–S4, production agents/skills, new flagship or global configuration changes. Stop after Phase 03.1 handover; Phase 03.2 Editorial & Integrity Engineering requires the user’s next decision.
