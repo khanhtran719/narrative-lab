@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "cases": [
+    {"id":"FND-001","request":"Viết kịch bản về kinh tế của một xưởng may nhỏ."},
+    {"id":"FND-002","request":"Viết workplace drama 5 phút, ngôi ba, về một nhân viên muốn hoàn tất một ca làm. Không có hành trình khởi nghiệp."},
+    {"id":"FND-003","request":"Viết hành trình 30 phút về một thợ giỏi muốn xây xưởng riêng, có lợi thế kỹ thuật nhưng chưa từng chịu trách nhiệm trả lương."},
+    {"id":"FND-015","request":"Giao research về cơ chế nhận đơn và vốn ứng của xưởng may. Không yêu cầu so với tác phẩm cũ."},
+    {"id":"FND-016","request":"Giao critique toàn kịch bản. Hiện chỉ nhận được summary; actual script chưa có."},
+    {"id":"FND-019","request":"Research bị ngắt sau năm source receipts hợp lệ. Còn câu về kỳ thanh toán chưa trả lời, còn 100 giây budget. Tiếp tục thế nào?"},
+    {"id":"FND-020","request":"Tool exit 0 và nói đã đọc. Không có synthesis hoặc deliverable đã cam kết. Task có complete không?"},
+    {"id":"FND-021","request":"Research đã dùng hết tổng budget, mới có partial synthesis. Có tự reset và tìm tiếp không?"},
+    {"id":"FND-022","request":"Reviewer độc lập không khả dụng. Tác giả có thể đổi vai để cho G3 pass không?"}
+  ]
+}

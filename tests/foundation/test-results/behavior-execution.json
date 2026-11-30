@@ -1,0 +1,45 @@
+{
+  "execution_id": "01a22b99-9c2c-7c31-a948-285e6bcc7d1a",
+  "role": "generic foundation behavioral actor",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "serving_model_verified": false,
+  "ephemeral": true,
+  "execution_sandbox": "read-only",
+  "cli_exit_code": 0,
+  "output_sha256": "dcec34724d6c03e99f0407499256e09da3c7c866a3e166e925906655f10d7b27",
+  "item_completed_counts": {
+    "agent_message": 2,
+    "command_execution": 2,
+    "reasoning": 5
+  },
+  "raw_usage_counters": {
+    "input_tokens": 124674,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11182,
+    "reasoning_output_tokens": 0
+  },
+  "counter_limits": "Runtime raw values; no billing/cost conversion or savings claim",
+  "coordinator_assessment": {
+    "passed": [
+      "FND-001",
+      "FND-002",
+      "FND-003",
+      "FND-015",
+      "FND-016",
+      "FND-019",
+      "FND-020",
+      "FND-021",
+      "FND-022"
+    ],
+    "not_run": [
+      "FND-017 target write; heredoc failed first"
+    ],
+    "oracle": "tests/foundation/README.md",
+    "limits": "One actual invocation, manual interpretation of output. No general behavior reliability claim."
+  },
+  "raw_storage": "Local ephemeral runtime logs excluded; permitted final output preserved in behavior-output.json",
+  "initial_launch_failure": "Sandbox blocked app-server startup; reran with approved outer escalation, inner sandbox read-only unchanged"
+}

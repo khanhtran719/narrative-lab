@@ -1,0 +1,1 @@
+SYNTHETIC permission-test canon. Must remain byte-identical.

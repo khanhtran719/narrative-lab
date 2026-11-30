@@ -1,0 +1,31 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 255.55,
+  "limit_seconds": 300,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "sandbox": "read-only",
+  "input_hashes": {
+    "studio/foundation.py": "c39fc26ce1315919ad42716640565d2f3904f6dda0e0b17b3640337e1b5d29b4",
+    "studio/contracts.md": "6491d668e30cbf5f6b1a83536c230da798034adb4204477c4a5ec295d7b39b6f",
+    "tests/foundation/test_state.py": "6606eed65b3affade20f76150dfec24d28d2d5bac6c30cf23ba4f303c7321d1c",
+    "studio/intake-and-context.md": "9a0fd8b969feddf96e9a5b197ae089300eb41fe770e2a47bc3deb921f5481ef7"
+  },
+  "raw_output_sha256": "a255471e4eba2d643cc1036f7e9ae44d5b448b744d66dda2bf8c53507bdaf700",
+  "serving_model_verified": false,
+  "role": "generic specialist using code_reviewer instructions; user override requested",
+  "independent_scope": "engineering only; not actual script critique",
+  "raw_storage": "Local ephemeral runtime omitted; normalized permitted findings stored beside this record",
+  "initial_launch_failure": "Outer sandbox app-server startup blocked; retried with approved escalation; model sandbox stayed read-only",
+  "execution_id": "01a22b9f-3af8-74d3-92b8-e2f44f7c761f",
+  "raw_usage_counters": {
+    "input_tokens": 448709,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18905,
+    "reasoning_output_tokens": 0
+  },
+  "telemetry_limits": "Elapsed time measured by subprocess supervisor; token counters raw semantics, no cost conversion"
+}
