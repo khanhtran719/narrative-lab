@@ -1,0 +1,48 @@
+{
+  "topic": {
+    "value": "Kinh tế của một xưởng may gia công nhỏ tại Việt Nam",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Việt Nam; vùng ven Hải Phòng do tác giả chọn",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "2022–2024, có quá khứ nghề nghiệp trước đó",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Bảo toàn baseline 954bfa4",
+    "Không Phase 04",
+    "Research trước architecture"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Địa phương, thời kỳ, pháp nhân và mô hình do tác giả chọn trong scope sáng tác; chưa là phê duyệt human",
+    "Giá, lượng, hợp đồng, nhân vật và kết quả là mô phỏng"
+  ],
+  "minimum_source_origins": 8
+}

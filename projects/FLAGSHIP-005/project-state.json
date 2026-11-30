@@ -1,0 +1,368 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-005",
+  "mode": "live",
+  "revision": 13,
+  "profile": "deep",
+  "stage": "drafting",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của một xưởng may gia công nhỏ tại Việt Nam",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "Việt Nam; vùng ven Hải Phòng do tác giả chọn",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "2022–2024, có quá khứ nghề nghiệp trước đó",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Bảo toàn baseline 954bfa4",
+      "Không Phase 04",
+      "Research trước architecture"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Địa phương, thời kỳ, pháp nhân và mô hình do tác giả chọn trong scope sáng tác; chưa là phê duyệt human",
+      "Giá, lượng, hợp đồng, nhân vật và kết quả là mô phỏng"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "85866af20128f086138fe0e49c4a3ed6053c8b6bab7eab39a34fdec5a87bfaa6",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "brief-prose": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "sources": {
+      "path": "source-register.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "g1-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d4aa96e6822e2d8139f770383511ec2fb1da3b7fc9219ee69035430875d3dac5",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "journey-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dc63b93ca0941aad1203ccbbba5c5ae4f85ad0d8692a00ff414b309e67e41853",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {},
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "f005-author-research",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+        }
+      },
+      "scope": "Q2–Q6 central mechanisms; bounded fiction, sources read as recorded",
+      "limitations": "No fieldwork, practitioner validation or comprehensive legal clearance; source S05 inherited read with reopen 429",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "DanTri-ThanhHai",
+          "HaTinh-VanQuyet",
+          "LinhLinh-ThiHang",
+          "Vinatex",
+          "Coats",
+          "AMANN",
+          "HRW",
+          "Stanford-Gokaldas"
+        ],
+        "coverage": [
+          {
+            "domain": "business",
+            "question": "Q2: Who owns materials and pays for accepted work?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Define sewing-only subcontract boundary",
+            "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+            "locator": "research.md Q2; S03/S07"
+          },
+          {
+            "domain": "operations",
+            "question": "Q3: Busy work versus completed work?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Trace work-in-progress and bottleneck",
+            "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+            "locator": "research.md Q3; S08 pp8–9"
+          },
+          {
+            "domain": "quality",
+            "question": "Q4: Material-dependent seam defect?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Test production material, show residual rework cost",
+            "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+            "locator": "research.md Q4; S05/S06"
+          },
+          {
+            "domain": "market",
+            "question": "Q5: Orders versus confirmed schedule?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Separate inquiries, release dates and competing factories",
+            "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+            "locator": "research.md Q5; S04/S07"
+          },
+          {
+            "domain": "finance",
+            "question": "Q6: Accepted revenue versus cash and advances?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Ledger uses separate stocks and flows",
+            "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+            "locator": "research.md Q6; S07 and explicit model assumptions"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "No specific statutory rates, procedures or stoppage-pay entitlements will be asserted. Payroll dates and paid idle time are fictional company agreements. S09 is a limited guardrail, not compliance clearance."
+        }
+      },
+      "report": "g1",
+      "report_input": {
+        "version": 1,
+        "sha256": "d4aa96e6822e2d8139f770383511ec2fb1da3b7fc9219ee69035430875d3dac5"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "f005-author-architecture",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+        }
+      },
+      "scope": "Whole selected journey and 30-month cash model before draft",
+      "limitations": "Estimated duration and editorial judgment; no listener/practitioner validation. Cash model not statutory accounts.",
+      "result": "PASS",
+      "details": {
+        "promise": "Learn how a small subcontract workshop sells deliverable capacity, not just busy machines.",
+        "scope": "2022–2024 plus earlier accumulation; ten chapters ~6500 whitespace units.",
+        "genre": "Second-person immersive business/career journey; original protagonist Lien.",
+        "causality": "Early repeat success -> booked overlap -> changed material/rework -> lost production slot -> low-price fill -> reorganization -> narrower viable schedule.",
+        "industry": "Customer-owned cut parts, incoming bundles/shades, seam behaviour, WIP, line balancing and acceptance boundary.",
+        "world": "Buyers have release dates and alternatives; workers have economic preferences; friend life continues.",
+        "ending": "Conditional next-year capacity proposal left unresolved after money and labor reality check.",
+        "ambition": "A small versatile team chosen for capability and predictability, beyond escape from employment.",
+        "vision": "Train more than one operation and cope with short lots; later preserve time to test instead of filling every machine.",
+        "experience_gap": "Strong production competence; untested pricing of changeovers, buyer release uncertainty and personal incentive design."
+      },
+      "report": "g2",
+      "report_input": {
+        "version": 1,
+        "sha256": "dc63b93ca0941aad1203ccbbba5c5ae4f85ad0d8692a00ff414b309e67e41853"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 0
+  },
+  "checkpoint": {
+    "stage": "drafting",
+    "reason": "G2 reviewed causal scope and model before authoring"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Disclosed author assumptions for historical scope; user specified Vietnam and duration",
+      "invalidated": []
+    }
+  ]
+}

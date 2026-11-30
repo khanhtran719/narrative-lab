@@ -1,0 +1,39 @@
+{
+  "gate": "G2",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "f005-author-architecture",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+    }
+  },
+  "scope": "Whole selected journey and 30-month cash model before draft",
+  "limitations": "Estimated duration and editorial judgment; no listener/practitioner validation. Cash model not statutory accounts.",
+  "result": "PASS",
+  "details": {
+    "promise": "Learn how a small subcontract workshop sells deliverable capacity, not just busy machines.",
+    "scope": "2022–2024 plus earlier accumulation; ten chapters ~6500 whitespace units.",
+    "genre": "Second-person immersive business/career journey; original protagonist Lien.",
+    "causality": "Early repeat success -> booked overlap -> changed material/rework -> lost production slot -> low-price fill -> reorganization -> narrower viable schedule.",
+    "industry": "Customer-owned cut parts, incoming bundles/shades, seam behaviour, WIP, line balancing and acceptance boundary.",
+    "world": "Buyers have release dates and alternatives; workers have economic preferences; friend life continues.",
+    "ending": "Conditional next-year capacity proposal left unresolved after money and labor reality check.",
+    "ambition": "A small versatile team chosen for capability and predictability, beyond escape from employment.",
+    "vision": "Train more than one operation and cope with short lots; later preserve time to test instead of filling every machine.",
+    "experience_gap": "Strong production competence; untested pricing of changeovers, buyer release uncertainty and personal incentive design."
+  }
+}

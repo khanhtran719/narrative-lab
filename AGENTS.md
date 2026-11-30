@@ -30,3 +30,7 @@ The user subsequently authorized “Hoàn thành phase 03.2 luôn đi”. Phase 
 ## Current authorization — complete Phase 03
 
 The user authorized completing all remaining Phase 03 and reviewing it together. On baseline `d6d6ca636342ec71f3997b2fa7202ae25d2ed7a0`, implement experimental repo-local S1/S2, integrate existing S3/S4/foundation, and complete one end-to-end pilot per [completion plan](docs/phase-03-completion-plan.md). Earlier phase stops are historical. Preserve baseline artifacts except scoped entrypoint/navigation additions and evidenced runtime fixes as new commits. No production admission/global install/push/media/services or automatic Phase 04. Internal G1–G4 are not user approval requests; G5 requires actual human acceptance of the final version.
+
+## Current writing commission — FLAGSHIP-005
+
+The user commissioned an approximately 30-minute script about a small garment subcontract workshop in Vietnam and authorized continuation on baseline `954bfa4`. Use existing S1–S4 and standards within `projects/FLAGSHIP-005/`; this is writing, not Phase 04 engineering. Preserve all historical artifacts, including the pending human acceptance of PILOT-003-01. Locality, period and production model selected by the writer are disclosed assumptions, not user-supplied facts. Stop after this script and supporting evidence for human review; no push or next flagship.

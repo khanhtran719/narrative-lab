@@ -1,0 +1,86 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "f005-author-research",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+    }
+  },
+  "scope": "Q2–Q6 central mechanisms; bounded fiction, sources read as recorded",
+  "limitations": "No fieldwork, practitioner validation or comprehensive legal clearance; source S05 inherited read with reopen 429",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "DanTri-ThanhHai",
+      "HaTinh-VanQuyet",
+      "LinhLinh-ThiHang",
+      "Vinatex",
+      "Coats",
+      "AMANN",
+      "HRW",
+      "Stanford-Gokaldas"
+    ],
+    "coverage": [
+      {
+        "domain": "business",
+        "question": "Q2: Who owns materials and pays for accepted work?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Define sewing-only subcontract boundary",
+        "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+        "locator": "research.md Q2; S03/S07"
+      },
+      {
+        "domain": "operations",
+        "question": "Q3: Busy work versus completed work?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Trace work-in-progress and bottleneck",
+        "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+        "locator": "research.md Q3; S08 pp8–9"
+      },
+      {
+        "domain": "quality",
+        "question": "Q4: Material-dependent seam defect?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Test production material, show residual rework cost",
+        "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+        "locator": "research.md Q4; S05/S06"
+      },
+      {
+        "domain": "market",
+        "question": "Q5: Orders versus confirmed schedule?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Separate inquiries, release dates and competing factories",
+        "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+        "locator": "research.md Q5; S04/S07"
+      },
+      {
+        "domain": "finance",
+        "question": "Q6: Accepted revenue versus cash and advances?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Ledger uses separate stocks and flows",
+        "gap": "Prices, contracts, capacities and events simulated; no local prevalence claim",
+        "locator": "research.md Q6; S07 and explicit model assumptions"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "No specific statutory rates, procedures or stoppage-pay entitlements will be asserted. Payroll dates and paid idle time are fictional company agreements. S09 is a limited guardrail, not compliance clearance."
+    }
+  }
+}
