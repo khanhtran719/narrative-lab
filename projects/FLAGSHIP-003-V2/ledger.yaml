@@ -6,7 +6,8 @@ period: 2024-01-01 through 2024-12-31
 units: All money integer VND; stock/AR/AP are month-end stocks, not expenses.
 limits:
 - Fictional model, not observed business records or investment advice.
-- Monthly continuity plus June stress bridge; does not prove every daily cash balance.
+- Monthly continuity for all 12 months; explicit June daily scenario including pre-retail
+  payments. No daily trace for the other 11 months; no real bank records.
 - Tax classification and eligibility are assumptions grounded in R11/R12; not an accepted
   tax return.
 - Payroll is total employer cash budget including modeled wage, training, meals and
@@ -21,6 +22,8 @@ origin:
   accumulated_savings: 63000000
   personal_reserve: 18000000
   initial_business_capital: 45000000
+  accumulated_savings_definition: Cumulative 28m plus ten allocations of 3.5m before
+    preopening spending; not a claim all 63m still sat in bank after paid trials.
 foundation:
   refundable_lease_deposit: 8000000
   equipment: 12000000
@@ -31,6 +34,23 @@ foundation:
   rent_first_month: Paid from January cash, included in overhead; not paid twice.
   lease: 12 operating months in 2024; future 2025 offer is not accepted liability;
     return deposit subject to contract.
+  preopening_trial_detail:
+    status: SIMULATION; three authorized trials in November 2023, part of 45m capital
+      already committed before lease.
+    units_by_trial:
+    - 17
+    - 11
+    - 15
+    unit_price: 22000
+    cash_receipts: 946000
+    supplies_tests_waste: 550000
+    kitchen_delivery_agreed_costs: 500000
+    net_trial_cost: 104000
+    other_preopening_admin_costs: 2896000
+    net_preopening_expense_total: 3000000
+    reconcile: 946000 - 550000 - 500000 = -104000; 104000 + 2896000 = 3000000. Trials
+      excluded from 2024 revenue, included in opening capital use. Monthly living
+      saving assumptions unchanged.
 definitions:
   direct_cost: Bread, fillings, vegetables, sauce and packaging consumed in sold units.
     Includes composite modeled input tax; no separate input VAT deduction.
@@ -479,13 +499,12 @@ june_bridge:
   additional_personal_capital: 6000000
   closing_free_cash: 3622100
   closing_if_no_injection: -2377900
-  interpretation: Negative counterfactual without injection even after 6m supplier
-    payable. This is a monthly bridge, not a claimed daily bank trace.
-  collections_story: Prior 12m AR settled late in June; 4m additional group receipts.
-    June ends with 28m uncollected current group revenue, not all overdue. July collects
-    June 28m and 12m of July group revenue, leaving 4m; August clears it. No bad debt.
-  terms: May changes from weekly cycles to negotiated monthly cycle with partial payments.
-    Forecast 80/day is not a minimum purchase guarantee.
+  interpretation: Monthly closing counterfactual -2.3779m without injection. Daily
+    scenario below resolves timing; neither is evidence about a real shop.
+  collections_story: Prior 12m due June3 paid June14; additional4m of June sales received
+    June24. July/August details at contract_timing.
+  terms: Month-end cutoff, balance due day3 following month; partial payments permitted.
+    Author-defined terms, no minimum quantity guarantee.
 year_end:
   all_bank_cash: 39863320
   restricted_for_tax_and_cushion: 9125220
@@ -541,3 +560,625 @@ cross_checks:
   personal_reconcile: true
   ending_equity_reconcile: true
   no_annual_AR_AP_change: true
+contract_timing:
+  status: SIMULATION; added after draft critique. Dates are author choices, not discovered
+    invoices.
+  initial: March-April weekly settlement and agreed partial balances; no minimum purchase
+    guarantee.
+  from_may: Month-end cutoff, remaining due day 3 of following month. Partial payments
+    against signed deliveries allowed before cutoff; forecast 80 per group selling
+    day is not guaranteed.
+  may: Collect April closing 4m and May partial 20m during May; May closing 12m due
+    June 3, paid June 14 after missing signature and missed payment batch.
+  june: June 24 partial 4m; closing 28m due July 3. Collect 14m July 2 and 14m July
+    17, second part late. No bad debt.
+  july: 40 units x 20 group days = 800 units, 16m revenue. Partial 12m July 25, remaining
+    4m due August 3 paid August 2.
+  closure: Hanh gives notice in July that old contract ends July 31 unless weekly
+    terms agreed; customer declines. August 300 group units are new smaller clients,
+    paid before/on collection; not 40/day from old customer.
+  payables: Supplier credit 2m at May close; maximum 6m, not all procurement on credit.
+    June 14 pays 4m down before further supply; June closes6m; settled July after
+    early collection.
+june_daily_scenario:
+  status: SIMULATION revised from preserved draft; not a backdated bank trace.
+  operating_calendar: '26 retail days: closed June2/9/16/23; open Sunday30. 20 group
+    days Monday-Friday.'
+  ordering: Capital/old customer transfers credited before supplier payment on relevant
+    dates; morning rent and suppliers before retail receipts. Retail receipts then
+    evening payroll/delivery/draw/other overhead and reserve allocation. No overnight
+    overdraft, loans or use of reserved balance.
+  supply_detail: Inventory held at3.5m cost, daily replenishment equals consumption
+    plus modeled waste. Credit applied only to an eligible portion of supplies, not
+    all vendors. Stock at month-end does not imply fresh food kept a whole month.
+  payroll_detail: 1.2m weekly is total employer cash outflow in the model, not Mai
+    take-home. Includes all pay/benefits/training/employer-cost assumptions in financial_rules;
+    not verified legal sufficiency.
+  free_cash_floor: 1693090
+  max_supplier_payable: 6000000
+  counterfactual_limit: If the June14 collection slips, this timing is no longer established;
+    Hanh must suspend further orders or agree new funding/terms. No unfunded promise
+    assumed.
+  days:
+  - day: 1
+    retail_units: 49
+    group_units: 0
+    purchases: 638000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 338000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 4000000
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 48510
+    free_before_retail: 1961600
+    free_close: 2991090
+    payables_close: 2300000
+    receivables_close: 12000000
+  - day: 2
+    retail_units: 0
+    group_units: 0
+    purchases: 0
+    supplier_credit_added: 0
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 0
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 0
+    free_before_retail: 2991090
+    free_close: 2991090
+    payables_close: 2300000
+    receivables_close: 12000000
+  - day: 3
+    retail_units: 49
+    group_units: 80
+    purchases: 1598000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1298000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 120510
+    free_before_retail: 1693090
+    free_close: 2650580
+    payables_close: 2600000
+    receivables_close: 13600000
+  - day: 4
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 6000000
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 7364580
+    free_close: 8301060
+    payables_close: 2900000
+    receivables_close: 15200000
+  - day: 5
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 7015060
+    free_close: 7951540
+    payables_close: 3200000
+    receivables_close: 16800000
+  - day: 6
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 6665540
+    free_close: 7602020
+    payables_close: 3500000
+    receivables_close: 18400000
+  - day: 7
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 1200000
+    delivery_paid: 400000
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 6316020
+    free_close: 5652500
+    payables_close: 3800000
+    receivables_close: 20000000
+  - day: 8
+    retail_units: 48
+    group_units: 0
+    purchases: 626000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 326000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 1000000
+    prudence_added: 47520
+    free_before_retail: 5326500
+    free_close: 5334980
+    payables_close: 4100000
+    receivables_close: 20000000
+  - day: 9
+    retail_units: 0
+    group_units: 0
+    purchases: 0
+    supplier_credit_added: 0
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 0
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 0
+    free_before_retail: 5334980
+    free_close: 5334980
+    payables_close: 4100000
+    receivables_close: 20000000
+  - day: 10
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 4048980
+    free_close: 4985460
+    payables_close: 4400000
+    receivables_close: 21600000
+  - day: 11
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 3699460
+    free_close: 4635940
+    payables_close: 4700000
+    receivables_close: 23200000
+  - day: 12
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 3349940
+    free_close: 4286420
+    payables_close: 5000000
+    receivables_close: 24800000
+  - day: 13
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 3000420
+    free_close: 3936900
+    payables_close: 5300000
+    receivables_close: 26400000
+  - day: 14
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 4000000
+    supplier_cash_paid: 5286000
+    group_cash_received: 12000000
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 1200000
+    delivery_paid: 400000
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 10650900
+    free_close: 9987380
+    payables_close: 1600000
+    receivables_close: 16000000
+  - day: 15
+    retail_units: 48
+    group_units: 0
+    purchases: 626000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 326000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 1000000
+    prudence_added: 47520
+    free_before_retail: 9661380
+    free_close: 9669860
+    payables_close: 1900000
+    receivables_close: 16000000
+  - day: 16
+    retail_units: 0
+    group_units: 0
+    purchases: 0
+    supplier_credit_added: 0
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 0
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 0
+    free_before_retail: 9669860
+    free_close: 9669860
+    payables_close: 1900000
+    receivables_close: 16000000
+  - day: 17
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 8383860
+    free_close: 9320340
+    payables_close: 2200000
+    receivables_close: 17600000
+  - day: 18
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 8034340
+    free_close: 8970820
+    payables_close: 2500000
+    receivables_close: 19200000
+  - day: 19
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 7684820
+    free_close: 8621300
+    payables_close: 2800000
+    receivables_close: 20800000
+  - day: 20
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 7335300
+    free_close: 8271780
+    payables_close: 3100000
+    receivables_close: 22400000
+  - day: 21
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 1200000
+    delivery_paid: 400000
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 6985780
+    free_close: 6322260
+    payables_close: 3400000
+    receivables_close: 24000000
+  - day: 22
+    retail_units: 48
+    group_units: 0
+    purchases: 626000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 326000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 1000000
+    prudence_added: 47520
+    free_before_retail: 5996260
+    free_close: 6004740
+    payables_close: 3700000
+    receivables_close: 24000000
+  - day: 23
+    retail_units: 0
+    group_units: 0
+    purchases: 0
+    supplier_credit_added: 0
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 0
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 0
+    free_before_retail: 6004740
+    free_close: 6004740
+    payables_close: 3700000
+    receivables_close: 24000000
+  - day: 24
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 4000000
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 8718740
+    free_close: 9655220
+    payables_close: 4000000
+    receivables_close: 21600000
+  - day: 25
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 8369220
+    free_close: 9305700
+    payables_close: 4300000
+    receivables_close: 23200000
+  - day: 26
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 8019700
+    free_close: 8956180
+    payables_close: 4600000
+    receivables_close: 24800000
+  - day: 27
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 7670180
+    free_close: 8606660
+    payables_close: 4900000
+    receivables_close: 26400000
+  - day: 28
+    retail_units: 48
+    group_units: 80
+    purchases: 1586000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 1286000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 1200000
+    delivery_paid: 400000
+    owner_draw: 0
+    prudence_added: 119520
+    free_before_retail: 7320660
+    free_close: 6657140
+    payables_close: 5200000
+    receivables_close: 28000000
+  - day: 29
+    retail_units: 48
+    group_units: 0
+    purchases: 626000
+    supplier_credit_added: 300000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 326000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 0
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 1000000
+    prudence_added: 47520
+    free_before_retail: 6331140
+    free_close: 6339620
+    payables_close: 5500000
+    receivables_close: 28000000
+  - day: 30
+    retail_units: 48
+    group_units: 0
+    purchases: 726000
+    supplier_credit_added: 500000
+    supplier_debt_repaid: 0
+    supplier_cash_paid: 226000
+    group_cash_received: 0
+    capital_added: 0
+    rent_paid: 0
+    other_overhead_paid: 3500000
+    payroll_paid: 0
+    delivery_paid: 0
+    owner_draw: 0
+    prudence_added: 47520
+    free_before_retail: 6113620
+    free_close: 3622100
+    payables_close: 6000000
+    receivables_close: 28000000
+lease_and_housing_options:
+  status: SIMULATION, unaccepted future options; no 2025 revenue projected or obligation
+    booked.
+  current_monthly_rent: 4000000
+  landlord_offer_monthly: 5000000
+  landlord_offer_quarter_upfront: 15000000
+  hanh_counteroffer_monthly: 4500000
+  hanh_counteroffer_term_months: 6
+  hanh_counteroffer_payment: monthly; existing8m deposit unchanged; awaiting landlord
+    answer
+  housing: Room visit only; no deposit or moving expense booked, cost within existing
+    personal living envelope subject to actual offer. Longer commute remains a tradeoff.

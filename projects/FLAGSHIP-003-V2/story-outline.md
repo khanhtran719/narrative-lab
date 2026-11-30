@@ -18,3 +18,5 @@ Target khoảng6.500–7.000đơn vị cách trắng; 27–35phút theo200–240
 **Nhịp:** C1–2 tích lũy, C3 khởi sự, C4–5 có thành quả và tăng tự tin, C6–7 sức ép đan nhau, C8 phục hồi chậm, C9 quyền tự chủ có điều kiện, C10 nhìn lại. Dùng scene cho quyết định/khám phá, summary cho tháng tập luyện; không mỗi chương một số liệu/một bài học. Một vài lời giải thích ngắn được giữ khi cash/AR dễ hiểu nhầm.
 
 **Kiểm trước viết:** ba loại khó khăn có nguồn riêng—lỗi chọn điều khoản, thay lịch bên ngoài, giới hạn giờ/tiền của con người—gặp nhau ở một shop, không ba catastrophe. Kết không dự báo hoàn vốn, không hứa khách sẽ có suy nghĩ cụ thể. Ranh giới fiction đầu bản, chi tiết provenance trong research.
+
+**Revision sau draft:** các ngày trả/góp vốn ở C6 và thời điểm dừng đơn cũ ở C7 được khóa theo ledger; C6 đặt thông báo công trình trước payoff C7. C10 được tổ chức lại quanh đề nghị trả thuê theo quý, phương án công việc của Phượng và lựa chọn nơi ở; không còn một dãy tổng kết tài chính rồi mới nêu thương lượng không cụ thể. Xem [revision log](revision-log.md). Budget trước draft giữ như lịch sử; không dùng budget làm số đếm final.

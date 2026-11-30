@@ -20,3 +20,7 @@ Tất cả trạng thái dưới đây là SIMULATION. Đây là thiết kế nh
 **Độ trễ cần giữ trong prose:** khách mất C5 không tự quay C8; tiền về C7 không trả lại8m thiết bị hay6m quỹ phòng; tháng8–9 rút2–3m, tháng12 mới7m; tiền góp thêm không tự thành khoản vay được hoàn ngay. Rào được tháo không là cảnh tiệm bỗng đông.
 
 **Chỉ số xuyên:** lượng bán thu ngay (retail, rồi nhóm trả trước), khoản chưa thu, tiền tự do sau giữ nghĩa vụ; xuất hiện ở vài mốc thay vì kể cả bảng. Số ổ một ngày chỉ là điều kiện vận hành, không thước đo thành công duy nhất. Gold dùng vật liệu nghề như dây nối ở CSV19–36/421–428/747–769; V2 tự chọn nhịp nhận hàng/thu tiền và quyền vắng quầy, không sao chép chỉ số xương hoặc tuyến sang quán.
+
+## Override sau critique — bản final
+
+Map trên là thiết kế trước draft. Final giữ sáu hành trình nhưng cụ thể hóa: C1 tổng tiết kiệm63m là tiền tích lũy trước chi phí thử, không số dư sau thử; C2 ba lượt thử vào buổi đổi ca tháng11. C6 hạn trả ngày3, góp6m ngày4, thu12m ngày14 và trả bớt nhà cung cấp4m trước chuyến tiếp; lịch tiền từng ngày trong ledger. Công trình được nhìn thấy ở C6 trước khi rào dựng C7. C7 giao40/ngày hết tháng7 rồi dừng vì không đổi được kỳ trả; nhóm từ tháng8 là khách mới. C10 đề nghị thuê5m/tháng trả quý; Hạnh đề nghị4.5m trả tháng trong6tháng, chưa được nhận. Đây là SIMULATION bổ sung, không dữ liệu tìm thấy ngoài đời. Các tổng năm và trạng thái cuối không đổi.
