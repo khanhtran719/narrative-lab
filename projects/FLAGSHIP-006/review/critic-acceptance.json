@@ -1,0 +1,27 @@
+{
+  "task_id": "f006-critic",
+  "attempt": 2,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "4cca5ab80ed7883a8d15c5161e1dba88b982b68d41f9e83a0330492945fe2bd4"
+    },
+    "brief-prose": {
+      "version": 1,
+      "sha256": "b82b17f566419e0e299f3bd8942e0c96ff8f721cf05fcec5d9db49c7b97f81f0"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "8ccdd6e2c8069bb6680910344d5c3817623747746b97118630a5fa3b1912464e"
+    }
+  },
+  "outputs": {
+    "critic-report": {
+      "version": 1,
+      "sha256": "b9552a9e5a53a4348e3df8fece83867e7407b89c63638569a6b92dc46d6f95d4"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read complete actual raw report, matched full-input manifest and source script hash, checked concrete locators/calculations and limitations. Acceptance of review completion does not accept the script or resolve its findings."
+}

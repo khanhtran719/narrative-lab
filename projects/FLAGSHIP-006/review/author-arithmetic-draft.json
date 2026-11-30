@@ -1,0 +1,1094 @@
+{
+  "kind": "author self-check with Decimal arithmetic, not independent reviewer or market validation",
+  "ledger_sha256": "28461ac3e74c55e77f6f445603d4743190c4417d8e02d3a3b7e81292d8a398cc",
+  "script_sha256": "8ccdd6e2c8069bb6680910344d5c3817623747746b97118630a5fa3b1912464e",
+  "checks": [
+    {
+      "check": "initial sources and uses",
+      "actual": "140",
+      "expected": "140",
+      "result": "PASS"
+    },
+    {
+      "check": "personal capital split",
+      "actual": "160",
+      "expected": "160",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-01 cash continuity",
+      "actual": "140",
+      "expected": "140",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-01 collections",
+      "actual": "70",
+      "expected": "70",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-01 operating payments",
+      "actual": "71",
+      "expected": "71",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-01 interest",
+      "actual": "3.00",
+      "expected": "3.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-01 debt end",
+      "actual": "290",
+      "expected": "290",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-01 cash equation",
+      "actual": "118.0",
+      "expected": "118.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-02 cash continuity",
+      "actual": "118.0",
+      "expected": "118.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-02 collections",
+      "actual": "81",
+      "expected": "81",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-02 operating payments",
+      "actual": "59",
+      "expected": "59",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-02 interest",
+      "actual": "2.90",
+      "expected": "2.9",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-02 debt end",
+      "actual": "280",
+      "expected": "280",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-02 cash equation",
+      "actual": "119.1",
+      "expected": "119.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-03 cash continuity",
+      "actual": "119.1",
+      "expected": "119.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-03 collections",
+      "actual": "94",
+      "expected": "94",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-03 operating payments",
+      "actual": "78",
+      "expected": "78",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-03 interest",
+      "actual": "2.80",
+      "expected": "2.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-03 debt end",
+      "actual": "270",
+      "expected": "270",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-03 cash equation",
+      "actual": "114.3",
+      "expected": "114.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-04 cash continuity",
+      "actual": "114.3",
+      "expected": "114.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-04 collections",
+      "actual": "111",
+      "expected": "111",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-04 operating payments",
+      "actual": "86",
+      "expected": "86",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-04 interest",
+      "actual": "2.70",
+      "expected": "2.7",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-04 debt end",
+      "actual": "260",
+      "expected": "260",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-04 cash equation",
+      "actual": "118.6",
+      "expected": "118.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-05 cash continuity",
+      "actual": "118.6",
+      "expected": "118.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-05 collections",
+      "actual": "119",
+      "expected": "119",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-05 operating payments",
+      "actual": "91",
+      "expected": "91",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-05 interest",
+      "actual": "2.60",
+      "expected": "2.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-05 debt end",
+      "actual": "250",
+      "expected": "250",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-05 cash equation",
+      "actual": "126.0",
+      "expected": "126.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-06 cash continuity",
+      "actual": "126.0",
+      "expected": "126.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-06 collections",
+      "actual": "113",
+      "expected": "113",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-06 operating payments",
+      "actual": "95",
+      "expected": "95",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-06 interest",
+      "actual": "2.50",
+      "expected": "2.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-06 debt end",
+      "actual": "240",
+      "expected": "240",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-06 cash equation",
+      "actual": "123.5",
+      "expected": "123.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-07 cash continuity",
+      "actual": "123.5",
+      "expected": "123.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-07 collections",
+      "actual": "124",
+      "expected": "124",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-07 operating payments",
+      "actual": "85",
+      "expected": "85",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-07 interest",
+      "actual": "2.40",
+      "expected": "2.4",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-07 debt end",
+      "actual": "230",
+      "expected": "230",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-07 cash equation",
+      "actual": "140.1",
+      "expected": "140.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-08 cash continuity",
+      "actual": "140.1",
+      "expected": "140.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-08 collections",
+      "actual": "122",
+      "expected": "122",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-08 operating payments",
+      "actual": "89",
+      "expected": "89",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-08 interest",
+      "actual": "2.30",
+      "expected": "2.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-08 debt end",
+      "actual": "220",
+      "expected": "220",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-08 cash equation",
+      "actual": "150.8",
+      "expected": "150.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-09 cash continuity",
+      "actual": "150.8",
+      "expected": "150.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-09 collections",
+      "actual": "127",
+      "expected": "127",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-09 operating payments",
+      "actual": "102",
+      "expected": "102",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-09 interest",
+      "actual": "2.20",
+      "expected": "2.2",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-09 debt end",
+      "actual": "210",
+      "expected": "210",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-09 cash equation",
+      "actual": "153.6",
+      "expected": "153.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-10 cash continuity",
+      "actual": "153.6",
+      "expected": "153.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-10 collections",
+      "actual": "131",
+      "expected": "131",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-10 operating payments",
+      "actual": "95",
+      "expected": "95",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-10 interest",
+      "actual": "2.10",
+      "expected": "2.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-10 debt end",
+      "actual": "200",
+      "expected": "200",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-10 cash equation",
+      "actual": "167.5",
+      "expected": "167.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-11 cash continuity",
+      "actual": "167.5",
+      "expected": "167.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-11 collections",
+      "actual": "139",
+      "expected": "139",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-11 operating payments",
+      "actual": "102",
+      "expected": "102",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-11 interest",
+      "actual": "2.00",
+      "expected": "2.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-11 debt end",
+      "actual": "190",
+      "expected": "190",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-11 cash equation",
+      "actual": "182.5",
+      "expected": "182.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-12 cash continuity",
+      "actual": "182.5",
+      "expected": "182.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-12 collections",
+      "actual": "140",
+      "expected": "140",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-12 operating payments",
+      "actual": "109",
+      "expected": "109",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-12 interest",
+      "actual": "1.90",
+      "expected": "1.9",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-12 debt end",
+      "actual": "180",
+      "expected": "180",
+      "result": "PASS"
+    },
+    {
+      "check": "2022-12 cash equation",
+      "actual": "191.6",
+      "expected": "191.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-01 cash continuity",
+      "actual": "191.6",
+      "expected": "191.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-01 collections",
+      "actual": "110",
+      "expected": "110",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-01 operating payments",
+      "actual": "76",
+      "expected": "76",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-01 interest",
+      "actual": "1.80",
+      "expected": "1.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-01 debt end",
+      "actual": "170",
+      "expected": "170",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-01 cash equation",
+      "actual": "201.8",
+      "expected": "201.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-02 cash continuity",
+      "actual": "201.8",
+      "expected": "201.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-02 collections",
+      "actual": "106",
+      "expected": "106",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-02 operating payments",
+      "actual": "86",
+      "expected": "86",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-02 interest",
+      "actual": "1.70",
+      "expected": "1.7",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-02 debt end",
+      "actual": "160",
+      "expected": "160",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-02 cash equation",
+      "actual": "198.1",
+      "expected": "198.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-03 cash continuity",
+      "actual": "198.1",
+      "expected": "198.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-03 collections",
+      "actual": "109",
+      "expected": "109",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-03 operating payments",
+      "actual": "91",
+      "expected": "91",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-03 interest",
+      "actual": "1.60",
+      "expected": "1.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-03 debt end",
+      "actual": "150",
+      "expected": "150",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-03 cash equation",
+      "actual": "192.5",
+      "expected": "192.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04 cash continuity",
+      "actual": "192.5",
+      "expected": "192.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04 collections",
+      "actual": "111",
+      "expected": "111",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04 operating payments",
+      "actual": "108",
+      "expected": "108",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04 interest",
+      "actual": "1.50",
+      "expected": "1.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04 debt end",
+      "actual": "140",
+      "expected": "140",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04 cash equation",
+      "actual": "172.0",
+      "expected": "172.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-05 cash continuity",
+      "actual": "172.0",
+      "expected": "172.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-05 collections",
+      "actual": "115",
+      "expected": "115",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-05 operating payments",
+      "actual": "95",
+      "expected": "95",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-05 interest",
+      "actual": "1.40",
+      "expected": "1.4",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-05 debt end",
+      "actual": "130",
+      "expected": "130",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-05 cash equation",
+      "actual": "168.6",
+      "expected": "168.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-06 cash continuity",
+      "actual": "168.6",
+      "expected": "168.6",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-06 collections",
+      "actual": "118",
+      "expected": "118",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-06 operating payments",
+      "actual": "101",
+      "expected": "101",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-06 interest",
+      "actual": "1.30",
+      "expected": "1.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-06 debt end",
+      "actual": "120",
+      "expected": "120",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-06 cash equation",
+      "actual": "162.3",
+      "expected": "162.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-07 cash continuity",
+      "actual": "162.3",
+      "expected": "162.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-07 collections",
+      "actual": "131",
+      "expected": "131",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-07 operating payments",
+      "actual": "106",
+      "expected": "106",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-07 interest",
+      "actual": "1.20",
+      "expected": "1.2",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-07 debt end",
+      "actual": "110",
+      "expected": "110",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-07 cash equation",
+      "actual": "164.1",
+      "expected": "164.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-08 cash continuity",
+      "actual": "164.1",
+      "expected": "164.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-08 collections",
+      "actual": "142",
+      "expected": "142",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-08 operating payments",
+      "actual": "115",
+      "expected": "115",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-08 interest",
+      "actual": "1.10",
+      "expected": "1.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-08 debt end",
+      "actual": "100",
+      "expected": "100",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-08 cash equation",
+      "actual": "168.0",
+      "expected": "168.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-09 cash continuity",
+      "actual": "168.0",
+      "expected": "168.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-09 collections",
+      "actual": "146",
+      "expected": "146",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-09 operating payments",
+      "actual": "121",
+      "expected": "121",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-09 interest",
+      "actual": "1.00",
+      "expected": "1.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-09 debt end",
+      "actual": "90",
+      "expected": "90",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-09 cash equation",
+      "actual": "170.0",
+      "expected": "170.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-10 cash continuity",
+      "actual": "170.0",
+      "expected": "170.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-10 collections",
+      "actual": "154",
+      "expected": "154",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-10 operating payments",
+      "actual": "124",
+      "expected": "124",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-10 interest",
+      "actual": "0.90",
+      "expected": "0.9",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-10 debt end",
+      "actual": "80",
+      "expected": "80",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-10 cash equation",
+      "actual": "177.1",
+      "expected": "177.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-11 cash continuity",
+      "actual": "177.1",
+      "expected": "177.1",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-11 collections",
+      "actual": "160",
+      "expected": "160",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-11 operating payments",
+      "actual": "130",
+      "expected": "130",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-11 interest",
+      "actual": "0.80",
+      "expected": "0.8",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-11 debt end",
+      "actual": "70",
+      "expected": "70",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-11 cash equation",
+      "actual": "184.3",
+      "expected": "184.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-12 cash continuity",
+      "actual": "184.3",
+      "expected": "184.3",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-12 collections",
+      "actual": "166",
+      "expected": "166",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-12 operating payments",
+      "actual": "135",
+      "expected": "135",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-12 interest",
+      "actual": "0.70",
+      "expected": "0.7",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-12 debt end",
+      "actual": "60",
+      "expected": "60",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-12 cash equation",
+      "actual": "192.6",
+      "expected": "192.6",
+      "result": "PASS"
+    },
+    {
+      "check": "independent total service_billings_gross",
+      "actual": "3025",
+      "expected": "3025",
+      "result": "PASS"
+    },
+    {
+      "check": "stored summary service_billings_gross",
+      "actual": "3025",
+      "expected": "3025",
+      "result": "PASS"
+    },
+    {
+      "check": "independent total cash_collected",
+      "actual": "2939",
+      "expected": "2939",
+      "result": "PASS"
+    },
+    {
+      "check": "stored summary cash_collected",
+      "actual": "2939",
+      "expected": "2939",
+      "result": "PASS"
+    },
+    {
+      "check": "independent total operating_payments",
+      "actual": "2350",
+      "expected": "2350",
+      "result": "PASS"
+    },
+    {
+      "check": "stored summary operating_payments",
+      "actual": "2350",
+      "expected": "2350",
+      "result": "PASS"
+    },
+    {
+      "check": "independent total interest_paid",
+      "actual": "44.4",
+      "expected": "44.4",
+      "result": "PASS"
+    },
+    {
+      "check": "stored summary interest_paid",
+      "actual": "44.4",
+      "expected": "44.4",
+      "result": "PASS"
+    },
+    {
+      "check": "independent total debt_principal_paid",
+      "actual": "240",
+      "expected": "240",
+      "result": "PASS"
+    },
+    {
+      "check": "stored summary debt_principal_paid",
+      "actual": "240",
+      "expected": "240",
+      "result": "PASS"
+    },
+    {
+      "check": "independent total owner_living_draw",
+      "actual": "252",
+      "expected": "252",
+      "result": "PASS"
+    },
+    {
+      "check": "stored summary owner_living_draw",
+      "actual": "252",
+      "expected": "252",
+      "result": "PASS"
+    },
+    {
+      "check": "ending company cash",
+      "actual": "192.6",
+      "expected": "192.6",
+      "result": "PASS"
+    },
+    {
+      "check": "ending receivables",
+      "actual": "86",
+      "expected": "86",
+      "result": "PASS"
+    },
+    {
+      "check": "ending debt",
+      "actual": "60",
+      "expected": "60",
+      "result": "PASS"
+    },
+    {
+      "check": "receivables bridge",
+      "actual": "86",
+      "expected": "86",
+      "result": "PASS"
+    },
+    {
+      "check": "personal reserve end",
+      "actual": "124",
+      "expected": "124",
+      "result": "PASS"
+    },
+    {
+      "check": "personal reserve consumed",
+      "actual": "36",
+      "expected": "36",
+      "result": "PASS"
+    },
+    {
+      "check": "counterfactual salary only",
+      "actual": "432",
+      "expected": "432",
+      "result": "PASS"
+    },
+    {
+      "check": "April opening",
+      "actual": "192.5",
+      "expected": "192.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-03 cash after Customer receipts",
+      "actual": "216.5",
+      "expected": "216.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-05 cash after Fuel/road/subcontract first tranche",
+      "actual": "196.5",
+      "expected": "196.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-10 cash after Repair settlement",
+      "actual": "171.5",
+      "expected": "171.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-14 cash after Customer receipts",
+      "actual": "201.5",
+      "expected": "201.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-20 cash after Remaining fuel/road/subcontract",
+      "actual": "180.5",
+      "expected": "180.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-25 cash after Customer receipts",
+      "actual": "237.5",
+      "expected": "237.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-26 cash after Payroll",
+      "actual": "211.5",
+      "expected": "211.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-27 cash after Overhead/regulatory",
+      "actual": "195.5",
+      "expected": "195.5",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-28 cash after Debt principal and interest",
+      "actual": "184.0",
+      "expected": "184.0",
+      "result": "PASS"
+    },
+    {
+      "check": "2023-04-29 cash after Owner living draw",
+      "actual": "172.0",
+      "expected": "172.0",
+      "result": "PASS"
+    },
+    {
+      "check": "April closing",
+      "actual": "172.0",
+      "expected": "172",
+      "result": "PASS"
+    },
+    {
+      "check": "April receipts",
+      "actual": "111",
+      "expected": "111",
+      "result": "PASS"
+    },
+    {
+      "check": "outbound-only contribution",
+      "actual": "1.1",
+      "expected": "1.1",
+      "result": "PASS"
+    },
+    {
+      "check": "two-way contribution",
+      "actual": "2.9",
+      "expected": "2.9",
+      "result": "PASS"
+    }
+  ],
+  "overall": "PASS_IN_SCOPE",
+  "limits": [
+    "All financial inputs are simulated; statutory amounts/rates not validated",
+    "Monthly timing not evidence of daily solvency outside April2023",
+    "No accounting/economic profit, resale valuation or capital-payback claim",
+    "No measured audio, listener data or practitioner review"
+  ]
+}

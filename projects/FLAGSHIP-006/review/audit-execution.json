@@ -1,0 +1,71 @@
+{
+  "task_id": "f006-audit",
+  "actor": "f006-audit",
+  "attempt": 2,
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 293.453,
+  "start_epoch": 1796060929.6996741,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "input_hashes": {
+    "skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "projects/FLAGSHIP-006/brief-v2.json": "4cca5ab80ed7883a8d15c5161e1dba88b982b68d41f9e83a0330492945fe2bd4",
+    "projects/FLAGSHIP-006/brief.md": "b82b17f566419e0e299f3bd8942e0c96ff8f721cf05fcec5d9db49c7b97f81f0",
+    "projects/FLAGSHIP-006/draft-v1.md": "8ccdd6e2c8069bb6680910344d5c3817623747746b97118630a5fa3b1912464e",
+    "projects/FLAGSHIP-006/research.md": "4ea133c3b710abdf7bebd2ee6968eabb78806e48f166fd87e5f8e97a7d0b4562",
+    "projects/FLAGSHIP-006/source-register.md": "ed7b16091f601d04f8e42588cba2afd5617a49d606a96c296cd76ce533d3740e",
+    "projects/FLAGSHIP-006/ledger.json": "28461ac3e74c55e77f6f445603d4743190c4417d8e02d3a3b7e81292d8a398cc"
+  },
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "4cca5ab80ed7883a8d15c5161e1dba88b982b68d41f9e83a0330492945fe2bd4"
+    },
+    "brief-prose": {
+      "version": 1,
+      "sha256": "b82b17f566419e0e299f3bd8942e0c96ff8f721cf05fcec5d9db49c7b97f81f0"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "8ccdd6e2c8069bb6680910344d5c3817623747746b97118630a5fa3b1912464e"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "4ea133c3b710abdf7bebd2ee6968eabb78806e48f166fd87e5f8e97a7d0b4562"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "ed7b16091f601d04f8e42588cba2afd5617a49d606a96c296cd76ce533d3740e"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "28461ac3e74c55e77f6f445603d4743190c4417d8e02d3a3b7e81292d8a398cc"
+    }
+  },
+  "all_declared_inputs_supplied": true,
+  "prompt_sha256": "6a969e92ee37ca3a4c2cb55db9a1aaf3ec01706337874c532072a8a54fb11049",
+  "timeout_seconds": 450,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22d92-df04-7bc3-8ef1-d1405d6339cb"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 51115,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 25916,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "ff3ee29a4a555418960c072e0b1aa239c807901b470ccf91767b9939cf6d78b9",
+  "read_scope": "Full supplied actual draft and every declared project input; reviewer full-read declaration in raw report",
+  "limits": "AI review, no human validation. Reviewers did not access original external sources; author checks original source scope separately. Native serving model identity not independently attested.",
+  "execution_permissions": "CLI read-only sandbox; prompt prohibits tools and delegation. No claim of stronger OS/tool enforcement beyond observed invocation."
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": "f006-audit",
+  "attempt": 2,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "4cca5ab80ed7883a8d15c5161e1dba88b982b68d41f9e83a0330492945fe2bd4"
+    },
+    "brief-prose": {
+      "version": 1,
+      "sha256": "b82b17f566419e0e299f3bd8942e0c96ff8f721cf05fcec5d9db49c7b97f81f0"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "8ccdd6e2c8069bb6680910344d5c3817623747746b97118630a5fa3b1912464e"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "4ea133c3b710abdf7bebd2ee6968eabb78806e48f166fd87e5f8e97a7d0b4562"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "ed7b16091f601d04f8e42588cba2afd5617a49d606a96c296cd76ce533d3740e"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "28461ac3e74c55e77f6f445603d4743190c4417d8e02d3a3b7e81292d8a398cc"
+    }
+  },
+  "outputs": {
+    "audit-report": {
+      "version": 1,
+      "sha256": "ff3ee29a4a555418960c072e0b1aa239c807901b470ccf91767b9939cf6d78b9"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read complete actual raw report, matched full-input manifest and source script hash, checked concrete locators/calculations and limitations. Acceptance of review completion does not accept the script or resolve its findings."
+}
