@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "PILOT-003-01",
   "mode": "live",
-  "revision": 15,
+  "revision": 17,
   "profile": "deep",
-  "stage": "drafting",
+  "stage": "review",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -233,6 +233,47 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258",
+      "status": "FROZEN",
+      "dependencies": {
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "financial"
+        ],
+        "brief-note": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "architecture": {
+          "version": 1,
+          "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {},
@@ -357,8 +398,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "drafting",
-    "reason": "G2 assessed; whole-script author begins draft"
+    "stage": "review",
+    "reason": "Complete draft frozen; independent reading begins"
   },
   "changes": [
     {
