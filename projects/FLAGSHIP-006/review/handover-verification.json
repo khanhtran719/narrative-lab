@@ -1,0 +1,13 @@
+{
+  "actor": "author",
+  "check": "Final package links and protected baseline",
+  "local_markdown_targets_checked": 16,
+  "missing_targets": [],
+  "historical_files_unchanged_except_scoped_AGENTS_append": true,
+  "baseline": "4f96427",
+  "current_script_sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+  "state_check": "Separate foundation CLI returns no errors, G1–G4 PASS/G5 PENDING",
+  "limits": "Links checked locally only; external URLs not all reopened at handover. No human acceptance or publishing.",
+  "readme_targets_checked_after_handover_created": 17,
+  "readme_missing_targets": []
+}
