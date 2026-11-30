@@ -9,6 +9,7 @@ Narrative Lab kể một hành trình nghề/công việc của người có nă
 **MUST** là điều kiện tính đúng đắn và bàn giao. **SHOULD** là lựa chọn sáng tác có căn cứ nhưng phụ thuộc brief; được bỏ khi có lý do ngắn gắn actual text. **MAY** là công cụ tùy chọn, không thiếu thì trượt gate. Việc không dùng SHOULD chỉ trở thành vấn đề Major khi actual script mất lời hứa/chức năng quan trọng, không vì checklist thiếu dấu.
 
 |MUST|Cách kiểm|
+|---|---|
 |M1 — Đúng brief và lời hứa đã chọn.|Hook, phần giữa và kết có trả cùng câu hỏi? Đổi mục tiêu phải ghi quyết định, không chỉ đổi tên thể loại.|
 |M2 — Không bịa nguồn, người review, fieldwork, dữ liệu hoặc hiệu quả khán giả.|Claim vật chất có nguồn/phạm vi hoặc nhãn mô phỏng; chỉ gọi VERIFIED kèm oracle. [Research Standard](research-standard-v1.0.md).|
 |M3 — Không mâu thuẫn trạng thái, niên đại, quyền biết, tiền hoặc nghĩa vụ có ảnh hưởng lớn.|Điều kiện cho quyết định có thật trong thế giới đã thiết kế; hậu quả không bị xóa ở chương sau. Mô phỏng nhất quán chưa có nghĩa đúng thị trường.|
@@ -62,7 +63,7 @@ Ledger MAY là bảng ngắn, không cần YAML hoặc từng ngày mặc địn
 
 Trong lời dẫn SHOULD chọn ít số có sức nặng, rõ ai/bao giờ/để quyết gì. Không giấu con số cần cho kết chỉ trong dossier; cũng không đọc ledger thành lời kể. Không có quota số chung. Thử đọc liền đoạn và xem người đọc có phân biệt tiền công ty với tiền chủ mà không cần giữ nhiều số trong đầu.
 
-Khi phục hồi là bước ngoặt, MUST giữ causal bridge phù hợp mức khẳng định: **ai mua gì → vì sao họ chọn → ai có năng lực giao → khi nào nghiệm thu/thu tiền → chi phí/giới hạn còn lại**. Có thể tóm tắt nhiều hợp đồng; không bịa cảnh cho mọi khoản. Nếu ledger tăng mạnh mà lời kể không đủ nguyên nhân, sửa kiến trúc hoặc giảm khẳng định thay vì dùng một khách cứu cả năm.
+Khi phục hồi là bước ngoặt, MUST giữ liên kết nhân quả phù hợp mức khẳng định. Với hành trình doanh nghiệp, có thể kiểm bằng các câu hỏi: **ai mua gì; vì sao họ chọn; ai có năng lực giao; khi nào nghiệm thu/thu tiền; chi phí và giới hạn nào còn lại?** Đây không phải năm cảnh hoặc thứ tự kể bắt buộc. Có thể tóm tắt nhiều hợp đồng; không bịa cảnh cho mọi khoản. Nếu ledger tăng mạnh mà lời kể không đủ nguyên nhân, sửa kiến trúc hoặc giảm khẳng định thay vì dùng một khách cứu cả năm.
 
 Doanh nghiệp sống được chưa có nghĩa nuôi được người sáng lập. SHOULD nhìn cả quỹ sống, công chưa tính và nghĩa vụ công ty. Không mặc định tiền chủ ít nghĩa công ty không thể trả; nêu ràng buộc hoặc lựa chọn giữ tiền. Giá trị sổ không là giá bán, rút sống không tự là hoàn vốn, so lương chỉ là phương án giả định có điều kiện. Mô hình hư cấu không thành lời khuyên đầu tư.
 

@@ -5,6 +5,7 @@ Ngày 30/11/2026. **v1.0 là tiêu chuẩn vận hành nội bộ ban đầu**, 
 ## Đọc theo việc cần làm
 
 |Việc|Điểm vào|
+|---|---|
 |Hiểu bản sắc và viết|[Writing Standard](narrative-writing-standard-v1.0.md), đọc phần cốt lõi rồi chọn module|
 |Nghiên cứu đề tài|[Research Standard](research-standard-v1.0.md)|
 |Phản biện actual script|[Editorial Standard](editorial-standard-v1.0.md)|
