@@ -1,0 +1,33 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 168.03826800000002,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-journey-writing/SKILL.md": "1b4568c52669cf467d9f1847e8eb39ac4f5608fbd5fc47d8c182ee20081da36d",
+    "standards/narrative-writing-standard-v1.0.md": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+    "tests/research-writing/fixtures/writing-input.md": "ee16770fc07b62104caa28ab97708fc204a1c1b655d9bc9219e0f6184e249282"
+  },
+  "prompt_sha256": "42cce2225e8b855eaa4d906549b0299985f84447e315e1671aabbc97071bd750",
+  "execution_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22c6a-f3e4-7cc3-8140-61ae80797777"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 31968,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14548,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "3d1bf1f28dfa7cf0ac33c70ab6627f78834b770279d19d5eff38b6d79efde767",
+  "input_delivery": "Complete files embedded, no oracle; no tools permitted",
+  "serving_model": "not independently established"
+}

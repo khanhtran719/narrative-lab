@@ -1,0 +1,33 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 121.972791375,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "skills/narrative-industry-research/SKILL.md": "b889656ebb616a0c88ee462f4d73cb0280b3e77ebc3e98d2bb89208bf23f4afd",
+    "standards/research-standard-v1.0.md": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+    "tests/research-writing/fixtures/research-input.md": "a66a4131edc3c991e2ae7c0dce43d5e1cdf87c6e1d29881929c834acb0950501"
+  },
+  "prompt_sha256": "f647bf55c76bb4f69442dd151178afc1f5b575c0e5a8d0fe65243e71934f4d7f",
+  "execution_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22c69-73c8-77a1-8ec1-a0fdf57bcddd"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 30273,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12184,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "dbdb2138474c436873ecf9b245cad22e11c8bfae7b1f7f8765f0c87f4eb888bf",
+  "input_delivery": "Complete files embedded, no oracle; no tools permitted",
+  "serving_model": "not independently established"
+}
