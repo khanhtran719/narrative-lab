@@ -12,7 +12,7 @@ STAGES = ['intake', 'research', 'architecture', 'drafting', 'review', 'revision'
           'final_integrity', 'human_acceptance', 'accepted']
 IMPACTS = {'all', 'brief', 'research', 'financial', 'narrative', 'editorial'}
 STATUS = {'PARTIAL', 'READY', 'FROZEN', 'STALE'}
-TASK_STATUS = {'PENDING', 'RUNNING', 'COMPLETE', 'PARTIAL', 'BLOCKED', 'FAILED'}
+TASK_STATUS = {'PENDING', 'RUNNING', 'COMPLETE', 'PARTIAL', 'BLOCKED', 'FAILED', 'CANCELLED'}
 PROFILES = {'lite': (600, 180), 'standard': (1200, 300), 'deep': (1800, 450)}
 
 
@@ -61,6 +61,63 @@ def targets_current(state, root, targets):
                                 snapshots(state, [i])[i] == v for i, v in targets.items())
 
 
+def text_value(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def validate_refs(s, refs, allow_empty=False):
+    need(isinstance(refs, dict) and (bool(refs) or allow_empty), 'snapshot mapping required')
+    for key, snap in refs.items():
+        need(text_value(key) and key in s['artifacts'] and isinstance(snap, dict), 'unknown snapshot artifact')
+        need(type(snap.get('version')) is int and snap['version'] > 0 and
+             isinstance(snap.get('sha256'), str) and len(snap['sha256']) == 64 and
+             all(c in '0123456789abcdef' for c in snap['sha256']), 'invalid snapshot shape')
+        a = s['artifacts'][key]
+        need(any(x['version'] == snap['version'] and x['sha256'] == snap['sha256']
+                 for x in [a] + a['history']), 'unknown historical snapshot')
+
+
+def receipt_content(s, root, refs):
+    validate_refs(s, refs)
+    need(len(refs) == 1, 'one receipt snapshot required')
+    key, snap = next(iter(refs.items())); a = s['artifacts'][key]
+    need(a['kind'] == 'evidence', 'receipt must be evidence')
+    record = next(x for x in [a] + a['history'] if x['version'] == snap['version'] and x['sha256'] == snap['sha256'])
+    try:
+        data = json.loads(safe_path(root, record['path']).read_text())
+    except (OSError, ValueError) as exc:
+        raise ContractError('acceptance receipt must contain JSON binding') from exc
+    need(digest(safe_path(root, record['path'])) == snap['sha256'], 'acceptance receipt hash mismatch')
+    need(isinstance(data, dict), 'acceptance receipt object required')
+    return data
+
+
+def validate_acceptance(s, root, acceptance):
+    need(isinstance(acceptance, dict), 'acceptance object required')
+    data = receipt_content(s, root, acceptance.get('evidence'))
+    for key in ['task_id','mode','checked_by','method']:
+        need(text_value(data.get(key)), 'acceptance field: ' + key)
+    need(type(data.get('attempt')) is int and data['attempt'] > 0, 'acceptance attempt')
+    validate_refs(s, data.get('inputs')); validate_refs(s, data.get('outputs'))
+    need(data['mode'] in {'PRODUCED','UPDATED','REUSED','REVALIDATED'}, 'acceptance mode')
+    return data
+
+
+def acceptance_valid(s, root, t, output, current=True):
+    if 'acceptance' not in output: return False
+    data = validate_acceptance(s, root, output['acceptance'])
+    refs = output['acceptance']['evidence']
+    attempt = t['attempts'][-1]
+    same = (data['task_id'] == t['id'] and data['attempt'] == attempt['attempt'] and
+            data['inputs'] == t['inputs'] and data['outputs'] == output['actual_outputs'])
+    new_receipt = all(attempt['artifacts_at_start'].get(k) != v for k,v in refs.items())
+    produced = (data['mode'] in {'REUSED','REVALIDATED'} or
+                any(attempt['artifacts_at_start'].get(k) != v for k,v in data['outputs'].items()))
+    now = (not current or (targets_current(s, root, refs) and targets_current(s, root, data['inputs']) and
+                           targets_current(s, root, data['outputs'])))
+    return same and new_receipt and produced and now
+
+
 def context_for(role, whole_script=None):
     selected = {
         'A0': [('standards/narrative-writing-standard-v1.0.md', 'N1–N3')],
@@ -104,7 +161,7 @@ def initialize(root, project_id, topic, mode='live', genre='primary', duration=N
              'assumptions': ['Defaults có thể đổi; chưa research hoặc viết script'],
              'minimum_source_origins': 8 if 25 <= duration <= 35 else 1}
     (root / 'brief.json').write_text(json.dumps(brief, ensure_ascii=False, indent=2) + '\n')
-    s = {'schema_version': 1, 'project_id': project_id, 'mode': mode, 'revision': 0,
+    s = {'schema_version': 2, 'project_id': project_id, 'mode': mode, 'revision': 0,
          'profile': profile, 'stage': 'intake', 'author_id': 'author',
          'designated_humans': ['user'], 'brief': brief, 'artifacts': {}, 'tasks': {},
          'evidence': [], 'findings': [], 'assumptions': brief['assumptions'][:],
@@ -184,7 +241,7 @@ def validate_task(s, root, task):
         if a in s['artifacts']:
             need(s['artifacts'][a]['owner'] == task['actor'], 'conflicting artifact owner')
         for tid, other in s['tasks'].items():
-            if tid != task['id'] and other['status'] in {'PENDING', 'RUNNING', 'PARTIAL', 'BLOCKED'}:
+            if tid != task['id'] and other['status'] in {'PENDING', 'RUNNING', 'PARTIAL', 'BLOCKED', 'FAILED'}:
                 need(a not in other['writes'], 'conflicting task write reservation')
     if task['role'] == 'A2':
         need(task['permissions'] == 'read-only', 'critic must be read-only at execution')
@@ -195,45 +252,183 @@ def validate_task(s, root, task):
         need(not any(s['artifacts'].get(i, {}).get('kind') == 'script' for i in task['writes']), 'critic cannot edit canon')
 
 
+def lineage_attempts(s, t):
+    count = len(t['attempts']); seen = {t['id']}
+    while t.get('replaces'):
+        parent = t['replaces']
+        need(parent in s['tasks'] and parent not in seen, 'invalid replacement lineage')
+        seen.add(parent); t = s['tasks'][parent]; count += len(t['attempts'])
+    return count
+
+
 def add_task(s, root, task):
     need(task['id'] not in s['tasks'], 'duplicate task identity')
     validate_task(s, root, task)
-    s['tasks'][task['id']] = dict(copy.deepcopy(task), status='PENDING', attempts=[], output=None)
+    prior = task.get('replaces')
+    if prior:
+        need(prior in s['tasks'] and s['tasks'][prior]['status'] == 'CANCELLED', 'retire before replacement')
+        need(text_value(task.get('replacement_reason')), 'replacement reason required')
+        need(set(task['outputs']) == set(s['tasks'][prior]['outputs']), 'replacement must preserve work lineage')
+        need(not any(t.get('replaces') == prior for t in s['tasks'].values()), 'replacement already exists')
+    for key in task['writes']:
+        previous = next((t for t in reversed(list(s['tasks'].values())) if key in t['writes']), None)
+        if previous and previous['status'] == 'CANCELLED':
+            need(prior == previous['id'], 'replacement lineage required; no retry reset')
+    candidate = dict(copy.deepcopy(task), status='PENDING', attempts=[], output=None)
+    need(lineage_attempts(s, candidate) < 2, 'retry lineage exhausted; replacement cannot reset attempts')
+    s['tasks'][task['id']] = candidate
+
+
+def check_startable(s, root, t):
+    need(t['status'] in {'PENDING','PARTIAL','BLOCKED','FAILED'}, 'task not startable')
+    validate_task(s, root, t)
+    need(lineage_attempts(s, t) < 2, 'retry limit reached')
+    need(s['budget']['reserved_seconds'] + t['limit_seconds'] <= s['budget']['limit_seconds'], 'budget exhausted')
 
 
 def start(s, root, task_id):
-    t = s['tasks'][task_id]
-    need(t['status'] in {'PENDING','PARTIAL','BLOCKED','FAILED'}, 'task not startable')
-    validate_task(s, root, t)
-    need(len(t['attempts']) < 2, 'retry limit reached')
-    amount = t['limit_seconds']
-    need(s['budget']['reserved_seconds'] + amount <= s['budget']['limit_seconds'], 'budget exhausted')
-    s['budget']['reserved_seconds'] += amount
-    t['attempts'].append({'attempt': len(t['attempts']) + 1, 'reserved_seconds': amount})
+    t = s['tasks'][task_id]; check_startable(s, root, t)
+    amount = t['limit_seconds']; s['budget']['reserved_seconds'] += amount
+    t['attempts'].append({'attempt':len(t['attempts']) + 1, 'reserved_seconds':amount,
+                          'artifacts_at_start':snapshots(s, s['artifacts'])})
     t['status'] = 'RUNNING'
+
+
+def retire(s, root, task_id, reason):
+    t = s['tasks'][task_id]
+    need(t['status'] in {'PENDING','PARTIAL','BLOCKED','FAILED'}, 'reconcile running task before retirement')
+    need(text_value(reason), 'retirement reason required')
+    t['status'] = 'CANCELLED'; t['retirement'] = {'reason':reason}
 
 
 def finish(s, root, task_id, output):
     t = s['tasks'][task_id]
     need(t['status'] == 'RUNNING', 'no running attempt')
-    need(output.get('status') in {'COMPLETE','PARTIAL','BLOCKED','FAILED'}, 'invalid output status')
-    for k in ['scope','gaps','unresolved','next_action','evidence']:
-        need(k in output, 'missing output field: ' + k)
-    need(isinstance(output['scope'], str) and output['scope'].strip() and output['next_action'], 'output scope/action required')
-    need(all(isinstance(output[k], list) for k in ['gaps','unresolved','evidence']), 'output list types')
+    need(isinstance(output,dict) and output.get('status') in {'COMPLETE','PARTIAL','BLOCKED','FAILED'}, 'invalid output status')
+    need(all(text_value(output.get(k)) for k in ['scope','next_action']), 'output scope/action required')
+    need(all(isinstance(output.get(k),list) and all(text_value(x) for x in output[k])
+             for k in ['gaps','unresolved','evidence']), 'output list types')
     output = copy.deepcopy(output)
+    # General attachments are captured now; verdict-bearing acceptance is explicitly supplied as a snapshot.
+    need(all(k in s['artifacts'] for k in output['evidence']), 'unknown output evidence')
+    output['evidence_inputs'] = snapshots(s, output['evidence'])
+    output['actual_outputs'] = snapshots(s, [i for i in t['outputs'] if i in s['artifacts']])
+    if 'acceptance' in output:
+        validate_acceptance(s, root, output['acceptance'])
     if output['status'] == 'COMPLETE':
-        acceptance = output.get('acceptance', {})
         ok = (all(fresh(s, root, i) and s['artifacts'][i]['owner'] == t['actor'] for i in t['outputs'])
               and targets_current(s, root, t['inputs']) and not output['gaps'] and not output['unresolved']
-              and all(acceptance.get(k) for k in ['checked_by','method','evidence'])
-              and fresh(s, root, acceptance.get('evidence', ''))
-              and output['evidence'] and all(fresh(s, root, i) for i in output['evidence']))
+              and targets_current(s, root, output['evidence_inputs'])
+              and acceptance_valid(s, root, t, output))
         if not ok:
             output['status'] = 'PARTIAL'
-            output['gaps'].append('Output/acceptance/input freshness incomplete; terminal success ignored')
-    output['actual_outputs'] = snapshots(s, [i for i in t['outputs'] if i in s['artifacts']])
+            output['gaps'].append('Current task/attempt/output/acceptance incomplete; terminal success ignored')
     t['status'] = output['status']; t['output'] = output
+    t['attempts'][-1]['output'] = copy.deepcopy(output)
+
+
+
+def string_list(value, nonempty=False):
+    return isinstance(value, list) and (bool(value) or not nonempty) and all(text_value(x) for x in value)
+
+
+def validate_review_finding(s, f):
+    need(isinstance(f, dict) and text_value(f.get('id')), 'finding identity')
+    need(f.get('severity') in {'Critical','Major','Minor'}, 'finding severity')
+    need(type(f.get('confirmed')) is bool and type(f.get('material_hold')) is bool, 'finding flags')
+    need(string_list(f.get('affected'), True) and all(k in s['artifacts'] for k in f['affected']), 'finding affected')
+    need(text_value(f.get('summary')) and text_value(f.get('locator')), 'review finding locator/summary')
+
+
+def material(f):
+    return (f['severity'] == 'Critical' and f['confirmed']) or f['material_hold']
+
+
+def same_finding(a, b):
+    return all(a[k] == b[k] for k in ['id','severity','confirmed','material_hold','affected'])
+
+
+def reviews_reconciled(s):
+    canonical = {f['id']:f for f in s['findings']}
+    for r in s['evidence']:
+        if r['gate'] != 'G3': continue
+        for f in r['details']['findings']:
+            if not material(f): continue
+            c = canonical.get(f['id'])
+            origin = {r['report']:r['report_input']}
+            if not c or not same_finding(c, f) or origin not in c.get('origins', []):
+                return False
+    return True
+
+
+def validate_finding(s, f):
+    need(isinstance(f, dict) and text_value(f.get('id')), 'finding identity')
+    need(f.get('severity') in {'Critical','Major','Minor'}, 'finding severity')
+    need(type(f.get('confirmed')) is bool and type(f.get('material_hold')) is bool, 'finding flags')
+    need(string_list(f.get('affected'), True) and all(k in s['artifacts'] for k in f['affected']), 'finding affected')
+    need(f.get('disposition') in {'open','acknowledged','disclosed','resolved','deferred','rejected'}, 'finding disposition')
+    origins = f.get('origins', [])
+    need(isinstance(origins, list), 'finding origins')
+    for origin in origins:
+        validate_refs(s, origin)
+        need(len(origin) == 1 and any(r['gate'] == 'G3' and origin == {r['report']:r['report_input']} and
+             any(same_finding(f, x) for x in r['details']['findings']) for r in s['evidence']), 'finding origin mismatch')
+    resolution = f.get('resolution')
+    need(resolution is None or isinstance(resolution, dict), 'invalid resolution shape')
+    if resolution is not None:
+        need(text_value(resolution.get('changed_or_removed_claim')), 'resolution claim')
+        validate_refs(s, resolution.get('evidence')); validate_refs(s, resolution.get('rechecked'))
+        need(all(s['artifacts'][k]['kind'] == 'evidence' for k in resolution['evidence']), 'resolution evidence kind')
+
+
+def record_finding(s, root, record):
+    validate_finding(s, record)
+    old = next((f for f in s['findings'] if f['id'] == record['id']), None)
+    candidate = copy.deepcopy(record)
+    if old:
+        need(same_finding(old, record), 'conflicting finding identity/materiality')
+        need(all(o in record.get('origins', []) for o in old.get('origins', [])), 'finding provenance cannot be removed')
+        need({k:v for k,v in old.items() if k != 'history'} != {k:v for k,v in record.items() if k != 'history'}, 'duplicate finding update')
+        candidate['history'] = copy.deepcopy(old.get('history', [])) + [{k:v for k,v in old.items() if k != 'history'}]
+    else:
+        need('history' not in record, 'history is coordinator-managed')
+        candidate['history'] = []
+    s['findings'] = [candidate if f['id'] == record['id'] else f for f in s['findings']]
+    if old is None: s['findings'].append(candidate)
+
+
+def validate_details(s, r):
+    d = r['details']; need(isinstance(d, dict), 'gate details object')
+    gate = r['gate']
+    if gate == 'G1':
+        need(string_list(d.get('source_origins')), 'invalid source origins')
+        need(isinstance(d.get('coverage'), list), 'invalid coverage')
+        for c in d['coverage']:
+            need(isinstance(c, dict) and all(text_value(c.get(k)) for k in ['domain','question','implication','gap','locator']), 'coverage fields')
+            need(type(c.get('central')) is bool and c.get('status') in {'COVERED','PARTIAL','UNSUPPORTED','NOT_APPLICABLE'}, 'coverage status/central')
+        legal = d.get('legal'); need(isinstance(legal, dict) and type(legal.get('applicable')) is bool, 'legal applicability')
+        if legal['applicable']:
+            need(all(text_value(legal.get(k)) for k in ['geography','period','model','official_locator']) and type(legal.get('scope_checked')) is bool, 'legal scope')
+        else: need(text_value(legal.get('reason')), 'legal reason')
+    elif gate == 'G2':
+        keys = ['promise','scope','genre','causality','industry','world','ending']
+        # Historical shape cannot depend on the current brief's genre.
+        # Readiness below enforces primary requirements against current targets.
+        keys += [k for k in ['ambition','vision','experience_gap'] if k in d]
+        need(all(text_value(d.get(k)) for k in keys), 'architecture assessment fields')
+    elif gate == 'G3':
+        need(type(d.get('full_read')) is bool and string_list(d.get('strengths')) and text_value(d.get('disposition')), 'review fields')
+        validate_refs(s, d.get('execution_receipt'))
+        need(len(d['execution_receipt']) == 1 and all(s['artifacts'][k]['kind'] == 'evidence' for k in d['execution_receipt']), 'execution receipt kind')
+        need(isinstance(d.get('findings'), list), 'review findings collection')
+        ids = set()
+        for f in d['findings']:
+            validate_review_finding(s, f)
+            need(f['id'] not in ids, 'duplicate review finding'); ids.add(f['id'])
+    elif gate == 'G4':
+        need(all(text_value(d.get(k)) for k in ['rechecks','claims','limits']), 'integrity fields')
+    elif gate == 'G5':
+        need(text_value(d.get('external_reference')) and d.get('decision') in {'accepted','rejected','pending'}, 'human decision fields')
 
 
 def add_evidence(s, root, record):
@@ -247,6 +442,7 @@ def add_evidence(s, root, record):
     need(targets_current(s, root, record['targets']), 'evidence target stale')
     r = copy.deepcopy(record)
     r['report_input'] = snapshots(s, [r['report']])[r['report']]
+    validate_details(s, r)
     s['evidence'].append(r)
 
 
@@ -267,7 +463,7 @@ def unresolved_finding(s, root, finding):
         return False
     resolution = finding.get('resolution') or {}
     return not (finding.get('disposition') == 'resolved' and resolution.get('changed_or_removed_claim')
-                and fresh(s, root, resolution.get('evidence', ''))
+                and targets_current(s, root, resolution.get('evidence', {}))
                 and set(finding['affected']) <= set(resolution.get('rechecked', {}))
                 and targets_current(s, root, resolution.get('rechecked', {})))
 
@@ -300,7 +496,7 @@ def gates(s, root):
             minimum = max(s['brief']['minimum_source_origins'], 8 if 25 <= duration <= 35 else 1)
             coverage = d.get('coverage', [])
             legal = d.get('legal', {})
-            ok = (len(set(d.get('source_origins', []))) >= minimum and bool(coverage)
+            ok = (len(set(d.get('source_origins', []))) >= minimum and bool(coverage) and any(c['central'] for c in coverage)
                   and all(all(k in c for k in ['domain','question','status','central','implication','gap','locator'])
                           and c['status'] in {'COVERED','PARTIAL','UNSUPPORTED','NOT_APPLICABLE'}
                           and (not c['central'] or c['status'] == 'COVERED') for c in coverage)
@@ -319,11 +515,12 @@ def gates(s, root):
                   and s['artifacts']['draft']['status'] == 'FROZEN'
                   and s['artifacts']['draft']['kind'] == 'script' and bool(d.get('strengths'))
                   and isinstance(d.get('findings'), list) and bool(d.get('disposition'))
-                  and fresh(s, root, d.get('execution_receipt', '')))
+                  and targets_current(s, root, d.get('execution_receipt', {}))
+                  and reviews_reconciled(s))
         elif gate == 'G4':
             ok = (s['artifacts']['final']['kind'] == 'script' and s['artifacts']['final']['status'] == 'FROZEN'
                   and bool(d.get('rechecks')) and bool(d.get('claims')) and bool(d.get('limits'))
-                  and all(not unresolved_finding(s, root, f) for f in s['findings'])
+                  and reviews_reconciled(s) and all(not unresolved_finding(s, root, f) for f in s['findings'])
                   and all(fresh(s, root, key) for key in dependency_closure(s, r['targets'])))
         elif gate == 'G5':
             ok = (r['kind'] == 'human_acceptance' and r['actor_id'] in s['designated_humans']
@@ -336,7 +533,7 @@ def gates(s, root):
 def validate(s, root):
     """Structural/file integrity only. PENDING gates are valid at unfinished stages."""
     try:
-        need(isinstance(s, dict) and s['schema_version'] == 1, 'unsupported schema')
+        need(isinstance(s, dict) and s['schema_version'] == 2, 'unsupported schema; schema 1 requires explicit revalidation, not automatic migration')
         need(isinstance(s['revision'], int) and s['revision'] >= 0, 'invalid revision')
         need(s['stage'] in STAGES and s['profile'] in PROFILES and s['mode'] in {'live','synthetic'}, 'invalid state identity')
         need(s['project_id'] and s['author_id'] and isinstance(s['designated_humans'], list), 'missing identities')
@@ -367,16 +564,25 @@ def validate(s, root):
         owners = {}
         for tid, t in s['tasks'].items():
             need(t['id'] == tid and t['project_id'] == s['project_id'] and t['status'] in TASK_STATUS, 'invalid task state')
-            need(len(t['attempts']) <= 2, 'too many retries')
-            for attempt in t['attempts']:
+            validate_refs(s, t['inputs'])
+            need(lineage_attempts(s, t) <= 2, 'too many retries in lineage')
+            if t['status'] == 'CANCELLED': need(text_value(t.get('retirement', {}).get('reason')), 'retirement reason')
+            for index, attempt in enumerate(t['attempts'], 1):
+                need(attempt['attempt'] == index, 'attempt sequence')
+                validate_refs(s, attempt['artifacts_at_start'])
+                if attempt.get('output') is not None:
+                    need(isinstance(attempt['output'], dict), 'attempt output object')
+                    if 'acceptance' in attempt['output']:
+                        validate_acceptance(s, root, attempt['output']['acceptance'])
                 n = attempt['reserved_seconds']; need(isinstance(n, int) and n > 0, 'invalid reservation'); used += n
-            if t['status'] in {'PENDING','RUNNING','PARTIAL','BLOCKED'}:
+            if t['status'] in {'PENDING','RUNNING','PARTIAL','BLOCKED','FAILED'}:
                 for key in t['writes']:
                     need(key not in owners, 'conflicting write ownership'); owners[key] = t['actor']
                     need(key not in s['artifacts'] or s['artifacts'][key]['owner'] == t['actor'], 'owner mismatch')
             if t['status'] == 'COMPLETE':
                 need(t['output'] and t['output']['status'] == 'COMPLETE', 'false task completion')
                 need(t['output'].get('acceptance') and t['output'].get('actual_outputs'), 'missing task acceptance')
+                need(acceptance_valid(s, root, t, t['output'], current=False), 'invalid historical acceptance')
                 # Completed historical task stays complete for its old snapshot; current readiness is separate.
                 for key, snap in t['output']['actual_outputs'].items():
                     need(any(x['version'] == snap['version'] and x['sha256'] == snap['sha256']
@@ -390,23 +596,22 @@ def validate(s, root):
             need(all(isinstance(v, dict) and isinstance(v.get('version'), int) and isinstance(v.get('sha256'), str)
                      for v in list(r['targets'].values()) + [r['report_input']]), 'invalid target snapshots')
             need(all(isinstance(r[k], str) and r[k].strip() for k in ['actor_id','execution_id','scope','limitations','report']), 'invalid evidence scope')
-            if r['gate'] == 'G1':
-                d=r['details']
-                need(isinstance(d.get('source_origins'), list) and all(isinstance(x,str) and x for x in d['source_origins']), 'invalid source origins')
-                need(isinstance(d.get('coverage'),list) and all(isinstance(x,dict) for x in d['coverage']) and isinstance(d.get('legal'),dict), 'invalid coverage/legal shape')
+            validate_refs(s, r['targets']); validate_refs(s, {r['report']:r['report_input']})
+            validate_details(s, r)
+        review_ids = {}
+        for r in s['evidence']:
+            if r['gate'] != 'G3': continue
+            for f in r['details']['findings']:
+                need(f['id'] not in review_ids or same_finding(review_ids[f['id']], f), 'conflicting review finding identity')
+                review_ids[f['id']] = f
+        ids = set()
         for finding in s['findings']:
-            need(all(k in finding for k in ['id','severity','confirmed','material_hold','disposition','affected','resolution']), 'incomplete finding')
-            need(finding['severity'] in {'Critical','Major','Minor'} and isinstance(finding['affected'], list)
-                 and finding['affected'] and all(isinstance(x,str) and x in s['artifacts'] for x in finding['affected']), 'finding severity/scope')
-            need(isinstance(finding['confirmed'],bool) and isinstance(finding['material_hold'],bool), 'finding boolean flags')
-            resolution=finding['resolution']
-            need(resolution is None or isinstance(resolution,dict), 'invalid resolution shape')
-            if resolution is not None:
-                need(isinstance(resolution.get('changed_or_removed_claim'),str) and bool(resolution['changed_or_removed_claim'])
-                     and isinstance(resolution.get('evidence'),str) and bool(resolution['evidence']), 'resolution claim/evidence')
-                targets=resolution.get('rechecked')
-                need(isinstance(targets,dict) and bool(targets) and all(isinstance(v,dict) and isinstance(v.get('version'),int)
-                     and isinstance(v.get('sha256'),str) for v in targets.values()), 'resolution recheck snapshots')
+            validate_finding(s, finding)
+            need(finding['id'] not in ids, 'duplicate canonical finding'); ids.add(finding['id'])
+            need(finding['id'] not in review_ids or same_finding(finding, review_ids[finding['id']]), 'canonical finding conflicts with review')
+            for old in finding.get('history', []):
+                validate_finding(s, old)
+                need(same_finding(old, finding) and all(o in finding.get('origins', []) for o in old.get('origins', [])), 'finding history conflict')
         return []
     except (KeyError, TypeError, ValueError, OSError, RecursionError, AttributeError) as exc:
         return [str(exc) or type(exc).__name__]
@@ -435,15 +640,23 @@ def resume(s, root):
               'checkpoint':s['checkpoint'],'partial_artifacts':[i for i,a in s['artifacts'].items() if a['status']=='PARTIAL'],
               # COMPLETE remains a historical outcome; superseded snapshots need scope assessment, not automatic rerun.
               'stale_tasks':[i for i,t in s['tasks'].items() if t['status']=='COMPLETE' and
-                             (not targets_current(s, root, t['inputs']) or
-                              not targets_current(s, root, t['output']['actual_outputs']))]}
+                             (not acceptance_valid(s, root, t, t['output']) or
+                              not targets_current(s, root, t['output']['evidence_inputs']))]}
     running = [i for i,t in s['tasks'].items() if t['status']=='RUNNING']
     if running: result.update(action='RECONCILE_RUNNING_TASK', tasks=running); return result
+    incomplete = [i for i,t in s['tasks'].items() if t['status'] in {'PARTIAL','FAILED','BLOCKED','PENDING'}]
+    blocked = {}; startable = []
+    for i in incomplete:
+        try: check_startable(s, root, s['tasks'][i]); startable.append(i)
+        except ContractError as exc: blocked[i] = str(exc)
+    if blocked:
+        result.update(status='BLOCKED', action='BUDGET_EXHAUSTED' if remaining <= 0 else 'RETIRE_OR_REPLAN_TASK',
+                      tasks=list(blocked), reasons=blocked, startable_tasks=startable,
+                      recovery='Retire with reason; preserve attempts/reservations. Replacement requires current inputs and remaining lineage attempts.')
+        return result
     stale = [i for i,a in s['artifacts'].items() if a['status']=='STALE']
     if stale: result.update(action='RECHECK_DEPENDENCIES', artifacts=stale); return result
-    incomplete = [i for i,t in s['tasks'].items() if t['status'] in {'PARTIAL','FAILED','BLOCKED','PENDING'}]
-    if remaining <= 0 and incomplete: result.update(action='BUDGET_EXHAUSTED',tasks=incomplete); return result
-    if incomplete: result.update(action='CONTINUE_PARTIAL',tasks=incomplete); return result
+    if startable: result.update(action='CONTINUE_PARTIAL', tasks=startable); return result
     prerequisites = [('G1','architecture','COMPLETE_RESEARCH_READINESS'),
                      ('G2','drafting','ASSESS_ARCHITECTURE'),
                      ('G3','revision','OBTAIN_INDEPENDENT_REVIEW'),
@@ -495,18 +708,21 @@ def apply(root, action, expected_revision):
         need(s['revision']==expected_revision,'stale writer revision')
         op=action['op'];a={k:v for k,v in action.items() if k!='op'}
         if op=='register': register(s,root,**a)
+        elif op=='retire': retire(s,root,a['task_id'],a['reason'])
         elif op=='add_task': add_task(s,root,a['task'])
         elif op=='start': start(s,root,a['task_id'])
         elif op=='finish': finish(s,root,a['task_id'],a['output'])
         elif op=='evidence': add_evidence(s,root,a['record'])
         elif op=='finding':
-            s['findings']=[x for x in s['findings'] if x['id']!=a['record']['id']]+[a['record']]
+            record_finding(s,root,a['record'])
         elif op=='transition': transition(s,root,a['stage'],a['reason'])
         else: raise ContractError('unknown operation')
         s['revision']+=1
         errors=validate(s,root);need(not errors,'invalid proposed state: '+str(errors))
         atomic_write(root/'project-state.json',s)
         return s
+    except (KeyError, TypeError, AttributeError) as exc:
+        raise ContractError('invalid action shape: ' + str(exc)) from exc
     finally:
         lock.unlink()
 

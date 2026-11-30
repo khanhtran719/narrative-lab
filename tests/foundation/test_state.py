@@ -53,6 +53,8 @@ class FoundationTests(unittest.TestCase):
         r=dict(gate=gate,kind='fixture',actor_id='author',execution_id='fixture-context',
                report=report,targets=f.snapshots(self.s,targets),scope='synthetic full scope',
                limitations='fixture only, no actual independent/human verdict',result='PASS',details=details or {})
+        if gate == 'G3' and isinstance(r['details'].get('execution_receipt'), str):
+            r['details']['execution_receipt'] = f.snapshots(self.s, [r['details']['execution_receipt']])
         r.update(kw)
         f.add_evidence(self.s,self.root,r)
 
@@ -118,7 +120,7 @@ class FoundationTests(unittest.TestCase):
         self.ready(); r=self.finding();r['disposition']='resolved'
         self.s['findings']=[r]
         self.assertEqual('HOLD',f.gates(self.s,self.root)['G4'])
-        r['resolution']={'changed_or_removed_claim':'deleted fixture claim','evidence':'report-G4',
+        r['resolution']={'changed_or_removed_claim':'deleted fixture claim','evidence':f.snapshots(self.s,['report-G4']),
                          'rechecked':f.snapshots(self.s,['final'])}
         self.assertEqual('PASS',f.gates(self.s,self.root)['G4'])
         self.artifact('final','new claim',kind='script',status='FROZEN',impact='all',reason='claim changed')
@@ -126,7 +128,7 @@ class FoundationTests(unittest.TestCase):
 
     def test_FND013_no_human_acceptance(self):
         self.ready();self.assertEqual('PENDING',f.gates(self.s,self.root)['G5'])
-        self.assess('G5',['final'],actor_id='author',kind='human_acceptance',details={'external_reference':'AI says yes'})
+        self.assess('G5',['final'],actor_id='author',kind='human_acceptance',details={'external_reference':'AI says yes','decision':'accepted'})
         self.assertNotEqual('PASS',f.gates(self.s,self.root)['G5'])
 
     def test_FND014_self_review_rejected(self):
@@ -227,7 +229,7 @@ class FoundationTests(unittest.TestCase):
         with self.assertRaises(f.ContractError):
             f.finish(self.s,self.root,t,{'status':'COMPLETE','scope':'','gaps':[],
                 'unresolved':[],'next_action':'none','evidence':['research'],
-                'acceptance':{'checked_by':'author','method':'content read','evidence':'acceptance'}})
+                'acceptance':{'checked_by':'author','method':'content read','evidence':f.snapshots(self.s,['acceptance'])}})
 
     def test_invalid_evidence_shape_fail_closed(self):
         self.ready('G1');self.s['evidence'][0]['targets']='not a mapping'
@@ -302,9 +304,11 @@ class FoundationTests(unittest.TestCase):
     def test_resume_reports_superseded_completed_task_without_rewriting_history(self):
         self.artifact('research'); self.artifact('acceptance', kind='evidence')
         tid = self.task(); f.start(self.s, self.root, tid)
+        self.artifact('acceptance', json.dumps({'task_id':tid,'attempt':1,'inputs':self.s['tasks'][tid]['inputs'],
+            'outputs':f.snapshots(self.s,['research']),'mode':'REVALIDATED','checked_by':'author','method':'fixture content read'}),kind='evidence')
         f.finish(self.s, self.root, tid, {'status':'COMPLETE', 'scope':'synthetic synthesis',
             'gaps':[], 'unresolved':[], 'next_action':'readiness', 'evidence':['research'],
-            'acceptance':{'checked_by':'author', 'method':'content read', 'evidence':'acceptance'}})
+            'acceptance':{'checked_by':'author', 'method':'content read', 'evidence':f.snapshots(self.s,['acceptance'])}})
         old_output = copy.deepcopy(self.s['tasks'][tid]['output'])
         self.artifact('research', 'additional controlled finding', impact='research', reason='new evidence')
         self.assertEqual([tid], f.resume(self.s, self.root)['stale_tasks'])

@@ -29,3 +29,5 @@ python3 tests/foundation/walkthrough.py /private/tmp/narrative-walkthrough
 - [Tests và oracles](../tests/foundation/README.md): tests thật, synthetic và chưa chạy tách riêng.
 
 Phase 03.1 không thay standards/rubrics cũ. Foundation là công cụ hỗ trợ coordinator đáng tin cậy; không chống người có quyền ghi repo cố tình giả receipt. Read-only role instruction không là sandbox; cần runtime denial đã quan sát nếu muốn claim enforcement.
+
+Hardening dùng schema 2; state v1 fail closed, xem [compatibility policy](contracts.md#schema-compatibility--hardening-patch). Task acceptance cần receipt JSON mới bind task/attempt/inputs/outputs; retire và replacement giữ attempts/budget. [Báo cáo hardening](../docs/phase-03.1-hardening-report.md) lưu bằng chứng mới; không thay receipts lịch sử. Walkthrough hiện hành dùng schema 2 và dừng tại G5 PENDING.
