@@ -1,0 +1,29 @@
+{
+  "simulation": true,
+  "unit": "million VND",
+  "period": "2023-10 to 2024-12",
+  "model": "Native cash/inventory reconciliation; not statutory accounting or market estimate",
+  "initial_savings": 60,
+  "owner_capital": 40,
+  "personal_reserve_initial": 20,
+  "setup": {"equipment":16,"nonrecoverable_setup":6,"refundable_rent_deposit":4,"cash_after_setup":14},
+  "periods": [
+    {"id":"P1","months":"2023-10/12","cash_open":14,"service_revenue":36,"goods_sales":0,"operating_cash_cost":26,"goods_purchase":0,"goods_material":0,"equipment_purchase":0,"owner_draw":12,"cash_close":12,"inventory_at_cost_close":0},
+    {"id":"P2","months":"2024-01/03","cash_open":12,"service_revenue":54,"goods_sales":0,"operating_cash_cost":30,"goods_purchase":0,"goods_material":0,"equipment_purchase":0,"owner_draw":16,"cash_close":20,"inventory_at_cost_close":0},
+    {"id":"P3","months":"2024-04/06","cash_open":20,"service_revenue":51,"goods_sales":2,"operating_cash_cost":30,"goods_purchase":6,"goods_material":1,"equipment_purchase":0,"owner_draw":16,"cash_close":20,"inventory_at_cost_close":4.2},
+    {"id":"P4","months":"2024-07/09","cash_open":20,"service_revenue":48,"goods_sales":3,"operating_cash_cost":29,"goods_purchase":0,"goods_material":0,"equipment_purchase":0,"owner_draw":17,"cash_close":25,"inventory_at_cost_close":0},
+    {"id":"P5","months":"2024-10/12","cash_open":25,"service_revenue":45,"goods_sales":0,"operating_cash_cost":31,"goods_purchase":0,"goods_material":0,"equipment_purchase":4,"owner_draw":17,"cash_close":18,"inventory_at_cost_close":0}
+  ],
+  "inventory_experiment": {"items":40,"purchase":6,"materials":1,"items_sold_P3":12,"items_sold_P4":28,"sales_total":5,"cash_loss_before_owner_labor":2,"unpaid_owner_hours":80,"consequence":"Capacity diverted from repair orders; lost time/customer not restored"},
+  "closing": {"business_cash":18,"equipment_historical_cost":20,"refundable_rent_deposit":4,"receivables":0,"payables":0,"customer_advances":0,"debt":0,"owner_draws_total":78,"personal_living_spend":81,"personal_reserve":17,"capital_return_explicit":0,"unpaid_owner_labor_valuation":null,"equipment_resale_value":null,"future_lease_obligation":"Existing paid through December; new space not committed"},
+  "claims": {"service_revenue_total":234,"goods_revenue_total":5,"operating_cash_cost_total":146,"cash_operating_surplus_before_setup_equipment_owner_labor":86,"cash_after_setup_to_end_increase":4,"accounting_profit":null,"economic_profit":null},
+  "assumptions": [
+    "All values and every transaction are invented simulation inputs, not observed prices or business performance.",
+    "At each close all delivered services paid; no receivables/payables/deposits for unfinished work. Routine unfinished work not charged and no claim of empty queue.",
+    "Operating costs include rent, utilities, consumables, repair rework, travel, administrative and simulated tax cash provision; no actual lawful rate is claimed. Owner draws separate; no hired payroll.",
+    "Period cash reconciliation does not establish daily liquidity. Script makes no exact due-date solvency claim.",
+    "Refundable deposit remains tied up; contract return not presumed until landlord settlement. No depreciation or resale valuation, so no claim of capital fully recovered.",
+    "Historical cost inventory P3=28 items times 0.15; all remaining goods disposed via paid sales P4. No resale revenue mixed with service revenue.",
+    "No counterfactual salary comparison is asserted; previous job continuation is an uncertain option. Personal reserve not injected into business."
+  ]
+}

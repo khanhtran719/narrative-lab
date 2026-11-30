@@ -1,0 +1,43 @@
+{
+  "topic": {
+    "value": "Kinh tế của nghề sửa và chỉnh trang phục",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Nha Trang, Việt Nam",
+    "origin": "user"
+  },
+  "period": {
+    "value": "2022–tháng 3/2024",
+    "origin": "user"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "minimum_source_origins": 8
+}

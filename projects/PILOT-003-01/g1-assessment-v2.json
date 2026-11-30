@@ -1,0 +1,39 @@
+{
+  "checked_by": "author/coordinator",
+  "scope": "research.md Q1–Q9 and eight distinct useful source origins; source-content read as registered",
+  "limits": "No fieldwork; law deliberately narrow; no claim of all compliance",
+  "details": {
+    "source_origins": [
+      "KhanhHoa-local-reporting",
+      "GiaLai-local-reporting",
+      "LaoCaiTV-reporting",
+      "PhuYen-reporting",
+      "NMSU-extension",
+      "YKK-manufacturer",
+      "JUKI-manufacturer",
+      "Vietnam-government-registration"
+    ],
+    "coverage": [
+      {
+        "domain": "occupation/business",
+        "question": "How do fitting limits, invisible labor and ownership of goods alter work choices?",
+        "status": "COVERED",
+        "central": true,
+        "implication": "Different decisions for owned stock versus customer repair; skill grows through fitting",
+        "gap": "No representative market margins or fieldwork; all financial outcomes simulated",
+        "locator": "research.md Q1–Q9; source-register.md S1–S8"
+      }
+    ],
+    "legal": {
+      "applicable": true,
+      "geography": "Nha Trang, Vietnam",
+      "model": "Individual household-business registration, no detailed compliance assertion",
+      "official_locator": "S8 official article dated 2023-08-07; direct registration and actor sections; no rate/procedure claim in story",
+      "scope_checked": true,
+      "period": "2023-10 to 2024-12",
+      "scope": "Voluntary household-business registration only; no fees/rates/deadlines/exemption or complete compliance claim",
+      "evidence": "Official 2023 article S8; specific legal claims narrowed",
+      "status": "SCOPED"
+    }
+  }
+}

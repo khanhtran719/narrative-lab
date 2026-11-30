@@ -1,0 +1,48 @@
+{
+  "topic": {
+    "value": "Kinh tế của nghề sửa và chỉnh trang phục",
+    "origin": "coordinator-selection-under-phase-03-authorization"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "Nha Trang, Việt Nam",
+    "origin": "coordinator-assumption"
+  },
+  "period": {
+    "value": "2022–tháng 3/2024",
+    "origin": "coordinator-assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Nguồn tiền/giá/kết quả là SIMULATION",
+    "Không tái phân phối nguồn; không copy gold reference"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Pilot hư cấu; không chọn thay người dùng cho một dự án xuất bản",
+    "Tự doanh sửa trang phục; không may mới hay sản xuất hàng loạt",
+    "Chưa có human/practitioner/listener validation"
+  ],
+  "minimum_source_origins": 8
+}

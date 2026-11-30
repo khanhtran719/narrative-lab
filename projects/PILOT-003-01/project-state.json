@@ -1,0 +1,386 @@
+{
+  "schema_version": 2,
+  "project_id": "PILOT-003-01",
+  "mode": "live",
+  "revision": 15,
+  "profile": "deep",
+  "stage": "drafting",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của nghề sửa và chỉnh trang phục",
+      "origin": "coordinator-selection-under-phase-03-authorization"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "default"
+    },
+    "geography": {
+      "value": "Nha Trang, Việt Nam",
+      "origin": "coordinator-assumption"
+    },
+    "period": {
+      "value": "2022–12/2024; tự doanh 10/2023–12/2024",
+      "origin": "coordinator-assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Nguồn tiền/giá/kết quả là SIMULATION",
+      "Không tái phân phối nguồn; không copy gold reference",
+      "Chi tiết brief đọc tại brief.md"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Pilot hư cấu; không chọn thay người dùng cho một dự án xuất bản",
+      "Tự doanh sửa trang phục; không may mới hay sản xuất hàng loạt",
+      "Chưa có human/practitioner/listener validation"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v3.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 3,
+      "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "364fee6e59bb759121739c5d9dcc9f392f88e9c03d686f6c5d2d7170bfa758ba",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        },
+        {
+          "path": "brief-v2.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 2,
+          "sha256": "c278d21cd59eef4d85604e773339b46987ac6669a1ba33057d10d5248a9e1bb9",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "brief-note": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "sources": {
+      "path": "source-register.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "sources": [
+          "research"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e"
+        }
+      },
+      "history": []
+    },
+    "g1-report": {
+      "path": "g1-assessment-v2.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 2,
+      "sha256": "9c13b87ada318859dc94e08f678c0974bc39e204300db15784fa613db9b0be5d",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "g1-assessment.json",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 1,
+          "sha256": "bad1eca9f38f5b8ee45a39ddae526b03d475de5a59da9656b3b6cfb02da5e5a1",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "financial"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "journey-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "financial"
+        ],
+        "brief-note": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        }
+      },
+      "history": []
+    },
+    "g2-report": {
+      "path": "g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6cd9f7fb930207e93e345b999b25ae2321ffddc3b028e8c5f2f0d591d2ea8d8c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {},
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "phase03-coordinator",
+      "report": "g1-report",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        }
+      },
+      "scope": "Actual pilot research readiness",
+      "limitations": "Simulation inputs; no practitioner/human validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "KhanhHoa-local-reporting",
+          "GiaLai-local-reporting",
+          "LaoCaiTV-reporting",
+          "PhuYen-reporting",
+          "NMSU-extension",
+          "YKK-manufacturer",
+          "JUKI-manufacturer",
+          "Vietnam-government-registration"
+        ],
+        "coverage": [
+          {
+            "domain": "occupation/business",
+            "question": "How do fitting limits, invisible labor and ownership of goods alter work choices?",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Different decisions for owned stock versus customer repair; skill grows through fitting",
+            "gap": "No representative market margins or fieldwork; all financial outcomes simulated",
+            "locator": "research.md Q1–Q9; source-register.md S1–S8"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "geography": "Nha Trang, Vietnam",
+          "model": "Individual household-business registration, no detailed compliance assertion",
+          "official_locator": "S8 official article dated 2023-08-07; direct registration and actor sections; no rate/procedure claim in story",
+          "scope_checked": true,
+          "period": "2023-10 to 2024-12",
+          "scope": "Voluntary household-business registration only; no fees/rates/deadlines/exemption or complete compliance claim",
+          "evidence": "Official 2023 article S8; specific legal claims narrowed",
+          "status": "SCOPED"
+        }
+      },
+      "report_input": {
+        "version": 2,
+        "sha256": "9c13b87ada318859dc94e08f678c0974bc39e204300db15784fa613db9b0be5d"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "phase03-coordinator",
+      "report": "g2-report",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+        }
+      },
+      "scope": "Actual architecture, period financial model and selective design",
+      "limitations": "Architecture judgment does not establish prose quality",
+      "result": "PASS",
+      "details": {
+        "promise": "Person learns fitting as economic service through work and ownership risk",
+        "ambition": "Make a livelihood returning fit to people outside standard sizes",
+        "vision": "A place to try clothes and choose what can actually be repaired",
+        "experience_gap": "Factory operation skill does not cover diagnosis, pricing or inventory demand",
+        "scope": "Learning 2022–2023, 15 business months; eight stages, ~30 minutes estimate",
+        "genre": "Second-person immersive business/career journey",
+        "causality": "Fitting errors change work; successes cause stock exposure; stock time constrains adaptation to shop relocation",
+        "industry": "Seam allowances, fitting with shoes, matched zipper, irreversible cuts",
+        "world": "Vy changes channel/space on own schedule; customers compare replacement and time",
+        "ending": "No automatic full capital recovery; new place and learning choice remain open"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "6cd9f7fb930207e93e345b999b25ae2321ffddc3b028e8c5f2f0d591d2ea8d8c"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 0
+  },
+  "checkpoint": {
+    "stage": "drafting",
+    "reason": "G2 assessed; whole-script author begins draft"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Record coordinator choices accurately, not user-specified particulars",
+      "invalidated": []
+    },
+    {
+      "artifact": "brief",
+      "version": 3,
+      "impact": "all",
+      "reason": "Lock post-July-2023 registration context and 15-month business window before G1",
+      "invalidated": []
+    },
+    {
+      "artifact": "g1-report",
+      "version": 2,
+      "impact": "all",
+      "reason": "Actual pilot artifact produced and inspected",
+      "invalidated": []
+    }
+  ]
+}
