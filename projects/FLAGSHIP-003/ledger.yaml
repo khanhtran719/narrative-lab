@@ -1,0 +1,105 @@
+id: FLAGSHIP-003
+status: SIMULATION
+currency: VND
+note: >-
+  Số đặt cho fiction, không báo giá/thuế suất/mức lương thị trường. Ba cửa sổ
+  có đủ input để replay; không phải sổ kế toán đầy đủ tám tháng. Không suy
+  thu hồi vốn hay lợi nhuận năm. Dự phòng nghĩa vụ không là thuế đã xác định.
+origin:
+  starting_personal_savings: 28000000
+  apprenticeship_months: 10
+  monthly_wage: 7000000
+  monthly_personal_spend: 3500000
+  monthly_saving: 3500000
+  accumulated_savings: 63000000
+  personal_runway_separate: 18000000
+  business_allocation: 45000000
+foundation:
+  refundable_deposit: 8000000
+  equipment: 12000000
+  fitout_and_sign: 6000000
+  opening_supplies_stock: 2000000
+  preopening_trials_admin_other: 3000000
+  opening_business_cash: 14000000
+  monthly_rent: 4000000
+  rent_note: First operating month rent is paid from opening cash, not double-counted in setup.
+month_1:
+  selling_days: 26
+  retail_units: 1560
+  retail_price: 22000
+  direct_cost_per_sold_unit: 11000
+  cost_definition: Bought bread and fillings, vegetables, sauce and packaging consumed in sold units.
+  waste_cost_extra: 780000
+  overhead_paid: 6000000
+  owner_draw: 5000000
+  obligation_reserve_transfer: 700000
+  extra_stock_change: 0
+  receivables_change: 0
+  payables_change: 0
+  expected_receipts: 34320000
+  expected_direct_consumed: 17160000
+  expected_cash_before_draw_and_reserve: 10380000
+  expected_unrestricted_cash_increase: 4680000
+  expected_closing_unrestricted_cash: 18680000
+  limitations: Owner labor unexpensed; reserve not assessed tax; no claim this residual is full economic profit.
+bulk_week:
+  days: 5
+  units_per_day: 50
+  price: 20000
+  direct_cost_per_unit: 11000
+  incremental_helper_total: 500000
+  incremental_delivery_total: 250000
+  expected_invoiced: 5000000
+  expected_incremental_cash_out: 3500000
+  expected_contribution_before_shared_costs: 1500000
+  due: Friday of delivery week
+  actual_collection: Following Friday, seven days late
+  next_batch: Paused until settlement; no default or second unpaid week added.
+  final_bad_debt: 0
+  later_offer:
+    units_per_day: 120
+    unit_price: 18000
+    payment: Monthly
+    decision: Counteroffer rejected by buyer; not accepted and no actual sales booked.
+month_8:
+  selling_days: 26
+  retail_units: 1800
+  retail_price: 22000
+  grouped_units: 600
+  grouped_price: 20000
+  group_lots: 30
+  units_per_lot: 20
+  direct_cost_per_sold_unit: 11000
+  waste_cost_extra: 600000
+  helper_total_paid: 4200000
+  helper_note: Modeled full employer outlay for bounded part-time work; not legal wage guidance.
+  delivery_paid: 600000
+  overhead:
+    rent: 4000000
+    utilities: 1000000
+    cleaning: 400000
+    bookkeeping_admin: 300000
+    maintenance: 300000
+  obligation_reserve_transfer: 1000000
+  equipment_replacement_reserve_transfer: 500000
+  owner_draw: 7000000
+  extra_stock_change: 0
+  receivables_change: 0
+  payables_change: 0
+  expected_receipts: 51600000
+  expected_direct_consumed: 26400000
+  expected_cash_before_draw_and_reserves: 13800000
+  expected_unrestricted_cash_increase: 5300000
+  limitations: >-
+    All modeled sales collected in this window. Transfers retain cash in business
+    but remove it from available spending. Replacement reserve not formal depreciation.
+    No economic profit claim: owner draw not measured labor cost, future obligations
+    unknown, months 2–7 not fully enumerated, no cumulative closing balance.
+operating_rules:
+  supplied_components: Bread shells and prepared meat/pate bought with traceable origin and storage instructions.
+  own_work: Vegetable preparation, sauce blending, portioning, assembly, service, cleaning, ordering and bookkeeping.
+  food: Small protected batches; cold storage and raw/ready-to-eat separation; no smell-only safety test or overnight ambient pate.
+  second_bread_delivery_minimum: 40
+  second_bread_delivery_note: Fictional negotiated term; prior-day order, no sale-or-return.
+  ready_sandwich_rule: Make near handover; scenario taste/texture observation not universal shelf-life specification.
+  opening_savings_risk: Personal runway is separate; it is not spent on accepted bulk orders in the story.
