@@ -1,0 +1,549 @@
+{
+  "status": "SIMULATION; đơn vị triệu VND trừ hours; JSON-compatible YAML; không dữ liệu doanh nghiệp thật",
+  "period": "2023-01-01 đến 2024-12-31; TP.HCM; công ty TNHH một thành viên, custom software nội địa",
+  "policies": {
+    "recognition": "Doanh thu mô hình ghi theo phần việc/đợt dịch vụ hoàn thành được chấp nhận, không theo ngày thu tiền. Billings là số phát hành theo các mốc và khoản ứng cho dịch vụ; không suy xuất hóa đơn bằng ghi nhận doanh thu.",
+    "costs": "Chi phí hoạt động, nhà thầu và payroll thanh toán trong quý; phải trả nhà cung cấp/lương cuối quý bằng 0 theo giả định. Không phải xác nhận không có payable giữa quý.",
+    "payroll": "Ngân sách chủ chi gồm gross, nghĩa vụ người sử dụng lao động và phúc lợi; không phải net nhân viên hoặc phép tính tuân thủ. Duy không nhận lương. Phúc Q1/2023; thêm Lan Q2/2023; thêm Khoa Q1/2024.",
+    "vat": "Giả định phạm vi các giao dịch là sản phẩm/dịch vụ phần mềm không chịu GTGT theo S13; chi phí đã gồm thuế đầu vào không khấu trừ nếu có. Không áp dụng mặc định cho mọi agency; đổi phạm vi phải tính lại.",
+    "income_tax": "Kịch bản dự phòng 20% trên kết quả dương từng năm, không mặc định ưu đãi. Không khác biệt thuế/kế toán trong mô hình. 40 và 30 nộp trong Q4; 8.8 thanh toán phần còn lại năm2023 trong Q1/2024. Không phải lịch nộp thuế pháp định hoặc quyết toán đã xác minh.",
+    "equipment": "72 mua đầu01/2023,36 đầu01/2024; phân bổ thẳng36tháng, giá trị thu hồi giả định0. Thiết bị gồm máy/trang bị làm việc. Không định giá bán lại theo book value.",
+    "software_asset": "Không vốn hóa code, bộ nền, thương hiệu, goodwill hoặc công chủ; phần công chưa bán nằm trong các chi phí đã tính. Không giả có người mua doanh nghiệp.",
+    "hours": "160 giờ ngân sách/người/tháng chỉ là mẫu năng lực phân bổ; không xác nhận lịch làm việc/pháp lý. Delivery hours là thời gian gắn việc khách, gồm sửa không tính thêm; không đồng nghĩa từng giờ được tính hóa đơn. Phần còn lại onboarding, sales, kiểm nền, leave/admin. Founder hours và nhà thầu tách, chưa được đo. Giá hợp đồng không suy từ đơn giá giờ giả.",
+    "liquidity": "Stress trả toàn bộ quý trước thu không qua ở2023Q3 (-16) và2024Q3 (-72.8). Do đó thêm24 mốc tháng: chi thường chia ba, setup/mua máy/cọc đầu quý, thu chia ba, thuế cuối quý. Trong mỗi tháng đặt toàn bộ chi trước thu. Đây là lịch giả định minh bạch, không số ngày giao dịch thật; đổi lịch collection phải tính lại. Không dùng quarter-end cash làm bằng chứng daily solvency."
+  },
+  "initial": {
+    "personal_savings": 650,
+    "paid_in_company_capital": 400,
+    "personal_reserve": 250,
+    "debt": 0,
+    "additional_capital": 0
+  },
+  "quarters": [
+    {
+      "period": "2023Q1",
+      "opening_cash": 400,
+      "revenue": 120,
+      "payroll_all_in": 84,
+      "subcontractors": 20,
+      "operations": 54,
+      "setup_expense": 20,
+      "depreciation": 6,
+      "pretax_result": -64,
+      "billings": 180,
+      "collections": 140,
+      "closing_receivables": 40,
+      "closing_customer_advances": 60,
+      "equipment_purchase": 72,
+      "deposit_paid": 12,
+      "tax_cash_paid": 0,
+      "closing_cash": 278,
+      "equipment_book_value": 66,
+      "employee_budget_hours": 480,
+      "employee_delivery_hours": 340
+    },
+    {
+      "period": "2023Q2",
+      "opening_cash": 278,
+      "revenue": 240,
+      "payroll_all_in": 150,
+      "subcontractors": 30,
+      "operations": 54,
+      "setup_expense": 0,
+      "depreciation": 6,
+      "pretax_result": 0,
+      "billings": 180,
+      "collections": 200,
+      "closing_receivables": 20,
+      "closing_customer_advances": 0,
+      "equipment_purchase": 0,
+      "deposit_paid": 0,
+      "tax_cash_paid": 0,
+      "closing_cash": 244,
+      "equipment_book_value": 60,
+      "employee_budget_hours": 960,
+      "employee_delivery_hours": 640
+    },
+    {
+      "period": "2023Q3",
+      "opening_cash": 244,
+      "revenue": 360,
+      "payroll_all_in": 150,
+      "subcontractors": 50,
+      "operations": 60,
+      "setup_expense": 0,
+      "depreciation": 6,
+      "pretax_result": 94,
+      "billings": 360,
+      "collections": 340,
+      "closing_receivables": 40,
+      "closing_customer_advances": 0,
+      "equipment_purchase": 0,
+      "deposit_paid": 0,
+      "tax_cash_paid": 0,
+      "closing_cash": 324,
+      "equipment_book_value": 54,
+      "employee_budget_hours": 960,
+      "employee_delivery_hours": 720
+    },
+    {
+      "period": "2023Q4",
+      "opening_cash": 324,
+      "revenue": 480,
+      "payroll_all_in": 150,
+      "subcontractors": 50,
+      "operations": 60,
+      "setup_expense": 0,
+      "depreciation": 6,
+      "pretax_result": 214,
+      "billings": 560,
+      "collections": 520,
+      "closing_receivables": 80,
+      "closing_customer_advances": 80,
+      "equipment_purchase": 0,
+      "deposit_paid": 0,
+      "tax_cash_paid": 40,
+      "closing_cash": 544,
+      "equipment_book_value": 48,
+      "employee_budget_hours": 960,
+      "employee_delivery_hours": 780
+    },
+    {
+      "period": "2024Q1",
+      "opening_cash": 544,
+      "revenue": 210,
+      "payroll_all_in": 228,
+      "subcontractors": 10,
+      "operations": 66,
+      "setup_expense": 0,
+      "depreciation": 9,
+      "pretax_result": -103,
+      "billings": 130,
+      "collections": 170,
+      "closing_receivables": 40,
+      "closing_customer_advances": 0,
+      "equipment_purchase": 36,
+      "deposit_paid": 0,
+      "tax_cash_paid": 8.8,
+      "closing_cash": 365.2,
+      "equipment_book_value": 75,
+      "employee_budget_hours": 1440,
+      "employee_delivery_hours": 600
+    },
+    {
+      "period": "2024Q2",
+      "opening_cash": 365.2,
+      "revenue": 180,
+      "payroll_all_in": 228,
+      "subcontractors": 20,
+      "operations": 66,
+      "setup_expense": 0,
+      "depreciation": 9,
+      "pretax_result": -143,
+      "billings": 180,
+      "collections": 200,
+      "closing_receivables": 20,
+      "closing_customer_advances": 0,
+      "equipment_purchase": 0,
+      "deposit_paid": 0,
+      "tax_cash_paid": 0,
+      "closing_cash": 251.2,
+      "equipment_book_value": 66,
+      "employee_budget_hours": 1440,
+      "employee_delivery_hours": 480
+    },
+    {
+      "period": "2024Q3",
+      "opening_cash": 251.2,
+      "revenue": 480,
+      "payroll_all_in": 228,
+      "subcontractors": 30,
+      "operations": 66,
+      "setup_expense": 0,
+      "depreciation": 9,
+      "pretax_result": 147,
+      "billings": 480,
+      "collections": 440,
+      "closing_receivables": 60,
+      "closing_customer_advances": 0,
+      "equipment_purchase": 0,
+      "deposit_paid": 0,
+      "tax_cash_paid": 0,
+      "closing_cash": 367.2,
+      "equipment_book_value": 57,
+      "employee_budget_hours": 1440,
+      "employee_delivery_hours": 980
+    },
+    {
+      "period": "2024Q4",
+      "opening_cash": 367.2,
+      "revenue": 630,
+      "payroll_all_in": 228,
+      "subcontractors": 40,
+      "operations": 66,
+      "setup_expense": 0,
+      "depreciation": 9,
+      "pretax_result": 287,
+      "billings": 670,
+      "collections": 610,
+      "closing_receivables": 120,
+      "closing_customer_advances": 40,
+      "equipment_purchase": 0,
+      "deposit_paid": 0,
+      "tax_cash_paid": 30,
+      "closing_cash": 613.2,
+      "equipment_book_value": 48,
+      "employee_budget_hours": 1440,
+      "employee_delivery_hours": 1080
+    }
+  ],
+  "annual_totals": [
+    {
+      "revenue": 1200,
+      "payroll_all_in": 534,
+      "subcontractors": 150,
+      "operations": 228,
+      "setup_expense": 20,
+      "depreciation": 24,
+      "pretax_result": 244,
+      "billings": 1280,
+      "collections": 1200,
+      "equipment_purchase": 72,
+      "deposit_paid": 12,
+      "tax_cash_paid": 40,
+      "employee_budget_hours": 3360,
+      "employee_delivery_hours": 2480,
+      "year": "2023",
+      "tax_provision": 48.8,
+      "closing_cash": 544,
+      "after_provision_result": 195.2
+    },
+    {
+      "revenue": 1500,
+      "payroll_all_in": 912,
+      "subcontractors": 100,
+      "operations": 264,
+      "setup_expense": 0,
+      "depreciation": 36,
+      "pretax_result": 188,
+      "billings": 1460,
+      "collections": 1420,
+      "equipment_purchase": 36,
+      "deposit_paid": 0,
+      "tax_cash_paid": 38.8,
+      "employee_budget_hours": 5760,
+      "employee_delivery_hours": 3140,
+      "year": "2024",
+      "tax_provision": 37.6,
+      "closing_cash": 613.2,
+      "after_provision_result": 150.4
+    }
+  ],
+  "first_contract": {
+    "client": "Minh Thái",
+    "value": 360,
+    "recognition": {
+      "2023Q1": 120,
+      "2023Q2": 240
+    },
+    "billings": {
+      "2023Q1": 180,
+      "2023Q2": 180
+    },
+    "collections": {
+      "2023Q1": 140,
+      "2023Q2": 200,
+      "2023Q3": 20
+    },
+    "note": "Trong Q1 có60 ứng cho phần sau và120 phần hoàn thành, đã thu140;40 phải thu. Các quý sau aggregate còn khách khác. Sửa ngoại lệ C4 nằm trong giá360; việc khác ký/phạm vi riêng."
+  },
+  "delivery_scope": {
+    "late_2024": "630 doanh thu Q4 gồm180 chuyển giao Minh Thái,360 đợt xây dựng khách khác,90 hỗ trợ nhiều khách; không cộng180 vào630 lần nữa. 40 ứng cuối năm thuộc việc2025 chưa ghi doanh thu. Phải thu120 chưa phải tiền.",
+    "support_exit": "Minh Thái trả15/tháng trong Q4/2024 (45 trong90 hỗ trợ), dừng từ01/2025. Doanh thu2025 không dự báo hoặc cộng vào quá khứ."
+  },
+  "ending": {
+    "cash": 613.2,
+    "receivables": 120,
+    "equipment_book": 48,
+    "refundable_deposit": 12,
+    "customer_advances_obligation": 40,
+    "tax_provision_unpaid": 7.6,
+    "other_payables": 0,
+    "net_assets": 745.6,
+    "cumulative_after_provision_result": 345.6,
+    "owner_salary": 0,
+    "owner_dividend": 0,
+    "capital_returned": 0,
+    "capital_recovery": "Chưa có dòng trả vốn hoặc phân phối cho chủ. Net assets tăng không có nghĩa chủ đã lấy lại400; cũng không có nghĩa400 đã mất. Không dự báo payback."
+  },
+  "personal": {
+    "monthly_spending": 10,
+    "months": 24,
+    "total_spending": 240,
+    "remaining_reserve": 10,
+    "former_monthly_net_salary_proxy": 32,
+    "foregone_salary_proxy": 768,
+    "economic_comparison": "345.6 kết quả sau dự phòng trước công chủ -768 proxy thu nhập bỏ qua = -422.4; không lợi nhuận kinh tế đầy đủ vì chưa đo giờ, quyền lợi, rủi ro vốn và biến động lương. Không trừ240 chi sống vào lợi nhuận công ty hoặc gọi nó là lỗ kinh doanh."
+  },
+  "replay": [
+    "billings = revenue + closing_advances - prior_advances",
+    "closing_AR = prior_AR + billings - collections",
+    "closing_cash = opening_cash + collections - payroll - subcontractors - operations - setup_expense - equipment_purchase - deposit_paid - tax_cash_paid",
+    "pretax_result = revenue - payroll - subcontractors - operations - setup_expense - depreciation",
+    "net_assets = cash + AR + equipment_book + deposit - advances - unpaid_tax - other_payables",
+    "capital + cumulative_after_provision_result = ending_net_assets",
+    "Monthly bridge: minimum=opening-operating_out-other_out; closing=minimum+collections; sum month flows back to quarters. Đây là một phân bổ khả thi, không cash history thật."
+  ],
+  "stress_cash_before_any_quarter_receipt": [
+    {
+      "period": "2023Q1",
+      "minimum": 138
+    },
+    {
+      "period": "2023Q2",
+      "minimum": 44
+    },
+    {
+      "period": "2023Q3",
+      "minimum": -16
+    },
+    {
+      "period": "2023Q4",
+      "minimum": 24
+    },
+    {
+      "period": "2024Q1",
+      "minimum": 195.2
+    },
+    {
+      "period": "2024Q2",
+      "minimum": 51.2
+    },
+    {
+      "period": "2024Q3",
+      "minimum": -72.8
+    },
+    {
+      "period": "2024Q4",
+      "minimum": 3.2
+    }
+  ],
+  "monthly_cash_bridge": [
+    {
+      "month": "2023-01",
+      "opening_cash": 400,
+      "operating_out": 52.666667,
+      "other_out": 104,
+      "collections": 46.666667,
+      "minimum_before_receipts": 243.333333,
+      "closing_cash": 290.0
+    },
+    {
+      "month": "2023-02",
+      "opening_cash": 290.0,
+      "operating_out": 52.666667,
+      "other_out": 0,
+      "collections": 46.666667,
+      "minimum_before_receipts": 237.333333,
+      "closing_cash": 284.0
+    },
+    {
+      "month": "2023-03",
+      "opening_cash": 284.0,
+      "operating_out": 52.666666,
+      "other_out": 0,
+      "collections": 46.666666,
+      "minimum_before_receipts": 231.333334,
+      "closing_cash": 278.0
+    },
+    {
+      "month": "2023-04",
+      "opening_cash": 278.0,
+      "operating_out": 78.0,
+      "other_out": 0,
+      "collections": 66.666667,
+      "minimum_before_receipts": 200.0,
+      "closing_cash": 266.666667
+    },
+    {
+      "month": "2023-05",
+      "opening_cash": 266.666667,
+      "operating_out": 78.0,
+      "other_out": 0,
+      "collections": 66.666667,
+      "minimum_before_receipts": 188.666667,
+      "closing_cash": 255.333334
+    },
+    {
+      "month": "2023-06",
+      "opening_cash": 255.333334,
+      "operating_out": 78.0,
+      "other_out": 0,
+      "collections": 66.666666,
+      "minimum_before_receipts": 177.333334,
+      "closing_cash": 244.0
+    },
+    {
+      "month": "2023-07",
+      "opening_cash": 244.0,
+      "operating_out": 86.666667,
+      "other_out": 0,
+      "collections": 113.333333,
+      "minimum_before_receipts": 157.333333,
+      "closing_cash": 270.666666
+    },
+    {
+      "month": "2023-08",
+      "opening_cash": 270.666666,
+      "operating_out": 86.666667,
+      "other_out": 0,
+      "collections": 113.333333,
+      "minimum_before_receipts": 183.999999,
+      "closing_cash": 297.333332
+    },
+    {
+      "month": "2023-09",
+      "opening_cash": 297.333332,
+      "operating_out": 86.666666,
+      "other_out": 0,
+      "collections": 113.333334,
+      "minimum_before_receipts": 210.666666,
+      "closing_cash": 324.0
+    },
+    {
+      "month": "2023-10",
+      "opening_cash": 324.0,
+      "operating_out": 86.666667,
+      "other_out": 0,
+      "collections": 173.333333,
+      "minimum_before_receipts": 237.333333,
+      "closing_cash": 410.666666
+    },
+    {
+      "month": "2023-11",
+      "opening_cash": 410.666666,
+      "operating_out": 86.666667,
+      "other_out": 0,
+      "collections": 173.333333,
+      "minimum_before_receipts": 323.999999,
+      "closing_cash": 497.333332
+    },
+    {
+      "month": "2023-12",
+      "opening_cash": 497.333332,
+      "operating_out": 86.666666,
+      "other_out": 40,
+      "collections": 173.333334,
+      "minimum_before_receipts": 370.666666,
+      "closing_cash": 544.0
+    },
+    {
+      "month": "2024-01",
+      "opening_cash": 544.0,
+      "operating_out": 101.333333,
+      "other_out": 36,
+      "collections": 56.666667,
+      "minimum_before_receipts": 406.666667,
+      "closing_cash": 463.333334
+    },
+    {
+      "month": "2024-02",
+      "opening_cash": 463.333334,
+      "operating_out": 101.333333,
+      "other_out": 0,
+      "collections": 56.666667,
+      "minimum_before_receipts": 362.000001,
+      "closing_cash": 418.666668
+    },
+    {
+      "month": "2024-03",
+      "opening_cash": 418.666668,
+      "operating_out": 101.333334,
+      "other_out": 8.8,
+      "collections": 56.666666,
+      "minimum_before_receipts": 308.533334,
+      "closing_cash": 365.2
+    },
+    {
+      "month": "2024-04",
+      "opening_cash": 365.2,
+      "operating_out": 104.666667,
+      "other_out": 0,
+      "collections": 66.666667,
+      "minimum_before_receipts": 260.533333,
+      "closing_cash": 327.2
+    },
+    {
+      "month": "2024-05",
+      "opening_cash": 327.2,
+      "operating_out": 104.666667,
+      "other_out": 0,
+      "collections": 66.666667,
+      "minimum_before_receipts": 222.533333,
+      "closing_cash": 289.2
+    },
+    {
+      "month": "2024-06",
+      "opening_cash": 289.2,
+      "operating_out": 104.666666,
+      "other_out": 0,
+      "collections": 66.666666,
+      "minimum_before_receipts": 184.533334,
+      "closing_cash": 251.2
+    },
+    {
+      "month": "2024-07",
+      "opening_cash": 251.2,
+      "operating_out": 108.0,
+      "other_out": 0,
+      "collections": 146.666667,
+      "minimum_before_receipts": 143.2,
+      "closing_cash": 289.866667
+    },
+    {
+      "month": "2024-08",
+      "opening_cash": 289.866667,
+      "operating_out": 108.0,
+      "other_out": 0,
+      "collections": 146.666667,
+      "minimum_before_receipts": 181.866667,
+      "closing_cash": 328.533334
+    },
+    {
+      "month": "2024-09",
+      "opening_cash": 328.533334,
+      "operating_out": 108.0,
+      "other_out": 0,
+      "collections": 146.666666,
+      "minimum_before_receipts": 220.533334,
+      "closing_cash": 367.2
+    },
+    {
+      "month": "2024-10",
+      "opening_cash": 367.2,
+      "operating_out": 111.333333,
+      "other_out": 0,
+      "collections": 203.333333,
+      "minimum_before_receipts": 255.866667,
+      "closing_cash": 459.2
+    },
+    {
+      "month": "2024-11",
+      "opening_cash": 459.2,
+      "operating_out": 111.333333,
+      "other_out": 0,
+      "collections": 203.333333,
+      "minimum_before_receipts": 347.866667,
+      "closing_cash": 551.2
+    },
+    {
+      "month": "2024-12",
+      "opening_cash": 551.2,
+      "operating_out": 111.333334,
+      "other_out": 30,
+      "collections": 203.333334,
+      "minimum_before_receipts": 409.866666,
+      "closing_cash": 613.2
+    }
+  ]
+}

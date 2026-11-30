@@ -26,8 +26,6 @@ Truy cập 30/11/2026. Locator là đề mục/đoạn hoặc timestamp của tr
 
 **S11 — Stripe, [Insights to scale your SaaS business](https://stripe.com/au/resources/more/insights-to-scale-your-saas-business), trang ghi cập nhật 06/01/2023.** Đọc sales model, onboarding, retention; trang hiện có quảng bá về sau nên không coi là bản lưu 2023. SOURCE: SaaS cần quá trình bán/giữ người dùng, không chỉ xây tính năng. Tài liệu vendor, không dùng các benchmark chuyển đổi hoặc claim lợi ích trong bài. Chỉ hỗ trợ concept C và phân biệt SaaS với bảo trì hệ thống riêng. Không dùng thông tin lập công ty Mỹ hoặc thuế từ trang này.
 
-## Cách sử dụng và gaps
-
 ## Nguồn pháp lý — khóa kỳ truyện 2023–2024
 
 **S12 — Quốc hội, Luật Doanh nghiệp 59/2020/QH14, 17/06/2020, hiệu lực 01/01/2021.** [Hồ sơ Chính phủ](https://vanban.chinhphu.vn/?docid=200447&pageid=27160); [toàn văn cơ quan Đồng Nai](https://startupdongnai.gov.vn/wp-content/uploads/2023/11/luat-doanh-nghiep-2020-1.pdf). Đọc Điều 21,26,74–77,87. Góp vốn đúng hạn, tách tài sản; rút lợi nhuận còn phụ thuộc khả năng thanh toán. Không suy “chủ sở hữu được tùy ý rút tiền”; không khẳng định cách rút vốn duy nhất mà bỏ trường hợp giảm vốn Điều 87. Dùng C3/C10. Không áp dụng sửa đổi doanh nghiệp 2025 vào 2023.
