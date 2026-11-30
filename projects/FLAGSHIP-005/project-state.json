@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-005",
   "mode": "live",
-  "revision": 13,
+  "revision": 19,
   "profile": "deep",
-  "stage": "drafting",
+  "stage": "review",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -204,9 +204,269 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+        }
+      },
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "f005-critic": {
+      "id": "f005-critic",
+      "project_id": "FLAGSHIP-005",
+      "purpose": "Independent full-script editorial critique",
+      "role": "A2",
+      "actor": "f005-critic",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "brief-prose": {
+          "version": 1,
+          "sha256": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+        }
+      },
+      "context": [
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "critic-raw"
+      ],
+      "outputs": [
+        "critic-raw"
+      ],
+      "acceptance_criteria": "Read full packet, preserve strengths/counterevidence, give actionable version-bound findings and truthful limitations. Completion does not require favorable verdict.",
+      "limit_seconds": 450,
+      "stop_conditions": "450 second timeout; return PARTIAL if incomplete; no tool calls or delegation",
+      "failure_behavior": "Preserve real output and execution receipt; no fabricated independent review",
+      "escalation": "Coordinator reconciles material uncertainty within author revision; no external communication",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+            },
+            "brief-prose": {
+              "version": 1,
+              "sha256": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "d4aa96e6822e2d8139f770383511ec2fb1da3b7fc9219ee69035430875d3dac5"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "dc63b93ca0941aad1203ccbbba5c5ae4f85ad0d8692a00ff414b309e67e41853"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+            }
+          }
+        }
+      ],
+      "output": null
+    },
+    "f005-audit": {
+      "id": "f005-audit",
+      "project_id": "FLAGSHIP-005",
+      "purpose": "Independent scoped financial and factual integrity audit",
+      "role": "A3",
+      "actor": "f005-audit",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+        }
+      },
+      "context": [
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        },
+        {
+          "path": "source-register.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        },
+        {
+          "path": "ledger.json",
+          "section": "FULL",
+          "required": true,
+          "reason": "Actual input for independent review"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "audit-raw"
+      ],
+      "outputs": [
+        "audit-raw"
+      ],
+      "acceptance_criteria": "Read full packet, preserve strengths/counterevidence, give actionable version-bound findings and truthful limitations. Completion does not require favorable verdict.",
+      "limit_seconds": 450,
+      "stop_conditions": "450 second timeout; return PARTIAL if incomplete; no tool calls or delegation",
+      "failure_behavior": "Preserve real output and execution receipt; no fabricated independent review",
+      "escalation": "Coordinator reconciles material uncertainty within author revision; no external communication",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "32c3948a1ba6eaf30ef6ec928019eb8dc21daa37beafd7a81c848abe0f997cfe"
+            },
+            "brief-prose": {
+              "version": 1,
+              "sha256": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "1c22e93e830be33380353c13a683fcc7c173d64ccfdcaa3da88aa5927018e062"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "cf1f2fce6acf63014355107831ab0edc493f4e0d6532eef9b9ab0ce1a7ca307a"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "d4aa96e6822e2d8139f770383511ec2fb1da3b7fc9219ee69035430875d3dac5"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "0464d2420d704ae75b6ebf2d55cd2a4a7379b7a7a2bb81786941df1e923c3bd8"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "dc63b93ca0941aad1203ccbbba5c5ae4f85ad0d8692a00ff414b309e67e41853"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "13c7a8c2b3a5876421ee4b7ae4e1c35dece3edcc57dfc2bc05f3d4b07965bf7c"
+            }
+          }
+        }
+      ],
+      "output": null
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -350,11 +610,11 @@
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 0
+    "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "drafting",
-    "reason": "G2 reviewed causal scope and model before authoring"
+    "stage": "review",
+    "reason": "Whole 6284-unit draft frozen for fresh independent critique"
   },
   "changes": [
     {
