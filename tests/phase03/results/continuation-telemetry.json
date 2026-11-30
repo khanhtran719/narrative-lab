@@ -1,0 +1,95 @@
+{
+  "scope": "Only seven recorded external continuation executions since d6d6ca6; not main session or complete historical Phase03",
+  "records": [
+    {
+      "record": "tests/phase03/results/foundation-execution.json",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 375.305299834,
+      "reported_usage": {
+        "input_tokens": 53120,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43837,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "record": "tests/phase03/results/fix-recheck-execution.json",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 191.73384795799998,
+      "reported_usage": {
+        "input_tokens": 44916,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 26737,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "record": "tests/research-writing/results/s1-execution.json",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 121.972791375,
+      "reported_usage": {
+        "input_tokens": 30273,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12184,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "record": "tests/research-writing/results/s2-execution.json",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 168.03826800000002,
+      "reported_usage": {
+        "input_tokens": 31968,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14548,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "record": "projects/PILOT-003-01/review/critic-execution-recovery.json",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 182.78628945900002,
+      "reported_usage": {
+        "input_tokens": 40527,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16707,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "record": "projects/PILOT-003-01/review/critic-execution-initial.json",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 480.01616395800005,
+      "reported_usage": null
+    },
+    {
+      "record": "projects/PILOT-003-01/review/audit-execution-initial.json",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 448.084908541,
+      "reported_usage": {
+        "input_tokens": 47092,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 20535,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "sum_of_process_elapsed_seconds": 1967.9375691250002,
+  "wall_clock_phase_duration": null,
+  "reported_token_sums": {
+    "input_tokens": 247896,
+    "output_tokens": 134548,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0
+  },
+  "records_missing_usage": 1,
+  "cost": null,
+  "serving_model_verified": false,
+  "limits": "Elapsed sum is not wall time because executions overlap. Timeout usage and main session usage unknown. Zero reported reasoning field does not establish no reasoning."
+}

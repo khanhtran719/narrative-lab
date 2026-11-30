@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "baseline": "d6d6ca636342ec71f3997b2fa7202ae25d2ed7a0",
+  "baseline_files": 502,
+  "unchanged_count": 498,
+  "allowed_changes": {
+    "AGENTS.md": "current authorization append",
+    "studio/README.md": "S1-S4 navigation and handover",
+    "studio/foundation.py": "independently found contract defects; 8 closure regressions",
+    "studio/skill-contracts.md": "current implementation navigation"
+  },
+  "documents_checked": 29,
+  "links_checked": 98,
+  "skills_scalar_frontmatter_checked": 2,
+  "errors": [],
+  "pilot": {
+    "stage": "human_acceptance",
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "next_action": "AWAIT_DESIGNATED_HUMAN",
+    "state_revision": 47,
+    "final_sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16",
+    "whitespace_units": 6499,
+    "estimated_minutes": [
+      27.079166666666666,
+      32.495
+    ],
+    "state_sha256": "ba89debc1bae80124b90e50ad79bc00dc2b11a070e33dab9930c3f99ae757a9c"
+  },
+  "runtime_unchanged_since_test_commit": true,
+  "limits": [
+    "Static links/frontmatter is scoped substitute, not bundled YAML validator",
+    "87 behavioral methods verified in existing receipts; no repeat invocation here",
+    "This check does not evaluate literary quality, source truth or human acceptance",
+    "State resource balance excludes initial external processes: use dispatch reconciliation"
+  ]
+}

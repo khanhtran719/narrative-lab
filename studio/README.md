@@ -1,6 +1,6 @@
 # Narrative Lab foundation — experimental
 
-Điểm vào cho coordinator trong repository. Có intake/routing, task và artifact contracts, state checks và resume. **Có S3/S4 experimental repo-local; S1/S2 và pipeline tự viết kịch bản chưa triển khai.** Với một yêu cầu mới, đọc [core identity](core-identity.md) và [intake/context](intake-and-context.md); chỉ nạp [contracts](contracts.md) khi bắt đầu task/state. Người dùng không phải điền một form lớn.
+Điểm vào cho coordinator trong repository. Có intake/routing, task và artifact contracts, state checks và resume. **Có S1–S4 experimental repo-local; coordinator trực tiếp điều phối, chưa có autonomous writing pipeline hoặc production admission.** Với một yêu cầu mới, đọc [core identity](core-identity.md) và [intake/context](intake-and-context.md); chỉ nạp [contracts](contracts.md) khi bắt đầu task/state. Người dùng không phải điền một form lớn.
 
 Ví dụ: “Viết kịch bản khoảng 30 phút về kinh tế của một xưởng may nhỏ.” Coordinator ghi brief ngắn: phần user đã cho, default, assumption và câu hỏi trọng yếu. Nếu địa phương/thời kỳ chưa rõ, vẫn chuẩn bị câu hỏi nghề; không xác nhận luật áp dụng. Giữ ambition/vision/experience gap. Chưa có research/draft thì readiness là chưa đủ, không tạo success giả.
 
@@ -24,7 +24,7 @@ python3 tests/foundation/walkthrough.py /private/tmp/narrative-walkthrough
 
 - [Intake, profiles và context](intake-and-context.md): chọn việc và gói đọc; không filesystem read ACL.
 - [Contracts](contracts.md): owner, versions, gates, recovery và portable evidence.
-- [S1–S4 implementation contracts](skill-contracts.md): phần chuẩn bị, chưa admission skill.
+- [S1–S4 implementation contracts](skill-contracts.md): trách nhiệm, handoff và trạng thái triển khai; chưa production admission.
 - [Findings supplement](../docs/phase-03.1-findings-supplement.md): provenance mới, không sửa lịch sử.
 - [Tests và oracles](../tests/foundation/README.md): tests thật, synthetic và chưa chạy tách riêng.
 
@@ -42,3 +42,16 @@ Hardening dùng schema 2; state v1 fail closed, xem [compatibility policy](contr
 `python3 -m unittest discover -s tests/editorial -p 'test_*.py' -v`
 
 Ví dụ `python3 studio/integrity.py tests/editorial/fixtures/timing-ledger.json` chủ ý exit 1: tiền cuối kỳ dương nhưng đã thiếu 40 ở ngày thanh toán. Đây là fixture lỗi, không lỗi runner.
+
+## Research & Writing — phần còn lại Phase 03
+
+- [S1 — narrative-industry-research](../skills/narrative-industry-research/SKILL.md): evidence phục vụ câu hỏi trung tâm, kiểm xuất xứ/phạm vi/gaps; không đủ nguồn thì giữ PARTIAL.
+- [S2 — narrative-journey-writing](../skills/narrative-journey-writing/SKILL.md): một writer sở hữu journey, toàn draft và revision; nạp module theo việc, không chia chương cho nhiều writer.
+- [Forward-test results](../tests/research-writing/results/adjudication.md): hai lượt độc lập với input có phản chứng; không chứng minh chất lượng dài hạn hay lợi thế phổ quát.
+- [Pilot tích hợp](../projects/PILOT-003-01/brief.md): câu chuyện nghề sửa trang phục, state live và review riêng. Trạng thái thật đọc bằng `check`/`resume`; đủ G4 vẫn chưa có G5.
+
+Dispatch chỉ được thực hiện sau `add_task` và `start` thành công. Deep profile tối đa **450 giây mỗi task**, 1800 giây reservation/project. Supervisor chịu trách nhiệm timeout thực; không suy rằng shell tiếp tục nghĩa state đã chấp nhận. Khi process chạy ngoài contract, giữ receipt thật và reconcile sai lệch, không tạo lịch sử task giả. [Pilot reconciliation](../projects/PILOT-003-01/review/dispatch-reconciliation.md) ghi một lỗi điều phối đã quan sát.
+
+Ledger pilot dùng JSON native; helper `integrity.py` không đọc mọi schema. Chỉ dùng helper khi đúng contract, hoặc kiểm phép tính native và lưu oracle/phạm vi. Không chuyển schema bằng cách bỏ mất giao dịch.
+
+[Bàn giao toàn Phase 03](../docs/phase-03-final-report.md) và [kịch bản pilot cuối](../projects/PILOT-003-01/final-script.md) đã có. Internal G1–G4 PASS trong phạm vi hồ sơ; G5 PENDING chờ người dùng, không tự mở phase tiếp.
