@@ -41,3 +41,7 @@ Quyền mã nguồn theo chuỗi: không dùng tài sản chủ cũ → xác l�
 ## Gaps cần người thật
 
 Chưa có founder Việt phục vụ khách nội địa kiểm toàn script; thiếu lời người lao động/khách đối chiếu các case quốc tế, lịch giờ dự án, hợp đồng/IP và sổ tiền mặt được phép dùng. Không định lượng effect của guide, immersion, retention, mức học hoặc narration. Luật đã truy vết trong phạm vi trên; thủ tục tại một quận, mọi nghĩa vụ vận hành và quyết toán thực tế chưa được xác minh. Giữ F51/F53 PARTIAL, không đóng bằng số lượng nguồn.
+
+## Đối chiếu sau draft
+
+Coordinator bổ sung S05 (AWS REL09-BP04, snapshot10/04/2023) cho cảnh phục hồi C9; không tăng số họ nguồn. Final sửa điểm mù từ không biết kiểm backup thành chỉ từng phục hồi trong môi trường founder đã chuẩn bị. Phần mới trả phí ở C9 là chuyển môi trường/tích hợp cách đăng nhập và tập huấn bổ sung; tài liệu/quyền thiếu của phạm vi cũ đội tự bù. Mọi điều khoản và giá vẫn SIMULATION. Final C10 đặt việc định giá công chủ vào đề xuất tương lai; chưa phát sinh lương/phân phối vốn trong24 tháng, chưa chọn cơ chế chi trả thu nhập của năm2025. Không biến khoản dự toán tương lai thành chi phí được trừ hay quyền rút tiền đã được xác minh.

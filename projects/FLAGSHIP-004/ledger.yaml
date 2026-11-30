@@ -259,7 +259,8 @@
   },
   "delivery_scope": {
     "late_2024": "630 doanh thu Q4 gồm180 chuyển giao Minh Thái,360 đợt xây dựng khách khác,90 hỗ trợ nhiều khách; không cộng180 vào630 lần nữa. 40 ứng cuối năm thuộc việc2025 chưa ghi doanh thu. Phải thu120 chưa phải tiền.",
-    "support_exit": "Minh Thái trả15/tháng trong Q4/2024 (45 trong90 hỗ trợ), dừng từ01/2025. Doanh thu2025 không dự báo hoặc cộng vào quá khứ."
+    "support_exit": "Minh Thái trả15/tháng trong Q4/2024 (45 trong90 hỗ trợ), dừng từ01/2025. Doanh thu2025 không dự báo hoặc cộng vào quá khứ.",
+    "transfer_boundary": "180 trong Q4/2024 chỉ cho chuyển sang hạ tầng nhóm công ty, ghép cách đăng nhập và tập huấn bổ sung. Bổ sung tài liệu/quyền bị thiếu thuộc hợp đồng cũ không bán lại; chi phí nằm trong payroll/nhà thầu/vận hành Q4 đã tính, không cộng ngoài. Chưa có cost allocation riêng cho từng dự án, không suy margin của gói180."
   },
   "ending": {
     "cash": 613.2,
