@@ -1,0 +1,47 @@
+{
+  "topic": {
+    "value": "Kinh tế của một trang trại",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Đơn Dương, Lâm Đồng, Việt Nam",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "01/2023–05/2025",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Preserve history; no publish/push",
+    "No agronomic prescriptions, investment recommendation or comprehensive legal compliance assertion"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Author-selected open-field leased vegetable farm; all character financial data simulated",
+    "Trang trại used descriptively; no certified legal status asserted"
+  ],
+  "minimum_source_origins": 8
+}

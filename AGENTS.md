@@ -38,3 +38,7 @@ The user commissioned an approximately 30-minute script about a small garment su
 ## Current writing commission — FLAGSHIP-006
 
 The user commissioned an approximately 30-minute Vietnamese script about the economics of a transport business and authorized continuation. Use existing S1–S4 in `projects/FLAGSHIP-006/` on baseline `4f96427`; this is writing, not Phase 04 engineering. The author selects the disclosed fictional model/place/period. Preserve all previous artifacts and their pending human acceptance. Stop after this script and supporting evidence for human review; no push, publication or next flagship.
+
+## Current writing commission — FLAGSHIP-007
+
+The user commissioned an approximately 30-minute Vietnamese script about farm economics on baseline `9c2e2e8`. Use existing S1–S4 within `projects/FLAGSHIP-007/`. Farm type, place, period and characters are disclosed author decisions. Preserve historical artifacts and pending human acceptance of earlier commissions. This is writing, not Phase 04 engineering. Stop at this script's human-review handover; no publication, push or next flagship.

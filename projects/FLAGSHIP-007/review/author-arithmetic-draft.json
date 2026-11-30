@@ -1,0 +1,12 @@
+{
+  "actor": "author",
+  "type": "self-check of arithmetic only",
+  "cash_end": 99,
+  "revenue": 945,
+  "operating_outlays": 875,
+  "draws": 110,
+  "cash_bridge": 99,
+  "net_result_before_owner_labor": 31,
+  "personal_reserve": 16,
+  "limits": "All inputs simulated; no daily-liquidity, market, compliance, economic-profit or asset-sale oracle."
+}

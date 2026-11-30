@@ -1,0 +1,416 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-007",
+  "mode": "live",
+  "revision": 13,
+  "profile": "deep",
+  "stage": "drafting",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của một trang trại",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "Đơn Dương, Lâm Đồng, Việt Nam",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "01/2023–05/2025",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Preserve history; no publish/push",
+      "No agronomic prescriptions, investment recommendation or comprehensive legal compliance assertion"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Author-selected open-field leased vegetable farm; all character financial data simulated",
+      "Trang trại used descriptively; no certified legal status asserted"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "108ddfd59b2df46fa7ed739b5442f1861f049ffbcc1cd10fa495f0c4dd4a2416",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "brief_text": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        }
+      },
+      "history": []
+    },
+    "sources": {
+      "path": "source-register.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        }
+      },
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "review/g1-research.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f615f6de16e26b2476f929485a90fa952f5fea7f2d176161e4ca477fa1fa0894",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "financial",
+          "research"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "story-architecture.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "financial",
+          "narrative"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "review/g2-architecture.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1d1be3995b3676db16b0f34ab84b16ba41420ce5f4259b8196bbd92684cd3762",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {},
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "f007-author-research",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        }
+      },
+      "scope": "Q1–Q7 scoped leased outdoor vegetable farm, 2023–May2025",
+      "limitations": "Desk research; eight origins; no fieldwork or full legal clearance; prices/yields fictional",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "O1",
+          "O2",
+          "O3",
+          "O4",
+          "O5",
+          "O6",
+          "O7",
+          "O8"
+        ],
+        "coverage": [
+          {
+            "domain": "farm-economics",
+            "question": "Q1",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Yield versus price",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q1; source-register.md"
+          },
+          {
+            "domain": "farm-economics",
+            "question": "Q2",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Harvest window and remaining costs",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q2; source-register.md"
+          },
+          {
+            "domain": "farm-economics",
+            "question": "Q3",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Marketing work outside farm",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q3; source-register.md"
+          },
+          {
+            "domain": "farm-economics",
+            "question": "Q4",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Saleable grading versus biological yield",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q4; source-register.md"
+          },
+          {
+            "domain": "farm-economics",
+            "question": "Q5",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Soil and crop rotation constraints",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q5; source-register.md"
+          },
+          {
+            "domain": "farm-economics",
+            "question": "Q6",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Limited contracted volume",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q6; source-register.md"
+          },
+          {
+            "domain": "farm-economics",
+            "question": "Q7",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Whole-journey cash versus capital",
+            "gap": "All transaction values and local agronomic outcomes simulated; see research assumptions",
+            "locator": "research.md Q7; source-register.md"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "geography": "Đơn Dương, Lâm Đồng, Việt Nam",
+          "period": "01/2023–05/2025",
+          "model": "Household leased outdoor vegetable farming; descriptive farm name",
+          "official_locator": "S05 original Art74 and84; design only, no procedural/rate/exemption claim; historical amendment database inaccessible",
+          "scope_checked": true
+        }
+      },
+      "report": "g1",
+      "report_input": {
+        "version": 1,
+        "sha256": "f615f6de16e26b2476f929485a90fa952f5fea7f2d176161e4ca477fa1fa0894"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "f007-author-architecture",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        }
+      },
+      "scope": "Full nine-chapter journey before draft",
+      "limitations": "Author judgment; agronomy and economics not validated field model",
+      "result": "PASS",
+      "details": {
+        "promise": "Why growing a good crop differs from living through several seasons",
+        "scope": "29months with prior occupational accumulation; approx6500 units",
+        "genre": "Vietnamese second-person immersive business/career/life journey",
+        "causality": "Early successful grading/sales encourages concentrated expansion; harvest window compounds price risk; direct sale reveals hidden work; soil and capital constraints narrow later planting; partial contract gives gains and foregone upside",
+        "industry": "Seedling quality, grade, harvest window, perishability, crop rotation, leased land, seasonal capital",
+        "world": "Rain, buyers demand, competing crops and finite leases beyond protagonist control",
+        "ending": "Whole journey cash/capital/labor and still undecided land renewal",
+        "ambition": "Build own viable productive garden beyond employee role",
+        "vision": "High consistent yield earns bargaining power; evolve toward matching saleable crops and preserving future soil/options",
+        "experience_gap": "Knows crop production; never bears all marketable-volume, seasonal capital and lease risk"
+      },
+      "report": "g2",
+      "report_input": {
+        "version": 1,
+        "sha256": "1d1be3995b3676db16b0f34ab84b16ba41420ce5f4259b8196bbd92684cd3762"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 0
+  },
+  "checkpoint": {
+    "stage": "drafting",
+    "reason": "Substantive architecture and financial bridge checked before full script"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Disclosed author selection of model place and period; user topic/duration retained",
+      "invalidated": []
+    }
+  ]
+}

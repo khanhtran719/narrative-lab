@@ -1,0 +1,39 @@
+{
+  "gate": "G2",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "f007-author-architecture",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+    }
+  },
+  "scope": "Full nine-chapter journey before draft",
+  "limitations": "Author judgment; agronomy and economics not validated field model",
+  "result": "PASS",
+  "details": {
+    "promise": "Why growing a good crop differs from living through several seasons",
+    "scope": "29months with prior occupational accumulation; approx6500 units",
+    "genre": "Vietnamese second-person immersive business/career/life journey",
+    "causality": "Early successful grading/sales encourages concentrated expansion; harvest window compounds price risk; direct sale reveals hidden work; soil and capital constraints narrow later planting; partial contract gives gains and foregone upside",
+    "industry": "Seedling quality, grade, harvest window, perishability, crop rotation, leased land, seasonal capital",
+    "world": "Rain, buyers demand, competing crops and finite leases beyond protagonist control",
+    "ending": "Whole journey cash/capital/labor and still undecided land renewal",
+    "ambition": "Build own viable productive garden beyond employee role",
+    "vision": "High consistent yield earns bargaining power; evolve toward matching saleable crops and preserving future soil/options",
+    "experience_gap": "Knows crop production; never bears all marketable-volume, seasonal capital and lease risk"
+  }
+}
