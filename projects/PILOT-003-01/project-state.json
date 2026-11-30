@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "PILOT-003-01",
   "mode": "live",
-  "revision": 26,
+  "revision": 47,
   "profile": "deep",
-  "stage": "review",
+  "stage": "human_acceptance",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -340,6 +340,225 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "ledger-final": {
+      "path": "ledger-v2.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8",
+      "status": "READY",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ],
+        "research": [
+          "financial"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        }
+      },
+      "history": []
+    },
+    "revision-note": {
+      "path": "revision-log.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "ledger-final": [
+          "financial"
+        ],
+        "critic-raw": [
+          "editorial"
+        ],
+        "audit-raw": [
+          "financial"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+        },
+        "critic-raw": {
+          "version": 1,
+          "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+        },
+        "audit-raw": {
+          "version": 1,
+          "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+        }
+      },
+      "history": []
+    },
+    "editorial-handover": {
+      "path": "editorial-review.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dd52ff37cba67535a43fd530cb6eaacf24c72773faef4240f6f8d025928d8ccb",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16",
+      "status": "FROZEN",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "brief-note": [
+          "all"
+        ],
+        "ledger-final": [
+          "financial"
+        ],
+        "revision-note": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+        },
+        "revision-note": {
+          "version": 1,
+          "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+        }
+      },
+      "history": []
+    },
+    "native-ledger-check": {
+      "path": "review/ledger-recheck.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7",
+      "status": "READY",
+      "dependencies": {
+        "ledger-final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger-final": {
+          "version": 1,
+          "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+        }
+      },
+      "history": []
+    },
+    "native-negative-control": {
+      "path": "review/ledger-negative-control.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "02f2af232825a58132b0d3970ce3c1cf9dd5ee1f9a5793af763e3e98a3368b5d",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final-integrity-prose": {
+      "path": "review/final-integrity.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "ledger-final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+        }
+      },
+      "history": []
+    },
+    "final-integrity": {
+      "path": "review/final-integrity.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f6b160d0609634750193495d38cd89f07de6f65b20787cef5f011df1e6a0034a",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "ledger-final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {
@@ -645,9 +864,483 @@
         "version": 1,
         "sha256": "6cd9f7fb930207e93e345b999b25ae2321ffddc3b028e8c5f2f0d591d2ea8d8c"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "pilot-critic-recovery",
+      "execution_id": "01a22cb4-1cba-7ff1-9df3-e695c05268b3",
+      "report": "critic-raw",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+        }
+      },
+      "scope": "FULL actual eight-chapter draft read in separate supplied context",
+      "limitations": "AI textual critique only; no original source checks, measured listening or human acceptance",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Credible occupational ambition and fitting experience gap",
+          "Consequences of cutting and ownership risk interact",
+          "Other people retain own schedules and right to refuse",
+          "Open ending tied to early seam allowance"
+        ],
+        "findings": [
+          {
+            "id": "PIL-ED-01",
+            "severity": "Major",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Economic lived experience and intermediate cost/withdrawal bridge insufficient",
+            "locator": "draft C4 last March statement; C7 equipment; C8 remaining cash"
+          },
+          {
+            "id": "PIL-ED-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Explanation repeats visible consequences",
+            "locator": "draft C2 No skilled sewing can erase return; C6 No miraculous repair"
+          }
+        ],
+        "disposition": "One principal targeted author revision; two separate audit HOLDs canonical and unresolved",
+        "execution_receipt": {
+          "critic-execution-recovery": {
+            "version": 1,
+            "sha256": "372f8b9fc3bddc0cbcde3ab920602679a6bc4cb84d03e0ba41136b1a88a4e196"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "phase03-author-final-recheck",
+      "report": "final-integrity",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+        },
+        "brief-note": {
+          "version": 1,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+        },
+        "revision-note": {
+          "version": 1,
+          "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+        },
+        "critic-raw": {
+          "version": 1,
+          "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+        },
+        "audit-raw": {
+          "version": 1,
+          "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+        },
+        "native-ledger-check": {
+          "version": 1,
+          "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7"
+        },
+        "final-integrity-prose": {
+          "version": 1,
+          "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287"
+        }
+      },
+      "scope": "Current final and native ledger; whole-text/diff, scoped sources and arithmetic; not publication or human approval",
+      "limitations": "Self-recheck after independent draft critique/audit. No practitioner/human listening, market prices, daily liquidity, monthly personal-spending history, legal full compliance or economic-profit verification.",
+      "result": "PASS",
+      "details": {
+        "rechecks": "Author read whole final and exact diff; native Decimal computation with 34 equalities PASS, negative control FAIL as expected; final claims mapped to new and preserved original ledgers; scoped S5/S6/S8 source reread",
+        "claims": "PIL-IN-01 repaired by explicit separate March trial; cash changes to18.3. PIL-IN-02 monthly cutoff/smoothness removed. Withdrawal/capital/reserve/equipment boundaries and chronology checked. No confirmed critical or material HOLD remaining in checked final",
+        "limits": "Self-recheck after independent draft critique/audit. No practitioner/human listening, market prices, daily liquidity, monthly personal-spending history, legal full compliance or economic-profit verification."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "f6b160d0609634750193495d38cd89f07de6f65b20787cef5f011df1e6a0034a"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "PIL-ED-01",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Economic lived experience and intermediate cost/withdrawal bridge insufficient",
+      "locator": "draft C4 last March statement; C7 equipment; C8 remaining cash",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C4 priced/time-bound case, C7 reserve-based equipment decision, C8 money/withdrawal/reserve bridge; ledger-final reconciled",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "f6b160d0609634750193495d38cd89f07de6f65b20787cef5f011df1e6a0034a"
+          },
+          "native-ledger-check": {
+            "version": 1,
+            "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7"
+          },
+          "final-integrity-prose": {
+            "version": 1,
+            "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+          },
+          "revision-note": {
+            "version": 1,
+            "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "PIL-ED-01",
+          "severity": "Major",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Economic lived experience and intermediate cost/withdrawal bridge insufficient",
+          "locator": "draft C4 last March statement; C7 equipment; C8 remaining cash",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+              }
+            }
+          ],
+          "resolution": null
+        }
+      ]
+    },
+    {
+      "id": "PIL-ED-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Explanation repeats visible consequences",
+      "locator": "draft C2 No skilled sewing can erase return; C6 No miraculous repair",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-raw": {
+            "version": 1,
+            "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Two redundant meta-explanations removed; scene and consequence remain",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "f6b160d0609634750193495d38cd89f07de6f65b20787cef5f011df1e6a0034a"
+          },
+          "native-ledger-check": {
+            "version": 1,
+            "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7"
+          },
+          "final-integrity-prose": {
+            "version": 1,
+            "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+          },
+          "revision-note": {
+            "version": 1,
+            "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "PIL-ED-02",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Explanation repeats visible consequences",
+          "locator": "draft C2 No skilled sewing can erase return; C6 No miraculous repair",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-raw": {
+                "version": 1,
+                "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+              }
+            }
+          ],
+          "resolution": null
+        }
+      ]
+    },
+    {
+      "id": "PIL-IN-01",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft",
+        "ledger"
+      ],
+      "summary": "Three trial resale items unmapped to full ledger",
+      "locator": "draft C5 three first items; ledger P2 and inventory",
+      "disposition": "resolved",
+      "audit_origin": {
+        "audit-raw": {
+          "version": 1,
+          "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Separate three-item March simulation added in ledger-final; final C5 distinguishes it, C8 cash changed; original draft/ledger defects retained historically",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "f6b160d0609634750193495d38cd89f07de6f65b20787cef5f011df1e6a0034a"
+          },
+          "native-ledger-check": {
+            "version": 1,
+            "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7"
+          },
+          "final-integrity-prose": {
+            "version": 1,
+            "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+          },
+          "revision-note": {
+            "version": 1,
+            "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "PIL-IN-01",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft",
+            "ledger"
+          ],
+          "summary": "Three trial resale items unmapped to full ledger",
+          "locator": "draft C5 three first items; ledger P2 and inventory",
+          "disposition": "acknowledged",
+          "audit_origin": {
+            "audit-raw": {
+              "version": 1,
+              "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+            }
+          },
+          "resolution": null
+        }
+      ]
+    },
+    {
+      "id": "PIL-IN-02",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft",
+        "ledger"
+      ],
+      "summary": "Monthly reserve support not established by aggregate personal spending",
+      "locator": "draft C4 end-March and C8 evenly withdrawn; ledger closing",
+      "disposition": "resolved",
+      "audit_origin": {
+        "audit-raw": {
+          "version": 1,
+          "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Final removes end-March cutoff and draw smoothness; only supported quarterly comparison and whole-period reserve remain",
+        "evidence": {
+          "final-integrity": {
+            "version": 1,
+            "sha256": "f6b160d0609634750193495d38cd89f07de6f65b20787cef5f011df1e6a0034a"
+          },
+          "native-ledger-check": {
+            "version": 1,
+            "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7"
+          },
+          "final-integrity-prose": {
+            "version": 1,
+            "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+          },
+          "revision-note": {
+            "version": 1,
+            "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "PIL-IN-02",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft",
+            "ledger"
+          ],
+          "summary": "Monthly reserve support not established by aggregate personal spending",
+          "locator": "draft C4 end-March and C8 evenly withdrawn; ledger closing",
+          "disposition": "acknowledged",
+          "audit_origin": {
+            "audit-raw": {
+              "version": 1,
+              "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+            }
+          },
+          "resolution": null
+        }
+      ]
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
@@ -656,8 +1349,8 @@
     "reserved_seconds": 450
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "Complete draft frozen; independent reading begins"
+    "stage": "human_acceptance",
+    "reason": "Internal G1-G4 ready; user has not yet reviewed this final version; stop for G5"
   },
   "changes": [
     {

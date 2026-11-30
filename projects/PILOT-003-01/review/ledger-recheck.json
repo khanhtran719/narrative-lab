@@ -1,0 +1,217 @@
+{
+  "input": "ledger-v2.json",
+  "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8",
+  "simulation": true,
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "savings split",
+      "computed": "60",
+      "declared": "60",
+      "pass": true
+    },
+    {
+      "check": "setup cash",
+      "computed": "14",
+      "declared": "14",
+      "pass": true
+    },
+    {
+      "check": "P1 opening continuity",
+      "computed": "14",
+      "declared": "14",
+      "pass": true
+    },
+    {
+      "check": "P1 ending cash",
+      "computed": "12",
+      "declared": "12",
+      "pass": true
+    },
+    {
+      "check": "P2 opening continuity",
+      "computed": "12",
+      "declared": "12",
+      "pass": true
+    },
+    {
+      "check": "P2 ending cash",
+      "computed": "20.30",
+      "declared": "20.3",
+      "pass": true
+    },
+    {
+      "check": "P3 opening continuity",
+      "computed": "20.3",
+      "declared": "20.3",
+      "pass": true
+    },
+    {
+      "check": "P3 ending cash",
+      "computed": "20.3",
+      "declared": "20.3",
+      "pass": true
+    },
+    {
+      "check": "P4 opening continuity",
+      "computed": "20.3",
+      "declared": "20.3",
+      "pass": true
+    },
+    {
+      "check": "P4 ending cash",
+      "computed": "25.3",
+      "declared": "25.3",
+      "pass": true
+    },
+    {
+      "check": "P5 opening continuity",
+      "computed": "25.3",
+      "declared": "25.3",
+      "pass": true
+    },
+    {
+      "check": "P5 ending cash",
+      "computed": "18.3",
+      "declared": "18.3",
+      "pass": true
+    },
+    {
+      "check": "service total",
+      "computed": "234",
+      "declared": "234",
+      "pass": true
+    },
+    {
+      "check": "goods total",
+      "computed": "5.9",
+      "declared": "5.9",
+      "pass": true
+    },
+    {
+      "check": "operating cost",
+      "computed": "146",
+      "declared": "146",
+      "pass": true
+    },
+    {
+      "check": "three trial units sold/no remainder",
+      "computed": "0",
+      "declared": "0",
+      "pass": true
+    },
+    {
+      "check": "trial net",
+      "computed": "0.30",
+      "declared": "0.3",
+      "pass": true
+    },
+    {
+      "check": "P2 trial receipts",
+      "computed": "0.9",
+      "declared": "0.9",
+      "pass": true
+    },
+    {
+      "check": "P2 trial purchase",
+      "computed": "0.45",
+      "declared": "0.45",
+      "pass": true
+    },
+    {
+      "check": "P2 trial material",
+      "computed": "0.15",
+      "declared": "0.15",
+      "pass": true
+    },
+    {
+      "check": "forty unit reconciliation",
+      "computed": "40",
+      "declared": "40",
+      "pass": true
+    },
+    {
+      "check": "forty lot receipts",
+      "computed": "5",
+      "declared": "5",
+      "pass": true
+    },
+    {
+      "check": "forty lot cash loss",
+      "computed": "2",
+      "declared": "2",
+      "pass": true
+    },
+    {
+      "check": "all owned goods receipts",
+      "computed": "5.9",
+      "declared": "5.9",
+      "pass": true
+    },
+    {
+      "check": "all owned goods outlay",
+      "computed": "7.60",
+      "declared": "7.60",
+      "pass": true
+    },
+    {
+      "check": "P3 inventory at purchase cost",
+      "computed": "4.20",
+      "declared": "4.2",
+      "pass": true
+    },
+    {
+      "check": "P4 inventory exhausted",
+      "computed": "0",
+      "declared": "0",
+      "pass": true
+    },
+    {
+      "check": "cash operating surplus before setup/equipment/owner labor",
+      "computed": "86.30",
+      "declared": "86.3",
+      "pass": true
+    },
+    {
+      "check": "whole journey closing cash",
+      "computed": "18.30",
+      "declared": "18.3",
+      "pass": true
+    },
+    {
+      "check": "last period closing cash",
+      "computed": "18.3",
+      "declared": "18.3",
+      "pass": true
+    },
+    {
+      "check": "cash increase since setup",
+      "computed": "4.3",
+      "declared": "4.3",
+      "pass": true
+    },
+    {
+      "check": "equipment historical cost",
+      "computed": "20",
+      "declared": "20",
+      "pass": true
+    },
+    {
+      "check": "owner withdrawals",
+      "computed": "78",
+      "declared": "78",
+      "pass": true
+    },
+    {
+      "check": "personal reserve whole period",
+      "computed": "17",
+      "declared": "17",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Native arithmetic only; author implementation, independent auditor checked predecessor by hand",
+    "No monthly personal reserve or daily business liquidity established",
+    "No real prices, economic profit, depreciation, source truth, legal compliance or human outcome verified"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "checked_by": "author/coordinator",
+  "independent": false,
+  "scope": "Current final script and native ledger only, predecessors retained for traceability",
+  "result": "PASS_IN_SCOPE",
+  "targets": {
+    "brief": {
+      "version": 3,
+      "sha256": "dd84e5c8bd005b4719abc1e1ae1a16a2cf25cba41a8c1592cc0d70bd0e2226a7"
+    },
+    "brief-note": {
+      "version": 1,
+      "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "8063f45740482ea8781ea798a94d7119db28cbd25f2ddcb160013f393da8910e"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "744c1fa626bea088858c6d7dd15c4b05ef66a0d082ded92525baee014ad58725"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "0c9262fc9938cfe56e5339f2bb1f838096b8a8b1c814c8c9058dd3592491a258"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "c65f9fd6d5e46cf886887ac3eb83a21fcb9347e44b36ce857e20bc91c8dcd93d"
+    },
+    "ledger-final": {
+      "version": 1,
+      "sha256": "2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+    },
+    "revision-note": {
+      "version": 1,
+      "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+    },
+    "critic-raw": {
+      "version": 1,
+      "sha256": "8f1d9587532282f342f0c11d129cffad6c83f028523b2150e4d9393008ea61ca"
+    },
+    "audit-raw": {
+      "version": 1,
+      "sha256": "6b4df8bb90421a70c5f64a7fa6b3261a5e44915ca672947e5fceb691b55a7c08"
+    },
+    "native-ledger-check": {
+      "version": 1,
+      "sha256": "1432a344735c8b861efa40c158f410c3c51fd813cb50852b17d7c4a65bc07fe7"
+    },
+    "final-integrity-prose": {
+      "version": 1,
+      "sha256": "12a755493facf2f53a0d9df72bfd6c24d03f42e2eba8007bc32c7a6919ede287"
+    }
+  },
+  "successor_relationship": {
+    "delivery_script": "final",
+    "historical_reviewed_script": "draft",
+    "delivery_ledger": "ledger-final",
+    "historical_audited_ledger": "ledger"
+  },
+  "details": {
+    "rechecks": "Author read whole final and exact diff; native Decimal computation with 34 equalities PASS, negative control FAIL as expected; final claims mapped to new and preserved original ledgers; scoped S5/S6/S8 source reread",
+    "claims": "PIL-IN-01 repaired by explicit separate March trial; cash changes to18.3. PIL-IN-02 monthly cutoff/smoothness removed. Withdrawal/capital/reserve/equipment boundaries and chronology checked. No confirmed critical or material HOLD remaining in checked final",
+    "limits": "Self-recheck after independent draft critique/audit. No practitioner/human listening, market prices, daily liquidity, monthly personal-spending history, legal full compliance or economic-profit verification."
+  },
+  "duration": {
+    "method": "len(UTF8_text.split()) including headings and fiction note",
+    "units": 6499,
+    "units_per_minute": [
+      200,
+      240
+    ],
+    "measured": false
+  }
+}

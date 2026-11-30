@@ -1,0 +1,12 @@
+{
+  "description": "Alter closing business cash by +1 in temporary copy; original unchanged",
+  "expected": "FAIL / exit1",
+  "actual_result": "FAIL",
+  "exit_code": 1,
+  "failed_checks": [
+    "whole journey closing cash",
+    "last period closing cash",
+    "cash increase since setup"
+  ],
+  "scope": "Negative control for this numerical worksheet, not general helper validation"
+}
