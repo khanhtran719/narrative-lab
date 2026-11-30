@@ -26,3 +26,7 @@ The user has authorized Foundation & Orchestration Engineering on baseline `7539
 ## Current authorization — Phase 03.2
 
 The user subsequently authorized “Hoàn thành phase 03.2 luôn đi”. Phase 03.2 implements **S3 Editorial & S4 Integrity Engineering** on `026da1b1d7df1d8535fa00192732b2760ad024fb`; the 03.1 stop above is historical. Use the two experimental repository-local skills linked from [studio](studio/README.md). No production admission, global install/config changes, S1/S2 implementation, new flagship or automatic Phase 03.3. Preserve baseline artifacts; this scoped entrypoint append and studio navigation updates are the only historical document exceptions. Stop after 03.2 verification and handover.
+
+## Current authorization — complete Phase 03
+
+The user authorized completing all remaining Phase 03 and reviewing it together. On baseline `d6d6ca636342ec71f3997b2fa7202ae25d2ed7a0`, implement experimental repo-local S1/S2, integrate existing S3/S4/foundation, and complete one end-to-end pilot per [completion plan](docs/phase-03-completion-plan.md). Earlier phase stops are historical. Preserve baseline artifacts except scoped entrypoint/navigation additions and evidenced runtime fixes as new commits. No production admission/global install/push/media/services or automatic Phase 04. Internal G1–G4 are not user approval requests; G5 requires actual human acceptance of the final version.

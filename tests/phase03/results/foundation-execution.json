@@ -1,0 +1,34 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 375.305299834,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "studio/contracts.md": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "studio/foundation.py": "78a6b425e0b87772eff4cf8e72d927231014715b01cb5a546c8b3eee391c8553",
+    "tests/foundation/test_state.py": "011bc2076257d7158eb945d9838c18af56c1642946e9f62c95ebc1edae44261a",
+    "tests/foundation/test_hardening.py": "e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a"
+  },
+  "prompt_sha256": "9571c8ffec08747c48f1194c3938ca9c9a9d050318847e9589dc2ca96ee1efb2",
+  "execution_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22c60-524b-7c61-84d1-db6338ca084f"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 53120,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 43837,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "31f0b360168fb79070473702242b02d32e3d0962830b69fad95e5c8a7d6e4466",
+  "input_delivery": "Complete files embedded, no oracle; no tools permitted",
+  "serving_model": "not independently established"
+}

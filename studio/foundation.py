@@ -2,6 +2,7 @@
 """Local contract checks, not an autonomous writer or an authenticity authority."""
 import argparse
 import copy
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -37,6 +38,9 @@ def safe_path(root, name):
     base = Path(root).resolve()
     result = (base / p).resolve()
     need(result != base and base in result.parents, 'path escapes project: ' + name)
+    need('.git' not in result.relative_to(base).parts, 'resolved artifact inside .git')
+    git_root = (base / '.git').resolve()
+    need(result != git_root and git_root not in result.parents, 'artifact aliases git metadata')
     return result
 
 
@@ -137,6 +141,14 @@ def context_for(role, whole_script=None):
 def initialize(root, project_id, topic, mode='live', genre='primary', duration=None,
                profile='standard', geography=None, period=None):
     root = Path(root)
+    root.mkdir(parents=True, exist_ok=True)
+    with state_lock(root):
+        return _initialize_locked(root, project_id, topic, mode, genre, duration,
+                                  profile, geography, period)
+
+
+def _initialize_locked(root, project_id, topic, mode, genre, duration,
+                       profile, geography, period):
     duration_supplied = duration is not None
     duration = 30 if duration is None else duration
     need(profile in PROFILES and mode in {'live', 'synthetic'}, 'invalid profile/mode')
@@ -180,6 +192,8 @@ def register(s, root, key, path, kind, owner, status='READY', dependencies=None,
     p = safe_path(root, path)
     need(p.is_file() and p.stat().st_size > 0, 'missing/empty artifact: ' + path)
     need(p.name not in {'project-state.json', '.foundation.lock'}, 'reserved state path')
+    need(not (kind == 'script' and any(t['role'] == 'A2' and key in t['outputs']
+             for t in s['tasks'].values())), 'critic cannot produce canon')
     old = s['artifacts'].get(key)
     for name, a in s['artifacts'].items():
         for record in [a] + a.get('history', []):
@@ -229,6 +243,7 @@ def validate_task(s, root, task):
               'writes', 'outputs', 'acceptance_criteria', 'limit_seconds', 'stop_conditions',
               'failure_behavior', 'escalation']:
         need(k in task, 'missing task field: ' + k)
+    need(text_value(task['id']), 'task id must be nonempty string')
     need(task['project_id'] == s['project_id'] and task['role'] in {'A0', 'A1', 'A2', 'A3'}, 'task identity/role')
     need(all(task[k] for k in ['id','actor','purpose','acceptance_criteria','stop_conditions','failure_behavior','escalation']), 'empty task contract')
     need(targets_current(s, root, task['inputs']), 'task inputs stale/missing')
@@ -439,6 +454,7 @@ def add_evidence(s, root, record):
     need(record['result'] in {'PASS','HOLD','FAIL'}, 'evidence result')
     need(all(record[k] for k in ['actor_id','execution_id','scope','limitations']), 'empty evidence scope')
     need(fresh(s, root, record['report']), 'evidence report missing/stale')
+    need(s['artifacts'][record['report']]['kind'] == 'evidence', 'gate report must be evidence')
     need(targets_current(s, root, record['targets']), 'evidence target stale')
     r = copy.deepcopy(record)
     r['report_input'] = snapshots(s, [r['report']])[r['report']]
@@ -563,6 +579,9 @@ def validate(s, root):
         for key in s['artifacts']: visit(key, [])
         owners = {}
         for tid, t in s['tasks'].items():
+            need(text_value(tid) and text_value(t['id']), 'task id must be nonempty string')
+            need(not (t['role'] == 'A2' and any(s['artifacts'].get(k, {}).get('kind') == 'script'
+                     for k in t['outputs'])), 'critic cannot produce canon')
             need(t['id'] == tid and t['project_id'] == s['project_id'] and t['status'] in TASK_STATUS, 'invalid task state')
             validate_refs(s, t['inputs'])
             need(lineage_attempts(s, t) <= 2, 'too many retries in lineage')
@@ -597,6 +616,7 @@ def validate(s, root):
                      for v in list(r['targets'].values()) + [r['report_input']]), 'invalid target snapshots')
             need(all(isinstance(r[k], str) and r[k].strip() for k in ['actor_id','execution_id','scope','limitations','report']), 'invalid evidence scope')
             validate_refs(s, r['targets']); validate_refs(s, {r['report']:r['report_input']})
+            need(s['artifacts'][r['report']]['kind'] == 'evidence', 'gate report must be evidence')
             validate_details(s, r)
         review_ids = {}
         for r in s['evidence']:
@@ -696,14 +716,28 @@ def atomic_write(path, state):
         if os.path.exists(tmp): os.unlink(tmp)
 
 
-def apply(root, action, expected_revision):
-    root = Path(root);lock = root/'.foundation.lock'
+@contextmanager
+def state_lock(root):
+    lock = Path(root)/'.foundation.lock'
     try:
         fd=os.open(str(lock),os.O_CREAT|os.O_EXCL|os.O_WRONLY,0o600)
     except FileExistsError as exc:
         raise ContractError('State locked: inspect process/outcome; no automatic lock deletion') from exc
     try:
         with os.fdopen(fd,'w') as h: h.write(str(os.getpid()))
+        yield
+    finally:
+        lock.unlink()
+
+
+def apply(root, action, expected_revision):
+    root = Path(root)
+    with state_lock(root):
+        return _apply_locked(root, action, expected_revision)
+
+
+def _apply_locked(root, action, expected_revision):
+    try:
         s=load(root);need(not validate(s,root), 'invalid existing state: '+str(validate(s,root)))
         need(s['revision']==expected_revision,'stale writer revision')
         op=action['op'];a={k:v for k,v in action.items() if k!='op'}
@@ -723,8 +757,6 @@ def apply(root, action, expected_revision):
         return s
     except (KeyError, TypeError, AttributeError) as exc:
         raise ContractError('invalid action shape: ' + str(exc)) from exc
-    finally:
-        lock.unlink()
 
 
 def main():

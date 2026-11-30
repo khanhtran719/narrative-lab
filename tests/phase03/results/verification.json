@@ -1,0 +1,335 @@
+{
+  "risk": "HIGH",
+  "risk_reason": "Persistent state and evidence may falsely authorize progression or lose attempt accounting",
+  "invariants": {
+    "I1": "init/apply share mutual exclusion",
+    "I2": "persisted identity roundtrips",
+    "I3": "critic cannot create canon",
+    "I4": "gate requires evidence report",
+    "I5": "resolved artifact cannot enter git metadata"
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py",
+    "/Users/trankhanh/MyFolder/narrative-lab/tests/phase03/test_closure_hardening.py"
+  ],
+  "categories": {
+    "boundary": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    },
+    "failure": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    },
+    "authorization": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    },
+    "concurrency": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    },
+    "recovery": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    },
+    "compatibility": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    },
+    "changed-behavior": {
+      "status": "required",
+      "reason": "Current persistent contract boundary"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "closure-changed behavior",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Contract violation at changed behavior",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "closure"
+      ]
+    },
+    {
+      "id": "closure-boundary",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "boundary",
+      "failure_mode": "Contract violation at boundary",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "closure"
+      ]
+    },
+    {
+      "id": "closure-failure",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "failure",
+      "failure_mode": "Contract violation at failure",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "closure"
+      ]
+    },
+    {
+      "id": "closure-authorization",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "authorization",
+      "failure_mode": "Contract violation at authorization",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "closure"
+      ]
+    },
+    {
+      "id": "closure-concurrency",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "concurrency",
+      "failure_mode": "Contract violation at concurrency",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "closure"
+      ]
+    },
+    {
+      "id": "foundation-recovery",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "recovery",
+      "failure_mode": "Contract violation at recovery",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "foundation-compatibility",
+      "invariants": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "category": "compatibility",
+      "failure_mode": "Contract violation at compatibility",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "foundation"
+      ]
+    },
+    {
+      "id": "editorial-boundary",
+      "invariants": [
+        "I3",
+        "I4"
+      ],
+      "category": "boundary",
+      "failure_mode": "Contract violation at boundary",
+      "technique": "integration",
+      "oracle": "Schema2 documented constraints; controlled filesystem/lock schedule and requirement-derived tests, baseline RED for new fixes",
+      "check_ids": [
+        "editorial"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "closure",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/phase03",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "safe_output_patterns": [
+        "^Ran .* tests in .*s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "record_id": "5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284",
+      "attempt_id": "37d4c73c76b54e44a409398768b6373c",
+      "artifact": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/37d4c73c76b54e44a409398768b6373c/receipt.json",
+      "artifact_sha256": "0dd505e0c0e587bd591765b9daf7430f9a143c6386d9a0da3151c993f3f50bd5",
+      "attempts": [
+        {
+          "attempt_id": "37d4c73c76b54e44a409398768b6373c",
+          "intent": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/37d4c73c76b54e44a409398768b6373c/intent.json",
+          "intent_sha256": "99e1a502d2a5858a16cd77bbdc0468dd42b6f80055f0ee04ee1f99d16a73c030",
+          "artifact": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/37d4c73c76b54e44a409398768b6373c/receipt.json",
+          "artifact_sha256": "0dd505e0c0e587bd591765b9daf7430f9a143c6386d9a0da3151c993f3f50bd5",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/foundation",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "safe_output_patterns": [
+        "^Ran .* tests in .*s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "record_id": "5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284",
+      "attempt_id": "ec9445866b784e719b6beebde244efef",
+      "artifact": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/ec9445866b784e719b6beebde244efef/receipt.json",
+      "artifact_sha256": "97bafaad62bcf083f0a1a64114ede91c9dea037d3f0a6a671efa8d4e53d83361",
+      "attempts": [
+        {
+          "attempt_id": "ec9445866b784e719b6beebde244efef",
+          "intent": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/ec9445866b784e719b6beebde244efef/intent.json",
+          "intent_sha256": "730c075841b1d36d3ed15096ba7de7131e60d1f1c08c84a975fd83ce1b7aa84f",
+          "artifact": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/ec9445866b784e719b6beebde244efef/receipt.json",
+          "artifact_sha256": "97bafaad62bcf083f0a1a64114ede91c9dea037d3f0a6a671efa8d4e53d83361",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/editorial",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "safe_output_patterns": [
+        "^Ran .* tests in .*s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "timeout_seconds": 60,
+      "outcome": "COMPLETED",
+      "record_id": "5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284",
+      "attempt_id": "23d0c42ee69144fa8e5d1f551da2de31",
+      "artifact": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/23d0c42ee69144fa8e5d1f551da2de31/receipt.json",
+      "artifact_sha256": "61b61fed901cad3970f78bcda5e783e187c55dec4b205039f87e81cd7c7e02ad",
+      "attempts": [
+        {
+          "attempt_id": "23d0c42ee69144fa8e5d1f551da2de31",
+          "intent": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/23d0c42ee69144fa8e5d1f551da2de31/intent.json",
+          "intent_sha256": "b3949743d9f08acc63f3707d6747c38846fce46f97ff8fc1b13342f2e24da1b8",
+          "artifact": "check-evidence/5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284/23d0c42ee69144fa8e5d1f551da2de31/receipt.json",
+          "artifact_sha256": "61b61fed901cad3970f78bcda5e783e187c55dec4b205039f87e81cd7c7e02ad",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No production deployment",
+    "Static independent review is not runtime verification",
+    "Trusted coordinator, not malicious repository-writer defense"
+  ]
+}

@@ -1,0 +1,21 @@
+test_gate_report_requires_evidence_kind (test_closure_hardening.ClosureTests) ... ok
+test_git_directory_itself_symlinked_is_excluded (test_closure_hardening.ClosureTests) ... FAIL
+test_init_excludes_other_init_until_commit (test_closure_hardening.ClosureTests) ... ok
+test_init_respects_existing_apply_lock (test_closure_hardening.ClosureTests) ... ok
+test_new_reviewer_output_cannot_later_become_script (test_closure_hardening.ClosureTests) ... ok
+test_numeric_task_identity_rejected_before_roundtrip (test_closure_hardening.ClosureTests) ... ok
+test_resolved_git_alias_is_not_an_artifact (test_closure_hardening.ClosureTests) ... ok
+test_validation_rejects_nonstring_task_identity (test_closure_hardening.ClosureTests) ... ok
+
+======================================================================
+FAIL: test_git_directory_itself_symlinked_is_excluded (test_closure_hardening.ClosureTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/narrative-lab/tests/phase03/test_closure_hardening.py", line 85, in test_git_directory_itself_symlinked_is_excluded
+    with self.assertRaises(f.ContractError):f.register(self.s,self.root,'alias','metadata/config','other','author')
+AssertionError: ContractError not raised
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+FAILED (failures=1)

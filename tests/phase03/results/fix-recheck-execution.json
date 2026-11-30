@@ -1,0 +1,31 @@
+{
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 191.73384795799998,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "input_hashes": {
+    "studio/contracts.md": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+    "studio/foundation.py": "a6df6e6d5e974569adfeb5a7826f5e7db6dd275dfd72d996e84e5257e9bd7ef7",
+    "tests/phase03/test_closure_hardening.py": "d473b9088be5ffa9a68cb6aa263630bea85f965b0f78e1bc9148d7e43fae5897"
+  },
+  "prompt_sha256": "b523ca6a575a5b04b40fd067443af04618f21fdb4401d3e4067a5ab07120dca9",
+  "execution_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22c79-4b22-7562-b235-12b7be268585"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 44916,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 26737,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "a5a0701932b8098f2d06ae1365a8b402b1efae6477d63b653e5bdd8dedca6f5c"
+}

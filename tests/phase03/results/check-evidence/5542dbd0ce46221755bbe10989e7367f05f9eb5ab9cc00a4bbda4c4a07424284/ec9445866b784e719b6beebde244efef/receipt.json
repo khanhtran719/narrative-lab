@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "record_id": "5542dbd0ce46221755bbe10989e7367f05f9eb5ab9cc00a4bbda4c4a07424284",
+  "check_id": "foundation",
+  "attempt_id": "ec9445866b784e719b6beebde244efef",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/foundation",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+  "started": "2026-11-30T12:48:48.762658+00:00",
+  "finished": "2026-11-30T12:48:49.730302+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py": "776b0439a0f6b4bf7d47576ca8f846f9864af29ae592c847ecb45bfb8788dc98",
+    "/Users/trankhanh/MyFolder/narrative-lab/tests/phase03/test_closure_hardening.py": "d14d9074db6cdb086fa286646058ed707da0018767b141259eb3448bee79d66a"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "Ran 62 tests in 0.894s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 65
+}
