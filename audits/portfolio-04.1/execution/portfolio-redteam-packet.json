@@ -1,0 +1,148 @@
+{
+  "task": "portfolio-redteam",
+  "audit_snapshot": "audit-draft-frozen.json",
+  "sources": [
+    {
+      "path": "audits/portfolio-04.1/corpus-inventory.md",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "1f6340609bf8d5bd7d29c8387784ab673a3bb5bc5a9088d05f4e8bc150fb6ee2"
+    },
+    {
+      "path": "audits/portfolio-04.1/comparative-analysis.md",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "3cc3f43a2591eee0c0ece3f2c4c7767bd81602f05ef262d0713193d9fc9affa7"
+    },
+    {
+      "path": "audits/portfolio-04.1/voice-analysis.md",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "a3af7ea45d363eb319ace5ffaee3e30da041db2ede108b42448d48650ecedd77"
+    },
+    {
+      "path": "audits/portfolio-04.1/root-cause-analysis.md",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "aed93db2b9114d8a9a64175ae4cd41e35b98d464277b22b823bae07adee525b6"
+    },
+    {
+      "path": "audits/portfolio-04.1/improvement-proposal.md",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "60a5304622a1c3eaeeecd86785b75d8089825f4f98adb898c6f07dc7365b6b01"
+    },
+    {
+      "path": "audits/portfolio-04.1/validation-plan.md",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "4de81965207af35997673a52e67ce48140f5c5dd6f5fd231bfd44197a63b7c8d"
+    },
+    {
+      "path": "audits/portfolio-04.1/portfolio-index.json",
+      "section": "FULL",
+      "reason": "frozen audit claims and proposed changes",
+      "required": true,
+      "sha256": "d5a81e0d5385f25827e7351271b640e72a92e69d70d7611c4a12e7d134c89284"
+    },
+    {
+      "path": "projects/FLAGSHIP-001/final-script.md",
+      "section": "L79-113;L145-165",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018"
+    },
+    {
+      "path": "projects/FLAGSHIP-002/final-script.md",
+      "section": "L5-19;L133-147",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff"
+    },
+    {
+      "path": "projects/FLAGSHIP-003-V2/final-script.md",
+      "section": "L157-175",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6"
+    },
+    {
+      "path": "projects/FLAGSHIP-004/final-script.md",
+      "section": "L103-119;L245-305",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "4dee1a3785e42977195cc01afc273f540dcc04b41756f636e15ada251ac0915d"
+    },
+    {
+      "path": "projects/PILOT-003-01/final-script.md",
+      "section": "L235-247;L343-373",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+    },
+    {
+      "path": "projects/FLAGSHIP-005/final-script.md",
+      "section": "L157-171;L273-309;L405-437",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+    },
+    {
+      "path": "projects/FLAGSHIP-006/final-script.md",
+      "section": "L331-365",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+    },
+    {
+      "path": "projects/FLAGSHIP-007/final-script.md",
+      "section": "L303-329;L381-439",
+      "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+      "required": true,
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+    },
+    {
+      "path": "KinhTeQuanPho.Script.csv",
+      "section": "CSV729–769",
+      "reason": "completed-decision ending counterexample",
+      "required": true,
+      "sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af"
+    },
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "section": "[(8, 22)]",
+      "reason": "scope and causal inference comparison",
+      "required": true,
+      "sha256": "1b4568c52669cf467d9f1847e8eb39ac4f5608fbd5fc47d8c182ee20081da36d"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "[(8, 28)]",
+      "reason": "scope and causal inference comparison",
+      "required": true,
+      "sha256": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31"
+    },
+    {
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "section": "[(28, 74)]",
+      "reason": "scope and causal inference comparison",
+      "required": true,
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042"
+    }
+  ],
+  "packet_sha256": "661001bb8bd57b9d64cb42569976fb423c66c61d95b416950dc6d5a0f521f215",
+  "packet_chars": 125775,
+  "packet_storage": "ephemeral local only; includes restricted Gold excerpts; no commit",
+  "scope": "Full selected audit docs, sampled actual passages, selected standards. NOT full-corpus independent review.",
+  "excluded": [
+    "full narrative-fingerprints.json",
+    "full historical scripts",
+    "historical reviewer scores"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "task_id": "portfolio-redteam",
+  "attempt": 1,
+  "execution_receipt": "portfolio-redteam-execution.json",
+  "stderr_sha256": "4bf04a40fcae0162c90172889f68dbd1d2d7f3e890a63520de234b54f81424aa",
+  "failure_stage": "CLI bootstrap, before AI execution ID or output",
+  "observed_error": "failed to initialize in-process app-server client: Operation not permitted (os error 1); unable to open memories_1.sqlite",
+  "independent_review_returned": false,
+  "acceptance_issued": false,
+  "retry": "NOT RUN: all 1800 seconds reserved; no budget reset or second dispatch",
+  "raw_stderr_storage": "ephemeral local, not committed"
+}

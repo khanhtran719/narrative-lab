@@ -1,0 +1,20 @@
+{
+  "task_id": "portfolio-redteam",
+  "attempt": 1,
+  "execution_id": null,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "serving_model_attestation": null,
+  "exit_code": 1,
+  "timed_out": false,
+  "process_elapsed_seconds": 0.575,
+  "usage": null,
+  "packet_sha256": "661001bb8bd57b9d64cb42569976fb423c66c61d95b416950dc6d5a0f521f215",
+  "output_sha256": null,
+  "errors": [],
+  "raw_runtime_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_runtime_log_storage": "ephemeral local; not committed; report and normalized receipt retained",
+  "review_type": "fresh AI context; not human; not blind",
+  "foundation_guard": "add_task and start succeeded before Popen; state remains RUNNING until coordinator acceptance"
+}

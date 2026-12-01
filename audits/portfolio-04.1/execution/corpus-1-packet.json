@@ -1,0 +1,98 @@
+{
+  "task": "corpus-1",
+  "sources": [
+    {
+      "path": "projects/FLAGSHIP-001/final-script.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+      "lines": 165,
+      "bytes": 23198
+    },
+    {
+      "path": "projects/FLAGSHIP-001/topic-brief.md",
+      "sha256": "ca4fd0212b38d466c93bcf38e8c020b76b7435cf60062fb4d20de77fb6f844fd",
+      "lines": 49,
+      "bytes": 5707
+    },
+    {
+      "path": "projects/FLAGSHIP-001/chapter-outline.md",
+      "sha256": "8e986b8ea82c83c5615c9634687449612bd4a6b684e2dc1e4d621f2180603254",
+      "lines": 12,
+      "bytes": 1886
+    },
+    {
+      "path": "projects/FLAGSHIP-001/editorial-review.md",
+      "sha256": "154071aeb3f0a3688ef21a97cb9945179ce856a056c87b55023f6709df2360c8",
+      "lines": 74,
+      "bytes": 19190
+    },
+    {
+      "path": "projects/FLAGSHIP-001/revision-log.md",
+      "sha256": "6d106d279cfc42fb771a4d33a72079df8c944c9e65531701bfb108a39bf7dff6",
+      "lines": 115,
+      "bytes": 16767
+    },
+    {
+      "path": "projects/FLAGSHIP-002/final-script.md",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff",
+      "lines": 147,
+      "bytes": 21960
+    },
+    {
+      "path": "projects/FLAGSHIP-002/topic-brief.md",
+      "sha256": "691553fef76cb3e7a3dc323fe2eed80d14f2d20cd2afc0357f482c65d97a22f5",
+      "lines": 41,
+      "bytes": 7715
+    },
+    {
+      "path": "projects/FLAGSHIP-002/chapter-outline.md",
+      "sha256": "0bdbd8b554242b82b73e7be5edb1a70273d6305375908d4f25d9f0f1706dfec4",
+      "lines": 65,
+      "bytes": 11028
+    },
+    {
+      "path": "projects/FLAGSHIP-002/editorial-review.md",
+      "sha256": "090685191b70bb2ad9b3cad70434c7ec6db3e7b5968b2ab561bebcf002e8659b",
+      "lines": 55,
+      "bytes": 10060
+    },
+    {
+      "path": "projects/FLAGSHIP-002/revision-log.md",
+      "sha256": "255fd6622f9169d5dc97a583948f60fe89d1bedffb066bceb07ef6218951ffc4",
+      "lines": 47,
+      "bytes": 7801
+    },
+    {
+      "path": "projects/FLAGSHIP-003/final-script.md",
+      "sha256": "8b6000734bdfb170d7b927062850fb90880829798349904d452460805b7133fa",
+      "lines": 121,
+      "bytes": 31396
+    },
+    {
+      "path": "projects/FLAGSHIP-003/brief.md",
+      "sha256": "2d246b16fc186d20d586e32e111505298ccbd38c4040f7e8d4a45064b9bd2f06",
+      "lines": 17,
+      "bytes": 3386
+    },
+    {
+      "path": "projects/FLAGSHIP-003/story-outline.md",
+      "sha256": "9e2380ae2a8cea10cbecafcdc89e142f30a6a92ac1598d64c09180c1fb47d4b2",
+      "lines": 17,
+      "bytes": 3163
+    },
+    {
+      "path": "projects/FLAGSHIP-003/editorial-review.md",
+      "sha256": "b340ca34db617331e1d5b3fb50c790c6ed0392163285403370b1ee73f677f807",
+      "lines": 162,
+      "bytes": 24364
+    },
+    {
+      "path": "projects/FLAGSHIP-003/revision-log.md",
+      "sha256": "2db2ee21f27d6a0fee2fad92b1382f22476214c9f05bb342860ce78a165ec635",
+      "lines": 34,
+      "bytes": 6890
+    }
+  ],
+  "packet_sha256": "2a0a130692f0805dfa89b995d55010da5ef628ccc77f24e28d8a3731741116c7",
+  "packet_location": "ephemeral local /private/tmp; not committed",
+  "scope": "full actual scripts + briefs, then available outline/review/revision notes; informed comparative analysis, not blind review"
+}

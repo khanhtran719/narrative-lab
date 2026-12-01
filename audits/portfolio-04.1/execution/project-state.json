@@ -1,0 +1,1089 @@
+{
+  "schema_version": 2,
+  "project_id": "PORTFOLIO-04.1",
+  "mode": "live",
+  "revision": 23,
+  "profile": "deep",
+  "stage": "intake",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Portfolio editorial audit; no new script",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "default"
+    },
+    "geography": {
+      "value": null,
+      "origin": "decision-needed"
+    },
+    "period": {
+      "value": null,
+      "origin": "decision-needed"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [
+      "Chốt địa phương/thời kỳ trước factual legal claims"
+    ],
+    "assumptions": [
+      "Defaults có thể đổi; chưa research hoặc viết script"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 1,
+      "sha256": "aa2651ff6c718d8446195da95a035e5aaaf92892a3982b0f39d6395381bfc548",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus": {
+      "path": "corpus-manifest.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus-1-packet": {
+      "path": "corpus-1-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "12c5894bff88ceeb3b6ebf66b5ea33c8f2d2350a1c062dfa816aded11f1e76e5",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus-2-packet": {
+      "path": "corpus-2-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "93d5350c83eff1984252f1a3b4717f4a63b980deafd4c849717ddf86f90cab80",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus-3-packet": {
+      "path": "corpus-3-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7a66202d025135dac89188d78ce17d04fc3bdad66f0e115c4a8e9c96eee80fdf",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus-1-execution": {
+      "path": "corpus-1-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "cfba3c8c0ee8309aaa5176ee9a19f744f80971c149aa3c9f554232ba451bc30a",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus-2-execution": {
+      "path": "corpus-2-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "0c4f53f36915deb2b837a7703bd07c63732e105457fb805617fbe802b08fac79",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "corpus-3-execution": {
+      "path": "corpus-3-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "72dde245251e222c3e80398cb28f8655a8297ce248f5dd8827050388e9c82288",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-draft": {
+      "path": "audit-draft-frozen.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "96f1f51da127ebfac50a5f812785d44cbfab8c43fc4f486c1c59891a219182ee",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "redteam-packet": {
+      "path": "portfolio-redteam-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d8b9532dbd6781cb39a69c6be75d075130f1dd6c112053b9e94ae6201c303b9a",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "portfolio-redteam-execution": {
+      "path": "portfolio-redteam-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f1476ecefb8350051908021bf7cb3737e1300fe913c558b30037d304cc526901",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "portfolio-redteam-reconciliation": {
+      "path": "portfolio-redteam-reconciliation.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b0ebb08726bfbf7fbf7aadb7031bbf219261b9b5424fd75eda0592bc916482a7",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {
+    "corpus-1": {
+      "id": "corpus-1",
+      "project_id": "PORTFOLIO-04.1",
+      "purpose": "Read full actual corpus subset and produce evidence-bound fingerprints",
+      "role": "A1",
+      "actor": "generic-corpus-1",
+      "inputs": {
+        "corpus": {
+          "version": 1,
+          "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+        },
+        "corpus-1-packet": {
+          "version": 1,
+          "sha256": "12c5894bff88ceeb3b6ebf66b5ea33c8f2d2350a1c062dfa816aded11f1e76e5"
+        }
+      },
+      "context": [
+        {
+          "path": "projects/FLAGSHIP-001/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018"
+        },
+        {
+          "path": "projects/FLAGSHIP-001/topic-brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "ca4fd0212b38d466c93bcf38e8c020b76b7435cf60062fb4d20de77fb6f844fd"
+        },
+        {
+          "path": "projects/FLAGSHIP-001/chapter-outline.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "8e986b8ea82c83c5615c9634687449612bd4a6b684e2dc1e4d621f2180603254"
+        },
+        {
+          "path": "projects/FLAGSHIP-001/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "154071aeb3f0a3688ef21a97cb9945179ce856a056c87b55023f6709df2360c8"
+        },
+        {
+          "path": "projects/FLAGSHIP-001/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "6d106d279cfc42fb771a4d33a72079df8c944c9e65531701bfb108a39bf7dff6"
+        },
+        {
+          "path": "projects/FLAGSHIP-002/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff"
+        },
+        {
+          "path": "projects/FLAGSHIP-002/topic-brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "691553fef76cb3e7a3dc323fe2eed80d14f2d20cd2afc0357f482c65d97a22f5"
+        },
+        {
+          "path": "projects/FLAGSHIP-002/chapter-outline.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "0bdbd8b554242b82b73e7be5edb1a70273d6305375908d4f25d9f0f1706dfec4"
+        },
+        {
+          "path": "projects/FLAGSHIP-002/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "090685191b70bb2ad9b3cad70434c7ec6db3e7b5968b2ab561bebcf002e8659b"
+        },
+        {
+          "path": "projects/FLAGSHIP-002/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "255fd6622f9169d5dc97a583948f60fe89d1bedffb066bceb07ef6218951ffc4"
+        },
+        {
+          "path": "projects/FLAGSHIP-003/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "8b6000734bdfb170d7b927062850fb90880829798349904d452460805b7133fa"
+        },
+        {
+          "path": "projects/FLAGSHIP-003/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "2d246b16fc186d20d586e32e111505298ccbd38c4040f7e8d4a45064b9bd2f06"
+        },
+        {
+          "path": "projects/FLAGSHIP-003/story-outline.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "9e2380ae2a8cea10cbecafcdc89e142f30a6a92ac1598d64c09180c1fb47d4b2"
+        },
+        {
+          "path": "projects/FLAGSHIP-003/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "b340ca34db617331e1d5b3fb50c790c6ed0392163285403370b1ee73f677f807"
+        },
+        {
+          "path": "projects/FLAGSHIP-003/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "2db2ee21f27d6a0fee2fad92b1382f22476214c9f05bb342860ce78a165ec635"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "corpus-1-raw"
+      ],
+      "outputs": [
+        "corpus-1-raw"
+      ],
+      "acceptance_criteria": [
+        "Full actual read declared with hash/ranges; fingerprints and counterevidence with script locators; no unsupported causal or audience claims"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second deadline",
+        "missing or truncated actual input"
+      ],
+      "failure_behavior": "Preserve partial output and gaps",
+      "escalation": "Report input/runtime blocker to coordinator",
+      "status": "FAILED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 1,
+              "sha256": "aa2651ff6c718d8446195da95a035e5aaaf92892a3982b0f39d6395381bfc548"
+            },
+            "corpus": {
+              "version": 1,
+              "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+            },
+            "corpus-1-packet": {
+              "version": 1,
+              "sha256": "12c5894bff88ceeb3b6ebf66b5ea33c8f2d2350a1c062dfa816aded11f1e76e5"
+            },
+            "corpus-2-packet": {
+              "version": 1,
+              "sha256": "93d5350c83eff1984252f1a3b4717f4a63b980deafd4c849717ddf86f90cab80"
+            },
+            "corpus-3-packet": {
+              "version": 1,
+              "sha256": "7a66202d025135dac89188d78ce17d04fc3bdad66f0e115c4a8e9c96eee80fdf"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "Process launched under reservation; timeout at 450s; no final deliverable. Tool traces show broader corpus reads than intended, but no completion claim is accepted.",
+            "gaps": [
+              "No returned fingerprints/read-completion report"
+            ],
+            "unresolved": [],
+            "next_action": "Coordinator reads corpus directly; do not retry; reserve remaining 450s for red-team",
+            "evidence": [
+              "corpus-1-execution"
+            ],
+            "evidence_inputs": {
+              "corpus-1-execution": {
+                "version": 1,
+                "sha256": "cfba3c8c0ee8309aaa5176ee9a19f744f80971c149aa3c9f554232ba451bc30a"
+              }
+            },
+            "actual_outputs": {}
+          }
+        }
+      ],
+      "output": {
+        "status": "FAILED",
+        "scope": "Process launched under reservation; timeout at 450s; no final deliverable. Tool traces show broader corpus reads than intended, but no completion claim is accepted.",
+        "gaps": [
+          "No returned fingerprints/read-completion report"
+        ],
+        "unresolved": [],
+        "next_action": "Coordinator reads corpus directly; do not retry; reserve remaining 450s for red-team",
+        "evidence": [
+          "corpus-1-execution"
+        ],
+        "evidence_inputs": {
+          "corpus-1-execution": {
+            "version": 1,
+            "sha256": "cfba3c8c0ee8309aaa5176ee9a19f744f80971c149aa3c9f554232ba451bc30a"
+          }
+        },
+        "actual_outputs": {}
+      }
+    },
+    "corpus-2": {
+      "id": "corpus-2",
+      "project_id": "PORTFOLIO-04.1",
+      "purpose": "Read full actual corpus subset and produce evidence-bound fingerprints",
+      "role": "A1",
+      "actor": "generic-corpus-2",
+      "inputs": {
+        "corpus": {
+          "version": 1,
+          "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+        },
+        "corpus-2-packet": {
+          "version": 1,
+          "sha256": "93d5350c83eff1984252f1a3b4717f4a63b980deafd4c849717ddf86f90cab80"
+        }
+      },
+      "context": [
+        {
+          "path": "projects/FLAGSHIP-003-V2/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6"
+        },
+        {
+          "path": "projects/FLAGSHIP-003-V2/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "99822d224be7e9d8e7d7b2021a5d5043b5de2b6deec75c895fa489e6b9e65b33"
+        },
+        {
+          "path": "projects/FLAGSHIP-003-V2/story-outline.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "7d493518570e59aa9b08ffc8f04cf015b598f9a233dfcb7e067daef28d0ec10d"
+        },
+        {
+          "path": "projects/FLAGSHIP-003-V2/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "d88bc40f50524674b4efe90dade151fe93b11780bce4eea38b37cae7063526ec"
+        },
+        {
+          "path": "projects/FLAGSHIP-003-V2/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "43bee8fbe3c13e776cf7542be86a686a188c5d8c0846f04fb32c893be68e6118"
+        },
+        {
+          "path": "projects/FLAGSHIP-004/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "4dee1a3785e42977195cc01afc273f540dcc04b41756f636e15ada251ac0915d"
+        },
+        {
+          "path": "projects/FLAGSHIP-004/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "0ab1b218a15afa4573ae7f4623cc7f12ea3f5cd8b498c20bb99a3385707f7bf4"
+        },
+        {
+          "path": "projects/FLAGSHIP-004/story-outline.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "33b3ad606d54742440e8b31b7b1337f3f90b063a7c7509ebfa2a53a3bc340f13"
+        },
+        {
+          "path": "projects/FLAGSHIP-004/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "75e2ae600f9f029dd468fb7c2ea43410d6ff5012b713fdaaa592eae112c82b66"
+        },
+        {
+          "path": "projects/FLAGSHIP-004/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "088f9f9e7eb04b64b2e2a8db8eab4489c4812cc859ceb524806cbc2dd394c5ba"
+        },
+        {
+          "path": "projects/PILOT-003-01/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+        },
+        {
+          "path": "projects/PILOT-003-01/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "4d7b0bc3452a3b78b007fcfb7f8451ec514b9eaf3119d7a55650d7395449ba39"
+        },
+        {
+          "path": "projects/PILOT-003-01/journey-design.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "92dadf812a7ad44de9659f016882fb9b92726fb80b019a5d826b4c6832684f74"
+        },
+        {
+          "path": "projects/PILOT-003-01/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "dd52ff37cba67535a43fd530cb6eaacf24c72773faef4240f6f8d025928d8ccb"
+        },
+        {
+          "path": "projects/PILOT-003-01/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "1a508b0ae4978967521d614598f7acce59f668b45b4dcf7384e5530f7f8dcfde"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "corpus-2-raw"
+      ],
+      "outputs": [
+        "corpus-2-raw"
+      ],
+      "acceptance_criteria": [
+        "Full actual read declared with hash/ranges; fingerprints and counterevidence with script locators; no unsupported causal or audience claims"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second deadline",
+        "missing or truncated actual input"
+      ],
+      "failure_behavior": "Preserve partial output and gaps",
+      "escalation": "Report input/runtime blocker to coordinator",
+      "status": "FAILED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 1,
+              "sha256": "aa2651ff6c718d8446195da95a035e5aaaf92892a3982b0f39d6395381bfc548"
+            },
+            "corpus": {
+              "version": 1,
+              "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+            },
+            "corpus-1-packet": {
+              "version": 1,
+              "sha256": "12c5894bff88ceeb3b6ebf66b5ea33c8f2d2350a1c062dfa816aded11f1e76e5"
+            },
+            "corpus-2-packet": {
+              "version": 1,
+              "sha256": "93d5350c83eff1984252f1a3b4717f4a63b980deafd4c849717ddf86f90cab80"
+            },
+            "corpus-3-packet": {
+              "version": 1,
+              "sha256": "7a66202d025135dac89188d78ce17d04fc3bdad66f0e115c4a8e9c96eee80fdf"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "Process launched under reservation; timeout at 450s; no final deliverable. Tool traces show broader corpus reads than intended, but no completion claim is accepted.",
+            "gaps": [
+              "No returned fingerprints/read-completion report"
+            ],
+            "unresolved": [],
+            "next_action": "Coordinator reads corpus directly; do not retry; reserve remaining 450s for red-team",
+            "evidence": [
+              "corpus-2-execution"
+            ],
+            "evidence_inputs": {
+              "corpus-2-execution": {
+                "version": 1,
+                "sha256": "0c4f53f36915deb2b837a7703bd07c63732e105457fb805617fbe802b08fac79"
+              }
+            },
+            "actual_outputs": {}
+          }
+        }
+      ],
+      "output": {
+        "status": "FAILED",
+        "scope": "Process launched under reservation; timeout at 450s; no final deliverable. Tool traces show broader corpus reads than intended, but no completion claim is accepted.",
+        "gaps": [
+          "No returned fingerprints/read-completion report"
+        ],
+        "unresolved": [],
+        "next_action": "Coordinator reads corpus directly; do not retry; reserve remaining 450s for red-team",
+        "evidence": [
+          "corpus-2-execution"
+        ],
+        "evidence_inputs": {
+          "corpus-2-execution": {
+            "version": 1,
+            "sha256": "0c4f53f36915deb2b837a7703bd07c63732e105457fb805617fbe802b08fac79"
+          }
+        },
+        "actual_outputs": {}
+      }
+    },
+    "corpus-3": {
+      "id": "corpus-3",
+      "project_id": "PORTFOLIO-04.1",
+      "purpose": "Read full actual corpus subset and produce evidence-bound fingerprints",
+      "role": "A1",
+      "actor": "generic-corpus-3",
+      "inputs": {
+        "corpus": {
+          "version": 1,
+          "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+        },
+        "corpus-3-packet": {
+          "version": 1,
+          "sha256": "7a66202d025135dac89188d78ce17d04fc3bdad66f0e115c4a8e9c96eee80fdf"
+        }
+      },
+      "context": [
+        {
+          "path": "projects/FLAGSHIP-005/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+        },
+        {
+          "path": "projects/FLAGSHIP-005/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "5741559646ff80d7dca30e5dcb6303c1c82e7ef93b42bc4fcd24bfe3e25d3c5c"
+        },
+        {
+          "path": "projects/FLAGSHIP-005/journey-design.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "d5dda84c2f2de9076260912c6468c16663bfead5e5446e073c3b1aedc622da21"
+        },
+        {
+          "path": "projects/FLAGSHIP-005/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "33868aa6336fbd6809f32d24bcf7367c49256bcb0c6cfb3e3cf88d1f13bcf34a"
+        },
+        {
+          "path": "projects/FLAGSHIP-006/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        },
+        {
+          "path": "projects/FLAGSHIP-006/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "b82b17f566419e0e299f3bd8942e0c96ff8f721cf05fcec5d9db49c7b97f81f0"
+        },
+        {
+          "path": "projects/FLAGSHIP-006/journey-design.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "a24ea84d7971cb9dda1fd0e5f763c9acfcb5d730666412e159bf7ede5fe817bd"
+        },
+        {
+          "path": "projects/FLAGSHIP-006/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "5e5f64a266ae1407bf24be1d18d4a49b49ab3f6515c7bea1db5069d45c3382f5"
+        },
+        {
+          "path": "projects/FLAGSHIP-006/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "7bfb94f0f9ec8c812e76077ecf80db455b03fe3416586758b00034c6e2cfe51b"
+        },
+        {
+          "path": "projects/FLAGSHIP-007/final-script.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+        },
+        {
+          "path": "projects/FLAGSHIP-007/brief.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        {
+          "path": "projects/FLAGSHIP-007/editorial-review.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "7d5fa103480fe63e76018b91e39991f9ccf3d2e3f931ae94c15b9e0a51c903c3"
+        },
+        {
+          "path": "projects/FLAGSHIP-007/revision-log.md",
+          "section": "FULL",
+          "reason": "comparative actual reading",
+          "required": true,
+          "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "corpus-3-raw"
+      ],
+      "outputs": [
+        "corpus-3-raw"
+      ],
+      "acceptance_criteria": [
+        "Full actual read declared with hash/ranges; fingerprints and counterevidence with script locators; no unsupported causal or audience claims"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second deadline",
+        "missing or truncated actual input"
+      ],
+      "failure_behavior": "Preserve partial output and gaps",
+      "escalation": "Report input/runtime blocker to coordinator",
+      "status": "FAILED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 1,
+              "sha256": "aa2651ff6c718d8446195da95a035e5aaaf92892a3982b0f39d6395381bfc548"
+            },
+            "corpus": {
+              "version": 1,
+              "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+            },
+            "corpus-1-packet": {
+              "version": 1,
+              "sha256": "12c5894bff88ceeb3b6ebf66b5ea33c8f2d2350a1c062dfa816aded11f1e76e5"
+            },
+            "corpus-2-packet": {
+              "version": 1,
+              "sha256": "93d5350c83eff1984252f1a3b4717f4a63b980deafd4c849717ddf86f90cab80"
+            },
+            "corpus-3-packet": {
+              "version": 1,
+              "sha256": "7a66202d025135dac89188d78ce17d04fc3bdad66f0e115c4a8e9c96eee80fdf"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "Process launched under reservation; timeout at 450s; no final deliverable. Tool traces show broader corpus reads than intended, but no completion claim is accepted.",
+            "gaps": [
+              "No returned fingerprints/read-completion report"
+            ],
+            "unresolved": [],
+            "next_action": "Coordinator reads corpus directly; do not retry; reserve remaining 450s for red-team",
+            "evidence": [
+              "corpus-3-execution"
+            ],
+            "evidence_inputs": {
+              "corpus-3-execution": {
+                "version": 1,
+                "sha256": "72dde245251e222c3e80398cb28f8655a8297ce248f5dd8827050388e9c82288"
+              }
+            },
+            "actual_outputs": {}
+          }
+        }
+      ],
+      "output": {
+        "status": "FAILED",
+        "scope": "Process launched under reservation; timeout at 450s; no final deliverable. Tool traces show broader corpus reads than intended, but no completion claim is accepted.",
+        "gaps": [
+          "No returned fingerprints/read-completion report"
+        ],
+        "unresolved": [],
+        "next_action": "Coordinator reads corpus directly; do not retry; reserve remaining 450s for red-team",
+        "evidence": [
+          "corpus-3-execution"
+        ],
+        "evidence_inputs": {
+          "corpus-3-execution": {
+            "version": 1,
+            "sha256": "72dde245251e222c3e80398cb28f8655a8297ce248f5dd8827050388e9c82288"
+          }
+        },
+        "actual_outputs": {}
+      }
+    },
+    "portfolio-redteam": {
+      "id": "portfolio-redteam",
+      "project_id": "PORTFOLIO-04.1",
+      "purpose": "Independent challenge of audit claims, evidence bounds, counterexamples and proposed changes; A3 evidence integrity remit, not whole-script S3",
+      "role": "A3",
+      "actor": "portfolio-redteam",
+      "inputs": {
+        "audit-draft": {
+          "version": 1,
+          "sha256": "96f1f51da127ebfac50a5f812785d44cbfab8c43fc4f486c1c59891a219182ee"
+        },
+        "redteam-packet": {
+          "version": 1,
+          "sha256": "d8b9532dbd6781cb39a69c6be75d075130f1dd6c112053b9e94ae6201c303b9a"
+        }
+      },
+      "context": [
+        {
+          "path": "audits/portfolio-04.1/corpus-inventory.md",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "1f6340609bf8d5bd7d29c8387784ab673a3bb5bc5a9088d05f4e8bc150fb6ee2"
+        },
+        {
+          "path": "audits/portfolio-04.1/comparative-analysis.md",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "3cc3f43a2591eee0c0ece3f2c4c7767bd81602f05ef262d0713193d9fc9affa7"
+        },
+        {
+          "path": "audits/portfolio-04.1/voice-analysis.md",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "a3af7ea45d363eb319ace5ffaee3e30da041db2ede108b42448d48650ecedd77"
+        },
+        {
+          "path": "audits/portfolio-04.1/root-cause-analysis.md",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "aed93db2b9114d8a9a64175ae4cd41e35b98d464277b22b823bae07adee525b6"
+        },
+        {
+          "path": "audits/portfolio-04.1/improvement-proposal.md",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "60a5304622a1c3eaeeecd86785b75d8089825f4f98adb898c6f07dc7365b6b01"
+        },
+        {
+          "path": "audits/portfolio-04.1/validation-plan.md",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "4de81965207af35997673a52e67ce48140f5c5dd6f5fd231bfd44197a63b7c8d"
+        },
+        {
+          "path": "audits/portfolio-04.1/portfolio-index.json",
+          "section": "FULL",
+          "reason": "frozen audit claims and proposed changes",
+          "required": true,
+          "sha256": "d5a81e0d5385f25827e7351271b640e72a92e69d70d7611c4a12e7d134c89284"
+        },
+        {
+          "path": "projects/FLAGSHIP-001/final-script.md",
+          "section": "L79-113;L145-165",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018"
+        },
+        {
+          "path": "projects/FLAGSHIP-002/final-script.md",
+          "section": "L5-19;L133-147",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff"
+        },
+        {
+          "path": "projects/FLAGSHIP-003-V2/final-script.md",
+          "section": "L157-175",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6"
+        },
+        {
+          "path": "projects/FLAGSHIP-004/final-script.md",
+          "section": "L103-119;L245-305",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "4dee1a3785e42977195cc01afc273f540dcc04b41756f636e15ada251ac0915d"
+        },
+        {
+          "path": "projects/PILOT-003-01/final-script.md",
+          "section": "L235-247;L343-373",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16"
+        },
+        {
+          "path": "projects/FLAGSHIP-005/final-script.md",
+          "section": "L157-171;L273-309;L405-437",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060"
+        },
+        {
+          "path": "projects/FLAGSHIP-006/final-script.md",
+          "section": "L331-365",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4"
+        },
+        {
+          "path": "projects/FLAGSHIP-007/final-script.md",
+          "section": "L303-329;L381-439",
+          "reason": "direct evidence and counterevidence for sampled audit claims; not full read",
+          "required": true,
+          "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+        },
+        {
+          "path": "KinhTeQuanPho.Script.csv",
+          "section": "CSV729–769",
+          "reason": "completed-decision ending counterexample",
+          "required": true,
+          "sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af"
+        },
+        {
+          "path": "skills/narrative-journey-writing/SKILL.md",
+          "section": "[(8, 22)]",
+          "reason": "scope and causal inference comparison",
+          "required": true,
+          "sha256": "1b4568c52669cf467d9f1847e8eb39ac4f5608fbd5fc47d8c182ee20081da36d"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "[(8, 28)]",
+          "reason": "scope and causal inference comparison",
+          "required": true,
+          "sha256": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31"
+        },
+        {
+          "path": "standards/narrative-writing-standard-v1.0.md",
+          "section": "[(28, 74)]",
+          "reason": "scope and causal inference comparison",
+          "required": true,
+          "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "portfolio-redteam-raw"
+      ],
+      "outputs": [
+        "portfolio-redteam-raw"
+      ],
+      "acceptance_criteria": [
+        "Actual supplied audit/evidence reading declared; counterevidence-based judgment and limitations; no fabricated full-corpus or causal validation"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second deadline",
+        "incomplete supplied evidence"
+      ],
+      "failure_behavior": "Return partial scoped findings, no retry",
+      "escalation": "Disclose reviewer gap; coordinator must not fabricate independence",
+      "status": "FAILED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 1,
+              "sha256": "aa2651ff6c718d8446195da95a035e5aaaf92892a3982b0f39d6395381bfc548"
+            },
+            "corpus": {
+              "version": 1,
+              "sha256": "49f7c77182111641fe48d0591c3ff3c0de692d32ca86144a7b218a2bd2c3f282"
+            },
+            "corpus-1-packet": {
+              "version": 1,
+              "sha256": "12c5894bff88ceeb3b6ebf66b5ea33c8f2d2350a1c062dfa816aded11f1e76e5"
+            },
+            "corpus-2-packet": {
+              "version": 1,
+              "sha256": "93d5350c83eff1984252f1a3b4717f4a63b980deafd4c849717ddf86f90cab80"
+            },
+            "corpus-3-packet": {
+              "version": 1,
+              "sha256": "7a66202d025135dac89188d78ce17d04fc3bdad66f0e115c4a8e9c96eee80fdf"
+            },
+            "corpus-1-execution": {
+              "version": 1,
+              "sha256": "cfba3c8c0ee8309aaa5176ee9a19f744f80971c149aa3c9f554232ba451bc30a"
+            },
+            "corpus-2-execution": {
+              "version": 1,
+              "sha256": "0c4f53f36915deb2b837a7703bd07c63732e105457fb805617fbe802b08fac79"
+            },
+            "corpus-3-execution": {
+              "version": 1,
+              "sha256": "72dde245251e222c3e80398cb28f8655a8297ce248f5dd8827050388e9c82288"
+            },
+            "audit-draft": {
+              "version": 1,
+              "sha256": "96f1f51da127ebfac50a5f812785d44cbfab8c43fc4f486c1c59891a219182ee"
+            },
+            "redteam-packet": {
+              "version": 1,
+              "sha256": "d8b9532dbd6781cb39a69c6be75d075130f1dd6c112053b9e94ae6201c303b9a"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "Task added and 450 seconds reserved before CLI launch; CLI bootstrap failed in 0.575 seconds before AI execution; no review returned. Intended scope was sampled actual evidence, not full corpus.",
+            "gaps": [
+              "No independent challenge or reviewer findings",
+              "No serving-model attestation, output, or usage telemetry"
+            ],
+            "unresolved": [
+              "Sandbox bootstrap unavailable; reservation budget exhausted"
+            ],
+            "next_action": "Complete bounded coordinator self-review and hand over with independent-review blocker; do not retry or issue acceptance.",
+            "evidence": [
+              "portfolio-redteam-execution",
+              "portfolio-redteam-reconciliation"
+            ],
+            "evidence_inputs": {
+              "portfolio-redteam-execution": {
+                "version": 1,
+                "sha256": "f1476ecefb8350051908021bf7cb3737e1300fe913c558b30037d304cc526901"
+              },
+              "portfolio-redteam-reconciliation": {
+                "version": 1,
+                "sha256": "b0ebb08726bfbf7fbf7aadb7031bbf219261b9b5424fd75eda0592bc916482a7"
+              }
+            },
+            "actual_outputs": {}
+          }
+        }
+      ],
+      "output": {
+        "status": "FAILED",
+        "scope": "Task added and 450 seconds reserved before CLI launch; CLI bootstrap failed in 0.575 seconds before AI execution; no review returned. Intended scope was sampled actual evidence, not full corpus.",
+        "gaps": [
+          "No independent challenge or reviewer findings",
+          "No serving-model attestation, output, or usage telemetry"
+        ],
+        "unresolved": [
+          "Sandbox bootstrap unavailable; reservation budget exhausted"
+        ],
+        "next_action": "Complete bounded coordinator self-review and hand over with independent-review blocker; do not retry or issue acceptance.",
+        "evidence": [
+          "portfolio-redteam-execution",
+          "portfolio-redteam-reconciliation"
+        ],
+        "evidence_inputs": {
+          "portfolio-redteam-execution": {
+            "version": 1,
+            "sha256": "f1476ecefb8350051908021bf7cb3737e1300fe913c558b30037d304cc526901"
+          },
+          "portfolio-redteam-reconciliation": {
+            "version": 1,
+            "sha256": "b0ebb08726bfbf7fbf7aadb7031bbf219261b9b5424fd75eda0592bc916482a7"
+          }
+        },
+        "actual_outputs": {}
+      }
+    }
+  },
+  "evidence": [],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 1800
+  },
+  "checkpoint": {
+    "stage": "intake",
+    "reason": "initialized; no writing capability claimed"
+  },
+  "changes": []
+}

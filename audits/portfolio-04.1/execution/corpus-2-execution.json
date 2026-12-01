@@ -1,0 +1,20 @@
+{
+  "task_id": "corpus-2",
+  "attempt": 1,
+  "execution_id": "01a22f78-8f3a-7a82-927e-3234ba3e6484",
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_service_tier": "priority",
+  "serving_model_attestation": null,
+  "exit_code": -15,
+  "timed_out": true,
+  "process_elapsed_seconds": 450.043,
+  "usage": null,
+  "packet_sha256": "c1c7e03b93650ad1971e0e6ae787099fed8782ba3314ef98ad0147cbe5521ed4",
+  "output_sha256": null,
+  "errors": [],
+  "raw_runtime_log_sha256": "04e24aa367832b63db7c46f1aa1fdea4cfdb21894a7231a2a0c2cb467034b440",
+  "raw_runtime_log_storage": "ephemeral local; not committed; report and normalized receipt retained",
+  "review_type": "fresh AI context; not human; not blind",
+  "foundation_guard": "add_task and start succeeded before Popen; state remains RUNNING until coordinator acceptance"
+}
