@@ -1,0 +1,95 @@
+--- draft-v1.md
++++ final-script.md
+@@ -50,7 +50,7 @@
+ 
+ “Vậy chốt ngày nào?”
+ 
+-Bạn xin anh giữ lại đơn đến chiều. Còn một người bạn cần gặp trước khi cây được gieo cho vụ của mình: chủ mảnh đất.
++Bạn xin anh giữ lại đơn đến chiều. Còn một người bạn cần gặp trước khi nhận cây về cho vụ của mình: chủ mảnh đất.
+ 
+ ## 2. Miếng đất nhìn ngày nắng
+ 
+@@ -164,7 +164,7 @@
+ 
+ Khu vườn đã lớn hơn khả năng làm một mình của bạn, nhưng chưa lớn hơn điều bạn tưởng mình kiểm soát được.
+ 
+-Lứa tiếp theo, bạn dành phần lớn diện tích mới cho bắp cải. Bảng tính của bạn dùng giá vừa bán. Bạn hạ xuống một chút để tự nhắc mình đừng quá lạc quan, rồi thấy vẫn ổn.
++Lứa tiếp theo, bạn dành ba nghìn mét vuông đất mới và thêm một ô nghìn mét vuông ở vườn cũ cho cùng một đợt bắp cải. Bảng tính của bạn dùng giá vừa bán. Bạn hạ xuống một chút để tự nhắc mình đừng quá lạc quan, rồi thấy vẫn ổn.
+ 
+ Bạn đã tính trường hợp giá giảm. Bạn chưa tính kỹ trường hợp giá giảm đúng lúc gần như toàn bộ phần đất mới cùng cần bán.
+ 
+@@ -202,7 +202,7 @@
+ 
+ Anh không cãi. Anh hỏi nếu vài ngày nữa bạn muốn bán thì gọi lại; giá lúc đó anh cũng chưa biết.
+ 
+-Bạn đi dọc phần ruộng mới, nhấc thử vài bắp. Cả lô đang đứng ngoài đất, nhìn bằng mắt có thể tới mười tám tấn. Sau khi loại lá và phân hạng, bạn tính có thể bán khoảng mười bốn. Tiền cây, vật tư và công chăm đã nằm trong đó từ nhiều tuần trước.
++Bạn đi dọc phần ruộng mới rồi sang ô trồng cùng đợt bên vườn cũ, nhấc thử vài bắp. Bốn nghìn mét vuông thực trồng đang đứng ngoài đất, nhìn bằng mắt có thể tới mười tám tấn. Sau khi loại lá và phân hạng, bạn tính có thể bán khoảng mười bốn. Tiền cây, vật tư và công chăm đã nằm trong đó từ nhiều tuần trước.
+ 
+ Nếu nhận lời hôm nay, sau phần chi thêm để thu và đưa hàng đi, bạn có thể lấy về khoảng chín triệu. Khoản ấy không đủ bù chi phí đã bỏ vào lứa. Bạn nhìn nó như một lời xác nhận mình đã làm lỗ.
+ 
+@@ -228,6 +228,8 @@
+ 
+ Trên một dải khác còn ít rau. Người mua cho một giá mà tiền bán dự kiến chỉ hơn một triệu, trong khi gọi người cắt và chở đi sẽ tốn gần hai triệu. Bạn vẫn cầm điện thoại định gọi, vì nhìn rau nằm đó rất khó chịu.
+ 
++Bạn hỏi thêm tiền dọn và xử lý phần rau bỏ lại. Dù có bán, phần lá và gốc trên ruộng vẫn cần người làm. Tính cả khoản chênh giữa hai cách, cắt đem bán vẫn khiến bạn phải bỏ thêm tiền.
++
+ Rồi bạn bỏ điện thoại xuống.
+ 
+ Tiền đã mất ở lứa ấy không quay lại chỉ vì bạn chi thêm để chứng minh mình đã thu hoạch hết. Bạn giữ phần tiền còn có thể giữ, thuê xử lý phần bỏ lại theo hướng dẫn kỹ thuật, không đưa rau hỏng sang cho một người mua dễ tính hơn.
+@@ -254,7 +256,9 @@
+ 
+ ## 6. Xuống chợ
+ 
+-Bạn đăng ảnh phần rau còn đạt chất lượng, ghi rõ giá và nơi nhận. Người quen chia sẻ. Tin nhắn tới nhiều hơn bạn tưởng.
++Đầu tháng Bảy, một ô bên vườn cũ mới tới tuổi thu. Nó được trồng sau lô vừa mất, không phải phần rau đã bỏ lại. Bạn lấy một ít hàng đạt chất lượng từ ô này để thử bán, phần còn lại vẫn gọi mối quen.
++
++Bạn đăng ảnh, ghi rõ giá và nơi nhận. Người quen chia sẻ. Tin nhắn tới nhiều hơn bạn tưởng.
+ 
+ Có người đặt hai ký, có người năm ký. Có người ở xa hỏi tiền gửi rồi thôi. Một chị muốn lấy mỗi tuần nhưng cần thêm cà rốt, khoai tây, hành và vài loại rau thơm. Bạn chỉ có thứ đang tới tuổi ở vườn mình.
+ 
+@@ -328,8 +332,6 @@
+ 
+ Người chủ hỏi có tiếc không. Bạn bảo có.
+ 
+-Không cần thêm một câu khôn ngoan sau đó.
+-
+ Những tháng cuối năm trôi chậm hơn mùa đầu. Bạn thu các lứa nhỏ, gọi người theo từng phần việc, giao hàng cho mối cũ. Có tuần đủ tiền chi, có tuần phải dùng khoản giữ từ lần thu trước. Các khoản đã hẹn với người làm vẫn được trả; còn tiền bạn rút về nhà thì ít đi.
+ 
+ Nhung nhận vị trí mới ở cửa hàng. Bạn tới đón vào một buổi tối, đứng ngoài nhìn cô kiểm hàng với hai người trẻ. Cô đã có một năm riêng, không chỉ một năm chờ vườn của bạn khá lên.
+@@ -342,7 +344,7 @@
+ 
+ ## 8. Phần đã hẹn
+ 
+-Huyền đến vườn vào một buổi sáng không có hàng đẹp nhất để khoe.
++Huyền đã đến vườn từ tháng Mười năm 2024, khi bạn còn đang thu xếp những lứa cuối trên mảnh sắp trả. Buổi sáng ấy không có hàng đẹp nhất để khoe.
+ 
+ Chị phụ trách thu mua cho một nhóm liên kết đang cần bổ sung một ít rau theo kế hoạch. Anh Bảy giới thiệu vì bạn có phần đất phù hợp và đã biết tách lô. Bạn tưởng chị sẽ nhìn cả vườn rồi hỏi sản lượng.
+ 
+@@ -360,21 +362,23 @@
+ 
+ Bạn chọn một phần nhỏ để thử. Phần còn lại vẫn bán cho những mối cũ, có ô đổi cây và có khoảng không trồng ngay. Vườn không còn cùng một màu và cùng một tuổi như ngày mới mở rộng.
+ 
++Ô thử xuống cây trong tháng Mười, tới tháng Giêng năm sau mới giao. Bạn đã chừa lại thời gian chuẩn bị đất, không chen nó vào chỗ cây cũ còn đứng.
++
+ Lứa đầu tiên theo thỏa thuận, Huyền loại một số thùng khỏi phần nhận. Rau không bị hỏng, nhưng cỡ và độ đồng đều chưa đúng. Bạn hỏi có thể chuyển sang một loại thấp hơn không. Chị đồng ý nhận một phần theo điều kiện khác, phần còn lại bạn liên hệ mối ngoài.
+ 
+ Bạn đã được báo trước. Lúc đứng nhìn hàng của mình bị tách ra, bạn vẫn thấy khó chịu.
+ 
+ Lần này, bạn không sửa bằng cách thuyết phục người mua rằng mình đã vất vả. Bạn ra ruộng cùng Vân trước ngày thu. Hai người so lại mẫu cỡ, chia khu vực cần làm trước. Vân đề nghị cho người mới tập trên một đoạn ngắn rồi mới chuyển ra cả ô.
+ 
+-Bạn nghe chị. Đến lượt nhận sau, hàng bị phân lại ít hơn.
++Bạn nghe chị. Lứa kế tiếp ở ô khác giao trong tháng Hai, hàng bị phân lại ít hơn.
+ 
+ Hồ sơ lô cũng trở thành một phần công việc cụ thể. Khi cây có vấn đề, bạn ghi việc đã làm, giữ thông tin vật tư và nhờ người kỹ thuật kiểm tra những điều chưa rõ. Có lần Huyền hỏi lại một lô, bạn tìm đúng phần ghi chép thay vì bảo “rau vườn tôi trồng kỹ lắm”. Những yêu cầu kiểm tra theo thỏa thuận được làm trước khi giao. Nếu chưa đủ điều kiện, lô ấy phải chờ, không lấy vẻ ngoài xanh tốt làm bằng chứng thay thế.
+ 
+ Bạn không gắn thêm chữ hữu cơ hay một dấu chứng nhận lên thùng. Những gì mình đã làm và có thể chứng minh tới đâu, bạn nói tới đó.
+ 
+-Qua vài lứa, nhóm liên kết tăng lượng nhận một chút. Không có một hợp đồng lớn mua hết cả vườn. Bạn vẫn cần anh Bảy, vẫn gọi những người đã lấy thử, vẫn có phần rau không bán được theo mức giá mình muốn. Số tiền về đều hơn ở một phần việc, còn các phần khác tiếp tục lên xuống.
+-
+-Đầu năm 2025 có một đợt giá ngoài tốt. Một người tới hỏi mua lô đã hẹn, trả cao hơn.
++Tới lứa tháng Ba, nhóm liên kết tăng lượng nhận một chút. Không có một hợp đồng lớn mua hết cả vườn. Bạn vẫn cần anh Bảy, vẫn gọi những người đã lấy thử, vẫn có phần rau không bán được theo mức giá mình muốn. Bạn biết trước lịch nhận và hạn trả của phần đã hẹn; tiền thực thu vẫn phụ thuộc lượng được nhận. Có chuyến tiền đã về, có chuyến còn nằm trong thời hạn chờ thanh toán.
++
++Cũng trong tháng Ba năm 2025 có một đợt giá ngoài tốt. Một người tới hỏi mua lô đã hẹn, trả cao hơn.
+ 
+ Bạn gọi Huyền, hỏi có điều chỉnh được không. Chị kiểm lại rồi bảo bên chị cũng đã chốt giá bán. Chị không có một khoản chênh mới để chia.
+ 

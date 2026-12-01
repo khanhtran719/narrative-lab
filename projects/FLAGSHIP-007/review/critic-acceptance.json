@@ -1,0 +1,27 @@
+{
+  "task_id": "f007-critic",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+    },
+    "brief_text": {
+      "version": 1,
+      "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+    }
+  },
+  "outputs": {
+    "critic-report": {
+      "version": 1,
+      "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read full raw report; matched actual input/output hashes and execution receipt; accepted review completeness, not favorable verdict. Auditor HOLD preserved."
+}

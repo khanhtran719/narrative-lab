@@ -1,0 +1,91 @@
+{
+  "task_id": "f007-recheck",
+  "actor": "f007-recheck",
+  "attempt": 1,
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 146.974,
+  "start_epoch": 1796089577.417773,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "input_hashes": {
+    "skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "projects/FLAGSHIP-007/brief-v2.json": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab",
+    "projects/FLAGSHIP-007/brief.md": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1",
+    "projects/FLAGSHIP-007/final-script.md": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+    "projects/FLAGSHIP-007/ledger-v2.json": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599",
+    "projects/FLAGSHIP-007/capacity-and-timing.md": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990",
+    "projects/FLAGSHIP-007/research.md": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5",
+    "projects/FLAGSHIP-007/source-register.md": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd",
+    "projects/FLAGSHIP-007/ledger.json": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e",
+    "projects/FLAGSHIP-007/review/audit-raw.md": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d",
+    "projects/FLAGSHIP-007/review/revision.diff": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e"
+  },
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+    },
+    "brief_text": {
+      "version": 1,
+      "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+    },
+    "ledger-final": {
+      "version": 1,
+      "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+    },
+    "capacity-addendum": {
+      "version": 1,
+      "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+    },
+    "audit-report": {
+      "version": 1,
+      "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+    },
+    "revision-diff": {
+      "version": 1,
+      "sha256": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e"
+    }
+  },
+  "all_declared_inputs_supplied": true,
+  "prompt_sha256": "6722f23c70f27fcdc08e325f5b568759356f5b4e9dca1c319cbce0073bd95735",
+  "timeout_seconds": 450,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22f48-01a4-7df1-ac89-3329ca8f289c"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 58827,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14147,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6",
+  "read_scope": "Full final plus declared evidence packet; fresh focused recheck, not blinded literary review",
+  "limits": "Serving model unverified; no fresh original source or practitioner validation; completed audit not human acceptance"
+}

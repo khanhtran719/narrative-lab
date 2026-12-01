@@ -1,0 +1,30 @@
+{
+  "actor": "author",
+  "review_type": "SELF-REVIEW arithmetic, not independent",
+  "method": "Decimal native ledger replay; exact period bridges, asset/prepayment and residual, lot alternatives, personal reserve",
+  "result": "PASS within simulated arithmetic",
+  "totals": {
+    "revenue": "945",
+    "cash_receipts": "933",
+    "operating_outlays_incurred": "875",
+    "operating_cash_paid": "872",
+    "capex_paid": "112",
+    "owner_withdrawals": "110"
+  },
+  "closing_cash": "99",
+  "net_assets": "191.5",
+  "residual_before_owner_labor": "41.5",
+  "narration_units": 6440,
+  "duration_minutes": [
+    26.83,
+    32.2
+  ],
+  "limits": "No market, full agronomy, full legal, daily liquidity, payroll-law or measured narration validation",
+  "hashes": {
+    "draft-v1.md": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139",
+    "ledger.json": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e",
+    "final-script.md": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+    "ledger-v2.json": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599",
+    "capacity-and-timing.md": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+  }
+}

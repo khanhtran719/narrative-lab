@@ -1,0 +1,316 @@
+{
+  "label": "SIMULATION — million VND; quantities not observed market data",
+  "period": "2023-01-01 through 2025-05-31 (29 months)",
+  "accounting_scope": "Management cash bridge, not statutory accounts or tax computation. Purchases include8 ending crop-in-progress cost; no crop market valuation recorded as revenue. Owner labor excluded from operating outlays. All sales completed and accepted; AR is invoiced accepted sales, no customer advance. No debt, subsidy, VAT or tax exemption assertion. other_operations includes fictional compliance/admin allowance, not legal rates.",
+  "initial": {
+    "personal_savings": 340,
+    "initial_farm_capital": 240,
+    "personal_reserve": 100
+  },
+  "land": {
+    "initial_leased_m2": 8000,
+    "initial_cropped_m2": 6500,
+    "initial_non_crop_m2": 1500,
+    "additional_2024_m2": 4000,
+    "additional_cropped_m2": 3300,
+    "additional_term": "2024 calendar year, returned at term end",
+    "initial_term": "Jan2023–Dec2025; renewal discussion May2025",
+    "closing_leased_m2": 8000
+  },
+  "periods": [
+    {
+      "period": "2023-Q1",
+      "opening_cash": 240,
+      "owner_injection": 0,
+      "revenue": 0,
+      "cash_receipts": 0,
+      "operating_outlays_incurred": 48,
+      "cost_components": {
+        "crop_supplies": 20,
+        "hired_labor": 8,
+        "land_rent": 12,
+        "other_operations_marketing_admin": 8
+      },
+      "operating_cash_paid": 42,
+      "capex_paid": 80,
+      "owner_withdrawals": 9,
+      "closing_ar": 0,
+      "closing_ap": 6,
+      "closing_cash": 109
+    },
+    {
+      "period": "2023-Q2",
+      "opening_cash": 109,
+      "owner_injection": 0,
+      "revenue": 110,
+      "cash_receipts": 102,
+      "operating_outlays_incurred": 67,
+      "cost_components": {
+        "crop_supplies": 28,
+        "hired_labor": 23,
+        "land_rent": 0,
+        "other_operations_marketing_admin": 16
+      },
+      "operating_cash_paid": 69,
+      "capex_paid": 0,
+      "owner_withdrawals": 12,
+      "closing_ar": 8,
+      "closing_ap": 4,
+      "closing_cash": 130
+    },
+    {
+      "period": "2023-Q3",
+      "opening_cash": 130,
+      "owner_injection": 0,
+      "revenue": 145,
+      "cash_receipts": 143,
+      "operating_outlays_incurred": 85,
+      "cost_components": {
+        "crop_supplies": 35,
+        "hired_labor": 30,
+        "land_rent": 0,
+        "other_operations_marketing_admin": 20
+      },
+      "operating_cash_paid": 84,
+      "capex_paid": 0,
+      "owner_withdrawals": 15,
+      "closing_ar": 10,
+      "closing_ap": 5,
+      "closing_cash": 174
+    },
+    {
+      "period": "2023-Q4",
+      "opening_cash": 174,
+      "owner_injection": 0,
+      "revenue": 115,
+      "cash_receipts": 120,
+      "operating_outlays_incurred": 82,
+      "cost_components": {
+        "crop_supplies": 32,
+        "hired_labor": 29,
+        "land_rent": 0,
+        "other_operations_marketing_admin": 21
+      },
+      "operating_cash_paid": 87,
+      "capex_paid": 0,
+      "owner_withdrawals": 15,
+      "closing_ar": 5,
+      "closing_ap": 0,
+      "closing_cash": 192
+    },
+    {
+      "period": "2024-Q1",
+      "opening_cash": 192,
+      "owner_injection": 0,
+      "revenue": 170,
+      "cash_receipts": 167,
+      "operating_outlays_incurred": 119,
+      "cost_components": {
+        "crop_supplies": 47,
+        "hired_labor": 35,
+        "land_rent": 20,
+        "other_operations_marketing_admin": 17
+      },
+      "operating_cash_paid": 111,
+      "capex_paid": 20,
+      "owner_withdrawals": 18,
+      "closing_ar": 8,
+      "closing_ap": 8,
+      "closing_cash": 210
+    },
+    {
+      "period": "2024-Q2",
+      "opening_cash": 210,
+      "owner_injection": 0,
+      "revenue": 80,
+      "cash_receipts": 85,
+      "operating_outlays_incurred": 134,
+      "cost_components": {
+        "crop_supplies": 57,
+        "hired_labor": 44,
+        "land_rent": 0,
+        "other_operations_marketing_admin": 33
+      },
+      "operating_cash_paid": 137,
+      "capex_paid": 0,
+      "owner_withdrawals": 12,
+      "closing_ar": 3,
+      "closing_ap": 5,
+      "closing_cash": 146
+    },
+    {
+      "period": "2024-Q3",
+      "opening_cash": 146,
+      "owner_injection": 20,
+      "revenue": 60,
+      "cash_receipts": 63,
+      "operating_outlays_incurred": 116,
+      "cost_components": {
+        "crop_supplies": 42,
+        "hired_labor": 40,
+        "land_rent": 0,
+        "other_operations_marketing_admin": 34
+      },
+      "operating_cash_paid": 117,
+      "capex_paid": 12,
+      "owner_withdrawals": 0,
+      "closing_ar": 0,
+      "closing_ap": 4,
+      "closing_cash": 100
+    },
+    {
+      "period": "2024-Q4",
+      "opening_cash": 100,
+      "owner_injection": 0,
+      "revenue": 105,
+      "cash_receipts": 99,
+      "operating_outlays_incurred": 97,
+      "cost_components": {
+        "crop_supplies": 36,
+        "hired_labor": 34,
+        "land_rent": 0,
+        "other_operations_marketing_admin": 27
+      },
+      "operating_cash_paid": 99,
+      "capex_paid": 0,
+      "owner_withdrawals": 9,
+      "closing_ar": 6,
+      "closing_ap": 2,
+      "closing_cash": 91
+    },
+    {
+      "period": "2025-Jan-May",
+      "opening_cash": 91,
+      "owner_injection": 0,
+      "revenue": 160,
+      "cash_receipts": 154,
+      "operating_outlays_incurred": 127,
+      "cost_components": {
+        "crop_supplies": 42,
+        "hired_labor": 42,
+        "land_rent": 18,
+        "other_operations_marketing_admin": 25
+      },
+      "operating_cash_paid": 126,
+      "capex_paid": 0,
+      "owner_withdrawals": 20,
+      "closing_ar": 12,
+      "closing_ap": 3,
+      "closing_cash": 99
+    }
+  ],
+  "capex": {
+    "initial": {
+      "removable_pump_pipes_tools_crates": 55,
+      "site_drainage_and_preparation": 25
+    },
+    "expansion_2024Q1": 20,
+    "drainage_rework_2024Q3": 12,
+    "total_cost": 112,
+    "modeled_depreciation_and_writeoff": 47,
+    "closing_net_book_value": 65,
+    "resale_value": "UNKNOWN; unrecoverable site work and equipment resale not equated"
+  },
+  "end": {
+    "cash": 99,
+    "receivables": 12,
+    "payables": 3,
+    "crop_in_progress_at_cost": 8,
+    "asset_net_book_value": 65,
+    "book_net_assets": 191.5,
+    "owner_capital_paid_total": 260,
+    "owner_drawn_for_living_total": 110,
+    "capital_formally_repaid": 0,
+    "next_cycle_cash_budget": 72,
+    "cash_after_current_payables_and_next_cycle_budget": 24,
+    "remaining_main_lease_rent_2025": "18 paid inJan covers calendar2025; no unpaid rent at cutoff",
+    "borrowings": 0,
+    "prepaid_main_lease_rent": 10.5,
+    "modeled_residual_before_owner_labor": 41.5
+  },
+  "personal": {
+    "total29month_living_share": 174,
+    "farm_draws_used_for_living": 110,
+    "additional_capital_from_reserve": 20,
+    "reserve_spent_on_living": 64,
+    "closing_reserve": 16,
+    "spouse_income": "separate; no transfer to farm, no free labor assumed",
+    "hypothetical_old_job_monthly_income": 10,
+    "29month_hypothetical_income": 290,
+    "limitation": "Counterfactual only; job continuity and wage not established; capital opportunity cost and unpaid owner hours not valued."
+  },
+  "harvest_decision": {
+    "id": "LOT-2406",
+    "included_in_period": "2024-Q2, subset not additive",
+    "area_m2": 4000,
+    "standing_gross_estimate_kg": 18000,
+    "initial_expected_accepted_kg": 14000,
+    "initial_offer_vnd_per_accepted_kg": 1200,
+    "initial_future_cut_sort_freight_million": 7.8,
+    "initial_expected_cash_contribution_million": 9,
+    "sunk_crop_spend_million": 28,
+    "after_six_days_actual_accepted_kg": 9000,
+    "actual_price_vnd_per_accepted_kg": 1500,
+    "actual_revenue_million": 13.5,
+    "actual_extra_harvest_marketing_cost_million": 6.8,
+    "actual_incremental_cash_contribution_million": 6.7,
+    "whole_lot_cash_result_before_land_owner_and_shared_overhead_million": -21.3,
+    "initial_offer_is_counterfactual": "Estimate only, not guaranteed realized loss caused by waiting. Rain and grading also changed.",
+    "area_definition": "4000 cropped = 3000 new E + 1000 old A; gross leased area is not denominator.",
+    "standing_tonnes_per_cropped_ha": 45,
+    "expected_accepted_tonnes_per_ha": 35,
+    "actual_accepted_tonnes_per_ha": 22.5,
+    "legacy_id": "LOT-2405 in draft ledger; date corrected to late June to allow two expansion crops"
+  },
+  "no_harvest_decision": {
+    "included_in_period": "2024-Q2",
+    "expected_sale_million": 1.2,
+    "avoidable_cut_sort_transport_million": 1.8,
+    "incremental_if_harvested_million": -0.6,
+    "actual_revenue": 0,
+    "note": "Separate residual strip; sunk crop costs retained in period. Local safe disposal work included inotheroperations; no assumed sale/food donation of unsafe produce.",
+    "plot": "F300 cropped m2, separate from LOT-2405 and direct-sale B1500",
+    "cleanup_if_harvest_million": 0.4,
+    "cleanup_if_abandon_million": 0.7,
+    "net_future_cash_if_harvest": -1.0,
+    "net_future_cash_if_abandon": -0.7,
+    "cash_preserved_by_abandoning": 0.3,
+    "assumption_status": "New author assumptions for decision completeness, not observed quotes.0.7 actual included in Q2 other_operations33;0.4 counterfactual not booked. Existing period totals unchanged."
+  },
+  "liquidity_scope": "Period-end model does not prove day-to-day solvency. Script makes no on-date insolvency/payroll-rescue claim. No invented credit or shifted due date is used to resolve cash.",
+  "revision_scope": "Author SIMULATION revision; old ledger retained. Period outlays include prepaid rent, not accrual expense. No statutory profit claim.",
+  "rent_policy": {
+    "2023_paid_and_used": 12,
+    "2024_paid_and_used": 20,
+    "2025_paid": 18,
+    "2025_used_through_May": 7.5,
+    "2025_unused_June_December": 10.5,
+    "allocation": "Straight monthly allocation for model only; no other prepaid items assumed. Cash unchanged."
+  },
+  "capacity_scope": "Unsupported annual tonnes70/86/30 removed. Revenue remains fictional scenario totals, not a validated yield-times-price forecast. See capacity-and-timing.md for selected plot and labor checks; no full farm production validation.",
+  "labor_scenario": {
+    "fictional_all_in_cost_per_person_day_million": 0.3,
+    "scope": "Budget decomposition, not local wage evidence. Includes agreed task-related allowances; no tax or employment exemption implied. Owner time separate and unpaid.",
+    "hired_person_days_by_period": [
+      26.666666666666668,
+      76.66666666666667,
+      100.0,
+      96.66666666666667,
+      116.66666666666667,
+      146.66666666666669,
+      133.33333333333334,
+      113.33333333333334,
+      140.0
+    ],
+    "peak_LOT2405": {
+      "people": 6,
+      "days": 2,
+      "person_days": 12,
+      "hired_cost": 3.6,
+      "freight_other": 3.2,
+      "total": 6.8
+    },
+    "owner_hours": "Unknown; never counted free for economic profit."
+  },
+  "contract_scope": "No claim of regularized cash recovery. Huyen dates/acceptance illustrated in capacity-and-timing.md; no complete contract subledger or causal attribution to revenue increase."
+}

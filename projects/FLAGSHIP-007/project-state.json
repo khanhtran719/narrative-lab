@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-007",
   "mode": "live",
-  "revision": 19,
+  "revision": 64,
   "profile": "deep",
-  "stage": "review",
+  "stage": "human_acceptance",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -271,6 +271,269 @@
         }
       },
       "history": []
+    },
+    "critic-report": {
+      "path": "review/critic-raw.md",
+      "kind": "evidence",
+      "owner": "f007-critic",
+      "version": 1,
+      "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "critic-execution": {
+      "path": "review/critic-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1b88193ec5763e751562717c9635df03650fef004713a6199412c49ec978b34e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "critic-acceptance": {
+      "path": "review/critic-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "29f320af64e326ad19bd9853778397df8e1c3c1065b8c260f7177bb043721d3f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-report": {
+      "path": "review/audit-raw.md",
+      "kind": "evidence",
+      "owner": "f007-audit",
+      "version": 1,
+      "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-execution": {
+      "path": "review/audit-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b27098598ad4a898941c912971c032a464db1bddfedba3f0c273b93c90a924f9",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-acceptance": {
+      "path": "review/audit-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e012d7a32d33e6d9b71e72b5892993a7a05dea4c1066f9d5a394fd9c5432c92b",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "capacity-addendum": {
+      "path": "capacity-and-timing.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        }
+      },
+      "history": []
+    },
+    "ledger-final": {
+      "path": "ledger-v2.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "capacity-addendum": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "capacity-addendum": {
+          "version": 1,
+          "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+        }
+      },
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "capacity-addendum": [
+          "all"
+        ],
+        "ledger-final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+        },
+        "capacity-addendum": {
+          "version": 1,
+          "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+        }
+      },
+      "history": []
+    },
+    "revision-diff": {
+      "path": "review/revision.diff",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final-arithmetic": {
+      "path": "review/final-arithmetic.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "recheck-report": {
+      "path": "review/recheck-raw.md",
+      "kind": "evidence",
+      "owner": "f007-recheck",
+      "version": 1,
+      "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "recheck-execution": {
+      "path": "review/recheck-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "recheck-acceptance": {
+      "path": "review/recheck-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6e01923c09eaef8527b4e734b7ae4cfcc41780ae8a2430765f19fa216ea80fa7",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-summary": {
+      "path": "editorial-review.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7d5fa103480fe63e76018b91e39991f9ccf3d2e3f931ae94c15b9e0a51c903c3",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "revision": {
+      "path": "revision-log.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "final-integrity": {
+      "path": "review/final-integrity.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
     }
   },
   "tasks": {
@@ -329,7 +592,7 @@
       "stop_conditions": "450seconds; return PARTIAL if packet truncated or missing",
       "failure_behavior": "Retain authentic output and receipt; no fabricated review",
       "escalation": "Return gap to coordinator; no delegation",
-      "status": "RUNNING",
+      "status": "COMPLETE",
       "attempts": [
         {
           "attempt": 1,
@@ -371,10 +634,79 @@
               "version": 1,
               "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
             }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Whole required scope reviewed; actionable findings and explicit limits",
+            "evidence": [
+              "critic-report",
+              "critic-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "acceptance": {
+              "evidence": {
+                "critic-acceptance": {
+                  "version": 1,
+                  "sha256": "29f320af64e326ad19bd9853778397df8e1c3c1065b8c260f7177bb043721d3f"
+                }
+              }
+            },
+            "next_action": "Author targeted revision addresses all material HOLDs; review completion is not final pass",
+            "evidence_inputs": {
+              "critic-report": {
+                "version": 1,
+                "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+              },
+              "critic-execution": {
+                "version": 1,
+                "sha256": "1b88193ec5763e751562717c9635df03650fef004713a6199412c49ec978b34e"
+              }
+            },
+            "actual_outputs": {
+              "critic-report": {
+                "version": 1,
+                "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+              }
+            }
           }
         }
       ],
-      "output": null
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Whole required scope reviewed; actionable findings and explicit limits",
+        "evidence": [
+          "critic-report",
+          "critic-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "acceptance": {
+          "evidence": {
+            "critic-acceptance": {
+              "version": 1,
+              "sha256": "29f320af64e326ad19bd9853778397df8e1c3c1065b8c260f7177bb043721d3f"
+            }
+          }
+        },
+        "next_action": "Author targeted revision addresses all material HOLDs; review completion is not final pass",
+        "evidence_inputs": {
+          "critic-report": {
+            "version": 1,
+            "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+          },
+          "critic-execution": {
+            "version": 1,
+            "sha256": "1b88193ec5763e751562717c9635df03650fef004713a6199412c49ec978b34e"
+          }
+        },
+        "actual_outputs": {
+          "critic-report": {
+            "version": 1,
+            "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+          }
+        }
+      }
     },
     "f007-audit": {
       "id": "f007-audit",
@@ -464,7 +796,7 @@
       "stop_conditions": "450seconds; return PARTIAL if packet truncated or missing",
       "failure_behavior": "Retain authentic output and receipt; no fabricated review",
       "escalation": "Return gap to coordinator; no delegation",
-      "status": "RUNNING",
+      "status": "COMPLETE",
       "attempts": [
         {
           "attempt": 1,
@@ -506,10 +838,371 @@
               "version": 1,
               "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
             }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Whole required scope reviewed; actionable findings and explicit limits",
+            "evidence": [
+              "audit-report",
+              "audit-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "acceptance": {
+              "evidence": {
+                "audit-acceptance": {
+                  "version": 1,
+                  "sha256": "e012d7a32d33e6d9b71e72b5892993a7a05dea4c1066f9d5a394fd9c5432c92b"
+                }
+              }
+            },
+            "next_action": "Author targeted revision addresses all material HOLDs; review completion is not final pass",
+            "evidence_inputs": {
+              "audit-report": {
+                "version": 1,
+                "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+              },
+              "audit-execution": {
+                "version": 1,
+                "sha256": "b27098598ad4a898941c912971c032a464db1bddfedba3f0c273b93c90a924f9"
+              }
+            },
+            "actual_outputs": {
+              "audit-report": {
+                "version": 1,
+                "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+              }
+            }
           }
         }
       ],
-      "output": null
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Whole required scope reviewed; actionable findings and explicit limits",
+        "evidence": [
+          "audit-report",
+          "audit-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "acceptance": {
+          "evidence": {
+            "audit-acceptance": {
+              "version": 1,
+              "sha256": "e012d7a32d33e6d9b71e72b5892993a7a05dea4c1066f9d5a394fd9c5432c92b"
+            }
+          }
+        },
+        "next_action": "Author targeted revision addresses all material HOLDs; review completion is not final pass",
+        "evidence_inputs": {
+          "audit-report": {
+            "version": 1,
+            "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+          },
+          "audit-execution": {
+            "version": 1,
+            "sha256": "b27098598ad4a898941c912971c032a464db1bddfedba3f0c273b93c90a924f9"
+          }
+        },
+        "actual_outputs": {
+          "audit-report": {
+            "version": 1,
+            "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+          }
+        }
+      }
+    },
+    "f007-recheck": {
+      "id": "f007-recheck",
+      "project_id": "FLAGSHIP-007",
+      "purpose": "Focused independent integrity recheck after material HOLD correction",
+      "role": "A3",
+      "actor": "f007-recheck",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "brief_text": {
+          "version": 1,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+        },
+        "capacity-addendum": {
+          "version": 1,
+          "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        },
+        "audit-report": {
+          "version": 1,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        },
+        "revision-diff": {
+          "version": 1,
+          "sha256": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e"
+        }
+      },
+      "context": [
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+        },
+        {
+          "path": "final-script.md",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+        },
+        {
+          "path": "ledger-v2.json",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+        },
+        {
+          "path": "capacity-and-timing.md",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        {
+          "path": "source-register.md",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        },
+        {
+          "path": "ledger.json",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+        },
+        {
+          "path": "review/audit-raw.md",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        },
+        {
+          "path": "review/revision.diff",
+          "section": "FULL",
+          "reason": "Current correction and previous finding evidence",
+          "required": true,
+          "sha256": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "recheck-report"
+      ],
+      "outputs": [
+        "recheck-report"
+      ],
+      "acceptance_criteria": "Read full supplied actual scope; evidence-bound findings or limits; no favorable verdict required",
+      "limit_seconds": 450,
+      "stop_conditions": "450seconds; return PARTIAL if packet truncated or missing",
+      "failure_behavior": "Retain authentic output and receipt; no fabricated review",
+      "escalation": "Return gap to coordinator; no delegation",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+            },
+            "brief_text": {
+              "version": 1,
+              "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "f615f6de16e26b2476f929485a90fa952f5fea7f2d176161e4ca477fa1fa0894"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "1d1be3995b3676db16b0f34ab84b16ba41420ce5f4259b8196bbd92684cd3762"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+            },
+            "critic-report": {
+              "version": 1,
+              "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+            },
+            "critic-execution": {
+              "version": 1,
+              "sha256": "1b88193ec5763e751562717c9635df03650fef004713a6199412c49ec978b34e"
+            },
+            "critic-acceptance": {
+              "version": 1,
+              "sha256": "29f320af64e326ad19bd9853778397df8e1c3c1065b8c260f7177bb043721d3f"
+            },
+            "audit-report": {
+              "version": 1,
+              "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+            },
+            "audit-execution": {
+              "version": 1,
+              "sha256": "b27098598ad4a898941c912971c032a464db1bddfedba3f0c273b93c90a924f9"
+            },
+            "audit-acceptance": {
+              "version": 1,
+              "sha256": "e012d7a32d33e6d9b71e72b5892993a7a05dea4c1066f9d5a394fd9c5432c92b"
+            },
+            "capacity-addendum": {
+              "version": 1,
+              "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+            },
+            "ledger-final": {
+              "version": 1,
+              "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+            },
+            "final": {
+              "version": 1,
+              "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+            },
+            "revision-diff": {
+              "version": 1,
+              "sha256": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e"
+            },
+            "final-arithmetic": {
+              "version": 1,
+              "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Full current final and five material HOLD corrections reviewed",
+            "evidence": [
+              "recheck-report",
+              "recheck-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "acceptance": {
+              "evidence": {
+                "recheck-acceptance": {
+                  "version": 1,
+                  "sha256": "6e01923c09eaef8527b4e734b7ae4cfcc41780ae8a2430765f19fa216ea80fa7"
+                }
+              }
+            },
+            "next_action": "Coordinator reconcile findings, preserve review limits and deliver for human reading",
+            "evidence_inputs": {
+              "recheck-report": {
+                "version": 1,
+                "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+              },
+              "recheck-execution": {
+                "version": 1,
+                "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+              }
+            },
+            "actual_outputs": {
+              "recheck-report": {
+                "version": 1,
+                "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Full current final and five material HOLD corrections reviewed",
+        "evidence": [
+          "recheck-report",
+          "recheck-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "acceptance": {
+          "evidence": {
+            "recheck-acceptance": {
+              "version": 1,
+              "sha256": "6e01923c09eaef8527b4e734b7ae4cfcc41780ae8a2430765f19fa216ea80fa7"
+            }
+          }
+        },
+        "next_action": "Coordinator reconcile findings, preserve review limits and deliver for human reading",
+        "evidence_inputs": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          }
+        },
+        "actual_outputs": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          }
+        }
+      }
     }
   },
   "evidence": [
@@ -669,19 +1362,957 @@
         "version": 1,
         "sha256": "1d1be3995b3676db16b0f34ab84b16ba41420ce5f4259b8196bbd92684cd3762"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "f007-critic",
+      "execution_id": "01a22db4-b5fa-74b1-bbcf-a877ac2fd474",
+      "report": "critic-report",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+        }
+      },
+      "scope": "Entire frozen nine-chapter script and own brief",
+      "limitations": "AI textual critique; not source/ledger or audience validation",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Competent farmer with credible ownership gap",
+          "Harvest window and saleable volume drive choices",
+          "Continuing occupational learning in later chapters",
+          "Other characters have limits and lives",
+          "Open ending keeps capital and life stakes"
+        ],
+        "findings": [
+          {
+            "id": "F007-ED-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Seedlings simultaneously ready and not yet sown",
+            "locator": "C1 first/last paragraphs"
+          },
+          {
+            "id": "F007-ED-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Clarify origin of direct-sale crop",
+            "locator": "C5–C6 transition"
+          },
+          {
+            "id": "F007-ED-03",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Anchor Huyen trial and several batches chronology",
+            "locator": "C7–C8"
+          },
+          {
+            "id": "F007-ED-04",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Remove self-conscious narrator comment",
+            "locator": "C7 Không cần thêm"
+          }
+        ],
+        "disposition": "One targeted revision and material audit HOLDs remain before G4",
+        "execution_receipt": {
+          "critic-execution": {
+            "version": 1,
+            "sha256": "1b88193ec5763e751562717c9635df03650fef004713a6199412c49ec978b34e"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "f007-author-final-check",
+      "report": "final-integrity",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+        },
+        "ledger-final": {
+          "version": 1,
+          "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+        },
+        "capacity-addendum": {
+          "version": 1,
+          "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+        },
+        "revision": {
+          "version": 1,
+          "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+        },
+        "final-arithmetic": {
+          "version": 1,
+          "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+        },
+        "recheck-report": {
+          "version": 1,
+          "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+        },
+        "recheck-execution": {
+          "version": 1,
+          "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+        }
+      },
+      "scope": "Final full script, corrected financial/capacity/chronology claims; independent scoped recheck plus explicit author self-review",
+      "limitations": "Not agronomic, commercial or full legal validation; no human reading/listening or daily cash verification",
+      "result": "PASS",
+      "details": {
+        "rechecks": "All five material HOLDs checked in new independent execution on exact final/ledger hashes. Four editorial findings revised; author full read and Decimal replay. Old files retained with defects historical.",
+        "claims": "SOURCE scoped to register; simulation prices/yields/contracts. No real profit/payback promise. Current ledger prepaid-rent classification and scoped capacity assumptions support stated fictional choices.",
+        "limits": "Two minor clarity/legacy-label suggestions retained and explained; no material HOLD or confirmed Critical remains in inspected final scope. G5 requires actual human acceptance."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "F007-ED-01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Seedlings simultaneously ready and not yet sown",
+      "locator": "C1 first/last paragraphs",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-report": {
+            "version": 1,
+            "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C1 consistently ready-to-transplant plants; receive rather than sow.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-ED-01",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Seedlings simultaneously ready and not yet sown",
+          "locator": "C1 first/last paragraphs",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-report": {
+                "version": 1,
+                "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F007-ED-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Clarify origin of direct-sale crop",
+      "locator": "C5–C6 transition",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-report": {
+            "version": 1,
+            "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C6 identifies separately planted B crop reaching harvest early July.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-ED-02",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Clarify origin of direct-sale crop",
+          "locator": "C5–C6 transition",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-report": {
+                "version": 1,
+                "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F007-ED-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Anchor Huyen trial and several batches chronology",
+      "locator": "C7–C8",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-report": {
+            "version": 1,
+            "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C8 anchors Oct2024 agreement, Jan/Feb/Mar deliveries on separate plots.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-ED-03",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Anchor Huyen trial and several batches chronology",
+          "locator": "C7–C8",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-report": {
+                "version": 1,
+                "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F007-ED-04",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Remove self-conscious narrator comment",
+      "locator": "C7 Không cần thêm",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "critic-report": {
+            "version": 1,
+            "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Removed self-conscious narrator sentence after regret at returning land.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-ED-04",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Remove self-conscious narrator comment",
+          "locator": "C7 Không cần thêm",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "critic-report": {
+                "version": 1,
+                "sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F007-IN-01",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft",
+        "ledger"
+      ],
+      "summary": "Area denominator for LOT2405 undefined",
+      "locator": "ledger land/harvest_decision",
+      "disposition": "resolved",
+      "audit_evidence": {
+        "audit-report": {
+          "version": 1,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Final and successor ledger define4000 cropped=3000new+1000old; gross lease not yield denominator.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-IN-01",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft",
+            "ledger"
+          ],
+          "summary": "Area denominator for LOT2405 undefined",
+          "locator": "ledger land/harvest_decision",
+          "disposition": "acknowledged",
+          "audit_evidence": {
+            "audit-report": {
+              "version": 1,
+              "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F007-IN-02",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "ledger"
+      ],
+      "summary": "Prepaid rent missing from net-assets scope; raw Medium normalized to Major",
+      "locator": "ledger closing rent/booknetassets",
+      "disposition": "resolved",
+      "audit_evidence": {
+        "audit-report": {
+          "version": 1,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Successor ledger adds10.5prepaid rent; modeled netassets191.5/residual41.5; cash unchanged99.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-IN-02",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "ledger"
+          ],
+          "summary": "Prepaid rent missing from net-assets scope; raw Medium normalized to Major",
+          "locator": "ledger closing rent/booknetassets",
+          "disposition": "acknowledged",
+          "audit_evidence": {
+            "audit-report": {
+              "version": 1,
+              "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F007-IN-03",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft",
+        "ledger"
+      ],
+      "summary": "Aggregate tonnage and labor capacity unsupported",
+      "locator": "ledger crop_capacity_assumptions; C3/4/7",
+      "disposition": "resolved",
+      "audit_evidence": {
+        "audit-report": {
+          "version": 1,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Removed unsupported annual tonnage claims; selected plot/labor timeline added and independently checked within fiction. No production forecast or real capacity validation claim.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-IN-03",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft",
+            "ledger"
+          ],
+          "summary": "Aggregate tonnage and labor capacity unsupported",
+          "locator": "ledger crop_capacity_assumptions; C3/4/7",
+          "disposition": "acknowledged",
+          "audit_evidence": {
+            "audit-report": {
+              "version": 1,
+              "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F007-IN-04",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft",
+        "ledger"
+      ],
+      "summary": "Avoidable disposal costs absent in harvest/no-harvest comparison; raw Medium normalized to Major",
+      "locator": "ledger no_harvest_decision;C5",
+      "disposition": "resolved",
+      "audit_evidence": {
+        "audit-report": {
+          "version": 1,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Disposal-cost alternatives explicitly modeled; abandoning preserves0.3under new assumptions, not market evidence.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-IN-04",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft",
+            "ledger"
+          ],
+          "summary": "Avoidable disposal costs absent in harvest/no-harvest comparison; raw Medium normalized to Major",
+          "locator": "ledger no_harvest_decision;C5",
+          "disposition": "acknowledged",
+          "audit_evidence": {
+            "audit-report": {
+              "version": 1,
+              "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "F007-IN-05",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft",
+        "ledger"
+      ],
+      "summary": "Contract trial chronology and cash-regularity bridge underspecified",
+      "locator": "C8;Q4/2024 and2025 ledger",
+      "disposition": "resolved",
+      "audit_evidence": {
+        "audit-report": {
+          "version": 1,
+          "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+        }
+      },
+      "resolution": {
+        "changed_or_removed_claim": "Removed regularized cash assertion; explicit trial dates/conditional receipt and payment terms, no miraculous recovery.",
+        "evidence": {
+          "recheck-report": {
+            "version": 1,
+            "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+          },
+          "recheck-execution": {
+            "version": 1,
+            "sha256": "ce8a0f48204aa4a8694c6fcdc4bad80fb84b9623f53852a4977cd850eb434f8c"
+          },
+          "final-integrity": {
+            "version": 1,
+            "sha256": "525cfe7c36fc05d3264828d5276ad2dc84ccac4c78ce8e25c3645bf56f54da59"
+          },
+          "final-arithmetic": {
+            "version": 1,
+            "sha256": "154ff6afd0c3083f441a859698161165e12c133f1b7739c2eda7e51878e9d3c7"
+          },
+          "revision": {
+            "version": 1,
+            "sha256": "53b85177967679b8ded5397066921d47d3e2171cc2b5fc78eca1083174ea2499"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+          },
+          "ledger-final": {
+            "version": 1,
+            "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+          },
+          "capacity-addendum": {
+            "version": 1,
+            "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "F007-IN-05",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft",
+            "ledger"
+          ],
+          "summary": "Contract trial chronology and cash-regularity bridge underspecified",
+          "locator": "C8;Q4/2024 and2025 ledger",
+          "disposition": "acknowledged",
+          "audit_evidence": {
+            "audit-report": {
+              "version": 1,
+              "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+            }
+          }
+        }
+      ]
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 900
+    "reserved_seconds": 1350
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "Complete continuous nine-chapter draft frozen for fresh review; 6260 narration units"
+    "stage": "human_acceptance",
+    "reason": "Scoped integrity complete; final offered to user, no assumed human approval"
   },
   "changes": [
     {

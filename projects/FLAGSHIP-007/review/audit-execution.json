@@ -1,0 +1,70 @@
+{
+  "task_id": "f007-audit",
+  "actor": "f007-audit",
+  "attempt": 1,
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 279.695,
+  "start_epoch": 1796063145.7789319,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "input_hashes": {
+    "skills/narrative-integrity-audit/SKILL.md": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "projects/FLAGSHIP-007/brief-v2.json": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab",
+    "projects/FLAGSHIP-007/brief.md": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1",
+    "projects/FLAGSHIP-007/draft-v1.md": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139",
+    "projects/FLAGSHIP-007/research.md": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5",
+    "projects/FLAGSHIP-007/source-register.md": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd",
+    "projects/FLAGSHIP-007/ledger.json": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+  },
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+    },
+    "brief_text": {
+      "version": 1,
+      "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+    }
+  },
+  "all_declared_inputs_supplied": true,
+  "prompt_sha256": "12edbb1453318ef7027b3e1c5bcd48c19c45b7f14fa8c2189d8b8d89dab81189",
+  "timeout_seconds": 450,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22db4-b133-7171-ac7a-72f74ded2c17"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 45098,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 30720,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d",
+  "read_scope": "Full supplied packet; see actual reviewer declaration",
+  "limits": "AI review, no human validation or independent original source access; model request not serving attestation."
+}

@@ -1,0 +1,55 @@
+{
+  "task_id": "f007-recheck",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+    },
+    "brief_text": {
+      "version": 1,
+      "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984"
+    },
+    "ledger-final": {
+      "version": 1,
+      "sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599"
+    },
+    "capacity-addendum": {
+      "version": 1,
+      "sha256": "b92db77d934b1ea4b88e621928530fc5c6699d4c68e4ee301c1e12a1fe1ea990"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e"
+    },
+    "audit-report": {
+      "version": 1,
+      "sha256": "65fb0207aaf4f7dbd3676d33863f6eca1da045803d595a0bbe6bcf435b29ae7d"
+    },
+    "revision-diff": {
+      "version": 1,
+      "sha256": "a92ce4e78937df1c1fadc4ef727e87f87f41af1fa9406e5eabd9110f4bcf087e"
+    }
+  },
+  "outputs": {
+    "recheck-report": {
+      "version": 1,
+      "sha256": "6a8bf620b9f3249ee7262278907e2cb5ebcbbdc31f4be7a29d62a656353520e6"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read complete raw recheck; exact input/output hashes match dispatch; retained limits and minor notes. Complete review accepted, not publication."
+}

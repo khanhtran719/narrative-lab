@@ -1,0 +1,56 @@
+{
+  "task_id": "f007-critic",
+  "actor": "f007-critic",
+  "attempt": 1,
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 229.979,
+  "start_epoch": 1796063147.251821,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "input_hashes": {
+    "skills/narrative-editorial-review/SKILL.md": "21c37037112cb1042fc1bb1b46571ab0b8d231a33ab63f2e66b162c50f4acc31",
+    "standards/editorial-standard-v1.0.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "projects/FLAGSHIP-007/brief-v2.json": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab",
+    "projects/FLAGSHIP-007/brief.md": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1",
+    "projects/FLAGSHIP-007/draft-v1.md": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+  },
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "7c7354a1c32be7849a3dfd2e968e85ec39458799bcec82aa32702513d57928ab"
+    },
+    "brief_text": {
+      "version": 1,
+      "sha256": "b85557faf03efb52a12116f5f3f360767d6bba3add7b7c16d9c5f2807801cba1"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139"
+    }
+  },
+  "all_declared_inputs_supplied": true,
+  "prompt_sha256": "8bc672ec360d7ed4ca0478d4de4ae070601173e16b6880ac429c79dad56ac8a3",
+  "timeout_seconds": 450,
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22db4-b5fa-74b1-bbcf-a877ac2fd474"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 41015,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 19324,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "output_sha256": "37f98878ae0569fceafb88977140d56c3c416c47fe1bcd821e5389503bafef28",
+  "read_scope": "Full supplied packet; see actual reviewer declaration",
+  "limits": "AI review, no human validation or independent original source access; model request not serving attestation."
+}
