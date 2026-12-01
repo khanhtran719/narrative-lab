@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "value": "Hành trình làm thuê đến giám đốc nhà máy",
+    "origin": "author-assumption"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "Vietnam, likely Đồng Nai or Bình Dương",
+    "origin": "author-assumption"
+  },
+  "period": {
+    "value": "2022–2024, provisional pending research",
+    "origin": "author-assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Research feasibility and choose concrete operating model before architecture."
+  ],
+  "assumptions": [
+    "Concept, place and period selected by coordinator for the authorized Phase04 validation; not directly supplied by user."
+  ],
+  "minimum_source_origins": 8
+}

@@ -1,0 +1,54 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "coordinator-g1-009",
+  "targets": {
+    "brief": {
+      "version": 3,
+      "sha256": "36e28747131446a26f70907e1c31f2a2b6a6a90f2e61d37708a2716665a00bde"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "615e209541bedb6d8b3ebc4f69c32bafa7c6ddcfb080a057e3d47c533834a2dd"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "a91111f501af43414325a1a32e1363a07a60b0eeb22b30e58674eedd822fd0d3"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "1cc38a72a36d658cb24f796876c629c237c8c1370055e11bf7962af3fcc0ca25"
+    }
+  },
+  "scope": "Substantive desk-research readiness for selected fictional mechanisms; no market/legal validation",
+  "limitations": "No practitioner validation; legal claims narrowed out. Original research gaps preserved.",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "VPIC",
+      "Schaeffler",
+      "BLS",
+      "Toyota",
+      "NIST/MEP",
+      "GSO",
+      "S&P PMI",
+      "MoIT/Samsung programme"
+    ],
+    "coverage": [
+      {
+        "domain": "occupational/business",
+        "question": "Cơ chế nghề, quyền và nguồn lực tạo quyết định trong concept đã chọn",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Choose model and causal constraints described in research; all transaction outcomes simulated",
+        "gap": "No fieldwork or full legal compliance; exact contractual authority is fiction, not statutory claim",
+        "locator": "research.md; source-register.md; brief.md"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "No material statutory proposition is used in chosen brief. Internal permissions are fictional facts, not legal efficacy opinions; full compliance remains unverified. Reopen if script depends on a legal claim."
+    }
+  }
+}

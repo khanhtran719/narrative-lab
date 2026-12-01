@@ -1,0 +1,12 @@
+# Architecture — Ca của cả nhà máy
+
+1. Một lô đủ số nằm chờ vì khách đổi phiên bản bản vẽ mà tuyến phê duyệt chưa khép. Minh giải được vấn đề ở đồ gá, nhưng Liên chưa cho xuất. Hook: chỉ giỏi giải quyết ở một bàn chưa thể giao cả lô.
+2. Quá khứ tám năm qua vài việc cụ thể: đọc dung sai, thử cùng thợ, học giới hạn công đoạn sau; cơ hội lên trưởng sản xuất đến từ thành quả đã trả giá. Không kể ba năm từ người mới lên giám đốc.
+3. Thắng lợi đầu: bố trí thử, đào tạo ca khác và phối kiểm giúp giao một nhóm đơn đều. Nhân vật thấy giấc mơ toàn tuyến có cơ sở. Khách hỏi mở sản phẩm mới nhưng mới duyệt mẫu; không đồng nhất inquiry với firm order.
+4. Minh đề xuất nhận thêm vì dập còn giờ. Nút thắt nằm ở hàn/kiểm và đồ gá dùng chung; lô dài thuận chỉ số của mình làm lô khách khác chờ. Sai lầm có lý, không ngu ngốc; tiền công thêm/thuê ngoài làm chi phí, thời gian giải phóng chưa là tiền tiết kiệm. Phản chứng: một ca Tín vẫn làm đúng mà bị ép lịch.
+5. Đơn ngoài thị trường giảm trong2023; công ty đang chuẩn bị đầu tư. Minh phải lựa chọn lùi dự án máy lớn nhưng vẫn xin khoản nhỏ cho đồ gá và đào tạo; chi phí cơ hội có thật. Liên từ chối đổi điều kiện kiểm để giữ con số giao hàng. Minh chấp nhận chịu trách nhiệm với chủ thay vì đẩy qua chất lượng.
+6. Một giai đoạn vận hành đủ lâu: cho trưởng ca quyền phản hồi, lịch đổi mẫu/đồ gá và sốhàngđạt có ý nghĩa, kể bằng một ngày theo hết tuyến. Không giải pháp 'chỉ cần ghi chép'. Nhân viên mới chưa nhanh, người cũ phải dành giờđào tạo. Khách cũ quay lại ở phạmvi rõ, kháchmới có điều kiện duyệtriêng.
+7. Minh được đề nghị làm giám đốc nhà máy; thương lượng quyền ngân sách/nhân sự và cơ chế Liên báo độc lập. Khoảnchi đầu tư là tiềncôngty, lương thưởng làthu nhậpcánhân, bonus chưađạt chưa tínhđãnhận. Chọn nhận vai trò; bỏ một vị trí kỹthuật khác hấp dẫn, không mua cổ phần để biến thành founder.
+8. Kết sau thời gian thực sự cầm vai: một buổi đón lứa học nghề, Tín chủ trì việc Minh từng giữ; Liên vẫn có thể giữ lô. Nhàmáy không hoàn hảo; chủ vẫnphải duyệt khoản lớn, người quản lý vẫn có thểrờiđi. Ambitionđổi cáchthực hiện chứ khôngtắt. Kết chạm côngviệc đãhọc, không bảngthu nhập rồi tin nhắn chưa trả lời.
+
+Deletion: C2 làm sự thăngtiến earned;C3cho thànhquả;C4 thử giới hạn kỹthuật;C5 tạo sứcép ngoàinhânvật;C6 cần cho chuyểnvai có thời gian;C7 phân biệt quyền/nghĩavụ. So005/C4 chỉ giống côngsuất cục bộ; khác là career trong tổchức, không vốn cá nhânvàkhách của mình. So004 bàn giao nănglực có ích, nhưng đâykhông khách tự tiếpquản để mất phí. Target6400–7000units; estimate210–250units/phút, không measured.

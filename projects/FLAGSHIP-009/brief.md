@@ -1,0 +1,8 @@
+# Ca của cả nhà máy
+
+Minh,34 tuổi đầu2022, kỹ sư công nghệ dập–hàn đã làm tám năm, có kinh nghiệm hướng dẫn tổ và dự án thay đồ gá. Là người làm thuê xuyên suốt; không góp vốn, sở hữu nhà máy hay bảo lãnh nợ cá nhân. Tham vọng: làm giám đốc một nhà máy mà quyết định có thể đi suốt từ bản vẽ đến hàng giao, không mỗi phòng giữ một con số đẹp. Có năng lực xử lý công đoạn, nhưng chưa từng gánh cùng lúc khách, chất lượng, ngân sách và cơ hội nghề của người khác. Bạn đời làm việc của mình; tránh subplot gia đình ép cảm xúc. Nhân vật phụ Liên quản lý chất lượng muốn giữ quyền giữ lô; Tín trưởng ca muốn người trong ca được lên nghề, không chỉ thêm giờ. Chủ doanh nghiệp có nhu cầu giữ khách và vốn, không tự thành phản diện.
+CNQ: Khi được quyền chịu trách nhiệm kết quả của toàn nhà máy, Minh sẽ thay đổi điều gì và chịu mất điều gì để quyền đó có nghĩa? Chủ đềcareer và kinh tế doanh nghiệp; nghề phải có causal lực. Ngôi hai25–35phút; doanh nghiệp gia công chi tiết kim loại dập–hàn theo bản vẽ tạiĐồngNai. Thu nhập người quản lý khác lợi nhuận công ty. Mọi người,số,đơn,thẩmquyền làSIMULATION; không ngụ ý thực nghiệm chứng minh con đường thăng tiến.
+
+Địa bàn/thời kỳ: Đồng Nai; 2022–2024; nhân vật đã có tám năm kinh nghiệm trước2022.
+
+Phạm vi pháp lý: công ty hiện hữu với quan hệ lao động/hợp đồng đang tồn tại; không kể thủ tục thành lập/chuyển nhượng/thừa kế, thuế suất, chế tài, miễn trừ hay quyền luật định. Thẩm quyền và thỏa thuận nội bộ là dữ kiện hư cấu của riêng tổ chức. Legal compliance chưa được xác nhận. Các nguồn luật chính thức thử mở bị lỗi; không dùng snippet thay điều khoản. Nếu draft thêm claim pháp luật vật chất, G4 phảiHOLD hoặc bỏclaim trước bàn giao.

@@ -1,0 +1,27 @@
+{
+  "task_id": "research-009",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "fbeca7b2799d52a736173a970434bac128e855900ecd59cac9d4c7f27aaa083b"
+    },
+    "research-assignment": {
+      "version": 1,
+      "sha256": "b53906097790e24e99727f7f092de210ffa4be187f2e8f6946574cb515d83d87"
+    },
+    "research-009-packet": {
+      "version": 1,
+      "sha256": "df6d7573e780b9ddfb77a47d76066b396d0824ff0c05eedae5828d59f9939559"
+    }
+  },
+  "outputs": {
+    "research-result": {
+      "version": 1,
+      "sha256": "9fab189dbf1c0cb80db93dd540f2c1b2fce6d6f91e21ebfccd2e510f9d8cac88"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Read returned source register and mechanism synthesis; scope has explicit legal/practitioner gaps; task deliverable accepted as scoped research, not G1 or market/legal verification."
+}

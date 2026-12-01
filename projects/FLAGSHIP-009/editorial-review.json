@@ -1,0 +1,91 @@
+{
+  "full_read": true,
+  "read_scope": "Actor critic-009 đã đọc toàn bộ draft-v1.md, SHA256 19c35010753aa3c537bff1246fb931cd55f3a776ab5402be2423dee70218064b, lời dẫn và chương 1–8, đối chiếu hai brief trước khi xét ledger. Sau đó đọc ledger và các trích đoạn actual FLAGSHIP-005 dòng 9–25, 175–225, 391–437; không có toàn bản lịch sử. Áp dụng S3 và EDR1–4 được cung cấp.",
+  "strengths": [
+    "C1, ‘Cái này giải quyết được lô sau’: mở truyện bằng một giới hạn thực của năng lực kỹ thuật. Mẫu đúng chưa giải phóng được hàng; xác nhận khách đến vẫn không cứu được lịch dỡ. Chuỗi hậu quả cụ thể mở đúng câu hỏi về trách nhiệm toàn tuyến.",
+    "C3–4, ‘Bạn giữ lịch’: thành công trước nuôi sự tự tin dẫn đến quyết định sai. Tín đã cảnh báo; khách chuyển việc vì lịch riêng của họ. Minh gây hậu quả bằng lựa chọn, không chỉ gặp vận rủi.",
+    "C3, C5, C7–8: Hậu đòi giảm sản lượng khi hướng dẫn; Liên từ chối giải phóng lô và giữ đường báo cáo; Tín yêu cầu giao quyền thật. Nhân vật phụ có mục tiêu, quyền phản đối và khả năng làm thay đổi phương án. Phú có nhu cầu kinh doanh hợp lý.",
+    "C7–8: từ chối một đề nghị nghề nghiệp có thật, rời buổi thử kỹ thuật và để Tín dẫn lớp tạo cái giá phù hợp với người làm thuê. Kết bằng người mới chừa khoảng trắng trong sổ nối được C2; giữ thời gian đào tạo biến tầm nhìn thành nghĩa vụ tiếp diễn. Nên bảo vệ kết này."
+  ],
+  "findings": [
+    {
+      "id": "E009-01",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C4: ‘Quyết định ấy không xuất phát từ việc coi thường Tín’; C6: ‘Những ngày như vậy tích lại qua nhiều tháng’; C8: ‘Liên giữ một lô’ và ‘Liên ghé cửa’",
+      "summary": "Nhịp bị kéo dài bởi giải nghĩa sau cảnh và nhiều lần diễn lại cùng một năng lực quản lý.",
+      "impact": "Người kể thường giải thích động cơ hoặc kết luận trước khi người nghe tự nhận ra. Quyền giữ lô, đào tạo và chấp nhận máy trống được chứng minh nhiều lần với ít biến đổi. Ước lượng thô theo độ dài đoạn khoảng 8–9 nghìn đơn vị trắng, tương ứng khoảng 32–43 phút ở 210–250/phút; đây không phải số đếm hay thời lượng đo. Lặp là finding xác nhận, vượt trần 35 phút chưa được xác nhận.",
+      "proposed_change": "Rút C2 còn vài trải nghiệm nền; giữ ngày làm việc cụ thể ở C6 nhưng cắt phần tổng kết trùng C8. Giữ lần Liên đối đầu áp lực ở C5 và thỏa thuận C7; bỏ một lần giữ lô trong C8. Cắt lời giải thích đã có hành động chứng minh, nhất là câu thanh minh cho Minh.",
+      "verification_criterion": "Mỗi cảnh còn lại thêm một lựa chọn, hậu quả hoặc quan hệ mới. Đếm bản sửa rồi đọc thành tiếng; mục tiêu 30 phút tương ứng khoảng 6.300–7.500 đơn vị theo giả định đã nêu.",
+      "counterevidence": "Nhịp bình thản và những bữa ăn có chức năng tạo đời sống. C6 cho thấy thay đổi bằng công việc thường ngày; không nên xóa cả chương hoặc tăng kịch tính chỉ để nhanh hơn."
+    },
+    {
+      "id": "E009-02",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C4: ‘Một vài việc cần làm lại sau kiểm’; C5: ‘điểm chưa được làm rõ theo yêu cầu đã thống nhất’",
+      "summary": "Sự cố trung tâm thiếu chi tiết vật chất đủ rõ để người nghe hiểu vì sao dự tính dập–hàn của Minh thất bại.",
+      "impact": "Đồ gá dùng chung giải thích tranh chấp lịch, nhưng phần phát sinh làm mất khoảng đệm còn là một hộp đen. Khoảng cách kinh nghiệm vì vậy nghiêng về bài học phối hợp phổ quát; tám năm chuyên môn của Minh chưa được thử ở một phán đoán nghề thật sắc.",
+      "proposed_change": "Chọn một chi tiết và yêu cầu hư cấu nhất quán: Tín nhìn thấy dấu hiệu gì, Minh dự tính sai ở đâu, việc kiểm hoặc làm lại kéo dài khâu hàn thế nào. Chỉ cần vài chi tiết nối thành nguyên nhân–hậu quả, được kiểm tra tính hợp lý nghề; không thêm một đoạn giảng kỹ thuật.",
+      "verification_criterion": "Người đọc giải thích được vì sao phần dập thuận lợi vẫn dẫn tới giao trễ, và vì sao cảnh này không thể chuyển nguyên vẹn sang ngành khác chỉ bằng đổi tên máy.",
+      "counterevidence": "C1 đã dùng phiên bản bản vẽ và phạm vi áp dụng rất hiệu quả. Đồ gá dùng chung, kiểm và lịch nhận tiếp thực sự chi phối quyết định; không thể kết luận nghề chỉ là phông nền."
+    },
+    {
+      "id": "E009-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C5: ‘Những buổi tối cuối năm’; C6: ‘Một buổi sáng trong giai đoạn chỉnh lại vận hành’; C7: ‘Cuối năm 2023’",
+      "summary": "C6 quay lại một quãng nhiều tháng nhưng thiếu mốc báo lùi thời gian.",
+      "impact": "Sau tổng kết cuối 2023 ở C5, người nghe có thể đặt C6 sang 2024 rồi phải tự sửa khi C7 trở lại cuối 2023. Điều này làm mờ thành quả nào đã có trước khi Minh được bổ nhiệm.",
+      "proposed_change": "Đặt mốc rõ cho C6 hoặc chuyển phần tổng kết cuối 2023 của C5 xuống sau những diễn biến C6, trước lời mời nhận chức.",
+      "verification_criterion": "Có thể xếp đào tạo, khách quay lại, đơn mới, tổng kết tiền và bổ nhiệm lên một trục thời gian mà không đoán.",
+      "counterevidence": "C6 có thể được hiểu là nhìn sâu lại năm 2023; chưa có bằng chứng chronology mâu thuẫn vật chất. Đây là vấn đề định hướng người nghe."
+    },
+    {
+      "id": "E009-04",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C7: ‘Có những việc khiến bạn muốn ngồi xuống làm ngay’",
+      "summary": "Phương án nghề chuyên môn có sức nặng về cấu trúc nhưng còn ít nội dung trải nghiệm.",
+      "impact": "Người nghe biết Minh bỏ một cơ hội hấp dẫn, song chưa cảm được công việc cụ thể anh muốn làm đến mức nào. Cao trào chọn nghề hiện chủ yếu được người kể diễn giải.",
+      "proposed_change": "Thay một đoạn giải thích bằng một việc chuyên môn cụ thể trong buổi gặp, gợi lại niềm vui đã có ở C2. Cho lựa chọn ở lại gắn với điều Minh muốn xây trong nhà máy, thay vì chỉ khẳng định thích trách nhiệm rộng hơn.",
+      "verification_criterion": "Cả hai lựa chọn đều có phần đáng muốn nhận diện được; người đọc hiểu thứ Minh từ bỏ mà không cần tác giả gọi nó là hấp dẫn.",
+      "counterevidence": "Đề nghị đã qua trao đổi, có hạn trả lời và được đóng lại thật. Việc mất thời gian trực tiếp làm nghề đã xuất hiện; đây là ưu tiên tăng độ sống, không phải lỗ hổng integrity hay yêu cầu thêm bi kịch."
+    },
+    {
+      "id": "E009-05",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C3: ‘chi 600 triệu đồng cho đầu tư thiết bị’; C8: ‘chi 400 triệu đồng cho đầu tư’",
+      "summary": "Một số tổng đầu tư đúng ledger nhưng chưa giúp người nghe hình dung công ty mua được năng lực gì.",
+      "impact": "Các đoạn này dễ thành báo cáo năm chen vào hành trình. Nhất là sau câu hỏi thiết bị giúp lô chờ đi nhanh hơn ở đâu, tổng 400 triệu chưa trả lời được câu hỏi về sử dụng nguồn lực.",
+      "proposed_change": "Gắn tổng tiền với một hạng mục tiêu biểu và hệ quả đã kể; nếu số không đổi cách hiểu lựa chọn, chuyển nó sang hồ sơ hỗ trợ. Không cần thêm bảng tài chính hay suy lợi nhuận.",
+      "verification_criterion": "Mỗi con số giữ trong lời kể có một công dụng: làm rõ giới hạn, lựa chọn hoặc hậu quả; vẫn khớp ledger sau sửa.",
+      "counterevidence": "C4, Phương hỏi khoản chi nào thực sự giảm, là đoạn truyền đạt kinh tế tốt. C5 dùng tiền mặt giảm để giữ dự án ở trạng thái chờ cũng có chức năng rõ."
+    }
+  ],
+  "own_brief_assessment": "Bản đáp ứng hành trình career, ngôi hai nhất quán và tham vọng điều hành toàn tuyến. Experience gap được trả bằng mất đơn, công thêm, thời gian và việc phải nhường quyền; thăng chức có nền tám năm cùng kết quả trước đó. Hạnh có công việc riêng, không bị biến thành công cụ ép cảm xúc. Kết trả lời CNQ bằng quyền phân bổ nguồn lực và chấp nhận người khác làm chủ chuyên môn. Cần sửa chính nhịp và độ cụ thể nghề. Ledger tự nhất quán: tiền đầu + thu − chi vận hành − đầu tư cho số cuối 2022/2023/2024 lần lượt 2.800/2.000/2.600 triệu; thu nhập cá nhân 320 + 360 + 450 = 1.130 triệu. Draft khớp các số được kể, không đánh đồng lương, tiền mặt, lợi nhuận hay vốn góp. Không phát hiện lỗi integrity trọng yếu hoặc căn cứ đặt material HOLD trong packet.",
+  "comparative_assessment": "Trong phạm vi trích đoạn 005, tương đồng sâu nhất nằm ở chức năng: năng suất cục bộ đẹp → cảnh báo không đổi quyết định → hàng dồn → khách chuyển việc → học chấp nhận khoảng trống. C4 của 009 vì vậy gần 005 dòng 175–225 hơn mức thay tên ngành. Riêng sự cố, 005 cho thấy nếp nhăn trở lại sau là; 009 còn gọi chung ‘làm lại sau kiểm’. Tuy nhiên, chức năng đã đổi đáng kể ở cấp hành trình: 005 xét người chủ chịu vốn và thu nhập cơ hội; 009 xét người làm thuê được tăng lương giữa lúc tiền công ty giảm, thương lượng quyền và từ bỏ đường chuyên môn. Kết 005 hỏi ai trả cho khoảng trống; kết 009 giao việc học cho người khác và giữ ngân sách thời gian. Đây là khác biệt có tác dụng, không tự chứng minh bản nào hay hơn. Không có căn cứ kết luận sao chép, nhàm chán với khán giả hoặc lặp toàn portfolio.",
+  "revision_priorities": [
+    "Giữ bốn điểm trụ: xe chưa đi ở C1, quyết định giữ lịch và mất việc ở C4, lựa chọn nghề ở C7, lớp học ở C8. Cắt phần giải nghĩa và minh họa lặp quanh chúng.",
+    "Làm rõ một chuỗi nguyên nhân nghề tại C4; ưu tiên dấu hiệu và phán đoán hơn thêm thuật ngữ.",
+    "Sắp lại C5–6 theo mốc thời gian; kết hợp tổng kết tiền cuối 2023 với hậu quả vận hành, rồi mới đến bổ nhiệm.",
+    "Làm cụ thể sức hút của lựa chọn chuyên môn. Sau chỉnh sửa, đếm độ dài, đọc thử có đo và đối chiếu lại các số bị tác động."
+  ],
+  "limitations": [
+    "Review văn bản hoàn tất, không phải human acceptance, chứng nhận nghề, kiểm chứng nguồn hay xác nhận pháp lý. Toàn bộ mô hình và số được xét như SIMULATION.",
+    "Không dùng công cụ, sửa file hoặc gọi subagent. Thời lượng chỉ ước lượng; không có dữ liệu đọc/nghe hay phản ứng khán giả.",
+    "Độc lập ở vai critic-009 theo nhiệm vụ; packet không định danh tác giả hoặc cung cấp bằng chứng runtime xác nhận gpt-6-astra, ultra hay priority. Không tuyên bố đã xác thực các cấu hình đó.",
+    "Chỉ review draft mang hash trên và các đoạn lịch sử được cấp; chưa review bản sửa. Các finding là nhận định biên tập có đối chứng, không phải lỗi integrity được nâng mức để chặn bàn giao."
+  ]
+}

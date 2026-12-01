@@ -1,0 +1,5 @@
+# Bổ sung phục vụ E009-02
+
+Ngày 01/12/2026, coordinator đọc [TWI — Distortion: Types and causes](https://www.twi-global.com/technical-knowledge/job-knowledge/distortion-types-and-causes-033), Bill Lucas với Geert Verhaeghe/Rick Leggatt; không thấy ngày xuất bản. Locator: What causes distortion?, Main types, Factors affecting distortion, Part fit-up (bản đọc L467–498, L515–537). **SOURCE:** nhiệt cục bộ và co khi nguội có thể làm biến dạng cụm hàn; độ khớp, thiết kế, ràng buộc và quy trình đều ảnh hưởng. Tài liệu chuyên môn trực tiếp, không xác minh ca sản xuất Việt Nam hoặc thời gian xử lý.
+
+**SIMULATION cho cảnh sửa:** hai tai của một giá đỡ được dập riêng; sau ghép/hàn, một số cụm không lắp khớp dưỡng kiểm, phải giữ để phân loại và xử lý theo phương án được duyệt. Minh đã tính thời gian dập thuận lợi nhưng đánh giá thiếu phần kiểm/điều chỉnh ở cụm hoàn chỉnh. Không đưa thông số hàn, cách nắn sửa, mức dung sai, tỷ lệ lỗi hoặc hứa một đồ gá chữa được mọi sai lệch. Không gán hiện tượng cho một nguyên nhân duy nhất khi chưa kiểm. Nguồn này bổ sung một xuất xứ kỹ thuật, không thay nghiên cứu ban đầu hoặc xác nhận hiệu quả nhà máy.

@@ -1,0 +1,43 @@
+{
+  "task_id": "write-009",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 3,
+      "sha256": "36e28747131446a26f70907e1c31f2a2b6a6a90f2e61d37708a2716665a00bde"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "1cc38a72a36d658cb24f796876c629c237c8c1370055e11bf7962af3fcc0ca25"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "615e209541bedb6d8b3ebc4f69c32bafa7c6ddcfb080a057e3d47c533834a2dd"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "a91111f501af43414325a1a32e1363a07a60b0eeb22b30e58674eedd822fd0d3"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "d5e15f787aca16cc816ad8f7c0f1618d76c054282039de7323400110dca9ea34"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "fa0deb036341b43f207b8c38fa3fbe9a26f1b29d44dba986283508f3aca491ca"
+    },
+    "write-009-packet": {
+      "version": 1,
+      "sha256": "b844630d7a10f2ebab55308c7659783cd54b62579b12d016df824ada36c39e56"
+    }
+  },
+  "outputs": {
+    "draft": {
+      "version": 1,
+      "sha256": "19c35010753aa3c537bff1246fb931cd55f3a776ab5402be2423dee70218064b"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Structural completeness: actual output has eight prose chapters, sustained scenes and concluding chapter; hash matches returned artifact. Quality and duration remain subject to independent whole-script critique; this is production-of-draft acceptance only."
+}

@@ -1,0 +1,57 @@
+{
+  "unit": "million VND",
+  "classification": "SIMULATION",
+  "personal_income": [
+    {
+      "year": 2022,
+      "cash_salary": 300,
+      "paid_bonus": 20
+    },
+    {
+      "year": 2023,
+      "cash_salary": 360,
+      "paid_bonus": 0
+    },
+    {
+      "year": 2024,
+      "cash_salary": 420,
+      "paid_bonus": 30
+    }
+  ],
+  "personal_total_cash_income": 1130,
+  "personal_capital_in_company": 0,
+  "personal_capital_recovery": "not applicable",
+  "company_cash_windows": [
+    {
+      "year": 2022,
+      "opening_cash": 2800,
+      "collections": 24000,
+      "operating_payments_including_manager": 23400,
+      "capex": 600,
+      "closing_cash": 2800
+    },
+    {
+      "year": 2023,
+      "opening_cash": 2800,
+      "collections": 21000,
+      "operating_payments_including_manager": 21600,
+      "capex": 200,
+      "closing_cash": 2000
+    },
+    {
+      "year": 2024,
+      "opening_cash": 2000,
+      "collections": 26000,
+      "operating_payments_including_manager": 25000,
+      "capex": 400,
+      "closing_cash": 2600
+    }
+  ],
+  "ending": {
+    "receivables": 3200,
+    "trade_payables": 2100,
+    "book_equipment_value": "not valued in story",
+    "personal_equity": 0
+  },
+  "limits": "No company profit or investment payback calculated. Salary paid net cash illustration, not gross/statutory cost rule; company operating-payment envelope includes all cash payroll/taxes/overhead, simulated not tax compliance. Time freed is not automatically money saved."
+}

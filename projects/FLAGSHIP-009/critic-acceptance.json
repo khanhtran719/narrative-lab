@@ -1,0 +1,43 @@
+{
+  "task_id": "critic-009",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 3,
+      "sha256": "36e28747131446a26f70907e1c31f2a2b6a6a90f2e61d37708a2716665a00bde"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "1cc38a72a36d658cb24f796876c629c237c8c1370055e11bf7962af3fcc0ca25"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "d5e15f787aca16cc816ad8f7c0f1618d76c054282039de7323400110dca9ea34"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "19c35010753aa3c537bff1246fb931cd55f3a776ab5402be2423dee70218064b"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "fa0deb036341b43f207b8c38fa3fbe9a26f1b29d44dba986283508f3aca491ca"
+    },
+    "comparison-excerpts": {
+      "version": 1,
+      "sha256": "127d6235f42250827fba835c9ee6c48ce021ea47cf8367e02f27c8091169af11"
+    },
+    "critic-009-packet": {
+      "version": 1,
+      "sha256": "bf5c817004d4a3f47c4cd392daa20776a77326401de4b415535b63ee9125d9d7"
+    }
+  },
+  "outputs": {
+    "critique": {
+      "version": 1,
+      "sha256": "54a81044119a9972b084035df4de018683d98c2277210091af94bc3d1841f1be"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Read actual JSON critique and whole draft; returned coverage names all eight chapters and exact supplied hash; actionable findings, strengths, ledger arithmetic and bounded historical comparison retained. No favorable-verdict requirement."
+}

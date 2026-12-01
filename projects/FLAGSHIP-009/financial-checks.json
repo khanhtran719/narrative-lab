@@ -1,0 +1,56 @@
+{
+  "project": "FLAGSHIP-009",
+  "ledger_sha256": "fa0deb036341b43f207b8c38fa3fbe9a26f1b29d44dba986283508f3aca491ca",
+  "status": "PASS",
+  "checks": [
+    {
+      "claim": "2022 cash",
+      "actual": 2800,
+      "expected": 2800,
+      "status": "PASS"
+    },
+    {
+      "claim": "2023 cash",
+      "actual": 2000,
+      "expected": 2000,
+      "status": "PASS"
+    },
+    {
+      "claim": "2024 cash",
+      "actual": 2600,
+      "expected": 2600,
+      "status": "PASS"
+    },
+    {
+      "claim": "cash continuity 2023",
+      "actual": 2800,
+      "expected": 2800,
+      "status": "PASS"
+    },
+    {
+      "claim": "cash continuity 2024",
+      "actual": 2000,
+      "expected": 2000,
+      "status": "PASS"
+    },
+    {
+      "claim": "Minh wages and paid bonuses",
+      "actual": 1130,
+      "expected": 1130,
+      "status": "PASS"
+    },
+    {
+      "claim": "employee equity",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "claim": "employee invested capital",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    }
+  ],
+  "limits": "Declared simulated arithmetic only. No daily liquidity, full accounting, taxes, market feasibility, investment return or source truth established."
+}

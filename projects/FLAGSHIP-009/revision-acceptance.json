@@ -1,0 +1,39 @@
+{
+  "task_id": "revise-009",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 3,
+      "sha256": "36e28747131446a26f70907e1c31f2a2b6a6a90f2e61d37708a2716665a00bde"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "19c35010753aa3c537bff1246fb931cd55f3a776ab5402be2423dee70218064b"
+    },
+    "critique": {
+      "version": 1,
+      "sha256": "54a81044119a9972b084035df4de018683d98c2277210091af94bc3d1841f1be"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "fa0deb036341b43f207b8c38fa3fbe9a26f1b29d44dba986283508f3aca491ca"
+    },
+    "technical-recheck": {
+      "version": 1,
+      "sha256": "e7437749d007b41ee10517c56c9e643a2a637feeaf4069c854fda8c4e72933b0"
+    },
+    "revise-009-packet": {
+      "version": 1,
+      "sha256": "a6a93650addd251f4a281e35b2337c36b5f3574dcedab66880c4238ed3c55287"
+    }
+  },
+  "outputs": {
+    "final": {
+      "version": 1,
+      "sha256": "e2aa86878489881f724ee17cd7edb07f40f37f097b136479e3cf67aa1f0c8a5e"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Coordinator read whole returned final and critique: preserved eight-chapter journey and core choices; occupational turning point concretized and repetitions reduced. Returned bytes match receipt. 008 exceeds delegated7100-unit cap (7290) but fits project25–35min estimate at210–250units/min; accepted as scoped deviation, not measured duration or literary approval. Final scoped integrity follows."
+}
