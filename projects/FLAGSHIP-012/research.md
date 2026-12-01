@@ -1,0 +1,49 @@
+# Nghiên cứu phục vụ Hai đầu cân
+
+S1 do coordinator thực hiện, 01/12/2026. Phạm vi theo [brief](brief.md). Đã đọc nội dung liên quan của chín họ nguồn dưới đây; nếu gộp toàn bộ cơ quan lập pháp/thuế thành một họ nhà nước vẫn còn tám xuất xứ. Không phải chín xác nhận độc lập cho cùng một mệnh đề. S01/S02 có cùng doanh nghiệp Kim Nhung xuất hiện trong hệ sinh thái nhưng khác dự án/thời kỳ; không dùng chúng như hai phép đo độc lập hiệu quả của một kỹ thuật.
+
+## Source register và read scope
+
+Chỉ lưu diễn giải và pointer, không tái phân phối toàn văn. Access date chung 01/12/2026. Locator dùng mục/trang hoặc đoạn mở đầu, không phụ thuộc ID phiên tìm kiếm.
+
+|ID / xuất xứ / URL / ngày|Phạm vi thực đọc, finding SOURCE|Độ tin cậy, applicability, giới hạn và implication|
+|---|---|---|
+|S01 — Robin E. Roberts / ACIAR, [AGB/2012/061 final report](https://www.aciar.gov.au/sites/default/files/2023-05/agb-2012-061-final-report.pdf), 2023|Executive summary; §7.2.3 trang in 41–43; §7.2.5 trang 44–45. Tổn thương nhựa có thể lộ sau thu hoạch; can thiệp chất lượng không bảo đảm các khâu cùng có lãi.|Nghiên cứu ở Đồng Tháp/Tiền Giang phù hợp cơ chế; thử nghiệm có giới hạn lấy mẫu và phân tích kinh tế. Không chuyển tỷ lệ/giá thử nghiệm sang vựa hư cấu. Gợi ý kiểm chất lượng tại nhiều điểm và chi phí của lô đẹp.|
+|S02 — UNIDO/UN Việt Nam, [Center of Excellence](https://vietnam.un.org/en/4106-promoting-center-excellence-harvesting-packing-operations-storage-and-transport-mango), 19/06/2018|Đọc toàn thân press release, đoạn workshop, Kim Nhung và cải thiện harvesting/packing/storage/transport.|Thông tin dự án do bên thực hiện báo cáo, có thiên lệch thành công; quy mô lớn hơn nhân vật. Dùng để đặt câu hỏi về thao tác và hạ tầng, không lấy tỷ lệ giảm tổn thất làm lời hứa.|
+|S03 — FAO, [Fruits of Vietnam, §2.4 Mango](https://www.fao.org/4/ad523e/ad523e03.htm), ngày không thấy trên trang đã đọc|§2.4.7, bảng 7; §2.4.11–13: cát Chu gắn Cao Lãnh; độ già khó nhận chỉ bằng ngoài vỏ; trái dễ giập, cần phân hạng và đóng gói phù hợp.|Tài liệu nền cũ; không dùng sản lượng, lịch vụ cứng, liều xử lý hay giá. Gợi ý người giỏi phân biệt vẻ đẹp và độ phù hợp đường giao.|
+|S04 — Nguyên Khang / Vĩnh Long Online, [Giá xoài tăng, nông dân có lời](https://baovinhlong.com.vn/kinh-te/nong-nghiep/202404/gia-xoai-tang-nong-dan-co-loi-3181949/), 02/04/2024|Thân bài từ “Nông dân trồng xoài…” đến lời ông Trần Văn Chín. Giá và lượng thu có thể đi khác chiều.|Quan sát báo địa phương + người trồng, không sổ chi phí kiểm toán. Phản chứng cho cốt truyện “2024 mọi nơi đều ế”; không áp giá Vĩnh Long sang Cao Lãnh.|
+|S05 — Thi Hà / VnExpress, [Người trồng xoài lãi cao nhờ bán hàng vào siêu thị](https://vnexpress.net/nguoi-trong-xoai-lai-cao-nho-ban-hang-vao-sieu-thi-4725524.html), 24/03/2024|Đọc toàn thân; lời ông Trần Quang Trường An/HTX GAP Chợ Mới và Central Retail. Kênh mua có yêu cầu chất lượng riêng.|Lời người tham gia có động cơ quảng bá; không chứng minh siêu thị nhận mọi lô. Gợi ý người mua mới có quyền từ chối, hợp đồng không thay nguồn gốc.|
+|S06 — Nguyễn Yến / Báo Sơn La, [Tập trung tiêu thụ xoài niên vụ 2023](https://baosonla.vn/nong-nghiep/tap-trung-tieu-thu-xoai-nien-vu-2023-vap2ld94R.html), 02/07/2023|Thân bài; lời Phạm Thị Ảnh, Lò Thị Thủy; đoạn Đồng Giao ngày 28/6. Chất lượng, lịch cung và giới hạn đầu ra cùng quan trọng; chế biến cũng có điều kiện nhận.|Ba lời kể được gộp một xuất xứ báo chí. Khác giống/địa phương/kênh xuất khẩu; chỉ chuyển câu hỏi, không chuyển giá, lịch mùa hoặc khẳng định nguyên nhân sang miền Tây. Không cho nhà máy hư cấu mua hết hàng xấu.|
+|S07 — Bộ Công Thương, [Một số thông tin về thị trường rau quả](https://moit.gov.vn/tin-tuc/thi-truong-trong-nuoc/mot-so-thong-tin-ve-thi-truong-rau-qua.html), 13/11/2024|§Tình hình cung-cầu và §Xoài: giá tháng 10 giảm so tháng 9; phân biệt giá thu mua theo giống/hạng với bán lẻ TP.HCM.|Bản tổng hợp, không bảng giao dịch vựa; phương pháp lấy giá không đầy đủ trong trang. Chỉ hỗ trợ biến động và khác cấp giao dịch, không suy chênh giá là lãi thương lái.|
+|S08 — Bộ Tài chính / hướng dẫn TT40, [giải thích 2021](https://dangkykinhdoanh.gov.vn/vn/Pages/chitiettin.aspx?IDNews=5381&groupID=611&tieude=quy-dinh-ve-quan-ly-thue-doi-voi-ho-kinh-doanh--ca-nhan-kinh-doanh.aspx), 21/06/2021; [trả lời 2023](https://baochinhphu.vn/dieu-kien-ho-kinh-doanh-nop-thue-theo-phuong-phap-ke-khai-102230620094419843.htm), 22/06/2023; [trả lời 2022](https://baochinhphu.vn/ho-kinh-doanh-phai-nop-cac-loai-thue-phi-nao-102220722151801844.htm), 23/07/2022|Đọc thân 2021; đoạn Bộ Tài chính trích Điều 3/5 TT40 năm 2023; đoạn TT100 sửa Điều 7 và TT78 về hóa đơn năm 2022. Tách doanh thu với tiền đã thu; giữ chứng từ phù hợp phương pháp.|Một họ thuế, không ba origins. Các câu hỏi gốc khác ngành: chỉ dùng quy tắc chung, không áp thuế suất ngành hoa/phần mềm. Không kể số thuế luật định trong script.|
+|S09 — Quốc hội, [Luật 55/2010/QH12](https://vanban.chinhphu.vn/?classid=1&docid=96032&pageid=27160&typegroupid=3), thông qua 17/06/2010; hiệu lực Điều 71: 01/07/2011|Đọc trực tiếp Điều 8, 20–24, 71; nghĩa vụ nguồn gốc, bảo quản/vận chuyển, vệ sinh áp dụng kinh doanh thực phẩm.|Nguồn chính thức. Chỉ dùng nghĩa vụ chung, không suy đã hoàn thành toàn thủ tục địa phương; không claim miễn giấy, hạn xử lý hay phạt. Gợi ý tách lô và lưu vườn/ngày mua để lần lại khi có lỗi.|
+
+## Câu hỏi trung tâm → finding → lựa chọn viết
+
+|Câu hỏi|Kết luận giới hạn và bằng chứng|Phản chứng/gap|Hệ quả cho truyện|
+|---|---|---|---|
+|Q1. Người gom tạo giá trị gì ngoài chênh giá?|INTERPRETATION từ S01/S03/S05: gom khối lượng, chọn đúng hạng/độ già, giao đúng đầu ra; chi phí nối các khâu có thật.|Không có định mức chi phí vựa cụ thể; không khẳng định mọi trung gian có giá trị như nhau.|Thu có nghề trước khi có tiền; phải trả cả công phân loại và vận chuyển.|
+|Q2. Vì sao hàng đã chọn vẫn xuống loại?|SOURCE S01 §7.2.3, S03 §2.4.13: tổn thương có thể biểu hiện trễ, thao tác và đóng gói ảnh hưởng chất lượng.|Không chẩn đoán mọi đốm là bệnh hoặc nhựa; không dùng tỷ lệ nghiên cứu làm định luật.|Giữ mẫu theo lô, đi cùng một chuyến, biết một lần chụp ảnh không bảo đảm chất lượng tại nơi đến.|
+|Q3. Cả vườn cân bao nhiêu có bằng hàng bán được không?|INTERPRETATION S03/S06: phân hạng và loại bỏ làm khác lượng theo từng đầu ra.|Chưa có cân đối thực tế vựa; mọi kg ở ledger là SIMULATION.|Một lô 3 tấn có nhiều giá ra và phần mất giá trị; không lấy giá hạng A nhân toàn bộ.|
+|Q4. Đầu ra tốt hơn có luôn lời hơn?|SOURCE S01 trang43, S05: điều kiện chất lượng/chi phí quyết định phân phối lợi ích.|Kênh siêu thị có thành công thật S05; không kết luận luôn bất lợi.|Bỏ kế hoạch “đóng hộp đẹp là tăng lãi”; mua theo khả năng đầu ra, không theo ảnh chào giá.|
+|Q5. Có tiền phải thu nghĩa là có tiền mua tiếp?|VERIFIED-arithmetic chỉ sau replay ledger; cơ chế hợp đồng được tác giả đặt, không dữ liệu phổ biến toàn ngành.|Không có hồ sơ công nợ của vựa thật. Không mô tả thời hạn bảy ngày là tập quán bắt buộc.|Một ngày thiếu tiền được kiểm ở cấp ngày; Thu bán hàng đang giữ, thu tiền thật rồi mới nhận thêm.|
+|Q6. Thị trường có vận động ngoài ý muốn chủ không?|SOURCE S04/S07 khác tháng/địa bàn; S06 là phản chứng khác vùng.|Không suy nguyên nhân giá lô hư cấu từ thống kê quốc gia.|Khách sỉ đổi lượng nhận khi bán lẻ chậm; nhà vườn vẫn cần hái; thuận lợi đầu năm không kéo mãi.|
+|Q7. Nghĩa vụ nào làm đổi công việc?|SOURCE S08/S09: hồ sơ mua bán/nguồn gốc và hóa đơn theo mô hình, vệ sinh.|Chưa xác minh thuế suất cụ thể, toàn thủ tục ATTP/địa phương; các claim này bị loại khỏi script.|Có chi phí thuê hỗ trợ sổ sách, phân lô và công dọn rửa; không dùng đăng ký như phép màu hợp thức hóa.|
+
+## Simulation canon và legal scope
+
+A01: nhân vật Thu, Năm, Liễu, Sáu, Lâm, Tín, các vườn, vựa và nhà mua đều hư cấu. Không đặt lời bịa vào miệng người được phỏng vấn trong nguồn.
+
+A02: Thu làm cân/phân loại trước, dùng vốn mình mua đứt từ tháng 3/2023. Hàng thuộc Thu sau khi cân chốt với nhà vườn; bán lại theo hạng chấp nhận ở đầu nhận. Các điều khoản này là thỏa thuận nhân vật, không luật mặc định. Giá hai đầu không phải cùng chủng hạng/cùng thời điểm.
+
+A03: 420 triệu tích lũy, 300 triệu đưa vào việc, 120 triệu quỹ sống. Không dùng tài sản gia đình như khoản bảo đảm có pháp lý đã kiểm. Không vay và không ứng tiền hàng bán trước khi giao.
+
+A04: ledger dùng triệu đồng; kết quả gọi “chênh lệch thu–chi hoạt động theo mô hình”, tách vốn, tài sản và rút sống; không xưng lợi nhuận kế toán hoặc lợi nhuận kinh tế. Chi thuế/phí là khoản thực chi hư cấu trong dòng tiền, không tính từ một thuế suất được bịa. Hồ sơ không chứng minh các khoản này đủ nghĩa vụ cho hộ có thật. Kết không công bố tỷ suất sinh lời hoặc hoàn vốn.
+
+A05: chỉ phân loại/đóng rổ và thuê vận chuyển. Không xử lý hóa chất, ủ chín, xuất khẩu hoặc chế biến. Hàng hư không chuyển đi làm nước ép. Không dùng nhận xét bằng mắt như chứng nhận an toàn; giữ hồ sơ và trả lời theo đúng phần biết.
+
+## Giới hạn và quyết định dừng research
+
+Không có phỏng vấn trực tiếp, bảng cân/hóa đơn thật, quan sát tại vựa hoặc người hành nghề thẩm định. Hai nguồn báo chí chứa nhiều operator voices (S05/S06), nhưng không phải fieldwork của lab. FAO cũ chỉ làm nền sinh học; không lấy lịch vụ làm tuyệt đối vì còn trái vụ. Các biến cố cụ thể của truyện đều được tác giả đặt, không dựng lại một thương vụ thật.
+
+Đã dùng 12 batches sau khi tiếp tục (cộng một batch tìm lead trước handoff: 13/18); nội dung bị timeout hoặc chỉ metadata không được tính evidence. Không đọc được full NĐ01 qua VBPL/PDF text và NĐ15 qua VBPL; vì vậy không đưa chi tiết nghĩa vụ từ hai văn bản ấy vào lời dẫn. Nhận dạng hộ đã đăng ký là canon, không hướng dẫn pháp lý. Trang MOIT tháng8 timeout, thay bằng tháng10 đọc được; không tính cả hai. Luật ATTP chỉ dùng nghĩa vụ chung nêu trên, không báo legal sign-off toàn cơ sở. Không cần mở rộng nguồn nữa để viết cơ chế đã chọn.

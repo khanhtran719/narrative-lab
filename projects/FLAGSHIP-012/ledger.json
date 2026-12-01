@@ -1,0 +1,276 @@
+{
+  "evidence": "SIMULATION; all quantities/prices/costs/terms are author assumptions, not market observations",
+  "currency": "million VND",
+  "method": "Native period cash/receivables and lot kg checks; not statutory accounts",
+  "scope": "March2023–December2024, trading as principal not commission agency",
+  "initial": {
+    "personal_savings": 420,
+    "business_capital": 300,
+    "personal_reserve": 120,
+    "equipment_cost": 45,
+    "setup_expense": 15,
+    "rental_deposit": 10,
+    "opening_business_cash": 230
+  },
+  "periods": [
+    {
+      "id": "P1",
+      "period": "2023-03/2023-06",
+      "months": 4,
+      "bought_kg": 80000,
+      "sold_kg": 76000,
+      "revenue": 1232,
+      "purchases": 960,
+      "packing": 32,
+      "freight": 40,
+      "paid_labor": 48,
+      "overhead": 24,
+      "tax_fee_cash": 20,
+      "draw": 24,
+      "ar_end": 40,
+      "capex": 0,
+      "cash_start": 230,
+      "ar_start": 0,
+      "operating_outflow": 1124,
+      "operating_surplus_before_owner_labor_depreciation": 108,
+      "receipts": 1192,
+      "cash_end": 274,
+      "discard_or_weight_loss_kg": 4000,
+      "inventory_kg_end": 0,
+      "payables_end": 0
+    },
+    {
+      "id": "P2",
+      "period": "2023-07/2023-12",
+      "months": 6,
+      "bought_kg": 90000,
+      "sold_kg": 83700,
+      "revenue": 1575,
+      "purchases": 1350,
+      "packing": 36,
+      "freight": 45,
+      "paid_labor": 54,
+      "overhead": 36,
+      "tax_fee_cash": 24,
+      "draw": 36,
+      "ar_end": 120,
+      "capex": 30,
+      "cash_start": 274,
+      "ar_start": 40,
+      "operating_outflow": 1545,
+      "operating_surplus_before_owner_labor_depreciation": 30,
+      "receipts": 1495,
+      "cash_end": 158,
+      "discard_or_weight_loss_kg": 6300,
+      "inventory_kg_end": 0,
+      "payables_end": 0
+    },
+    {
+      "id": "P3",
+      "period": "2024-01/2024-06",
+      "months": 6,
+      "bought_kg": 130000,
+      "sold_kg": 124800,
+      "revenue": 2690,
+      "purchases": 2210,
+      "packing": 52,
+      "freight": 65,
+      "paid_labor": 78,
+      "overhead": 36,
+      "tax_fee_cash": 41,
+      "draw": 42,
+      "ar_end": 80,
+      "capex": 0,
+      "cash_start": 158,
+      "ar_start": 120,
+      "operating_outflow": 2482,
+      "operating_surplus_before_owner_labor_depreciation": 208,
+      "receipts": 2730,
+      "cash_end": 364,
+      "discard_or_weight_loss_kg": 5200,
+      "inventory_kg_end": 0,
+      "payables_end": 0
+    },
+    {
+      "id": "P4",
+      "period": "2024-07/2024-10",
+      "months": 4,
+      "bought_kg": 60000,
+      "sold_kg": 55200,
+      "revenue": 1060,
+      "purchases": 960,
+      "packing": 24,
+      "freight": 30,
+      "paid_labor": 36,
+      "overhead": 24,
+      "tax_fee_cash": 16,
+      "draw": 28,
+      "ar_end": 160,
+      "capex": 0,
+      "cash_start": 364,
+      "ar_start": 80,
+      "operating_outflow": 1090,
+      "operating_surplus_before_owner_labor_depreciation": -30,
+      "receipts": 980,
+      "cash_end": 226,
+      "discard_or_weight_loss_kg": 4800,
+      "inventory_kg_end": 0,
+      "payables_end": 0
+    },
+    {
+      "id": "P5",
+      "period": "2024-11/2024-12",
+      "months": 2,
+      "bought_kg": 35000,
+      "sold_kg": 33600,
+      "revenue": 780,
+      "purchases": 630,
+      "packing": 14,
+      "freight": 17.5,
+      "paid_labor": 21,
+      "overhead": 12,
+      "tax_fee_cash": 12,
+      "draw": 14,
+      "ar_end": 120,
+      "capex": 0,
+      "cash_start": 226,
+      "ar_start": 160,
+      "operating_outflow": 706.5,
+      "operating_surplus_before_owner_labor_depreciation": 73.5,
+      "receipts": 820,
+      "cash_end": 325.5,
+      "discard_or_weight_loss_kg": 1400,
+      "inventory_kg_end": 0,
+      "payables_end": 0
+    }
+  ],
+  "lot": {
+    "id": "L03",
+    "included_in": "P2 totals, NOT additional",
+    "purchased_kg": 3000,
+    "buy_price_vnd_per_kg": 18000,
+    "buy_cost": 54,
+    "grades": [
+      {
+        "name": "A",
+        "kg": 1500,
+        "price_vnd_per_kg": 25000,
+        "revenue": 37.5
+      },
+      {
+        "name": "B_fresh_suitable_for_local_sale",
+        "kg": 1200,
+        "price_vnd_per_kg": 14000,
+        "revenue": 16.8
+      },
+      {
+        "name": "rejected_unmarketable",
+        "kg": 300,
+        "price_vnd_per_kg": 0,
+        "revenue": 0
+      }
+    ],
+    "revenue": 54.3,
+    "lot_handling_freight_labor": 6.3,
+    "contribution_before_shared_costs_tax": -6
+  },
+  "liquidity_window": {
+    "included_in": "P4, NOT additional",
+    "initial_cash": 90,
+    "old_expected_receipt": 90,
+    "expected_receipt_actual": 0,
+    "events": [
+      {
+        "date": "2024-09-09",
+        "kind": "cash_receipt_old_invoice",
+        "amount": 30
+      },
+      {
+        "date": "2024-09-09",
+        "kind": "pay_purchase_same_day",
+        "amount": -60
+      },
+      {
+        "date": "2024-09-09",
+        "kind": "pay_other_committed_grower",
+        "amount": -24
+      },
+      {
+        "date": "2024-09-09",
+        "kind": "pay_sorting_team",
+        "amount": -8
+      },
+      {
+        "date": "2024-09-09",
+        "kind": "pay_truck",
+        "amount": -4
+      },
+      {
+        "date": "2024-09-10",
+        "kind": "cash_local_sales",
+        "amount": 15
+      },
+      {
+        "date": "2024-09-11",
+        "kind": "discounted_inventory_sale",
+        "amount": 20
+      },
+      {
+        "date": "2024-09-11",
+        "kind": "pay_committed_grower",
+        "amount": -45
+      },
+      {
+        "date": "2024-09-13",
+        "kind": "other_old_invoice_collection",
+        "amount": 10
+      }
+    ],
+    "end_cash": 24,
+    "point_before_discount_sale": 39,
+    "committed_payment": 45,
+    "cash_gap_without_sale": 6,
+    "discount_sale_actual": 20,
+    "planned_sale_not_realized": 24,
+    "opportunity_not_purchase": "Uncommitted new orchard offer declined; no fictitious unpaid obligation",
+    "bridge": {
+      "from_P4_start": {
+        "cash_start": 364,
+        "receipts": 500,
+        "outflows": 760,
+        "draws": 14,
+        "cash_end": 90
+      },
+      "after_window": {
+        "cash_start": 24,
+        "receipts": 405,
+        "outflows": 189,
+        "draws": 14,
+        "cash_end": 226
+      }
+    }
+  },
+  "closing": {
+    "business_cash": 325.5,
+    "receivables": 120,
+    "payables": 0,
+    "debt": 0,
+    "inventory": 0,
+    "equipment_historical_cost": 75,
+    "depreciation_simulated": 27,
+    "equipment_carrying_value": 48,
+    "equipment_resale_value": null,
+    "rental_deposit": 10,
+    "owner_draws": 144,
+    "owner_living_costs": 176,
+    "personal_reserve_end": 88,
+    "capital_distributions_explicit": 0
+  },
+  "limits": [
+    "Periods assume inventory cleared and suppliers paid at each boundary; daily window checks selected tight dates only, not every date.",
+    "No loan/additional equity, no customer advances. Labor is paid sorting/handling, no unpaid helper.",
+    "Tax/fee cash is a synthetic cost allowance treated as paid, not a statutory rate calculation or legal sufficiency finding. No claim of after-tax investment return.",
+    "Owner labor not expense. Depreciation is author model not tax depreciation. Historical capex not liquidation value.",
+    "All closing receivables are outstanding and not cash; recovery forecast not attested. No business valuation."
+  ]
+}
