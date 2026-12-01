@@ -1,0 +1,87 @@
+{
+  "evidence": "SIMULATION — author selected disaggregation for N012-A2-001; no new money, no change to original period/closing totals",
+  "base_ledger_sha256": "fc868c160af918aa434da60fbdbac9ba2c310340b909db99258d35c6187b988e",
+  "currency": "million VND",
+  "purpose": "Make recovery bridge and aged receivable visible; keep original ledger immutable",
+  "P4_segments": [
+    {
+      "name": "before_window",
+      "opening_cash": 364,
+      "opening_ar": 80,
+      "revenue": 810,
+      "receipts": 500,
+      "expense_payments": 760,
+      "owner_draws": 14,
+      "closing_cash": 90,
+      "closing_ar": 390
+    },
+    {
+      "name": "window2024-09-09_to_13",
+      "opening_cash": 90,
+      "opening_ar": 390,
+      "revenue": 35,
+      "receipts": 75,
+      "expense_payments": 141,
+      "owner_draws": 0,
+      "closing_cash": 24,
+      "closing_ar": 350,
+      "note": "15+20 current cash sales;30+10 collections on other old invoices; delayed90 remains unpaid"
+    },
+    {
+      "name": "after_window_to2024-10-31",
+      "opening_cash": 24,
+      "opening_ar": 350,
+      "revenue": 215,
+      "receipts": 405,
+      "expense_payments": 189,
+      "owner_draws": 14,
+      "closing_cash": 226,
+      "closing_ar": 160,
+      "opening_ar_collected": 250,
+      "new_revenue_collected": 155,
+      "note": "Old250 includes60 of the delayed90; remaining old100 plus new60 gives160"
+    }
+  ],
+  "P5_collections": {
+    "opening_ar": 160,
+    "opening_ar_collected": 100,
+    "revenue": 780,
+    "new_revenue_collected": 720,
+    "receipts": 820,
+    "old_ar_remaining": 60,
+    "new_ar_remaining": 60,
+    "closing_ar": 120,
+    "note": "Old60 includes30 from delayed90; narrative does not promise collection"
+  },
+  "delayed_invoice_90": {
+    "due_date": "2024-09-09",
+    "amount": 90,
+    "collected_in_selected_window": 0,
+    "collected_by2024-10-31": 60,
+    "collected_nov_dec": 0,
+    "outstanding2024-12-31": 30,
+    "included_in_closing_ar120": true
+  },
+  "L03_expected_not_actual": {
+    "purchased_kg": 3000,
+    "expected_A_kg": 2000,
+    "expected_B_kg": 900,
+    "expected_rejected_kg": 100,
+    "expected_revenue": 62.6,
+    "expected_cost_buy": 54,
+    "expected_direct_cost": 6.3,
+    "expected_contribution": 2.3,
+    "note": "Uses original A25k/B14k prices. Forecast only, never added to actual sales."
+  },
+  "trial_shipments": {
+    "period": "2023-03",
+    "included_in": "P1",
+    "note": "Two first trial shipments after setup, not extra pre-March activity"
+  },
+  "limits": [
+    "Disaggregation is fictional story design constrained by existing balances, not reconstruction of real invoices",
+    "Cash325.5 is after recorded simulation payments; unknown statutory adjustments not assessed, not proof all legal obligations are zero",
+    "Daily inventory by lot outside L03 not modelled; no claim every trading date can be paid",
+    "No extra source, loan, equity injection or collections beyond original totals"
+  ]
+}

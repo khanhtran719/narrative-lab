@@ -1,0 +1,30 @@
+{
+  "actor": "author",
+  "scope": "Author pre-revision consistency observations; not independent critique",
+  "draft_sha256": "f2048ce86e9fe7bfeb1e2d5253082f4e1427c77d6b121a1a8a1d020a4bd4af68",
+  "observations": [
+    {
+      "id": "SELF-01",
+      "locator": "C2 hai chuyến thử / Tháng Ba mở điểm gom",
+      "issue": "Order may imply owned trials in February, outside March ledger start. Make both trial shipments occur during March after initial setup; keep all inside P1.",
+      "severity": "Minor"
+    },
+    {
+      "id": "SELF-02",
+      "locator": "C7 Lâm ra xem sau tối thứ Ba / Sáng thứ Tư thanh toán",
+      "issue": "Make sale explicitly Wednesday morning before the45m payment, matching ledger2024-09-11.",
+      "severity": "Minor"
+    },
+    {
+      "id": "SELF-03",
+      "locator": "C8 hai mươi hai tháng rút144 / chưa lấy lại vốn300",
+      "issue": "Keep draws separate from capital distributions; closing cash is after recorded scenario payments only, not proof all statutory obligations are settled.",
+      "severity": "scope note"
+    }
+  ],
+  "source_rechecks": {
+    "web_batches_total_now": 16,
+    "S01": "Actual PDF 7.2.3 printed41–42: delayed sap injury; small sample/high standard error. No cause diagnosis for fictional lot.",
+    "S09": "Official actual text Article8(2)(b),20–24: general traceability and hygiene; no comprehensive amendments/local compliance audit. Final has no rates/exemptions/deadlines."
+  }
+}

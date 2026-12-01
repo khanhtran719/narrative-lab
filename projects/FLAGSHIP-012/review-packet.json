@@ -1,0 +1,63 @@
+{
+  "task_id": "n012-editorial-1",
+  "packet_sha256": "b9a0afa9ed971cec337d590e9c0de58b02cf249497e1fd800c4d2f6a38fcb7e6",
+  "sources": [
+    {
+      "path": "studio/core-identity.md",
+      "section": "FULL",
+      "reason": "Required independent review context",
+      "required": true,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+      "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "Required independent review context",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "FULL",
+      "reason": "Required independent review context",
+      "required": true,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    {
+      "path": "projects/FLAGSHIP-012/brief-v2.json",
+      "section": "FULL",
+      "reason": "Required independent review context",
+      "required": true,
+      "sha256": "5d55d46a2c400e02ea81424cc7297513b1ce55ed1a70490d32182b5fa7fda347",
+      "supplied_sha256": "5d55d46a2c400e02ea81424cc7297513b1ce55ed1a70490d32182b5fa7fda347"
+    },
+    {
+      "path": "projects/FLAGSHIP-012/brief.md",
+      "section": "FULL",
+      "reason": "Required independent review context",
+      "required": true,
+      "sha256": "01d913e4a4c394835b53f4541b01b2eaa2160cae8e04c8370affe35bf50e2d6d",
+      "supplied_sha256": "01d913e4a4c394835b53f4541b01b2eaa2160cae8e04c8370affe35bf50e2d6d"
+    },
+    {
+      "path": "projects/FLAGSHIP-012/draft-v1.md",
+      "section": "FULL",
+      "reason": "Required independent review context",
+      "required": true,
+      "sha256": "f2048ce86e9fe7bfeb1e2d5253082f4e1427c77d6b121a1a8a1d020a4bd4af68",
+      "supplied_sha256": "f2048ce86e9fe7bfeb1e2d5253082f4e1427c77d6b121a1a8a1d020a4bd4af68"
+    }
+  ],
+  "excluded": [
+    "author design",
+    "scores",
+    "desired verdict",
+    "historical scripts",
+    "revision notes"
+  ],
+  "temporary_packet": "/private/tmp/n012-review-input.md",
+  "reconstruction": "Concatenate complete files in listed order with task instructions; all content supplied byte-for-byte; hashes attest only bytes, reviewer must attest read."
+}

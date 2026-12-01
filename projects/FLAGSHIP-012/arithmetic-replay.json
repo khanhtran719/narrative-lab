@@ -1,0 +1,415 @@
+{
+  "actor": "author",
+  "method": "Separate Decimal replay written from business equations, not generator; self-audit not independent reviewer",
+  "ledger_sha256": "fc868c160af918aa434da60fbdbac9ba2c310340b909db99258d35c6187b988e",
+  "checks": [
+    {
+      "check": "initial split",
+      "actual": "420",
+      "expected": "420",
+      "pass_check": true
+    },
+    {
+      "check": "initial cash",
+      "actual": "230",
+      "expected": "230",
+      "pass_check": true
+    },
+    {
+      "check": "P1 startcash",
+      "actual": "230",
+      "expected": "230",
+      "pass_check": true
+    },
+    {
+      "check": "P1 startAR",
+      "actual": "0",
+      "expected": "0",
+      "pass_check": true
+    },
+    {
+      "check": "P1 mass",
+      "actual": "80000",
+      "expected": "80000",
+      "pass_check": true
+    },
+    {
+      "check": "P1 expense sum",
+      "actual": "1124",
+      "expected": "1124",
+      "pass_check": true
+    },
+    {
+      "check": "P1 margin",
+      "actual": "108",
+      "expected": "108",
+      "pass_check": true
+    },
+    {
+      "check": "P1 receipts",
+      "actual": "1192",
+      "expected": "1192",
+      "pass_check": true
+    },
+    {
+      "check": "P1 cash",
+      "actual": "274",
+      "expected": "274",
+      "pass_check": true
+    },
+    {
+      "check": "P2 startcash",
+      "actual": "274",
+      "expected": "274",
+      "pass_check": true
+    },
+    {
+      "check": "P2 startAR",
+      "actual": "40",
+      "expected": "40",
+      "pass_check": true
+    },
+    {
+      "check": "P2 mass",
+      "actual": "90000",
+      "expected": "90000",
+      "pass_check": true
+    },
+    {
+      "check": "P2 expense sum",
+      "actual": "1545",
+      "expected": "1545",
+      "pass_check": true
+    },
+    {
+      "check": "P2 margin",
+      "actual": "30",
+      "expected": "30",
+      "pass_check": true
+    },
+    {
+      "check": "P2 receipts",
+      "actual": "1495",
+      "expected": "1495",
+      "pass_check": true
+    },
+    {
+      "check": "P2 cash",
+      "actual": "158",
+      "expected": "158",
+      "pass_check": true
+    },
+    {
+      "check": "P3 startcash",
+      "actual": "158",
+      "expected": "158",
+      "pass_check": true
+    },
+    {
+      "check": "P3 startAR",
+      "actual": "120",
+      "expected": "120",
+      "pass_check": true
+    },
+    {
+      "check": "P3 mass",
+      "actual": "130000",
+      "expected": "130000",
+      "pass_check": true
+    },
+    {
+      "check": "P3 expense sum",
+      "actual": "2482",
+      "expected": "2482",
+      "pass_check": true
+    },
+    {
+      "check": "P3 margin",
+      "actual": "208",
+      "expected": "208",
+      "pass_check": true
+    },
+    {
+      "check": "P3 receipts",
+      "actual": "2730",
+      "expected": "2730",
+      "pass_check": true
+    },
+    {
+      "check": "P3 cash",
+      "actual": "364",
+      "expected": "364",
+      "pass_check": true
+    },
+    {
+      "check": "P4 startcash",
+      "actual": "364",
+      "expected": "364",
+      "pass_check": true
+    },
+    {
+      "check": "P4 startAR",
+      "actual": "80",
+      "expected": "80",
+      "pass_check": true
+    },
+    {
+      "check": "P4 mass",
+      "actual": "60000",
+      "expected": "60000",
+      "pass_check": true
+    },
+    {
+      "check": "P4 expense sum",
+      "actual": "1090",
+      "expected": "1090",
+      "pass_check": true
+    },
+    {
+      "check": "P4 margin",
+      "actual": "-30",
+      "expected": "-30",
+      "pass_check": true
+    },
+    {
+      "check": "P4 receipts",
+      "actual": "980",
+      "expected": "980",
+      "pass_check": true
+    },
+    {
+      "check": "P4 cash",
+      "actual": "226",
+      "expected": "226",
+      "pass_check": true
+    },
+    {
+      "check": "P5 startcash",
+      "actual": "226",
+      "expected": "226",
+      "pass_check": true
+    },
+    {
+      "check": "P5 startAR",
+      "actual": "160",
+      "expected": "160",
+      "pass_check": true
+    },
+    {
+      "check": "P5 mass",
+      "actual": "35000",
+      "expected": "35000",
+      "pass_check": true
+    },
+    {
+      "check": "P5 expense sum",
+      "actual": "706.5",
+      "expected": "706.5",
+      "pass_check": true
+    },
+    {
+      "check": "P5 margin",
+      "actual": "73.5",
+      "expected": "73.5",
+      "pass_check": true
+    },
+    {
+      "check": "P5 receipts",
+      "actual": "820",
+      "expected": "820",
+      "pass_check": true
+    },
+    {
+      "check": "P5 cash",
+      "actual": "325.5",
+      "expected": "325.5",
+      "pass_check": true
+    },
+    {
+      "check": "L03 kg",
+      "actual": "3000",
+      "expected": "3000",
+      "pass_check": true
+    },
+    {
+      "check": "L03 buy",
+      "actual": "54",
+      "expected": "54",
+      "pass_check": true
+    },
+    {
+      "check": "L03 A",
+      "actual": "37.5",
+      "expected": "37.5",
+      "pass_check": true
+    },
+    {
+      "check": "L03 B_fresh_suitable_for_local_sale",
+      "actual": "16.8",
+      "expected": "16.8",
+      "pass_check": true
+    },
+    {
+      "check": "L03 rejected_unmarketable",
+      "actual": "0",
+      "expected": "0",
+      "pass_check": true
+    },
+    {
+      "check": "L03 sales",
+      "actual": "54.3",
+      "expected": "54.3",
+      "pass_check": true
+    },
+    {
+      "check": "L03 contribution",
+      "actual": "-6",
+      "expected": "-6.0",
+      "pass_check": true
+    },
+    {
+      "check": "window end",
+      "actual": "24",
+      "expected": "24",
+      "pass_check": true
+    },
+    {
+      "check": "Tuesday cash",
+      "actual": "39",
+      "expected": "39",
+      "pass_check": true
+    },
+    {
+      "check": "gap",
+      "actual": "6",
+      "expected": "6",
+      "pass_check": true
+    },
+    {
+      "check": "Wednesday afterpayment",
+      "actual": "14",
+      "expected": "14",
+      "pass_check": true
+    },
+    {
+      "check": "bridge from_P4_start",
+      "actual": "90",
+      "expected": "90",
+      "pass_check": true
+    },
+    {
+      "check": "bridge after_window",
+      "actual": "226",
+      "expected": "226",
+      "pass_check": true
+    },
+    {
+      "check": "P4 all receipts",
+      "actual": "980",
+      "expected": "980",
+      "pass_check": true
+    },
+    {
+      "check": "P4 all expense",
+      "actual": "1090",
+      "expected": "1090",
+      "pass_check": true
+    },
+    {
+      "check": "close cash",
+      "actual": "325.5",
+      "expected": "325.5",
+      "pass_check": true
+    },
+    {
+      "check": "close AR",
+      "actual": "120",
+      "expected": "120",
+      "pass_check": true
+    },
+    {
+      "check": "draws",
+      "actual": "144",
+      "expected": "144",
+      "pass_check": true
+    },
+    {
+      "check": "equipment",
+      "actual": "75",
+      "expected": "75",
+      "pass_check": true
+    },
+    {
+      "check": "carrying value",
+      "actual": "48",
+      "expected": "48",
+      "pass_check": true
+    },
+    {
+      "check": "personal cash",
+      "actual": "88",
+      "expected": "88",
+      "pass_check": true
+    },
+    {
+      "check": "whole equity reconciliation",
+      "actual": "503.5",
+      "expected": "503.5",
+      "pass_check": true
+    }
+  ],
+  "daily_trace": [
+    {
+      "date": "2024-09-09",
+      "kind": "cash_receipt_old_invoice",
+      "cash": "120"
+    },
+    {
+      "date": "2024-09-09",
+      "kind": "pay_purchase_same_day",
+      "cash": "60"
+    },
+    {
+      "date": "2024-09-09",
+      "kind": "pay_other_committed_grower",
+      "cash": "36"
+    },
+    {
+      "date": "2024-09-09",
+      "kind": "pay_sorting_team",
+      "cash": "28"
+    },
+    {
+      "date": "2024-09-09",
+      "kind": "pay_truck",
+      "cash": "24"
+    },
+    {
+      "date": "2024-09-10",
+      "kind": "cash_local_sales",
+      "cash": "39"
+    },
+    {
+      "date": "2024-09-11",
+      "kind": "discounted_inventory_sale",
+      "cash": "59"
+    },
+    {
+      "date": "2024-09-11",
+      "kind": "pay_committed_grower",
+      "cash": "14"
+    },
+    {
+      "date": "2024-09-13",
+      "kind": "other_old_invoice_collection",
+      "cash": "24"
+    }
+  ],
+  "total_revenue": "7337",
+  "result": "PASS",
+  "limits": [
+    "Internal simulation arithmetic only; no evidence for market realism or legal tax sufficiency",
+    "Selected dates, not every trading day",
+    "No statutory accounting profit or after-tax return asserted"
+  ]
+}

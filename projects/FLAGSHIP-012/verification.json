@@ -1,0 +1,48 @@
+{
+  "baseline": "dbb151bcbc1bf2d1b706231b5a0fe7c1ec55c07e",
+  "baseline_files_checked": 847,
+  "changed_baseline_files": [],
+  "local_links_missing": [],
+  "parsed_json_files": [
+    "baseline-manifest.json",
+    "project-state.json",
+    "review-task-acceptance.json",
+    "brief-v2.json",
+    "arithmetic-replay.json",
+    "editorial-review.json",
+    "review-packet.json",
+    "brief.json",
+    "author-check-notes.json",
+    "review-execution-2.json",
+    "ledger-detail.json",
+    "review-execution-1.json",
+    "integrity-checks.json",
+    "ledger.json"
+  ],
+  "foundation": {
+    "errors": [],
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "stage": "human_acceptance"
+  },
+  "body_whitespace_units": 5861,
+  "estimated_duration_minutes": [
+    23.44,
+    26.64
+  ],
+  "estimate_rate_units_per_minute": [
+    220,
+    250
+  ],
+  "measured_narration": "NOT RUN",
+  "final_sha256": "7547cfa0bba4483eb4e6d7c881bdb697400e0c066ab45e1214307c3ed4f36bab",
+  "draft_sha256": "f2048ce86e9fe7bfeb1e2d5253082f4e1427c77d6b121a1a8a1d020a4bd4af68",
+  "arithmetic_receipt_sha256": "4b6f847db1b8f04906de2636e084a2f259c8a922eb0e5534eaa235eefd4eb090",
+  "scope": "Project delivery verification by coordinator; no human acceptance",
+  "result": "PASS"
+}

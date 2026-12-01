@@ -1,0 +1,27 @@
+{
+  "task_id": "n012-editorial-1",
+  "attempt": 2,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "5d55d46a2c400e02ea81424cc7297513b1ce55ed1a70490d32182b5fa7fda347"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "01d913e4a4c394835b53f4541b01b2eaa2160cae8e04c8370affe35bf50e2d6d"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "f2048ce86e9fe7bfeb1e2d5253082f4e1427c77d6b121a1a8a1d020a4bd4af68"
+    }
+  },
+  "outputs": {
+    "review-G3": {
+      "version": 1,
+      "sha256": "cdea8aed5e1bee1a130d0b32563f9b24afd2cbb8bc0ca1d961f04c914acbd74d"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Fresh ephemeral CLI exited0; full eight-chapter observations and quotes checked against frozen draft; raw output preserved. This accepts review delivery, not literary approval or a final review."
+}

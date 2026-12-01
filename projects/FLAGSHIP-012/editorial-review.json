@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETE",
+  "full_read": true,
+  "read_scope": [
+    "Reviewer A2: n012-independent-critic-1; task: n012-editorial-1; tác giả được brief định danh là author.",
+    "Đọc toàn bộ draft-v1.md, gồm lời dẫn và tám chương. SHA256 do gói cung cấp: f2048ce86e9fe7bfeb1e2d5253082f4e1427c77d6b121a1a8a1d020a4bd4af68.",
+    "Đọc toàn bộ brief-v2.json, SHA256 5d55d46a2c400e02ea81424cc7297513b1ce55ed1a70490d32182b5fa7fda347, và brief.md, SHA256 01d913e4a4c394835b53f4541b01b2eaa2160cae8e04c8370affe35bf50e2d6d.",
+    "Đọc toàn bộ core-identity.md, editorial-standard-v1.0.md và skill narrative-editorial-review được cung cấp; không đọc lịch sử phát triển hoặc dự án khác.",
+    "Chương 1: Sai sót trừ bì xây nền năng lực; việc phải giải thích giá do người khác quyết định tạo động cơ tự mở điểm mua.",
+    "Chương 2: Hai trái gần giống nhau Sáu đặt cạnh nhau cho thấy khoảng cách giữa tự biết lựa hàng và hướng dẫn người khác lựa nhất quán.",
+    "Chương 3: Hai quầy cần độ chín khác nhau khiến Thu chuyển từ tìm hàng đẹp sang ghép hàng với nhu cầu cụ thể.",
+    "Chương 4: Trái giữ lại tại điểm gom cũng xuất hiện vệt sẫm, khiến Thu dừng phản xạ quy trách nhiệm ngay cho đầu nhận.",
+    "Chương 5: Rổ đủ trên sổ nhưng chưa quay về đúng lúc mở thêm một giới hạn vận hành ngoài giá mua và chất lượng trái.",
+    "Chương 6: Những đợt Liễu trả đúng hẹn tạo căn cứ cho quyết định tăng bán chịu; rủi ro lớn dần trong lúc việc vẫn chạy.",
+    "Chương 7: Bán một phần hàng lấy tiền ngay giúp trả đủ nhà vườn nhưng không giữ được chuyến mua tiếp theo.",
+    "Chương 8: Thu giữ lịch sửa cửa dù có thể mất một vườn, rồi chấp nhận chú Năm bán phần còn lại cho người khác."
+  ],
+  "strengths": [
+    "Ambition, vision và experience gap đều hiện diện: Thu muốn quyết định cách mua rõ ràng, có bảy năm kinh nghiệm nghề nhưng chưa gánh toàn bộ giá, chất lượng và công nợ bằng vốn mình. Quy mô nhỏ phù hợp tham vọng đã chọn.",
+    "Chi tiết nghề có chức năng nhân quả: trừ bì, lựa mẫu trong tán, độ già theo đầu ra, cuống làm xước trái, lịch quay vòng rổ và kiểm phiếu lô đều làm thay đổi cách làm việc. Cần giữ những chi tiết này.",
+    "Chương 5 là phản biện mạnh đối với niềm tin ban đầu của Thu: nhà vườn cần biết tiền và lịch trả, không chỉ cần phân hạng chính xác. Chú Năm có lý do kinh tế và quyền chọn người mua khác.",
+    "Chương 6–7 giữ agency cho các bên: Liễu từng trả đúng hẹn, Lâm chỉ nhận lượng bán được, Sáu chuyển sang việc khác. Khủng hoảng không dựa vào một người xấu hoặc lao động miễn phí cứu nhân vật.",
+    "Hai phép tính cục bộ nhất quán trong mô phỏng: chênh bán–mua 0,3 triệu trừ chi phí chuyến 6,3 triệu thành lỗ 6 triệu; 24 + 15 + 20 − 45 còn 14 triệu. Chương 7 phân biệt rõ khoản phải thu với tiền lời.",
+    "Ngôi hai nhìn chung giữ quyền biết của Thu qua công việc, cuộc gọi và quan sát. Kết thúc trả lại câu hỏi mở đầu bằng một thỏa thuận cụ thể, đồng thời giữ tham vọng tương lai và quyền lựa chọn của chú Năm.",
+    "Đếm phần thân tám chương được 5.521 đơn vị cách trắng, nằm trong dải brief. Theo tốc độ đã đặt 220–250 đơn vị/phút, thời lượng ước tính khoảng 22,1–25,1 phút, phù hợp mục tiêu khoảng 25 phút ở mức ước tính văn bản."
+  ],
+  "findings": [
+    {
+      "id": "N012-A2-001",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft-v1, chương 7: “Quỹ còn mười bốn triệu”; chương 8: “quỹ của việc mua bán còn khoảng ba trăm hai mươi lăm triệu”.",
+      "summary": "Đoạn phục hồi sau thiếu thanh khoản chưa nối đủ với số quỹ cuối năm. Văn bản cho thấy giảm mua chịu, nhận ít hàng và thêm một quầy nhỏ, nhưng chưa cho biết những dòng tiền nào đưa quỹ từ đáy tháng Chín tới mức cuối năm.",
+      "impact": "Đây là khoảng trống ở cơ chế trung tâm của hành trình: chưa phân biệt được phần phục hồi nhờ thu hồi vốn đã nằm trong công nợ, phần từ kinh doanh tiếp và phần do giảm lượng tiền phải ứng. Tổng kết cuối vì vậy thuyết phục về lựa chọn sống hơn về kết quả kinh tế.",
+      "proposed_change": "Bổ sung một đoạn chuyển ngắn giữa chương 7–8, dùng dữ kiện mô phỏng sẵn có để nêu tiến trình thu các khoản cũ, khả năng mua tiếp và lượng vốn còn bị giữ. Làm rõ tình trạng khoản 90 triệu đến hẹn ở chương 7 khi tổng kết cuối năm.",
+      "verification": "Đọc lại chương 7–8 phải giải thích được cơ chế quỹ tăng trở lại và quan hệ giữa khoản đến hạn trước đó với 120 triệu còn phải thu cuối năm. Các mốc bổ sung cần được đối chiếu với ledger mô phỏng trong lượt integrity.",
+      "limitation": "Đã có cầu nối một phần: Liễu trả từng khoản, hai bên giảm bán chịu, Thu giảm mua và có thêm đầu ra. Không kết luận mức 325 triệu bất khả thi hoặc sai số học; finding xác nhận thiếu diễn giải trong văn bản, không xác nhận sai ledger."
+    },
+    {
+      "id": "N012-A2-002",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft-v1, chương 2: “Giá cao nhất… không còn là giá bạn dùng để tính cho cả chuyến”; chương 4: “Nếu cả ba tấn đều đi được mức giá của hạng đẹp”.",
+      "summary": "Mốc giả định toàn bộ lô bán được giá hạng đẹp làm mờ kỳ vọng thực tế khi Thu chốt mua. Chương 3 đã nói Thu nhẩm phần bán ở mỗi đầu, nhưng chương 4 chưa cho thấy kết quả lệch khỏi dự tính ấy ở đâu.",
+      "impact": "Cú lỗ có thể bị đọc thành học lại điều Thu đã hiểu ở chương 2, làm giảm độ rõ của bước chuyển từ biết phân hạng sang chịu rủi ro lấy mẫu và xuống chất lượng.",
+      "proposed_change": "Gắn cú sốc với kỳ vọng thực tế về cơ cấu hạng hoặc chi phí lúc nhận lô; làm rõ phần sai do mẫu không đại diện và phần phát sinh sau thu hái. Chỉ cần chỉnh vài câu liên kết, không cần thêm bảng tính.",
+      "verification": "Qua chương 2–4, có thể nói rõ Thu đã biết gì, dự tính nào sai ở lô này và vì sao bài học mới vượt quá việc không lấy giá cao nhất tính cả chuyến.",
+      "limitation": "Văn bản đã nêu lấy mẫu thiếu phía trong tán, báo giá nhanh hơn và tổn thương xuất hiện muộn. Không đủ căn cứ kết luận Thu thật sự dự toán 100% hạng đẹp; đây là vấn đề diễn đạt mốc so sánh."
+    },
+    {
+      "id": "N012-A2-003",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft-v1, chương 5: “Không ai cần chờ bạn hoàn thiện một cách làm mới”; chương 7: “Không có ai đứng đợi không công…” và “Không ai thắng”.",
+      "summary": "Một số cảnh được chốt nghĩa ngay sau khi hành động đã thể hiện rõ, với nhịp câu phủ định khái quát lặp lại.",
+      "impact": "Ở các điểm này, lời bình chiếm thêm chỗ của công việc và đối thoại; giọng kể chuyển sang tổng kết bài học rõ hơn mức cảnh cần.",
+      "proposed_change": "Trong một lượt polish, lược các câu chỉ nhắc lại ý vừa được hành động thể hiện; giữ lời bình cung cấp phân biệt kinh tế hoặc thay đổi nhận thức mới.",
+      "verification": "Đọc liền các cảnh được nêu: sau khi lược, quyền lựa chọn của nhân vật phụ và hệ quả với Thu vẫn rõ; mỗi câu tổng kết còn lại có chức năng riêng.",
+      "limitation": "Không phải mọi reflection đều dư. Phân biệt khoản trừ đúng/sai ở chương 4 và quan hệ cước mỗi ký–vốn ứng ở chương 7 bổ sung thông tin quan trọng, cần bảo vệ."
+    }
+  ],
+  "overall": "Bản thảo đáp ứng phần lớn brief: có tham vọng cụ thể, nghề sống động, tri thức đổi lựa chọn và kết thúc giữ được cả quyền tự chủ lẫn cái giá phải chịu. Ưu tiên xử lý cầu nối phục hồi dòng tiền; hai Minor có thể xử lý cùng một lượt chỉnh. Thời lượng ước tính phù hợp khoảng 25 phút. COMPLETE chỉ xác nhận đã hoàn tất lượt phê bình văn bản này.",
+  "limitations": [
+    "SOURCE VERIFICATION: NOT RUN. Không đọc nguồn, ledger hoặc hồ sơ nghiên cứu; các giao dịch và con số được xem là SIMULATION theo lời dẫn.",
+    "Kiểm tra số học chỉ bao gồm hai phép tính cục bộ đã nêu; không phải đối soát tài chính toàn kỳ hoặc xác minh tính đại diện thực tế.",
+    "Đếm độ dài bằng JavaScript trên phần thân tám chương chép từ gói cung cấp, loại tiêu đề và lời dẫn. Không có lượt đọc thành tiếng; thời lượng thực tế chưa được đo.",
+    "Hash được ghi nhận theo gói cung cấp, không tái tính từ tệp gốc. Nhận định chỉ áp dụng draft-v1, không bao phủ bản sửa sau này.",
+    "Không suy phản ứng, mức hiểu hoặc retention của khán giả; không chấm điểm hoặc đưa ra quyết định nghiệm thu."
+  ]}

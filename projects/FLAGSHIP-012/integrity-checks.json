@@ -1,0 +1,558 @@
+{
+  "actor": "author",
+  "scope": "Native fictional arithmetic, coordinator self-audit",
+  "hashes": {
+    "ledger.json": "fc868c160af918aa434da60fbdbac9ba2c310340b909db99258d35c6187b988e",
+    "ledger-detail.json": "1edf208ff509c53f7b6015ebd18c8f35e71f5d0fe3742effd59ac3b9404fcc83",
+    "final-script.md": "7547cfa0bba4483eb4e6d7c881bdb697400e0c066ab45e1214307c3ed4f36bab",
+    "verify-ledger.py": "a9a1158f85126e6d09c236d377f37a2f2cf01ec0b3f1e168444007c3b4a08dd0"
+  },
+  "checks": [
+    {
+      "check": "initial allocation",
+      "actual": "420",
+      "expected": "420",
+      "pass": true
+    },
+    {
+      "check": "opening business cash",
+      "actual": "230",
+      "expected": "230",
+      "pass": true
+    },
+    {
+      "check": "P1 opening cash",
+      "actual": "230",
+      "expected": "230",
+      "pass": true
+    },
+    {
+      "check": "P1 opening AR",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "check": "P1 physical mass",
+      "actual": "80000",
+      "expected": "80000",
+      "pass": true
+    },
+    {
+      "check": "P1 expense",
+      "actual": "1124",
+      "expected": "1124",
+      "pass": true
+    },
+    {
+      "check": "P1 surplus",
+      "actual": "108",
+      "expected": "108",
+      "pass": true
+    },
+    {
+      "check": "P1 receipts",
+      "actual": "1192",
+      "expected": "1192",
+      "pass": true
+    },
+    {
+      "check": "P1 cash",
+      "actual": "274",
+      "expected": "274",
+      "pass": true
+    },
+    {
+      "check": "P2 opening cash",
+      "actual": "274",
+      "expected": "274",
+      "pass": true
+    },
+    {
+      "check": "P2 opening AR",
+      "actual": "40",
+      "expected": "40",
+      "pass": true
+    },
+    {
+      "check": "P2 physical mass",
+      "actual": "90000",
+      "expected": "90000",
+      "pass": true
+    },
+    {
+      "check": "P2 expense",
+      "actual": "1545",
+      "expected": "1545",
+      "pass": true
+    },
+    {
+      "check": "P2 surplus",
+      "actual": "30",
+      "expected": "30",
+      "pass": true
+    },
+    {
+      "check": "P2 receipts",
+      "actual": "1495",
+      "expected": "1495",
+      "pass": true
+    },
+    {
+      "check": "P2 cash",
+      "actual": "158",
+      "expected": "158",
+      "pass": true
+    },
+    {
+      "check": "P3 opening cash",
+      "actual": "158",
+      "expected": "158",
+      "pass": true
+    },
+    {
+      "check": "P3 opening AR",
+      "actual": "120",
+      "expected": "120",
+      "pass": true
+    },
+    {
+      "check": "P3 physical mass",
+      "actual": "130000",
+      "expected": "130000",
+      "pass": true
+    },
+    {
+      "check": "P3 expense",
+      "actual": "2482",
+      "expected": "2482",
+      "pass": true
+    },
+    {
+      "check": "P3 surplus",
+      "actual": "208",
+      "expected": "208",
+      "pass": true
+    },
+    {
+      "check": "P3 receipts",
+      "actual": "2730",
+      "expected": "2730",
+      "pass": true
+    },
+    {
+      "check": "P3 cash",
+      "actual": "364",
+      "expected": "364",
+      "pass": true
+    },
+    {
+      "check": "P4 opening cash",
+      "actual": "364",
+      "expected": "364",
+      "pass": true
+    },
+    {
+      "check": "P4 opening AR",
+      "actual": "80",
+      "expected": "80",
+      "pass": true
+    },
+    {
+      "check": "P4 physical mass",
+      "actual": "60000",
+      "expected": "60000",
+      "pass": true
+    },
+    {
+      "check": "P4 expense",
+      "actual": "1090",
+      "expected": "1090",
+      "pass": true
+    },
+    {
+      "check": "P4 surplus",
+      "actual": "-30",
+      "expected": "-30",
+      "pass": true
+    },
+    {
+      "check": "P4 receipts",
+      "actual": "980",
+      "expected": "980",
+      "pass": true
+    },
+    {
+      "check": "P4 cash",
+      "actual": "226",
+      "expected": "226",
+      "pass": true
+    },
+    {
+      "check": "P5 opening cash",
+      "actual": "226",
+      "expected": "226",
+      "pass": true
+    },
+    {
+      "check": "P5 opening AR",
+      "actual": "160",
+      "expected": "160",
+      "pass": true
+    },
+    {
+      "check": "P5 physical mass",
+      "actual": "35000",
+      "expected": "35000",
+      "pass": true
+    },
+    {
+      "check": "P5 expense",
+      "actual": "706.5",
+      "expected": "706.5",
+      "pass": true
+    },
+    {
+      "check": "P5 surplus",
+      "actual": "73.5",
+      "expected": "73.5",
+      "pass": true
+    },
+    {
+      "check": "P5 receipts",
+      "actual": "820",
+      "expected": "820",
+      "pass": true
+    },
+    {
+      "check": "P5 cash",
+      "actual": "325.5",
+      "expected": "325.5",
+      "pass": true
+    },
+    {
+      "check": "lot physical mass",
+      "actual": "3000",
+      "expected": "3000",
+      "pass": true
+    },
+    {
+      "check": "lot buy cost",
+      "actual": "54",
+      "expected": "54",
+      "pass": true
+    },
+    {
+      "check": "lot revenue A",
+      "actual": "37.5",
+      "expected": "37.5",
+      "pass": true
+    },
+    {
+      "check": "lot revenue B_fresh_suitable_for_local_sale",
+      "actual": "16.8",
+      "expected": "16.8",
+      "pass": true
+    },
+    {
+      "check": "lot revenue rejected_unmarketable",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "check": "lot revenue",
+      "actual": "54.3",
+      "expected": "54.3",
+      "pass": true
+    },
+    {
+      "check": "lot contribution",
+      "actual": "-6",
+      "expected": "-6.0",
+      "pass": true
+    },
+    {
+      "check": "window ending",
+      "actual": "24",
+      "expected": "24",
+      "pass": true
+    },
+    {
+      "check": "Tuesday gap",
+      "actual": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "Wednesday cash",
+      "actual": "14",
+      "expected": "14",
+      "pass": true
+    },
+    {
+      "check": "segment cash continuity window2024-09-09_to_13",
+      "actual": "90",
+      "expected": "90",
+      "pass": true
+    },
+    {
+      "check": "segment AR continuity window2024-09-09_to_13",
+      "actual": "390",
+      "expected": "390",
+      "pass": true
+    },
+    {
+      "check": "segment cash continuity after_window_to2024-10-31",
+      "actual": "24",
+      "expected": "24",
+      "pass": true
+    },
+    {
+      "check": "segment AR continuity after_window_to2024-10-31",
+      "actual": "350",
+      "expected": "350",
+      "pass": true
+    },
+    {
+      "check": "before_window cash",
+      "actual": "90",
+      "expected": "90",
+      "pass": true
+    },
+    {
+      "check": "before_window AR",
+      "actual": "390",
+      "expected": "390",
+      "pass": true
+    },
+    {
+      "check": "window2024-09-09_to_13 cash",
+      "actual": "24",
+      "expected": "24",
+      "pass": true
+    },
+    {
+      "check": "window2024-09-09_to_13 AR",
+      "actual": "350",
+      "expected": "350",
+      "pass": true
+    },
+    {
+      "check": "after_window_to2024-10-31 cash",
+      "actual": "226",
+      "expected": "226",
+      "pass": true
+    },
+    {
+      "check": "after_window_to2024-10-31 AR",
+      "actual": "160",
+      "expected": "160",
+      "pass": true
+    },
+    {
+      "check": "P4 segment sum revenue",
+      "actual": "1060",
+      "expected": "1060",
+      "pass": true
+    },
+    {
+      "check": "P4 segment sum receipts",
+      "actual": "980",
+      "expected": "980",
+      "pass": true
+    },
+    {
+      "check": "P4 segment sum expense_payments",
+      "actual": "1090",
+      "expected": "1090",
+      "pass": true
+    },
+    {
+      "check": "P4 segment sum owner_draws",
+      "actual": "28",
+      "expected": "28",
+      "pass": true
+    },
+    {
+      "check": "window revenue",
+      "actual": "35",
+      "expected": "35",
+      "pass": true
+    },
+    {
+      "check": "window receipts",
+      "actual": "75",
+      "expected": "75",
+      "pass": true
+    },
+    {
+      "check": "window expense",
+      "actual": "141",
+      "expected": "141",
+      "pass": true
+    },
+    {
+      "check": "recovery receipt composition",
+      "actual": "405",
+      "expected": "405",
+      "pass": true
+    },
+    {
+      "check": "P5 receipts composition",
+      "actual": "820",
+      "expected": "820",
+      "pass": true
+    },
+    {
+      "check": "P5 old debt",
+      "actual": "60",
+      "expected": "60",
+      "pass": true
+    },
+    {
+      "check": "P5 new debt",
+      "actual": "60",
+      "expected": "60",
+      "pass": true
+    },
+    {
+      "check": "P5 ending debt",
+      "actual": "120",
+      "expected": "120",
+      "pass": true
+    },
+    {
+      "check": "P5 original receipts",
+      "actual": "820",
+      "expected": "820",
+      "pass": true
+    },
+    {
+      "check": "P5 original AR",
+      "actual": "120",
+      "expected": "120",
+      "pass": true
+    },
+    {
+      "check": "aged invoice",
+      "actual": "30",
+      "expected": "30",
+      "pass": true
+    },
+    {
+      "check": "forecast kg",
+      "actual": "3000",
+      "expected": "3000",
+      "pass": true
+    },
+    {
+      "check": "forecast revenue",
+      "actual": "62.6",
+      "expected": "62.6",
+      "pass": true
+    },
+    {
+      "check": "forecast contribution",
+      "actual": "2.3",
+      "expected": "2.3",
+      "pass": true
+    },
+    {
+      "check": "closing cash",
+      "actual": "325.5",
+      "expected": "325.5",
+      "pass": true
+    },
+    {
+      "check": "closing AR",
+      "actual": "120",
+      "expected": "120",
+      "pass": true
+    },
+    {
+      "check": "draws",
+      "actual": "144",
+      "expected": "144",
+      "pass": true
+    },
+    {
+      "check": "asset cost",
+      "actual": "75",
+      "expected": "75",
+      "pass": true
+    },
+    {
+      "check": "asset carrying value",
+      "actual": "48",
+      "expected": "48",
+      "pass": true
+    },
+    {
+      "check": "personal reserve",
+      "actual": "88",
+      "expected": "88",
+      "pass": true
+    },
+    {
+      "check": "equity bridge",
+      "actual": "503.5",
+      "expected": "503.5",
+      "pass": true
+    }
+  ],
+  "daily_trace": [
+    {
+      "date": "2024-09-09",
+      "event": "cash_receipt_old_invoice",
+      "cash": "120"
+    },
+    {
+      "date": "2024-09-09",
+      "event": "pay_purchase_same_day",
+      "cash": "60"
+    },
+    {
+      "date": "2024-09-09",
+      "event": "pay_other_committed_grower",
+      "cash": "36"
+    },
+    {
+      "date": "2024-09-09",
+      "event": "pay_sorting_team",
+      "cash": "28"
+    },
+    {
+      "date": "2024-09-09",
+      "event": "pay_truck",
+      "cash": "24"
+    },
+    {
+      "date": "2024-09-10",
+      "event": "cash_local_sales",
+      "cash": "39"
+    },
+    {
+      "date": "2024-09-11",
+      "event": "discounted_inventory_sale",
+      "cash": "59"
+    },
+    {
+      "date": "2024-09-11",
+      "event": "pay_committed_grower",
+      "cash": "14"
+    },
+    {
+      "date": "2024-09-13",
+      "event": "other_old_invoice_collection",
+      "cash": "24"
+    }
+  ],
+  "total_revenue": "7337",
+  "result": "PASS",
+  "limits": [
+    "No statutory tax or profit computation",
+    "Not market/practitioner/human validation",
+    "Selected dates only; no daily inventory model outside L03"
+  ]
+}
