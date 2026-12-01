@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "value": "Kinh tế của một doanh nghiệp sale bất động sản tại Việt Nam",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 25,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "TP.HCM, khu Đông theo địa danh trước 01/07/2025",
+    "origin": "author-assumption"
+  },
+  "period": {
+    "value": "Học nghề 2018–2023; chuẩn bị 2024; doanh nghiệp 09/2024–06/2025",
+    "origin": "author-assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Only projects/FLAGSHIP-011 additions; preserve historical files, architecture, agents, skills and standards.",
+    "Independent full draft review; one principal revision; final integrity; G5 pending."
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Công ty TNHH môi giới căn hộ thứ cấp đã hoàn thành, không làm chủ đầu tư, không giữ cọc mua nhà. Nhân vật/giao dịch/giá/phí/số liệu đều mô phỏng."
+  ],
+  "minimum_source_origins": 8
+}

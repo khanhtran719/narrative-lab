@@ -1,0 +1,73 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "coordinator-n011-g1",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+    }
+  },
+  "scope": "Desk research for fictional secondary-apartment brokerage, Vietnam09/2024–06/2025",
+  "limitations": "No fieldwork/practitioner sign-off, no universal fees or complete legal/tax compliance; primary bank page current rather than archived.",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "Vietnam statutory texts",
+      "CBRE",
+      "Savills",
+      "PropertyGuru",
+      "Vietcombank",
+      "VnExpress original interviews",
+      "Dan Tri original interviews",
+      "Cong Thuong original interviews",
+      "DKRA via VTC"
+    ],
+    "coverage": [
+      {
+        "domain": "business/occupational/market",
+        "question": "Who pays a broker and why does work not always turn into collectible fees?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Brokerage matching, uncertain conversion, contract-based fees and incentives drive story",
+        "gap": "Amounts and transaction outcomes simulated; no representative survey",
+        "locator": "research.md matrix; S01,S04–S11"
+      },
+      {
+        "domain": "legal",
+        "question": "What distinguishes compliant company and individual brokerage in selected period?",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Do not equate incorporation or single company certificate with certification of every broker",
+        "gap": "Full tax/labor/property-specific legal audit not performed; no such procedural promise in script",
+        "locator": "S01 arts46,48,61–65; S02 art3; S03 arts18,38"
+      }
+    ],
+    "legal": {
+      "applicable": true,
+      "scope_checked": true,
+      "jurisdiction": "Vietnam; HCMC",
+      "period": "09/2024–06/2025",
+      "entity": "Enterprise providing brokerage services, not exchange or developer",
+      "basis": "S01/S02/S03 with locators",
+      "limitations": "Only named provisions; no transaction legal advice",
+      "geography": "Vietnam; HCMC",
+      "model": "TNHH brokerage completed resale apartments",
+      "official_locator": "S01 arts46/48/61–65; S02 art3; S03 arts18/38/40"
+    }
+  },
+  "report": "g1"
+}
