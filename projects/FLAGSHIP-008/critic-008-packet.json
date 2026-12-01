@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "resolved_path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "resolved_path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/brief-author-v2.json",
+      "resolved_path": "projects/FLAGSHIP-008/brief-author-v2.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "97163c7d744339f11c13797a3ad02c82edc4495d0e56705418eb58b5aff87735"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/brief.md",
+      "resolved_path": "projects/FLAGSHIP-008/brief.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "94408031240f9d1621a114bc38b89d808d34cedfb3f0418c0caa69464a9ced4e"
+    },
+    {
+      "path": "draft-v1.md",
+      "resolved_path": "projects/FLAGSHIP-008/draft-v1.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "36deb52c1a79221dba3b1cf3b1ed38e87555ad74ef0ddbe7658f96655275425e"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/ledger.json",
+      "resolved_path": "projects/FLAGSHIP-008/ledger.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "58048187e2e262af506439f027774ee3d98fc86eb2d11dbfc6cd7fc816cab80d"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/comparison-excerpts.md",
+      "resolved_path": "projects/FLAGSHIP-008/comparison-excerpts.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "5e7e391ab999f3f14e780fb733a462f6be1641e04e8d7caf69b89108737aaf83"
+    }
+  ],
+  "packet_sha256": "14bcff8c3d0e236d56939be12f06d8b32143ad419b7b9ebdb60e0315167f668d",
+  "characters": 62079,
+  "raw_storage": "ephemeral local only"
+}

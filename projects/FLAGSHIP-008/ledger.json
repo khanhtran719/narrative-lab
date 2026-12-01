@@ -1,0 +1,40 @@
+{
+  "unit": "million VND",
+  "classification": "SIMULATION",
+  "periods": [
+    {
+      "period": "2023",
+      "opening_cash": 240,
+      "customer_cash_received": 4200,
+      "operating_cash_paid_including_Vy_pay": 4140,
+      "capex": 80,
+      "owner_distributions": 80,
+      "closing_cash": 140
+    },
+    {
+      "period": "2024",
+      "opening_cash": 140,
+      "customer_cash_received": 5400,
+      "operating_cash_paid_including_Vy_pay": 5120,
+      "capex": 100,
+      "owner_distributions": 120,
+      "closing_cash": 200
+    }
+  ],
+  "Vy": {
+    "opening_ownership_percent": 20,
+    "new_capital_contributed": 0,
+    "wages_24months": 432,
+    "owner_distributions_received": 40,
+    "capital_return": 0,
+    "foregone_job_illustration_24months": 528
+  },
+  "ending": {
+    "receivables": 220,
+    "trade_payables": 120,
+    "equipment_book_value": 520,
+    "resale_value": "unknown",
+    "warranty_work": "remains within existing customer commitments"
+  },
+  "limits": "Cash model not accounting/economic profit; sales revenue not established by receipts. Operating cash includes all simulated payroll, materials, outsourcing, tax/payment envelopes, overhead and rework; not tax computation. Company assets not Vy personal cash."
+}

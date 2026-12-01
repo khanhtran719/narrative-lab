@@ -1,0 +1,55 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "coordinator-g1-008",
+  "targets": {
+    "brief": {
+      "version": 3,
+      "sha256": "97163c7d744339f11c13797a3ad02c82edc4495d0e56705418eb58b5aff87735"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "2fcfcef2c214160d1073b2e9ea5100a7a5463af127f91dbbb64401eb9e7d3e6f"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "23318b0758ad30c89db2764d9077db4377ac1870af74aae4609e6e314f642b66"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "94408031240f9d1621a114bc38b89d808d34cedfb3f0418c0caa69464a9ced4e"
+    }
+  },
+  "scope": "Substantive desk-research readiness for selected fictional mechanisms; no market/legal validation",
+  "limitations": "No practitioner validation; legal claims narrowed out. Original research gaps preserved.",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "IFC",
+      "ITC/MoIT",
+      "An Cường",
+      "Kisato",
+      "Blum",
+      "HOMAG operator cases",
+      "BIFA/Tavico via VnEconomy",
+      "Nghệ Decor via Nghệ An TV",
+      "HSE"
+    ],
+    "coverage": [
+      {
+        "domain": "occupational/business",
+        "question": "Cơ chế nghề, quyền và nguồn lực tạo quyết định trong concept đã chọn",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Choose model and causal constraints described in research; all transaction outcomes simulated",
+        "gap": "No fieldwork or full legal compliance; exact contractual authority is fiction, not statutory claim",
+        "locator": "research.md; source-register.md; brief.md"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "No material statutory proposition is used in chosen brief. Internal permissions are fictional facts, not legal efficacy opinions; full compliance remains unverified. Reopen if script depends on a legal claim."
+    }
+  }
+}

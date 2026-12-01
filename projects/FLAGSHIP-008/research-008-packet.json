@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "path": "skills/narrative-industry-research/SKILL.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Research scope and rules",
+      "sha256": "e0a3ef44ed4b02f46f4aad2a7072b5f69701817db73521e98e35a14ff0ed4489"
+    },
+    {
+      "path": "standards/research-standard-v1.0.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Research scope and rules",
+      "sha256": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/brief-author-v1.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Research scope and rules",
+      "sha256": "2263d47e62d84a1f7e9766174d8855fef86c37d94fc672f277279d8454757023"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/research-assignment.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Research scope and rules",
+      "sha256": "d2f5fb03b21bbb3a47a8ea1df0723e100c02710e4a5d43b3011550f45ee118c8"
+    }
+  ],
+  "packet_sha256": "aaac1768aa8a567732b52d31823fa2b8c46a9d537c9a6d068dead35299120d1d",
+  "characters": 20257,
+  "raw_storage": "ephemeral local only"
+}

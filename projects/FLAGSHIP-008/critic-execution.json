@@ -1,0 +1,62 @@
+{
+  "task_id": "critic-008",
+  "attempt": 1,
+  "actor": "critic-008",
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 216.645,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22ff4-f02c-7da3-ac65-ff1cca46f0fe"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 45441,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 28558,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "packet_sha256": "14bcff8c3d0e236d56939be12f06d8b32143ad419b7b9ebdb60e0315167f668d",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 3,
+      "sha256": "97163c7d744339f11c13797a3ad02c82edc4495d0e56705418eb58b5aff87735"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "94408031240f9d1621a114bc38b89d808d34cedfb3f0418c0caa69464a9ced4e"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "29d1308f7f9199dd6ebbf6c17208b35c02f80dc9297189ee63a8d2bbfd9bb131"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "36deb52c1a79221dba3b1cf3b1ed38e87555ad74ef0ddbe7658f96655275425e"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "58048187e2e262af506439f027774ee3d98fc86eb2d11dbfc6cd7fc816cab80d"
+    },
+    "comparison-excerpts": {
+      "version": 1,
+      "sha256": "5e7e391ab999f3f14e780fb733a462f6be1641e04e8d7caf69b89108737aaf83"
+    },
+    "critic-008-packet": {
+      "version": 1,
+      "sha256": "b061664532fcd397986b40a451cf8076abed8f13aa435eb09295551dad7110fb"
+    }
+  },
+  "output_sha256": "f611b63ed4f146d5fcd775ab79668cbb391a8b6a8e18a526ed053ba72110b82d",
+  "all_required_full_contents_supplied": true,
+  "raw_logs_storage": "ephemeral local only; normalized receipt retained"
+}

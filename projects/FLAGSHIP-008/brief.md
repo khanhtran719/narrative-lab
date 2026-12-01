@@ -1,0 +1,8 @@
+# Phần xưởng của bạn
+
+Vy,32 tuổi, sáu năm thiết kế và theo lắp đặt nội thất, quay về xưởng tủ ván gia đình đã hoạt động12 năm. Cô đã có20% phần sở hữu từ trước truyện; bố mẹ cùng giữ80%. Đây là trạng thái hư cấu, không thuật lại thủ tục chuyển tài sản. Cô có tiền công điều hành riêng; không được rút tùy ý tiền xưởng. Người cha vẫn giỏi đo công trình và giữ khách; mẹ muốn giảm mức phụ thuộc của thu nhập tuổi già vào đơn chưa thu tiền. Tham vọng: biến xưởng từ nơi nhận phần việc vô danh thành bên khách hàng tin giao cả thiết kế, chế tạo, lắp đặt. Lợi thế là hiểu bản vẽ và nói chuyện với người dùng; khoảng thiếu là điều hành các cam kết đã có và quyền của những người cùng sở hữu. Người thợ Phú muốn giao việc lắp đặt cho lớp trẻ để tập trung nghề hoàn thiện, không chỉ chờ Vy trưởng thành.
+CNQ: Có thể làm ra một cách kinh doanh mang dấu ấn của mình trong một xưởng đã thuộc về nhiều người, mà không xem những gì họ gây dựng như đồ thừa? Người nghe theo hai năm bàn giao quyền và học nghề sâu thêm, không mở xưởng từ khoản tiết kiệm. Giữ ngôi hai, tiếng Việt,25–35 phút ước tính. Chính sách vận hành và mọi con số là SIMULATION; không số liệu thị trường hay tư vấn đầu tư.
+
+Địa bàn/thời kỳ: Thuận An, Bình Dương (địa giới2023–2024); Tháng1/2023–tháng12/2024; quá khứ nghề chỉ hồi cố ngắn.
+
+Phạm vi pháp lý: công ty hiện hữu với quan hệ lao động/hợp đồng đang tồn tại; không kể thủ tục thành lập/chuyển nhượng/thừa kế, thuế suất, chế tài, miễn trừ hay quyền luật định. Thẩm quyền và thỏa thuận nội bộ là dữ kiện hư cấu của riêng tổ chức. Legal compliance chưa được xác nhận. Các nguồn luật chính thức thử mở bị lỗi; không dùng snippet thay điều khoản. Nếu draft thêm claim pháp luật vật chất, G4 phảiHOLD hoặc bỏclaim trước bàn giao.

@@ -1,0 +1,39 @@
+{
+  "gate": "G2",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "coordinator-g2-008",
+  "targets": {
+    "brief": {
+      "version": 3,
+      "sha256": "97163c7d744339f11c13797a3ad02c82edc4495d0e56705418eb58b5aff87735"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "2fcfcef2c214160d1073b2e9ea5100a7a5463af127f91dbbb64401eb9e7d3e6f"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "29d1308f7f9199dd6ebbf6c17208b35c02f80dc9297189ee63a8d2bbfd9bb131"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "58048187e2e262af506439f027774ee3d98fc86eb2d11dbfc6cd7fc816cab80d"
+    }
+  },
+  "scope": "Architecture ready for full draft, not a verdict on unwritten prose",
+  "limitations": "Author judgment, no audience or external editorial validation; numbers entirely simulation",
+  "result": "PASS",
+  "details": {
+    "promise": "Vy,32 tuổi, sáu năm thiết kế và theo lắp đặt nội thất, quay về xưởng tủ ván gia đình đã hoạt động12 năm. Cô đã có20% phần sở hữu từ trước truyện; bố mẹ cùng giữ80%. Đây là trạng thái hư cấu, không thuật lại thủ tục chuyển tài sản. Cô có tiền công điều hành riêng; không được rút tùy ý tiền xưởng. Người cha vẫn giỏi đo công trình và giữ khách; mẹ muốn giảm mức phụ thuộc của thu nhập tuổi già vào đơn chưa thu tiền. Tham vọng: biến xưởng từ nơi nhận phần việc vô danh thành bên khách hàng tin giao cả thiết kế, chế tạo, lắp đặt. Lợi thế là hiểu bản vẽ và nói chuyện với người dùng; khoảng thiếu là điều hành các cam kết đã có và quyền của những người cùng sở hữu. Người thợ Phú muốn giao việc lắp đặt cho lớp trẻ để tập trung nghề hoàn thiện, không chỉ chờ Vy trưởng thành.\nCNQ: Có thể làm ra một cách kinh doanh mang dấu ấn của mình trong một xưởng đã thuộc về nhiều người, mà không xem những gì họ gây dựng như đồ thừa? Người nghe theo hai năm bàn giao quyền và học nghề sâu thêm, không mở xưởng từ khoản tiết kiệm. Giữ ngôi hai, tiếng Việt,25–35 phút ước tính. Chính sách vận hành và mọi con số là SIMULATION; không số liệu thị trường hay tư vấn đầu tư.",
+    "scope": "Tháng1/2023–tháng12/2024; quá khứ nghề chỉ hồi cố ngắn",
+    "genre": "Immersive business/career/life journey, second-person Vietnamese",
+    "causality": "Eight linked functions with deletion tests in journey-design.md",
+    "industry": "Research mechanisms affect choices, not just nouns",
+    "world": "Market/other actors have independent constraints; outcomes fictional",
+    "ending": "Completed decision, continuing consequences, costs remain visible",
+    "ambition": "Concrete desire and consequential choices in brief/architecture",
+    "vision": "Plausible differentiation tied to actual competence",
+    "experience_gap": "Authority and system responsibility exceed prior role"
+  }
+}

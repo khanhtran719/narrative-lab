@@ -1,0 +1,56 @@
+{
+  "project": "FLAGSHIP-008",
+  "ledger_sha256": "58048187e2e262af506439f027774ee3d98fc86eb2d11dbfc6cd7fc816cab80d",
+  "status": "PASS",
+  "checks": [
+    {
+      "claim": "2023 cash",
+      "actual": 140,
+      "expected": 140,
+      "status": "PASS"
+    },
+    {
+      "claim": "2024 cash",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "claim": "cash continuity",
+      "actual": 140,
+      "expected": 140,
+      "status": "PASS"
+    },
+    {
+      "claim": "Vy wage months",
+      "actual": 432,
+      "expected": 432,
+      "status": "PASS"
+    },
+    {
+      "claim": "Vy distributions",
+      "actual": 40,
+      "expected": 40,
+      "status": "PASS"
+    },
+    {
+      "claim": "alternative wage illustration only",
+      "actual": 528,
+      "expected": 528,
+      "status": "PASS"
+    },
+    {
+      "claim": "no new capital",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "claim": "no capital return",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    }
+  ],
+  "limits": "Declared simulated arithmetic only. No daily liquidity, full accounting, taxes, market feasibility, investment return or source truth established."
+}

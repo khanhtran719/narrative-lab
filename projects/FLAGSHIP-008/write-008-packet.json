@@ -1,0 +1,77 @@
+{
+  "sources": [
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856"
+    },
+    {
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/brief-author-v2.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "97163c7d744339f11c13797a3ad02c82edc4495d0e56705418eb58b5aff87735"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/brief.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "94408031240f9d1621a114bc38b89d808d34cedfb3f0418c0caa69464a9ced4e"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/research.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "2fcfcef2c214160d1073b2e9ea5100a7a5463af127f91dbbb64401eb9e7d3e6f"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/source-register.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "23318b0758ad30c89db2764d9077db4377ac1870af74aae4609e6e314f642b66"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/journey-design.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "29d1308f7f9199dd6ebbf6c17208b35c02f80dc9297189ee63a8d2bbfd9bb131"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/ledger.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "58048187e2e262af506439f027774ee3d98fc86eb2d11dbfc6cd7fc816cab80d"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/g1-assessment.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "3db0b480fa96e1e829056352edaaed59a6e6426e7ec9b98966ae5d7193dd54c7"
+    },
+    {
+      "path": "projects/FLAGSHIP-008/g2-assessment.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Whole-story writing evidence and accepted design",
+      "sha256": "4e3425b3525915422415a5c0a3ed3fb3b87bd6246aaeee27b6165c3f2f6f6035"
+    }
+  ],
+  "packet_sha256": "448438e29756edc57c15b0020bcf3d72a02b2aaae8aa04a81477b126946d8656",
+  "characters": 44259,
+  "raw_storage": "ephemeral local only"
+}

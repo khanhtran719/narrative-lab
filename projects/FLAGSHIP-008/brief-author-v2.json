@@ -1,0 +1,43 @@
+{
+  "topic": {
+    "value": "Kế thừa và chuyển đổi xưởng nội thất gia đình đang hoạt động",
+    "origin": "author-assumption"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "Thuận An, Bình Dương (địa giới2023–2024)",
+    "origin": "author-assumption"
+  },
+  "period": {
+    "value": "Tháng1/2023–tháng12/2024; quá khứ nghề chỉ hồi cố ngắn",
+    "origin": "author-assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Fictional people, model, place, period, internal authority and all numbers chosen by author; no legal/market validation."
+  ],
+  "minimum_source_origins": 8
+}

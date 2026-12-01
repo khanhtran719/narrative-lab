@@ -1,0 +1,91 @@
+{
+  "full_read": true,
+  "read_scope": "critic-008, phê bình AI độc lập theo context được giao. Đã đọc toàn bộ draft-v1.md, SHA256 được cung cấp: 36deb52c1a79221dba3b1cf3b1ed38e87555ad74ef0ddbe7658f96655275425e; đủ chương 1–8, từ ‘Chỗ cánh tủ dừng lại’ đến ‘Phần việc mang tên bạn’. Xét theo brief trước, sau đó đối chiếu ledger và hai cụm trích đoạn FLAGSHIP-005. Áp dụng S3 và EDR được cung cấp.",
+  "strengths": [
+    "C1, ‘Không có dòng nào ghi mẹ chị Hòa sẽ đứng ở đâu’: mở bằng bất tiện sử dụng cụ thể, đồng thời đặt đúng khoảng thiếu của Vy. Cô có năng lực thiết kế nhưng chưa nắm lịch, tiền và quyền cam kết của xưởng.",
+    "C3, ‘Chị ngồi xuống ghế tháo giày’: thành công được chứng minh bằng sinh hoạt thay đổi. Anh Sơn giữ đồ cũ và chị Mai quyết phạm vi khiến khách hàng có tiêu chí riêng, không chỉ xác nhận tài năng nhân vật chính.",
+    "C4, ‘Chị đáp bên chị cũng đã hẹn với những xưởng khác’: sai bản kéo theo lịch gia công, khách khác và ngày làm của Hậu. Chú Phú từ chối chuyến lắp ngày nghỉ giữ được giới hạn của người lao động; hậu quả không biến mất sau một lời nhận lỗi.",
+    "C5–7: mẹ đòi phần đời sống của mình, bố bảo vệ quan hệ khách cũ, Hậu thương lượng trách nhiệm và tiền công, Phú muốn làm bộ mẫu. Các nhân vật phụ có mục tiêu và quyền từ chối thực chất.",
+    "C8, ‘Bố quay màn hình về phía bạn, chờ bạn xem trước khi trả lời’: quyền điều hành trở thành hành vi quan sát được. Kết ở nhà chị Mai tiếp tục trao quyền sử dụng cho khách; tên Vy hiện diện cùng công sức người khác, trả lời đúng câu hỏi kế thừa. Nên giữ kết này."
+  ],
+  "findings": [
+    {
+      "id": "E008-01",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "Toàn chương 1–8; C7: ‘Những việc ấy không xảy ra cùng tuần’.",
+      "summary": "Nguy cơ vượt thời lượng đáng kể; phần giữa và cuối tích lũy nhiều đoạn tổng kết có cùng chức năng.",
+      "impact": "Ước lượng thủ công khoảng 8–9 nghìn đơn vị cách trắng cho khoảng 32–43 phút theo giả định 210–250 đơn vị/phút. Đây chưa phải phép đếm chính xác hoặc thời lượng đọc thực; vì vậy chưa xác nhận vi phạm trần 35 phút. Tuy nhiên, bản hiện tại khó ổn định quanh mục tiêu 30 phút.",
+      "proposed_change": "Nhắm khoảng 6.700–7.200 đơn vị. Gộp các lần trở lại chuyện mua máy ở C5–8; rút phần xác nhận tiến bộ bằng hồ sơ/lịch ở C3 và C7; thu phần đối chiếu tài chính C8. Giữ cảnh Hòa, sai bản Trúc, thương lượng gia đình, Hậu nhận trách nhiệm và bàn giao cuối.",
+      "verification_criterion": "Đếm đúng bản sửa, công bố N/250 đến N/210; rà lại xem năm cảnh trung tâm còn đủ nguyên nhân, lựa chọn và hậu quả. Chỉ gọi thời lượng thực khi đã đọc có bấm giờ.",
+      "counterevidence": "Nhiều cảnh yên có chức năng riêng; không nên cắt hết nhịp sinh hoạt. Ở đầu nhanh của giả định, bản hiện tại có thể gần khung cho phép."
+    },
+    {
+      "id": "E008-02",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C1: ‘chia lại khoang và phần cánh bị vướng’; C4: ‘không thể chỉ đổi tên phụ kiện’.",
+      "summary": "Hai nút nghề quan trọng chưa cho thấy đủ cơ chế vật lý của giải pháp và sai hỏng.",
+      "impact": "Người đọc hiểu vấn đề sử dụng và quản lý phiên bản, nhưng chưa hình dung vì sao phương án sửa giải quyết chỗ vướng, hoặc cấu hình mới khiến phần đã gia công không dùng được. Cao trào C4 còn dễ chuyển sang nhiều ngành sản xuất khác.",
+      "proposed_change": "Tại mỗi nút, thêm một chi tiết quyết định: phần nào giữ, phần nào đổi và động tác sử dụng thay đổi ra sao; một khác biệt cụ thể giữa hai cấu hình khiến phải làm lại. Chọn chi tiết có căn cứ kỹ thuật phù hợp, không thêm cả bài giảng vật liệu.",
+      "verification_criterion": "Người đọc có thể mô tả bằng lời quan hệ giữa cấu tạo, thao tác và hậu quả; chi tiết mới nhất quán với lịch sửa và khoản 22 triệu.",
+      "counterevidence": "Đường đưa đồ vào, đồ cũ cần giữ, không gian đứng mở tủ và bộ mẫu đã tạo bản sắc nghề rõ. Đây là thiếu độ cụ thể ở điểm xoay, không phải toàn truyện thiếu nghề."
+    },
+    {
+      "id": "E008-03",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C7: ‘Các đơn mới đến từ nhiều phía nhỏ’; ‘Có những thành quả rất riêng của năm thứ hai’.",
+      "summary": "Năm thứ hai chủ yếu được báo cáo bằng chuỗi tiến bộ; trải nghiệm nhận quyền của Hậu còn mỏng so với vai trò trong chuyển đổi xưởng.",
+      "impact": "Có cầu nối nhân quả, nhưng ít cơ hội chứng kiến hệ thống mới chịu một phép thử cụ thể. Nửa sau dễ thành bản tổng hợp vận hành trước khi tới cuộc bàn giao quyền.",
+      "proposed_change": "Phát triển ngay công trình Hậu dẫn ở C7 thành một cảnh ngắn: một yêu cầu cụ thể buộc cậu chọn trong giới hạn đã thương lượng, Vy phải tôn trọng lựa chọn ấy, và việc Phú ở lại làm mẫu trở thành hệ quả. Bù độ dài bằng cắt các đoạn liệt kê thành quả tương đương.",
+      "verification_criterion": "Cảnh cho thấy ai quyết, căn cứ nào, cái giá gì và điều gì thay đổi sau đó; quyền của Hậu không chỉ tồn tại trong lời kể.",
+      "counterevidence": "Đào tạo đã được gieo từ C2–3, có chi phí thời gian và được dùng ở C4. Nguồn khách phân tán cùng công nợ còn chậm giúp sự tiến triển không thành phép màu."
+    },
+    {
+      "id": "E008-04",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C6: ‘đã chi vận hành, đầu tư và phân phối tám mươi triệu đồng’; C8, đoạn đối chiếu tiền công và tài sản.",
+      "summary": "Câu C6 dễ nghe nhầm phạm vi của 80 triệu; C8 dồn nhiều nhóm số khiến cao trào chuyển quyền tạm dừng.",
+      "impact": "Ledger phân biệt rõ các khoản, nhưng người chỉ nghe có thể gắn 80 triệu với toàn bộ chuỗi chi. Sau đó phải giữ nhiều số và nhiều loại tiền trong trí nhớ cùng lúc.",
+      "proposed_change": "Viết rõ ‘riêng khoản phân phối cho các chủ sở hữu là 80 triệu’. Rút C8 về những số trực tiếp ảnh hưởng quyết định gia đình; giữ bảng đối chiếu đầy đủ trong hồ sơ hỗ trợ. Nếu giải thích biến động tiền mặt, dùng một cầu thu–chi ngắn.",
+      "verification_criterion": "Mỗi số còn lại có chủ thể, kỳ và loại tiền rõ; không biến khoản thu khách thành doanh thu hay chênh lệch tiền mặt thành lợi nhuận.",
+      "counterevidence": "Không phát hiện phép tính sai. Việc tách tiền công, phân phối, vốn và tài sản công ty là điểm mạnh cần bảo vệ."
+    },
+    {
+      "id": "E008-05",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": ["draft"],
+      "locator": "C7: ‘để câu chuyện hiện tại có ý nghĩa’; ‘Bạn không gọi đó là phương án tốt nhất cho mọi xưởng’.",
+      "summary": "Một số câu giải thích lựa chọn kể chuyện hoặc tự giới hạn kết luận lộ giọng tác giả.",
+      "impact": "Ngôi hai đang gần trải nghiệm Vy chuyển sang bình luận về cách đánh giá tác phẩm. Cấu trúc phủ định rồi giải thích lặp lại cũng làm nhịp văn đều hơn cần thiết.",
+      "proposed_change": "Giữ cuộc gặp Hạnh và sức hấp dẫn còn thật của con đường cũ; bỏ câu tự biện hộ cho ý nghĩa câu chuyện. Chuyển giới hạn phương án kinh doanh vào lời mở đầu hoặc hồ sơ khi cảnh đã đủ rõ.",
+      "verification_criterion": "Đọc liền C6–8: mỗi câu bình luận còn lại phải bổ sung một suy nghĩ riêng của Vy hoặc thông tin chưa có trong cảnh.",
+      "counterevidence": "Đây là đánh giá giọng kể, không phải lỗi integrity. Sự thận trọng giúp truyện tránh kết luận làm chủ luôn tốt hơn đi làm thuê."
+    }
+  ],
+  "own_brief_assessment": "Truyện thực hiện tốt lời hứa kế thừa xưởng đang hoạt động. Tham vọng đứng tên toàn bộ phần việc, tầm nhìn thiết kế theo sinh hoạt và khoảng thiếu về điều phối/quyền sở hữu đều hiện diện trong lựa chọn. Ngôi hai nhìn chung giữ giới hạn hiểu biết của Vy. Điểm cần sửa chính là thời lượng, độ cụ thể ở nút nghề và mức nhập vai của năm thứ hai. Ledger nhất quán về số học, đơn vị triệu đồng: 240+4.200−4.140−80−80=140; 140+5.400−5.120−100−120=200; 18×24=432; 20%×(80+120)=40; 22×24=528. Tổng đầu tư 180 khớp. Các phép kiểm này xác nhận quan hệ số học trong mô phỏng, không xác nhận lợi nhuận, giao dịch thực hay tính khả thi thị trường. Không tìm thấy căn cứ đặt Critical hoặc material HOLD trong phạm vi đã đọc.",
+  "comparative_assessment": "Chỉ đối chiếu FLAGSHIP-005, dòng 175–225 và 391–437. Có cùng chuỗi chức năng: đánh giá quá khả năng giữ tiến độ, làm lại ảnh hưởng đơn khác, học phân quyền, đối chiếu tiền công với con đường đi làm thuê, kết bằng một thao tác nghề còn mở. C8 của 008 đặc biệt gần thứ tự đối chiếu tài chính cuối 005; nên rút để cuộc bàn giao quyền chi phối đoạn kết. Tuy nhiên, chức năng đã đổi đáng kể: 005 xét quyết định tiếp tục chạy hàng và chi phí giữ công suất; 008 xét quyền hứa, quyền dùng tiền và quyền thay đổi trong tài sản chung. Bố mẹ không thể thay bằng khách hàng mà giữ nguyên xung đột. Kết 008 trả quyền sử dụng cho gia đình khách và quyền điều hành cho Vy; không chỉ đổi chiếc áo thành chiếc tủ. Không đủ căn cứ kết luận sao chép, nhàm chán toàn danh mục hoặc chọn tác phẩm thắng.",
+  "revision_priorities": [
+    "P1: Lập bản rút theo năm cảnh trung tâm; gộp các lần cân nhắc máy, các đoạn xác nhận hồ sơ đã tốt hơn và phần tổng kết số liệu. Giữ cuộc thương lượng ba người đủ sức nặng.",
+    "P2: Làm rõ một cơ chế sửa tủ ở C1 và một khác biệt cấu hình ở C4; dùng phần dung lượng tiết kiệm được cho cảnh Hậu thực sự sử dụng quyền mới ở C7.",
+    "P3: Làm rõ phạm vi 80 triệu, giữ phân loại tiền, bỏ lời bình tự biện hộ. Bảo vệ cuộc gọi bố–Lợi và cảnh nhà chị Mai làm điểm kết."
+  ],
+  "limitations": [
+    "Hash là thông tin được cung cấp, chưa được tính lại. Ước lượng độ dài thủ công; không có phép đếm chính xác, bản đọc bấm giờ hay dữ liệu khán giả.",
+    "Không có toàn bộ corpus lịch sử, tám nguồn nghiên cứu hoặc chứng từ chi tiết; chưa xác minh tính khả thi kỹ thuật, giá và nghĩa vụ pháp lý.",
+    "Không có bằng chứng runtime để xác nhận cấu hình gpt-6-astra, ultra hoặc priority được yêu cầu. Không sử dụng công cụ, sửa file hay gọi subagent.",
+    "Đây là critique hoàn tất của draft-v1, không phải review final, quyết định xuất bản hoặc human acceptance."
+  ]
+}
