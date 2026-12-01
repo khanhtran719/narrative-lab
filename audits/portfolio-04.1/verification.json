@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-01",
+  "baseline": "a415b83281457e4efbaa35e8a5bc5cd9f05cedaa",
+  "scope": "Audit document verification only; no runtime implementation changed",
+  "performed_by": "coordinator, not independent reviewer",
+  "checks": [
+    {
+      "check": "JSON parsing",
+      "status": "PASS",
+      "details": {
+        "files": 16
+      }
+    },
+    {
+      "check": "Corpus baseline hashes/bytes/lines",
+      "status": "PASS",
+      "details": {
+        "scripts": 9,
+        "gold": 1,
+        "interpretation": "Byte integrity only; not proof of reading"
+      }
+    },
+    {
+      "check": "Corpus units",
+      "status": "PASS",
+      "details": {
+        "internal_versions": 9,
+        "internal_works": 8,
+        "external_gold": 1
+      }
+    },
+    {
+      "check": "Fingerprint fields and evidence groups",
+      "status": "PASS",
+      "details": {
+        "groups_per_record": 5,
+        "fields_per_record": 43,
+        "note": "Presence does not establish semantic support for every field"
+      }
+    },
+    {
+      "check": "Fingerprint locator bounds and Gold timestamps",
+      "status": "PASS",
+      "details": {
+        "locators": 145,
+        "gold_timestamp_ranges": 15,
+        "errors": [],
+        "note": "Bounds/times, not an automated interpretation oracle"
+      }
+    },
+    {
+      "check": "Portable index paths/hashes/locators",
+      "status": "PASS",
+      "details": {
+        "entries": 8,
+        "errors": [],
+        "path_base": "repository root"
+      }
+    },
+    {
+      "check": "Pre-review snapshot preserved",
+      "status": "PASS",
+      "details": {
+        "documents": 8,
+        "changed_after_freeze": [
+          "audits/portfolio-04.1/corpus-inventory.md",
+          "audits/portfolio-04.1/root-cause-analysis.md",
+          "audits/portfolio-04.1/portfolio-index.json"
+        ]
+      }
+    },
+    {
+      "check": "Foundation reconciliation",
+      "status": "PASS",
+      "details": {
+        "revision": 23,
+        "errors": [],
+        "tasks": {
+          "corpus-1": "FAILED",
+          "corpus-2": "FAILED",
+          "corpus-3": "FAILED",
+          "portfolio-redteam": "FAILED"
+        },
+        "budget": {
+          "limit_seconds": 1800,
+          "reserved_seconds": 1800
+        },
+        "resume_action": "BUDGET_EXHAUSTED",
+        "note": "Valid state with failed tasks; not successful independent review or writing gates"
+      }
+    },
+    {
+      "check": "Packet source versions",
+      "status": "PASS",
+      "details": {
+        "entries": 62,
+        "errors": [],
+        "note": "Frozen audit context checked against snapshot, historical sources against current baseline bytes"
+      }
+    },
+    {
+      "check": "Descriptive helper replay",
+      "status": "PASS",
+      "details": {
+        "command": "python3 audits/portfolio-04.1/text-analysis.py",
+        "sha256": "ab40e3923a7076903bd2938823122ec33020280dfb06dd747d0605c48b4bee01",
+        "scope": "Exact deterministic reproduction on unchanged sources; not independent proof of all counting logic"
+      }
+    },
+    {
+      "check": "Returned regex hits and chapter endpoints",
+      "status": "PASS",
+      "details": {
+        "errors": [],
+        "manual_scope": "Selector limitations and voice table cross-read; no Vietnamese sentence/word parser claim"
+      }
+    },
+    {
+      "check": "Markdown relative links",
+      "status": "PASS",
+      "details": {
+        "links": 36,
+        "missing": [],
+        "note": "Local file destinations only; no external URL availability recheck or heading-anchor validator"
+      }
+    },
+    {
+      "check": "All tracked baseline files preserved",
+      "status": "PASS",
+      "details": {
+        "baseline": "a415b83281457e4efbaa35e8a5bc5cd9f05cedaa",
+        "baseline_file_count": 646,
+        "tracked_difference": ""
+      }
+    },
+    {
+      "check": "No new flagship or active integration",
+      "status": "PASS",
+      "details": {
+        "absent": [
+          "FLAGSHIP-008",
+          "FLAGSHIP-009",
+          "FLAGSHIP-010"
+        ],
+        "active_baseline_files_checked_above": true
+      }
+    },
+    {
+      "check": "Restricted source/runtime payload exclusion",
+      "status": "PASS",
+      "details": {
+        "forbidden_payload_files": [],
+        "gold_15_whitespace_unit_matches": [],
+        "note": "Heuristic supplement to manual packet/snapshot inspection; raw CSV/prompts/events stay outside commit set"
+      }
+    },
+    {
+      "check": "Whitespace check",
+      "status": "PASS",
+      "details": {
+        "command": "git diff --check",
+        "note": "Also rerun on staged changes before commit"
+      }
+    }
+  ],
+  "not_run": [
+    "Independent critique: CLI bootstrap failure after reservation",
+    "Audience/listening or practitioner validation",
+    "Causal experiments H1-H10",
+    "Future DIV-001 through DIV-010",
+    "Full factual revalidation of historical industry sources",
+    "Engineering regression suite: no runtime changed"
+  ],
+  "overall": "PASS_WITH_DISCLOSED_REVIEW_BLOCKER"
+}
