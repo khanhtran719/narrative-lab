@@ -1,0 +1,41 @@
+{
+  "actor": "author",
+  "date": "2026-12-01",
+  "kind": "handover self-verification, not human acceptance",
+  "result": "PASS within artifact/link/scope checks",
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PENDING"
+  },
+  "stage": "human_acceptance",
+  "script_sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+  "ledger_sha256": "225e954033b90cf9cd4e74364130e09ee2a48f660efc0ce80a3df958761b7599",
+  "baseline": "9c2e2e8",
+  "head_before_handover_commit": "8a2d2c5da12b25caaded5e37b671caf07e38db15",
+  "preserved_from_draft_commit": {
+    "draft-v1.md": "4d8ca00e995f8c6f0a01aa5d2031ed303933e0a342a401d8141d39fc44fb7139",
+    "ledger.json": "2ab744139818eb2febfcdd59f9a088fcf02bb8488d1b325b90a5efaea428f48e",
+    "research.md": "78055d05ac76517c1b22c355dcce6bf9057ca6c9c3cfb64fdae1ded5790059a5",
+    "source-register.md": "7a96856499a5cd28737a4235f94567866af5168e38d886272eda69a20801a4fd",
+    "story-architecture.md": "bea38cec84a1ea0e2415b29689ee5f28c88cc7cf4dc2fc2fe0bee808df1a16fe"
+  },
+  "checks": [
+    "Foundation manifest hashes/dependencies/gates valid",
+    "Nine findings resolved against current successor and evidence",
+    "Three authentic review execution receipts bind raw report hashes",
+    "Exact reproducible unified diff matches draft/final",
+    "Changed paths confined to FLAGSHIP-007 and scoped AGENTS append",
+    "Local Markdown links resolve after writing receipt",
+    "Scoped prose/JSON whitespace check passed; unified-diff context spaces intentionally retained"
+  ],
+  "not_run": [
+    "full engineering suite: no runtime behavior change",
+    "human read/listen",
+    "practitioner validation",
+    "full legal or market feasibility"
+  ],
+  "publication": "NOT RUN; no push"
+}
