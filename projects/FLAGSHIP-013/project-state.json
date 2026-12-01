@@ -1,0 +1,656 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-013",
+  "mode": "live",
+  "revision": 19,
+  "profile": "deep",
+  "stage": "review",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của chủ thầu công trình dự án tại Việt Nam",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 25,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "TP.HCM theo địa giới giai đoạn câu chuyện; công trình tư nhân tại văn phòng hiện hữu",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "01/2022–12/2024; hồi ức nghề trước đó",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Không sửa architecture/agents/skills/standards",
+      "Không push/publication",
+      "Một tác giả; critique độc lập; G5 chờ người dùng"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Công ty TNHH một thành viên nhỏ nhận thi công cải tạo và hoàn thiện theo thiết kế do khách thuê đơn vị đủ năng lực lập; không làm chủ đầu tư, môi giới, kết cấu hay tổng thầu dự án công",
+      "Nhân vật, công trình, số tiền và điều khoản cụ thể là mô phỏng; không báo giá thị trường",
+      "Research tối đa 18 web batches, gồm 2 lượt từ intake trước; tối đa 4 queries/lượt, tính cả retry"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "c43eacadb5ce33c9db62ca64d208ed27ebab8599e27a09ebf89dfd7fde07bb31",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        }
+      },
+      "history": []
+    },
+    "readiness-g1": {
+      "path": "readiness-g1.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4f85bcd5094bc23a0ff8e0bcaea4cb0f6c17df99bf6ba890692dd496c90a1a72",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "financial",
+          "research"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "design-v2.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 2,
+      "sha256": "2fbe784efb6a0cbb2059a6eba6e5be6e04cf817a387989c4dca384369d46719a",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "financial"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+        }
+      },
+      "history": [
+        {
+          "path": "design.md",
+          "kind": "architecture",
+          "owner": "author",
+          "version": 1,
+          "sha256": "40b40e784f2daced5438b3b0041419792ac70e0ca3da5889f4254a5b15cc105f",
+          "status": "READY",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "ledger": [
+              "financial"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+            }
+          }
+        }
+      ]
+    },
+    "readiness-g2": {
+      "path": "readiness-g2-v2.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 2,
+      "sha256": "beb3487c89b2fc3a2adb93a82e0d0f881ceafd444f8ddc0d988a651480442dd4",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "readiness-g2.md",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 1,
+          "sha256": "96e539b5f8c1668aebaa7f3517efc114ff1266802d3f6f39e0653a2c3f2f6bbd",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+        },
+        "architecture": {
+          "version": 2,
+          "sha256": "2fbe784efb6a0cbb2059a6eba6e5be6e04cf817a387989c4dca384369d46719a"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+        }
+      },
+      "history": []
+    }
+  },
+  "tasks": {
+    "n013-editorial-1": {
+      "id": "n013-editorial-1",
+      "project_id": "FLAGSHIP-013",
+      "purpose": "Independent whole-script critique against own brief",
+      "role": "A2",
+      "actor": "n013-independent-critic-1",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+          "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645",
+          "supplied_sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45",
+          "supplied_sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required independent review context",
+          "required": true,
+          "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721",
+          "supplied_sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-G3"
+      ],
+      "outputs": [
+        "review-G3"
+      ],
+      "acceptance_criteria": [
+        "Read all eight chapters; strengths and actionable version-bound findings; disclose review limits"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450-second deadline",
+        "missing or truncated text"
+      ],
+      "failure_behavior": "Preserve genuine partial/error output, do not manufacture critique",
+      "escalation": "Unavailable independent review => G3 pending",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+            },
+            "readiness-g1": {
+              "version": 1,
+              "sha256": "4f85bcd5094bc23a0ff8e0bcaea4cb0f6c17df99bf6ba890692dd496c90a1a72"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+            },
+            "architecture": {
+              "version": 2,
+              "sha256": "2fbe784efb6a0cbb2059a6eba6e5be6e04cf817a387989c4dca384369d46719a"
+            },
+            "readiness-g2": {
+              "version": 2,
+              "sha256": "beb3487c89b2fc3a2adb93a82e0d0f881ceafd444f8ddc0d988a651480442dd4"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721"
+            }
+          }
+        }
+      ],
+      "output": null
+    }
+  },
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n013-coordinator-G1",
+      "report": "readiness-g1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+        }
+      },
+      "scope": "Research-read coverage, not investment/legal approval",
+      "limitations": "Coordinator assessment; not human or practitioner validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "DPLUS",
+          "Saint-Gobain",
+          "Sika",
+          "Coteccons",
+          "COFICO",
+          "TCTK",
+          "Government construction law family",
+          "Le Cuong UDIC"
+        ],
+        "coverage": [
+          {
+            "domain": "contractor",
+            "question": "Q1",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q1"
+          },
+          {
+            "domain": "contractor",
+            "question": "Q2",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q2"
+          },
+          {
+            "domain": "contractor",
+            "question": "Q3",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q3"
+          },
+          {
+            "domain": "contractor",
+            "question": "Q4",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q4"
+          },
+          {
+            "domain": "contractor",
+            "question": "Q5",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q5"
+          },
+          {
+            "domain": "contractor",
+            "question": "Q6",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q6"
+          },
+          {
+            "domain": "contractor",
+            "question": "Q7",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Decisions and consequences within fictional contractor model",
+            "gap": "No fieldwork or small-contractor price survey",
+            "locator": "research.md Q7"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "geography": "TP.HCM Vietnam",
+          "period": "2022–2024",
+          "model": "Private renovation contractor LLC",
+          "official_locator": "research.md S07 and Legal read closure: ND06 articles17/21/28/29, ND35 article11,333 correction",
+          "scope_checked": true
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "4f85bcd5094bc23a0ff8e0bcaea4cb0f6c17df99bf6ba890692dd496c90a1a72"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n013-coordinator-G2",
+      "report": "readiness-g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "40b40e784f2daced5438b3b0041419792ac70e0ca3da5889f4254a5b15cc105f"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+        }
+      },
+      "scope": "Architecture and native ledger; author self-assessment",
+      "limitations": "Coordinator assessment; not human or practitioner validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Trách nhiệm cả gói, từ phối hợp nghề tới khả năng dùng/bảo trì",
+        "ambition": "Nhà thầu được giao cả phần hoàn thiện",
+        "vision": "Giá trị ở phối hợp các bộ môn",
+        "experience_gap": "Định giá và rủi ro quyền duyệt, tiền và trách nhiệm sau giao",
+        "scope": "2022–2024, tám chương6000 đơn vị,24–27phút estimated",
+        "genre": "Immersive business/career journey",
+        "causality": "Uy tín->nhận gói->phát sinh chưa duyệt->vốn bổ sung; hoàn thiện che kín->bảo trì->đổi bàn giao",
+        "industry": "Thang hàng, trình tự công việc che khuất, nghiệm thu, quyền giá, bảo trì",
+        "world": "Người mua gộp bộ phận, văn phòng có người dùng, tổ đội có lịch",
+        "ending": "Hoàn thành trách nhiệm sử dụng, chưa hết nghĩa vụ hay thu hồi vốn"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "96e539b5f8c1668aebaa7f3517efc114ff1266802d3f6f39e0653a2c3f2f6bbd"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n013-coordinator-G2",
+      "report": "readiness-g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+        },
+        "architecture": {
+          "version": 2,
+          "sha256": "2fbe784efb6a0cbb2059a6eba6e5be6e04cf817a387989c4dca384369d46719a"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+        }
+      },
+      "scope": "Corrected scenario annotation; ledger remains unchanged",
+      "limitations": "Coordinator assessment; not human or practitioner validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Trách nhiệm cả gói, từ phối hợp nghề tới khả năng dùng/bảo trì",
+        "ambition": "Nhà thầu được giao cả phần hoàn thiện",
+        "vision": "Giá trị ở phối hợp các bộ môn",
+        "experience_gap": "Định giá và rủi ro quyền duyệt, tiền và trách nhiệm sau giao",
+        "scope": "2022–2024, tám chương6000 đơn vị,24–27phút estimated",
+        "genre": "Immersive business/career journey",
+        "causality": "Uy tín->nhận gói->phát sinh chưa duyệt->vốn bổ sung; hoàn thiện che kín->bảo trì->đổi bàn giao",
+        "industry": "Thang hàng, trình tự công việc che khuất, nghiệm thu, quyền giá, bảo trì",
+        "world": "Người mua gộp bộ phận, văn phòng có người dùng, tổ đội có lịch",
+        "ending": "Hoàn thành trách nhiệm sử dụng, chưa hết nghĩa vụ hay thu hồi vốn"
+      },
+      "report_input": {
+        "version": 2,
+        "sha256": "beb3487c89b2fc3a2adb93a82e0d0f881ceafd444f8ddc0d988a651480442dd4"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "checkpoint": {
+    "stage": "review",
+    "reason": "Whole original manuscript frozen for independent A2 read"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "New contractor commission artifact; preserve history",
+      "invalidated": []
+    },
+    {
+      "artifact": "architecture",
+      "version": 2,
+      "impact": "financial",
+      "reason": "Correct failed planning scenario from -39 to -19; chosen ledger and split deliveries unchanged",
+      "invalidated": []
+    },
+    {
+      "artifact": "readiness-g2",
+      "version": 2,
+      "impact": "all",
+      "reason": "New contractor commission artifact; preserve history",
+      "invalidated": []
+    }
+  ]
+}

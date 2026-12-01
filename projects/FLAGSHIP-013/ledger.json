@@ -1,0 +1,1487 @@
+{
+  "label": "SIMULATION; not market prices or statutory accounts",
+  "unit": "million VND, gross transaction cash including applicable invoice tax",
+  "period": "2022-01-01/2024-12-31",
+  "tax_scope": "tax_cash is a fictional net bank settlement after applicable input/output taxes and other taxes; no rates/exemptions inferred; not a computed statutory return. No unpaid tax assumed at cutoff. If tax treatment differs, ending changes; accounting/economic profit NOT DETERMINED.",
+  "rules": [
+    "Accepted value records only work agreed and accepted, gross of invoice taxes; not statutory net revenue",
+    "Advance is customer funding with unperformed work obligation until milestones; cash cannot prove profit",
+    "Retention5%/12months is a fictional private contract, not universal law; late collection time explicitly simulated",
+    "Direct incurred costs include material, trade contracts with labor/related obligations, delivery/rework. Owner labor excluded; owner draws separate",
+    "No borrowing; no cash financing invented; additional owner150 on April3 2023 from personal reserve",
+    "Cutoff supplier65 due January2025; ordinary receivable100 due January2025; retention92.5 due2025 after relevant contractual conditions. No guarantee of collection",
+    "Remaining tools management carrying assumption45 on cost90; deposit20; no liquidation/enterprise valuation"
+  ],
+  "jobs": [
+    {
+      "id": "A1",
+      "accepted_contract_value": 300,
+      "direct_incurred_cost": 230,
+      "acceptance_date": "2022-04-20",
+      "retention": 15,
+      "context": "First small fit-out; sequencing/storage omitted from estimate but absorbed"
+    },
+    {
+      "id": "A2",
+      "accepted_contract_value": 400,
+      "direct_incurred_cost": 310,
+      "acceptance_date": "2022-08-10",
+      "retention": 20,
+      "context": "Referral; planned repeat crews"
+    },
+    {
+      "id": "A3",
+      "accepted_contract_value": 500,
+      "direct_incurred_cost": 390,
+      "acceptance_date": "2022-12-10",
+      "retention": 25,
+      "context": "Year-end work; 20 payable by agreement at year end"
+    },
+    {
+      "id": "B1",
+      "accepted_contract_value": 960,
+      "direct_incurred_cost": 860,
+      "acceptance_date": "2023-05-31",
+      "retention": 48,
+      "context": "Base900; requested variation100; accepted60; disputed40 never receivable/revenue. Actual cost860 includes extra access, changes and rework. Supplier130 contractually due July20; no undisclosed default"
+    },
+    {
+      "id": "B2",
+      "accepted_contract_value": 420,
+      "direct_incurred_cost": 330,
+      "acceptance_date": "2023-08-31",
+      "retention": 21,
+      "context": "One known shopfloor client refurbishes meeting area; same crews, no new hiring"
+    },
+    {
+      "id": "B3",
+      "accepted_contract_value": 700,
+      "direct_incurred_cost": 520,
+      "acceptance_date": "2023-12-01",
+      "retention": 35,
+      "context": "Referral from A2; phased handover, no exponential recovery"
+    },
+    {
+      "id": "C1",
+      "accepted_contract_value": 450,
+      "direct_incurred_cost": 340,
+      "acceptance_date": "2024-03-31",
+      "retention": 22.5,
+      "context": "Small office alteration"
+    },
+    {
+      "id": "C2",
+      "accepted_contract_value": 600,
+      "direct_incurred_cost": 460,
+      "acceptance_date": "2024-07-31",
+      "retention": 30,
+      "context": "Phased partition job, regular team"
+    },
+    {
+      "id": "C3",
+      "accepted_contract_value": 800,
+      "direct_incurred_cost": 630,
+      "acceptance_date": "2024-12-20",
+      "retention": 40,
+      "context": "Occupied office:20% advance, staged400 during work; 100 ordinary receivable due Jan2025 +40 retention. 65 supplier payable Jan2025. Staging cost included in630"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022-01-03",
+      "id": "CAP1",
+      "kind": "owner_in",
+      "amount": 360,
+      "job": null,
+      "note": "Savings 520; 160 remains personal",
+      "cash_after": 360
+    },
+    {
+      "date": "2022-01-04",
+      "id": "DEP",
+      "kind": "deposit",
+      "amount": 20,
+      "job": null,
+      "note": "",
+      "cash_after": 340
+    },
+    {
+      "date": "2022-01-04",
+      "id": "TOOL1",
+      "kind": "equipment",
+      "amount": 60,
+      "job": null,
+      "note": "",
+      "cash_after": 280
+    },
+    {
+      "date": "2022-01-05",
+      "id": "START",
+      "kind": "setup_expense",
+      "amount": 20,
+      "job": null,
+      "note": "",
+      "cash_after": 260
+    },
+    {
+      "date": "2022-01-27",
+      "id": "OH-2022-1",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 252
+    },
+    {
+      "date": "2022-01-28",
+      "id": "OWN-2022-1",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 246
+    },
+    {
+      "date": "2022-02-10",
+      "id": "A1-R1",
+      "kind": "customer_cash",
+      "amount": 120,
+      "job": "A1",
+      "note": "",
+      "cash_after": 366
+    },
+    {
+      "date": "2022-02-15",
+      "id": "A1-P1",
+      "kind": "direct_payment",
+      "amount": 80,
+      "job": "A1",
+      "note": "",
+      "cash_after": 286
+    },
+    {
+      "date": "2022-02-27",
+      "id": "OH-2022-2",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 278
+    },
+    {
+      "date": "2022-02-28",
+      "id": "OWN-2022-2",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 272
+    },
+    {
+      "date": "2022-03-15",
+      "id": "A1-P2",
+      "kind": "direct_payment",
+      "amount": 90,
+      "job": "A1",
+      "note": "",
+      "cash_after": 182
+    },
+    {
+      "date": "2022-03-25",
+      "id": "TAXA-2022",
+      "kind": "tax_cash",
+      "amount": 10,
+      "job": null,
+      "note": "Synthetic cash settlement; no tax rate or tax-law oracle claimed",
+      "cash_after": 172
+    },
+    {
+      "date": "2022-03-27",
+      "id": "OH-2022-3",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 164
+    },
+    {
+      "date": "2022-03-28",
+      "id": "OWN-2022-3",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 158
+    },
+    {
+      "date": "2022-04-25",
+      "id": "A1-P3",
+      "kind": "direct_payment",
+      "amount": 60,
+      "job": "A1",
+      "note": "",
+      "cash_after": 98
+    },
+    {
+      "date": "2022-04-27",
+      "id": "OH-2022-4",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 90
+    },
+    {
+      "date": "2022-04-28",
+      "id": "OWN-2022-4",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 84
+    },
+    {
+      "date": "2022-04-30",
+      "id": "A1-R2",
+      "kind": "customer_cash",
+      "amount": 165,
+      "job": "A1",
+      "note": "",
+      "cash_after": 249
+    },
+    {
+      "date": "2022-05-10",
+      "id": "A2-R1",
+      "kind": "customer_cash",
+      "amount": 160,
+      "job": "A2",
+      "note": "",
+      "cash_after": 409
+    },
+    {
+      "date": "2022-05-20",
+      "id": "A2-P1",
+      "kind": "direct_payment",
+      "amount": 110,
+      "job": "A2",
+      "note": "",
+      "cash_after": 299
+    },
+    {
+      "date": "2022-05-27",
+      "id": "OH-2022-5",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 291
+    },
+    {
+      "date": "2022-05-28",
+      "id": "OWN-2022-5",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 285
+    },
+    {
+      "date": "2022-06-08",
+      "id": "WAR-2022",
+      "kind": "warranty",
+      "amount": 4,
+      "job": null,
+      "note": "2024:24 B1 +12 other jobs; not new revenue",
+      "cash_after": 281
+    },
+    {
+      "date": "2022-06-27",
+      "id": "OH-2022-6",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 273
+    },
+    {
+      "date": "2022-06-28",
+      "id": "OWN-2022-6",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 267
+    },
+    {
+      "date": "2022-07-10",
+      "id": "A2-P2",
+      "kind": "direct_payment",
+      "amount": 130,
+      "job": "A2",
+      "note": "",
+      "cash_after": 137
+    },
+    {
+      "date": "2022-07-27",
+      "id": "OH-2022-7",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 129
+    },
+    {
+      "date": "2022-07-28",
+      "id": "OWN-2022-7",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 123
+    },
+    {
+      "date": "2022-08-12",
+      "id": "A2-P3",
+      "kind": "direct_payment",
+      "amount": 70,
+      "job": "A2",
+      "note": "",
+      "cash_after": 53
+    },
+    {
+      "date": "2022-08-20",
+      "id": "A2-R2",
+      "kind": "customer_cash",
+      "amount": 220,
+      "job": "A2",
+      "note": "",
+      "cash_after": 273
+    },
+    {
+      "date": "2022-08-27",
+      "id": "OH-2022-8",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 265
+    },
+    {
+      "date": "2022-08-28",
+      "id": "OWN-2022-8",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 259
+    },
+    {
+      "date": "2022-09-10",
+      "id": "A3-R1",
+      "kind": "customer_cash",
+      "amount": 200,
+      "job": "A3",
+      "note": "",
+      "cash_after": 459
+    },
+    {
+      "date": "2022-09-15",
+      "id": "A3-P1",
+      "kind": "direct_payment",
+      "amount": 120,
+      "job": "A3",
+      "note": "",
+      "cash_after": 339
+    },
+    {
+      "date": "2022-09-27",
+      "id": "OH-2022-9",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 331
+    },
+    {
+      "date": "2022-09-28",
+      "id": "OWN-2022-9",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 325
+    },
+    {
+      "date": "2022-10-27",
+      "id": "OH-2022-10",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 317
+    },
+    {
+      "date": "2022-10-28",
+      "id": "OWN-2022-10",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 311
+    },
+    {
+      "date": "2022-11-10",
+      "id": "A3-P2",
+      "kind": "direct_payment",
+      "amount": 150,
+      "job": "A3",
+      "note": "",
+      "cash_after": 161
+    },
+    {
+      "date": "2022-11-27",
+      "id": "OH-2022-11",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 153
+    },
+    {
+      "date": "2022-11-28",
+      "id": "OWN-2022-11",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 147
+    },
+    {
+      "date": "2022-12-15",
+      "id": "A3-P3",
+      "kind": "direct_payment",
+      "amount": 100,
+      "job": "A3",
+      "note": "",
+      "cash_after": 47
+    },
+    {
+      "date": "2022-12-20",
+      "id": "A3-R2",
+      "kind": "customer_cash",
+      "amount": 275,
+      "job": "A3",
+      "note": "",
+      "cash_after": 322
+    },
+    {
+      "date": "2022-12-27",
+      "id": "OH-2022-12",
+      "kind": "overhead",
+      "amount": 8,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 314
+    },
+    {
+      "date": "2022-12-28",
+      "id": "OWN-2022-12",
+      "kind": "owner_draw",
+      "amount": 6,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 308
+    },
+    {
+      "date": "2022-12-28",
+      "id": "TAXB-2022",
+      "kind": "tax_cash",
+      "amount": 12,
+      "job": null,
+      "note": "Synthetic remaining period cash tax settlement, no rates inferred",
+      "cash_after": 296
+    },
+    {
+      "date": "2023-01-09",
+      "id": "B1-R1",
+      "kind": "customer_cash",
+      "amount": 180,
+      "job": "B1",
+      "note": "",
+      "cash_after": 476
+    },
+    {
+      "date": "2023-01-10",
+      "id": "A3-P4",
+      "kind": "direct_payment",
+      "amount": 20,
+      "job": "A3",
+      "note": "",
+      "cash_after": 456
+    },
+    {
+      "date": "2023-01-20",
+      "id": "B1-P1",
+      "kind": "direct_payment",
+      "amount": 180,
+      "job": "B1",
+      "note": "",
+      "cash_after": 276
+    },
+    {
+      "date": "2023-01-27",
+      "id": "OH-2023-1",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 266
+    },
+    {
+      "date": "2023-01-28",
+      "id": "OWN-2023-1",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 259
+    },
+    {
+      "date": "2023-02-01",
+      "id": "B1-R2",
+      "kind": "customer_cash",
+      "amount": 270,
+      "job": "B1",
+      "note": "",
+      "cash_after": 529
+    },
+    {
+      "date": "2023-02-15",
+      "id": "B1-P2",
+      "kind": "direct_payment",
+      "amount": 190,
+      "job": "B1",
+      "note": "",
+      "cash_after": 339
+    },
+    {
+      "date": "2023-02-27",
+      "id": "OH-2023-2",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 329
+    },
+    {
+      "date": "2023-02-28",
+      "id": "OWN-2023-2",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 322
+    },
+    {
+      "date": "2023-03-15",
+      "id": "B1-P3",
+      "kind": "direct_payment",
+      "amount": 220,
+      "job": "B1",
+      "note": "",
+      "cash_after": 102
+    },
+    {
+      "date": "2023-03-25",
+      "id": "TAXA-2023",
+      "kind": "tax_cash",
+      "amount": 10,
+      "job": null,
+      "note": "Synthetic cash settlement; no tax rate or tax-law oracle claimed",
+      "cash_after": 92
+    },
+    {
+      "date": "2023-03-27",
+      "id": "OH-2023-3",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 82
+    },
+    {
+      "date": "2023-03-28",
+      "id": "OWN-2023-3",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 75
+    },
+    {
+      "date": "2023-04-03",
+      "id": "CAP2",
+      "kind": "owner_in",
+      "amount": 150,
+      "job": null,
+      "note": "From personal160 reserve; remaining10 before living reconciliation",
+      "cash_after": 225
+    },
+    {
+      "date": "2023-04-10",
+      "id": "B1-P4",
+      "kind": "direct_payment",
+      "amount": 140,
+      "job": "B1",
+      "note": "",
+      "cash_after": 85
+    },
+    {
+      "date": "2023-04-27",
+      "id": "OH-2023-4",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 75
+    },
+    {
+      "date": "2023-04-28",
+      "id": "A1-R3",
+      "kind": "customer_cash",
+      "amount": 15,
+      "job": "A1",
+      "note": "",
+      "cash_after": 90
+    },
+    {
+      "date": "2023-04-28",
+      "id": "OWN-2023-4",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 83
+    },
+    {
+      "date": "2023-05-27",
+      "id": "OH-2023-5",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 73
+    },
+    {
+      "date": "2023-05-28",
+      "id": "OWN-2023-5",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 66
+    },
+    {
+      "date": "2023-06-08",
+      "id": "WAR-2023",
+      "kind": "warranty",
+      "amount": 6,
+      "job": null,
+      "note": "2024:24 B1 +12 other jobs; not new revenue",
+      "cash_after": 60
+    },
+    {
+      "date": "2023-06-10",
+      "id": "B2-R1",
+      "kind": "customer_cash",
+      "amount": 168,
+      "job": "B2",
+      "note": "",
+      "cash_after": 228
+    },
+    {
+      "date": "2023-06-15",
+      "id": "B2-P1",
+      "kind": "direct_payment",
+      "amount": 100,
+      "job": "B2",
+      "note": "",
+      "cash_after": 128
+    },
+    {
+      "date": "2023-06-27",
+      "id": "OH-2023-6",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 118
+    },
+    {
+      "date": "2023-06-28",
+      "id": "OWN-2023-6",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 111
+    },
+    {
+      "date": "2023-07-10",
+      "id": "B2-P2",
+      "kind": "direct_payment",
+      "amount": 90,
+      "job": "B2",
+      "note": "",
+      "cash_after": 21
+    },
+    {
+      "date": "2023-07-15",
+      "id": "B1-R3",
+      "kind": "customer_cash",
+      "amount": 462,
+      "job": "B1",
+      "note": "",
+      "cash_after": 483
+    },
+    {
+      "date": "2023-07-18",
+      "id": "B2-P3",
+      "kind": "direct_payment",
+      "amount": 40,
+      "job": "B2",
+      "note": "",
+      "cash_after": 443
+    },
+    {
+      "date": "2023-07-20",
+      "id": "B1-P5",
+      "kind": "direct_payment",
+      "amount": 130,
+      "job": "B1",
+      "note": "",
+      "cash_after": 313
+    },
+    {
+      "date": "2023-07-27",
+      "id": "OH-2023-7",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 303
+    },
+    {
+      "date": "2023-07-28",
+      "id": "OWN-2023-7",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 296
+    },
+    {
+      "date": "2023-08-25",
+      "id": "A2-R3",
+      "kind": "customer_cash",
+      "amount": 20,
+      "job": "A2",
+      "note": "",
+      "cash_after": 316
+    },
+    {
+      "date": "2023-08-27",
+      "id": "OH-2023-8",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 306
+    },
+    {
+      "date": "2023-08-28",
+      "id": "OWN-2023-8",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 299
+    },
+    {
+      "date": "2023-09-05",
+      "id": "B2-P4",
+      "kind": "direct_payment",
+      "amount": 100,
+      "job": "B2",
+      "note": "",
+      "cash_after": 199
+    },
+    {
+      "date": "2023-09-10",
+      "id": "B2-R2",
+      "kind": "customer_cash",
+      "amount": 231,
+      "job": "B2",
+      "note": "",
+      "cash_after": 430
+    },
+    {
+      "date": "2023-09-15",
+      "id": "B3-R1",
+      "kind": "customer_cash",
+      "amount": 280,
+      "job": "B3",
+      "note": "",
+      "cash_after": 710
+    },
+    {
+      "date": "2023-09-20",
+      "id": "B3-P1",
+      "kind": "direct_payment",
+      "amount": 180,
+      "job": "B3",
+      "note": "",
+      "cash_after": 530
+    },
+    {
+      "date": "2023-09-27",
+      "id": "OH-2023-9",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 520
+    },
+    {
+      "date": "2023-09-28",
+      "id": "OWN-2023-9",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 513
+    },
+    {
+      "date": "2023-10-27",
+      "id": "OH-2023-10",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 503
+    },
+    {
+      "date": "2023-10-28",
+      "id": "OWN-2023-10",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 496
+    },
+    {
+      "date": "2023-11-10",
+      "id": "B3-P2",
+      "kind": "direct_payment",
+      "amount": 200,
+      "job": "B3",
+      "note": "",
+      "cash_after": 296
+    },
+    {
+      "date": "2023-11-27",
+      "id": "OH-2023-11",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 286
+    },
+    {
+      "date": "2023-11-28",
+      "id": "OWN-2023-11",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 279
+    },
+    {
+      "date": "2023-12-05",
+      "id": "B3-P3",
+      "kind": "direct_payment",
+      "amount": 140,
+      "job": "B3",
+      "note": "",
+      "cash_after": 139
+    },
+    {
+      "date": "2023-12-12",
+      "id": "B3-R2",
+      "kind": "customer_cash",
+      "amount": 385,
+      "job": "B3",
+      "note": "",
+      "cash_after": 524
+    },
+    {
+      "date": "2023-12-22",
+      "id": "A3-R3",
+      "kind": "customer_cash",
+      "amount": 25,
+      "job": "A3",
+      "note": "",
+      "cash_after": 549
+    },
+    {
+      "date": "2023-12-27",
+      "id": "OH-2023-12",
+      "kind": "overhead",
+      "amount": 10,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 539
+    },
+    {
+      "date": "2023-12-28",
+      "id": "OWN-2023-12",
+      "kind": "owner_draw",
+      "amount": 7,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 532
+    },
+    {
+      "date": "2023-12-28",
+      "id": "TAXB-2023",
+      "kind": "tax_cash",
+      "amount": 20,
+      "job": null,
+      "note": "Synthetic remaining period cash tax settlement, no rates inferred",
+      "cash_after": 512
+    },
+    {
+      "date": "2024-01-10",
+      "id": "C1-R1",
+      "kind": "customer_cash",
+      "amount": 180,
+      "job": "C1",
+      "note": "",
+      "cash_after": 692
+    },
+    {
+      "date": "2024-01-20",
+      "id": "C1-P1",
+      "kind": "direct_payment",
+      "amount": 110,
+      "job": "C1",
+      "note": "",
+      "cash_after": 582
+    },
+    {
+      "date": "2024-01-27",
+      "id": "OH-2024-1",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 570
+    },
+    {
+      "date": "2024-01-28",
+      "id": "OWN-2024-1",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 562
+    },
+    {
+      "date": "2024-02-05",
+      "id": "TOOL2",
+      "kind": "equipment",
+      "amount": 30,
+      "job": null,
+      "note": "",
+      "cash_after": 532
+    },
+    {
+      "date": "2024-02-27",
+      "id": "OH-2024-2",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 520
+    },
+    {
+      "date": "2024-02-28",
+      "id": "OWN-2024-2",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 512
+    },
+    {
+      "date": "2024-03-10",
+      "id": "C1-P2",
+      "kind": "direct_payment",
+      "amount": 160,
+      "job": "C1",
+      "note": "",
+      "cash_after": 352
+    },
+    {
+      "date": "2024-03-25",
+      "id": "TAXA-2024",
+      "kind": "tax_cash",
+      "amount": 10,
+      "job": null,
+      "note": "Synthetic cash settlement; no tax rate or tax-law oracle claimed",
+      "cash_after": 342
+    },
+    {
+      "date": "2024-03-27",
+      "id": "OH-2024-3",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 330
+    },
+    {
+      "date": "2024-03-28",
+      "id": "OWN-2024-3",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 322
+    },
+    {
+      "date": "2024-04-05",
+      "id": "C1-P3",
+      "kind": "direct_payment",
+      "amount": 70,
+      "job": "C1",
+      "note": "",
+      "cash_after": 252
+    },
+    {
+      "date": "2024-04-10",
+      "id": "C1-R2",
+      "kind": "customer_cash",
+      "amount": 247.5,
+      "job": "C1",
+      "note": "",
+      "cash_after": 499.5
+    },
+    {
+      "date": "2024-04-20",
+      "id": "C2-R1",
+      "kind": "customer_cash",
+      "amount": 240,
+      "job": "C2",
+      "note": "",
+      "cash_after": 739.5
+    },
+    {
+      "date": "2024-04-25",
+      "id": "C2-P1",
+      "kind": "direct_payment",
+      "amount": 150,
+      "job": "C2",
+      "note": "",
+      "cash_after": 589.5
+    },
+    {
+      "date": "2024-04-27",
+      "id": "OH-2024-4",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 577.5
+    },
+    {
+      "date": "2024-04-28",
+      "id": "OWN-2024-4",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 569.5
+    },
+    {
+      "date": "2024-05-27",
+      "id": "OH-2024-5",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 557.5
+    },
+    {
+      "date": "2024-05-28",
+      "id": "OWN-2024-5",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 549.5
+    },
+    {
+      "date": "2024-06-08",
+      "id": "WAR-2024",
+      "kind": "warranty",
+      "amount": 36,
+      "job": null,
+      "note": "2024:24 B1 +12 other jobs; not new revenue",
+      "cash_after": 513.5
+    },
+    {
+      "date": "2024-06-10",
+      "id": "C2-P2",
+      "kind": "direct_payment",
+      "amount": 180,
+      "job": "C2",
+      "note": "",
+      "cash_after": 333.5
+    },
+    {
+      "date": "2024-06-15",
+      "id": "B1-R4",
+      "kind": "customer_cash",
+      "amount": 48,
+      "job": "B1",
+      "note": "",
+      "cash_after": 381.5
+    },
+    {
+      "date": "2024-06-27",
+      "id": "OH-2024-6",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 369.5
+    },
+    {
+      "date": "2024-06-28",
+      "id": "OWN-2024-6",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 361.5
+    },
+    {
+      "date": "2024-07-27",
+      "id": "OH-2024-7",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 349.5
+    },
+    {
+      "date": "2024-07-28",
+      "id": "OWN-2024-7",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 341.5
+    },
+    {
+      "date": "2024-08-05",
+      "id": "C2-P3",
+      "kind": "direct_payment",
+      "amount": 130,
+      "job": "C2",
+      "note": "",
+      "cash_after": 211.5
+    },
+    {
+      "date": "2024-08-10",
+      "id": "C2-R2",
+      "kind": "customer_cash",
+      "amount": 330,
+      "job": "C2",
+      "note": "",
+      "cash_after": 541.5
+    },
+    {
+      "date": "2024-08-27",
+      "id": "OH-2024-8",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 529.5
+    },
+    {
+      "date": "2024-08-28",
+      "id": "OWN-2024-8",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 521.5
+    },
+    {
+      "date": "2024-09-10",
+      "id": "B2-R3",
+      "kind": "customer_cash",
+      "amount": 21,
+      "job": "B2",
+      "note": "",
+      "cash_after": 542.5
+    },
+    {
+      "date": "2024-09-10",
+      "id": "C3-R1",
+      "kind": "customer_cash",
+      "amount": 160,
+      "job": "C3",
+      "note": "",
+      "cash_after": 702.5
+    },
+    {
+      "date": "2024-09-15",
+      "id": "C3-P1",
+      "kind": "direct_payment",
+      "amount": 190,
+      "job": "C3",
+      "note": "",
+      "cash_after": 512.5
+    },
+    {
+      "date": "2024-09-27",
+      "id": "OH-2024-9",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 500.5
+    },
+    {
+      "date": "2024-09-28",
+      "id": "OWN-2024-9",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 492.5
+    },
+    {
+      "date": "2024-10-20",
+      "id": "C3-R2",
+      "kind": "customer_cash",
+      "amount": 240,
+      "job": "C3",
+      "note": "",
+      "cash_after": 732.5
+    },
+    {
+      "date": "2024-10-25",
+      "id": "C3-P2",
+      "kind": "direct_payment",
+      "amount": 190,
+      "job": "C3",
+      "note": "",
+      "cash_after": 542.5
+    },
+    {
+      "date": "2024-10-27",
+      "id": "OH-2024-10",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 530.5
+    },
+    {
+      "date": "2024-10-28",
+      "id": "OWN-2024-10",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 522.5
+    },
+    {
+      "date": "2024-11-20",
+      "id": "C3-P3",
+      "kind": "direct_payment",
+      "amount": 140,
+      "job": "C3",
+      "note": "",
+      "cash_after": 382.5
+    },
+    {
+      "date": "2024-11-27",
+      "id": "OH-2024-11",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 370.5
+    },
+    {
+      "date": "2024-11-28",
+      "id": "OWN-2024-11",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 362.5
+    },
+    {
+      "date": "2024-12-15",
+      "id": "B3-R3",
+      "kind": "customer_cash",
+      "amount": 35,
+      "job": "B3",
+      "note": "",
+      "cash_after": 397.5
+    },
+    {
+      "date": "2024-12-24",
+      "id": "C3-P4",
+      "kind": "direct_payment",
+      "amount": 45,
+      "job": "C3",
+      "note": "",
+      "cash_after": 352.5
+    },
+    {
+      "date": "2024-12-26",
+      "id": "C3-R3",
+      "kind": "customer_cash",
+      "amount": 260,
+      "job": "C3",
+      "note": "",
+      "cash_after": 612.5
+    },
+    {
+      "date": "2024-12-27",
+      "id": "OH-2024-12",
+      "kind": "overhead",
+      "amount": 12,
+      "job": null,
+      "note": "Support/admin/accountant, workspace, transport, employer obligations beyond job quotes; simulated inclusive cash total",
+      "cash_after": 600.5
+    },
+    {
+      "date": "2024-12-28",
+      "id": "OWN-2024-12",
+      "kind": "owner_draw",
+      "amount": 8,
+      "job": null,
+      "note": "Living withdrawals, not wage cost or return of capital",
+      "cash_after": 592.5
+    },
+    {
+      "date": "2024-12-28",
+      "id": "TAXB-2024",
+      "kind": "tax_cash",
+      "amount": 18,
+      "job": null,
+      "note": "Synthetic remaining period cash tax settlement, no rates inferred",
+      "cash_after": 574.5
+    }
+  ],
+  "annual": [
+    {
+      "year": 2022,
+      "accepted_value_gross": 1200,
+      "direct_incurred": 930,
+      "totals": {
+        "equipment": 60,
+        "owner_draw": 72,
+        "owner_in": 360,
+        "deposit": 20,
+        "direct_payment": 910,
+        "tax_cash": 22,
+        "customer_cash": 1140,
+        "overhead": 96,
+        "setup_expense": 20,
+        "warranty": 4
+      },
+      "ending_cash": 296,
+      "receivables": 60,
+      "payables": 20,
+      "customer_advances_unearned": 0
+    },
+    {
+      "year": 2023,
+      "accepted_value_gross": 2080,
+      "direct_incurred": 1710,
+      "totals": {
+        "equipment": 0,
+        "owner_draw": 84,
+        "owner_in": 150,
+        "deposit": 0,
+        "direct_payment": 1730,
+        "tax_cash": 30,
+        "customer_cash": 2036,
+        "overhead": 120,
+        "setup_expense": 0,
+        "warranty": 6
+      },
+      "ending_cash": 512,
+      "receivables": 104,
+      "payables": 0,
+      "customer_advances_unearned": 0
+    },
+    {
+      "year": 2024,
+      "accepted_value_gross": 1850,
+      "direct_incurred": 1430,
+      "totals": {
+        "equipment": 30,
+        "owner_draw": 96,
+        "owner_in": 0,
+        "deposit": 0,
+        "direct_payment": 1365,
+        "tax_cash": 28,
+        "customer_cash": 1761.5,
+        "overhead": 144,
+        "setup_expense": 0,
+        "warranty": 36
+      },
+      "ending_cash": 574.5,
+      "receivables": 192.5,
+      "payables": 65,
+      "customer_advances_unearned": 0
+    }
+  ],
+  "ending": {
+    "owner_contributed": 510,
+    "owner_draws": 252,
+    "capital_returned": 0,
+    "cash": 574.5,
+    "receivables": 192.5,
+    "payables": 65,
+    "customer_unperformed_advances": 0,
+    "tools_cost": 90,
+    "tools_carrying_assumption": 45,
+    "deposit": 20,
+    "warranty_cash_ringfence": 40,
+    "estimated_work_to_complete": 0,
+    "ordinary_receivable": 100,
+    "retained_receivable": 92.5
+  },
+  "personal": {
+    "initial_savings": 520,
+    "company_contributions": 510,
+    "living_costs_total": 216,
+    "owner_draws": 252,
+    "ending_personal_cash": 46,
+    "old_salary_monthly_counterfactual": 16,
+    "counterfactual_36month_salary": 576,
+    "warning": "Counterfactual not guaranteed employment; excludes benefits, employer risk and company residual value; not economic profit"
+  }
+}
