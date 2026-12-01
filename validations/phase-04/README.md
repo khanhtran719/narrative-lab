@@ -24,3 +24,9 @@ Các kiểm tra này không tạo sandbox bảo mật trước coordinator cố 
 Áp dụng `skill-creator` cho ba amendment nhỏ S1/S2/S3. Official `quick_validate.py` **BLOCKED** do thiếu PyYAML (`ModuleNotFoundError: yaml`), chưa cài dependency. Kiểm thủ công bằng stdlib đã xác nhận frontmatter name/description, naming và không scaffold TODO; không thay thế official validator hoặc behavioral review. Không đổi metadata, skill admission hoặc global config.
 
 Ba tác phẩm008–010 mới là nơi kiểm tiếp DIV001–009. Không lấy fixture này thay thế việc đọc actual script. G5 của tất cả tác phẩm vẫn cần người dùng đọc và chấp nhận đúng bản cuối.
+
+## Bàn giao hoàn tất04.2–04.4 — 01/12/2026
+
+Phần NOT RUN ở trên là snapshot trước các execution mới, được giữ nguyên. [So sánh actual outputs và DIV001–010](comparative-assessment.md) là kết quả kế tiếp, có PARTIAL và phản chứng. [Timeout observation](timeout-observation.json) bổ sung OP04 từ ba failure thật của010; không sửa receipt cũ. [Execution summary](execution-summary.json) có14 lượt,11 hoàn tất và3 timeout; không bịa chi phí/serving model.
+
+[Verification helper](verify-completion.py) đọc JSON/state/packet/hash, tính lại ledger, kiểm local links và protected baseline; không chấm prose hoặc tự cấp gates. Chạy từ repo bằng `python3 validations/phase-04/verify-completion.py`; receipt được lưu riêng sau chốt trạng thái. [Báo cáo chung](../../docs/phase-04-final-report.md) và README ba project dẫn tới bản sạch. G1–G4 có evidence riêng mỗi project; G5 đều PENDING. Skill validator và historical04.1 independent audit blocker vẫn giữ nguyên, không gọi chúng là PASS.

@@ -2,7 +2,7 @@
   "schema_version": 2,
   "project_id": "PHASE04-VALIDATION",
   "mode": "live",
-  "revision": 8,
+  "revision": 16,
   "profile": "deep",
   "stage": "intake",
   "author_id": "author",
@@ -116,6 +116,61 @@
       "owner": "author",
       "version": 1,
       "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "concepts": {
+      "path": "same-domain-concepts.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9925e762c36fd241aa79f659d37fcf510c69202a38f16e8135def5c1fa46ac4b",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "concept-compare-packet": {
+      "path": "concept-compare-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e40d168375a8bf17857d794a7f6a63233c82a7b78ef264197c5210dfadc92ca0",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "concept-review": {
+      "path": "concept-review.md",
+      "kind": "evidence",
+      "owner": "concept-critic",
+      "version": 1,
+      "sha256": "af7e3f994046a0fc18ea609e95e6e8bc873232382418ec0bb457a3a63961906a",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "concept-execution": {
+      "path": "concept-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "43f7d8418964026357f431c3f5bfdee452a96c788bac830070eceaf94b3181d9",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "concept-acceptance": {
+      "path": "concept-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a167c10d3ec4f8a4fa805ab0a397d2944968d8fc560f8c2333d972181620a45b",
       "status": "FROZEN",
       "dependencies": {},
       "dependency_inputs": {},
@@ -277,6 +332,161 @@
           }
         }
       }
+    },
+    "concept-compare": {
+      "id": "concept-compare",
+      "project_id": "PHASE04-VALIDATION",
+      "purpose": "Existing DIV-003 bounded same-domain concept comparison",
+      "role": "A0",
+      "actor": "concept-critic",
+      "inputs": {
+        "concepts": {
+          "version": 1,
+          "sha256": "9925e762c36fd241aa79f659d37fcf510c69202a38f16e8135def5c1fa46ac4b"
+        },
+        "concept-compare-packet": {
+          "version": 1,
+          "sha256": "e40d168375a8bf17857d794a7f6a63233c82a7b78ef264197c5210dfadc92ca0"
+        }
+      },
+      "context": [
+        {
+          "path": "validations/phase-04/same-domain-concepts.md",
+          "resolved_path": "validations/phase-04/same-domain-concepts.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "Assigned review scope",
+          "sha256": "9925e762c36fd241aa79f659d37fcf510c69202a38f16e8135def5c1fa46ac4b"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "concept-review"
+      ],
+      "outputs": [
+        "concept-review"
+      ],
+      "acceptance_criteria": [
+        "Actual complete assigned output with scope and limits; verdict need not be favorable"
+      ],
+      "limit_seconds": 150,
+      "stop_conditions": [
+        "150 second external deadline",
+        "missing required context"
+      ],
+      "failure_behavior": "Return partial evidence honestly; never simulate full read",
+      "escalation": "Coordinator reconciles actual output and remaining budget",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 150,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 1,
+              "sha256": "e32ff350ea797287f877af27154259e855da930f92639381d701be6b3ec77c11"
+            },
+            "forward-input": {
+              "version": 1,
+              "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0"
+            },
+            "forward-packet": {
+              "version": 1,
+              "sha256": "2aa8b37342410962ee3dd28e99bf274dd6c2632c0408aa62a86fa8c694c0c0c7"
+            },
+            "forward-output": {
+              "version": 1,
+              "sha256": "1c3b8fcde147cd644732bd8cc2a4d23267a0aa12046fdabaca231977a0b4d5e0"
+            },
+            "forward-execution": {
+              "version": 1,
+              "sha256": "e115ad8d5cce6d504344af9fd4691551a701cea8673ceba6ef6628f64e3a7a34"
+            },
+            "forward-acceptance": {
+              "version": 1,
+              "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7"
+            },
+            "concepts": {
+              "version": 1,
+              "sha256": "9925e762c36fd241aa79f659d37fcf510c69202a38f16e8135def5c1fa46ac4b"
+            },
+            "concept-compare-packet": {
+              "version": 1,
+              "sha256": "e40d168375a8bf17857d794a7f6a63233c82a7b78ef264197c5210dfadc92ca0"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Anonymous-label paired concept review; DIV003 remains PARTIAL",
+            "evidence": [
+              "concept-execution",
+              "concept-acceptance"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Retain mixed result in comparative handover",
+            "acceptance": {
+              "evidence": {
+                "concept-acceptance": {
+                  "version": 1,
+                  "sha256": "a167c10d3ec4f8a4fa805ab0a397d2944968d8fc560f8c2333d972181620a45b"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "concept-execution": {
+                "version": 1,
+                "sha256": "43f7d8418964026357f431c3f5bfdee452a96c788bac830070eceaf94b3181d9"
+              },
+              "concept-acceptance": {
+                "version": 1,
+                "sha256": "a167c10d3ec4f8a4fa805ab0a397d2944968d8fc560f8c2333d972181620a45b"
+              }
+            },
+            "actual_outputs": {
+              "concept-review": {
+                "version": 1,
+                "sha256": "af7e3f994046a0fc18ea609e95e6e8bc873232382418ec0bb457a3a63961906a"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Anonymous-label paired concept review; DIV003 remains PARTIAL",
+        "evidence": [
+          "concept-execution",
+          "concept-acceptance"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Retain mixed result in comparative handover",
+        "acceptance": {
+          "evidence": {
+            "concept-acceptance": {
+              "version": 1,
+              "sha256": "a167c10d3ec4f8a4fa805ab0a397d2944968d8fc560f8c2333d972181620a45b"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "concept-execution": {
+            "version": 1,
+            "sha256": "43f7d8418964026357f431c3f5bfdee452a96c788bac830070eceaf94b3181d9"
+          },
+          "concept-acceptance": {
+            "version": 1,
+            "sha256": "a167c10d3ec4f8a4fa805ab0a397d2944968d8fc560f8c2333d972181620a45b"
+          }
+        },
+        "actual_outputs": {
+          "concept-review": {
+            "version": 1,
+            "sha256": "af7e3f994046a0fc18ea609e95e6e8bc873232382418ec0bb457a3a63961906a"
+          }
+        }
+      }
     }
   },
   "evidence": [],
@@ -286,7 +496,7 @@
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 450
+    "reserved_seconds": 600
   },
   "checkpoint": {
     "stage": "intake",

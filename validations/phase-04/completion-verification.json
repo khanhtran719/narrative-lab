@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-01",
+  "tool": "verify-completion.py",
+  "tool_sha256": "1c27f9a850bd3d00bc892f80a4a1dc17fbaab09f32c3fece762587851307d67e",
+  "head_observed": "5acdab49b4de18e4a7f9722ef47923b353397705",
+  "status": "PASS",
+  "errors": [],
+  "states": [
+    {
+      "path": "projects/FLAGSHIP-008",
+      "revision": 56,
+      "stage": "human_acceptance",
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "budget": {
+        "limit_seconds": 1800,
+        "reserved_seconds": 1650
+      },
+      "running_tasks": [],
+      "validation_errors": []
+    },
+    {
+      "path": "projects/FLAGSHIP-009",
+      "revision": 56,
+      "stage": "human_acceptance",
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "budget": {
+        "limit_seconds": 1800,
+        "reserved_seconds": 1650
+      },
+      "running_tasks": [],
+      "validation_errors": []
+    },
+    {
+      "path": "projects/FLAGSHIP-010",
+      "revision": 55,
+      "stage": "human_acceptance",
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "budget": {
+        "limit_seconds": 1800,
+        "reserved_seconds": 1650
+      },
+      "running_tasks": [],
+      "validation_errors": []
+    },
+    {
+      "path": "validations/phase-04",
+      "revision": 16,
+      "stage": "intake",
+      "gates": {
+        "G1": "PENDING",
+        "G2": "PENDING",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      },
+      "budget": {
+        "limit_seconds": 1800,
+        "reserved_seconds": 600
+      },
+      "running_tasks": [],
+      "validation_errors": []
+    },
+    {
+      "path": "audits/portfolio-04.1/execution",
+      "revision": 23,
+      "stage": "intake",
+      "gates": {
+        "G1": "PENDING",
+        "G2": "PENDING",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      },
+      "budget": {
+        "limit_seconds": 1800,
+        "reserved_seconds": 1800
+      },
+      "running_tasks": [],
+      "validation_errors": []
+    }
+  ],
+  "counts": [
+    {
+      "project": "FLAGSHIP-008",
+      "draft_sha256": "36deb52c1a79221dba3b1cf3b1ed38e87555ad74ef0ddbe7658f96655275425e",
+      "final_sha256": "72582026500cb48223fc700427907b9feb2e2e7a4713e824786064b0e6bd6287",
+      "draft_units": 8427,
+      "final_units": 7290,
+      "whole_file_estimate_minutes": [
+        29.16,
+        34.71
+      ],
+      "chapters": 8
+    },
+    {
+      "project": "FLAGSHIP-009",
+      "draft_sha256": "19c35010753aa3c537bff1246fb931cd55f3a776ab5402be2423dee70218064b",
+      "final_sha256": "e2aa86878489881f724ee17cd7edb07f40f37f097b136479e3cf67aa1f0c8a5e",
+      "draft_units": 8101,
+      "final_units": 6894,
+      "whole_file_estimate_minutes": [
+        27.58,
+        32.83
+      ],
+      "chapters": 8
+    },
+    {
+      "project": "FLAGSHIP-010",
+      "draft_sha256": "8deab37d87e45c134d2886dd6ec35da1d6bf226068a2f92df1c7dad3104f1339",
+      "final_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+      "draft_units": 6470,
+      "final_units": 6576,
+      "whole_file_estimate_minutes": [
+        26.3,
+        31.31
+      ],
+      "chapters": 8
+    }
+  ],
+  "financial_checks": [
+    {
+      "project": "FLAGSHIP-008",
+      "ledger_sha256": "58048187e2e262af506439f027774ee3d98fc86eb2d11dbfc6cd7fc816cab80d",
+      "status": "PASS",
+      "checks": [
+        {
+          "claim": "2023 cash",
+          "actual": 140,
+          "expected": 140,
+          "status": "PASS"
+        },
+        {
+          "claim": "2024 cash",
+          "actual": 200,
+          "expected": 200,
+          "status": "PASS"
+        },
+        {
+          "claim": "cash continuity",
+          "actual": 140,
+          "expected": 140,
+          "status": "PASS"
+        },
+        {
+          "claim": "Vy wage months",
+          "actual": 432,
+          "expected": 432,
+          "status": "PASS"
+        },
+        {
+          "claim": "Vy distributions",
+          "actual": 40,
+          "expected": 40,
+          "status": "PASS"
+        },
+        {
+          "claim": "alternative wage illustration only",
+          "actual": 528,
+          "expected": 528,
+          "status": "PASS"
+        },
+        {
+          "claim": "no new capital",
+          "actual": 0,
+          "expected": 0,
+          "status": "PASS"
+        },
+        {
+          "claim": "no capital return",
+          "actual": 0,
+          "expected": 0,
+          "status": "PASS"
+        }
+      ],
+      "limits": "Declared simulated arithmetic only. No daily liquidity, full accounting, taxes, market feasibility, investment return or source truth established."
+    },
+    {
+      "project": "FLAGSHIP-009",
+      "ledger_sha256": "fa0deb036341b43f207b8c38fa3fbe9a26f1b29d44dba986283508f3aca491ca",
+      "status": "PASS",
+      "checks": [
+        {
+          "claim": "2022 cash",
+          "actual": 2800,
+          "expected": 2800,
+          "status": "PASS"
+        },
+        {
+          "claim": "2023 cash",
+          "actual": 2000,
+          "expected": 2000,
+          "status": "PASS"
+        },
+        {
+          "claim": "2024 cash",
+          "actual": 2600,
+          "expected": 2600,
+          "status": "PASS"
+        },
+        {
+          "claim": "cash continuity 2023",
+          "actual": 2800,
+          "expected": 2800,
+          "status": "PASS"
+        },
+        {
+          "claim": "cash continuity 2024",
+          "actual": 2000,
+          "expected": 2000,
+          "status": "PASS"
+        },
+        {
+          "claim": "Minh wages and paid bonuses",
+          "actual": 1130,
+          "expected": 1130,
+          "status": "PASS"
+        },
+        {
+          "claim": "employee equity",
+          "actual": 0,
+          "expected": 0,
+          "status": "PASS"
+        },
+        {
+          "claim": "employee invested capital",
+          "actual": 0,
+          "expected": 0,
+          "status": "PASS"
+        }
+      ],
+      "limits": "Declared simulated arithmetic only. No daily liquidity, full accounting, taxes, market feasibility, investment return or source truth established."
+    },
+    {
+      "project": "FLAGSHIP-010",
+      "ledger_sha256": "6c9915f864e8fa6ccf8bb3175fe66c656f3146a14ff1ae257e8c3ee7b0db6688",
+      "status": "PASS",
+      "checks": [
+        {
+          "claim": "2022 cash",
+          "actual": 800,
+          "expected": 800,
+          "status": "PASS"
+        },
+        {
+          "claim": "2023 cash",
+          "actual": 700,
+          "expected": 700,
+          "status": "PASS"
+        },
+        {
+          "claim": "2024 cash",
+          "actual": 800,
+          "expected": 800,
+          "status": "PASS"
+        },
+        {
+          "claim": "cash continuity 2023",
+          "actual": 800,
+          "expected": 800,
+          "status": "PASS"
+        },
+        {
+          "claim": "cash continuity 2024",
+          "actual": 700,
+          "expected": 700,
+          "status": "PASS"
+        },
+        {
+          "claim": "An capital contribution",
+          "actual": 240,
+          "expected": 240,
+          "status": "PASS"
+        },
+        {
+          "claim": "An distribution",
+          "actual": 180,
+          "expected": 180,
+          "status": "PASS"
+        },
+        {
+          "claim": "An wage illustration",
+          "actual": 864,
+          "expected": 864,
+          "status": "PASS"
+        },
+        {
+          "claim": "no capital return",
+          "actual": 0,
+          "expected": 0,
+          "status": "PASS"
+        },
+        {
+          "claim": "first month cluster illustration",
+          "actual": -5,
+          "expected": -5,
+          "status": "PASS"
+        },
+        {
+          "claim": "2024-10 cluster range",
+          "actual": [
+            -6,
+            6
+          ],
+          "expected": [
+            -6,
+            6
+          ],
+          "status": "PASS"
+        },
+        {
+          "claim": "2024-11 cluster range",
+          "actual": [
+            -2,
+            10
+          ],
+          "expected": [
+            -2,
+            10
+          ],
+          "status": "PASS"
+        },
+        {
+          "claim": "2024-12 cluster range",
+          "actual": [
+            0,
+            12
+          ],
+          "expected": [
+            0,
+            12
+          ],
+          "status": "PASS"
+        }
+      ],
+      "limits": "Declared simulated arithmetic only. No daily liquidity, full accounting, taxes, market feasibility, investment return or source truth established."
+    }
+  ],
+  "packet_checks": [
+    {
+      "path": "projects/FLAGSHIP-008/research-008-packet.json",
+      "source_entries_checked": 4
+    },
+    {
+      "path": "projects/FLAGSHIP-008/critic-008-packet.json",
+      "source_entries_checked": 7
+    },
+    {
+      "path": "projects/FLAGSHIP-008/revise-008-packet.json",
+      "source_entries_checked": 6
+    },
+    {
+      "path": "projects/FLAGSHIP-008/write-008-packet.json",
+      "source_entries_checked": 10
+    },
+    {
+      "path": "projects/FLAGSHIP-009/write-009-packet.json",
+      "source_entries_checked": 10
+    },
+    {
+      "path": "projects/FLAGSHIP-009/research-009-packet.json",
+      "source_entries_checked": 4
+    },
+    {
+      "path": "projects/FLAGSHIP-009/revise-009-packet.json",
+      "source_entries_checked": 6
+    },
+    {
+      "path": "projects/FLAGSHIP-009/critic-009-packet.json",
+      "source_entries_checked": 7
+    },
+    {
+      "path": "projects/FLAGSHIP-010/write-010-packet.json",
+      "source_entries_checked": 10
+    },
+    {
+      "path": "projects/FLAGSHIP-010/research-010-packet.json",
+      "source_entries_checked": 4
+    },
+    {
+      "path": "projects/FLAGSHIP-010/critic-010-packet.json",
+      "source_entries_checked": 7
+    },
+    {
+      "path": "projects/FLAGSHIP-010/write-010-retry-packet.json",
+      "source_entries_checked": 10
+    },
+    {
+      "path": "validations/phase-04/concept-compare-packet.json",
+      "source_entries_checked": 1
+    },
+    {
+      "path": "validations/phase-04/forward-packet.json",
+      "source_entries_checked": 4
+    }
+  ],
+  "execution_output_checks": [
+    {
+      "receipt": "projects/FLAGSHIP-008/critic-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-008/editorial-review.json"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-008/research-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-008/research-raw-output.md"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-008/revision-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-008/final-script.md"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-008/writing-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-008/draft-v1.md"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/critic-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-009/editorial-review.json"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/research-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-009/research-raw-output.md"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/revision-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-009/final-script.md"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/writing-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-009/draft-v1.md"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/critic-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "projects/FLAGSHIP-010/editorial-review.json"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/research-execution.json",
+      "outcome": "TIMEOUT",
+      "hash_binding_checked": false,
+      "output": null
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/writing-attempt1-execution.json",
+      "outcome": "TIMEOUT",
+      "hash_binding_checked": false,
+      "output": null
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/writing-attempt2-execution.json",
+      "outcome": "TIMEOUT",
+      "hash_binding_checked": false,
+      "output": null
+    },
+    {
+      "receipt": "validations/phase-04/concept-execution.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "validations/phase-04/concept-review.md"
+    },
+    {
+      "receipt": "validations/phase-04/forward-run.json",
+      "outcome": "COMPLETED",
+      "hash_binding_checked": true,
+      "output": "validations/phase-04/forward-output.md"
+    }
+  ],
+  "json_files_parsed": 79,
+  "local_links_checked": 92,
+  "protected_baseline": {
+    "ref": "4693cd0",
+    "unchanged_files": 666,
+    "authorized_existing_edits": [
+      "AGENTS.md",
+      "skills/narrative-editorial-review/SKILL.md",
+      "skills/narrative-industry-research/SKILL.md",
+      "skills/narrative-journey-writing/SKILL.md",
+      "studio/README.md",
+      "studio/intake-and-context.md"
+    ],
+    "unexpected_changes": []
+  },
+  "limitations": [
+    "No prose-quality or listening test; no human acceptance",
+    "No new legal/practitioner verification",
+    "Source URL reachability not rechecked; source-read scopes remain in registers",
+    "Packet manifest hash correspondence is not proof of full reading or backend model identity",
+    "No runtime changes; earlier foundation tests not rerun",
+    "Raw process logs and launcher remain temporary; normalized receipts are durable"
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-01",
+  "executions": [
+    {
+      "receipt": "projects/FLAGSHIP-008/critic-execution.json",
+      "project": "FLAGSHIP-008",
+      "task_id": "critic-008",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 216.645,
+      "usage": [
+        {
+          "input_tokens": 45441,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 28558,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-008/research-execution.json",
+      "project": "FLAGSHIP-008",
+      "task_id": "research-008",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 392.431,
+      "usage": [
+        {
+          "input_tokens": 1490154,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 25946,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-008/revision-execution.json",
+      "project": "FLAGSHIP-008",
+      "task_id": "revise-008",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 275.059,
+      "usage": [
+        {
+          "input_tokens": 44423,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 25739,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-008/writing-execution.json",
+      "project": "FLAGSHIP-008",
+      "task_id": "write-008",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 431.576,
+      "usage": [
+        {
+          "input_tokens": 40531,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 26541,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/critic-execution.json",
+      "project": "FLAGSHIP-009",
+      "task_id": "critic-009",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 193.712,
+      "usage": [
+        {
+          "input_tokens": 47370,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 22065,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/research-execution.json",
+      "project": "FLAGSHIP-009",
+      "task_id": "research-009",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 372.141,
+      "usage": [
+        {
+          "input_tokens": 1109799,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 28271,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/revision-execution.json",
+      "project": "FLAGSHIP-009",
+      "task_id": "revise-009",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 245.327,
+      "usage": [
+        {
+          "input_tokens": 45983,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 21041,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-009/writing-execution.json",
+      "project": "FLAGSHIP-009",
+      "task_id": "write-009",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 408.872,
+      "usage": [
+        {
+          "input_tokens": 40395,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 24085,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/critic-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "critic-010",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 253.466,
+      "usage": [
+        {
+          "input_tokens": 44613,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 29324,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/research-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "research-010",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 450.039,
+      "usage": null,
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/writing-attempt1-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "write-010",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 450.015,
+      "usage": null,
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/writing-attempt2-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "write-010-retry",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 400.05,
+      "usage": null,
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "validations/phase-04/forward-run.json",
+      "project": "VALIDATION-04",
+      "task_id": "forward",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 108.756,
+      "usage": [
+        {
+          "input_tokens": 32214,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 13939,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "validations/phase-04/concept-execution.json",
+      "project": "VALIDATION-04",
+      "task_id": "concept-compare",
+      "outcome": "COMPLETED",
+      "elapsed_seconds": 78.325,
+      "usage": [
+        {
+          "input_tokens": 28311,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 6434,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    }
+  ],
+  "summary": {
+    "executions": 14,
+    "completed": 11,
+    "timeouts": 3,
+    "summed_execution_seconds": 4276.414,
+    "usage_reporting_executions": 11,
+    "reported_input_tokens": 2969234,
+    "reported_output_tokens": 251943
+  },
+  "limits": [
+    "Summed execution duration includes concurrent tasks; not elapsed phase wall time",
+    "Usage totals cover returned usage events only. Missing failed-run/main-session usage unknown, not zero",
+    "No monetary cost telemetry; serving model not independently attested",
+    "Main-session research/writing/revision/coordination time not separately metered",
+    "Reservation is not measured usage; each flagship retains1650/1800 seconds, validation600/1800; historical04.1 retains1800/1800"
+  ]
+}

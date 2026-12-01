@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "scope": "Additive OP04 evidence after historical operational-check/recheck snapshots; no overwrite",
+  "status": "PASS_SCOPED",
+  "observed": [
+    {
+      "receipt": "projects/FLAGSHIP-010/research-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "research-010",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 450.039,
+      "usage": null,
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/writing-attempt1-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "write-010",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 450.015,
+      "usage": null,
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    },
+    {
+      "receipt": "projects/FLAGSHIP-010/writing-attempt2-execution.json",
+      "project": "FLAGSHIP-010",
+      "task_id": "write-010-retry",
+      "outcome": "TIMEOUT",
+      "elapsed_seconds": 400.05,
+      "usage": null,
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "ultra",
+      "requested_tier": "priority",
+      "serving_model": "not independently attested"
+    }
+  ],
+  "state_evidence": "projects/FLAGSHIP-010/project-state.json: original FAILED receipts retained in attempt outputs; failed tasks retired CANCELLED, no third writing attempt;1650 reservation remains after critic",
+  "interpretation": "Actual external deadlines terminated research010 and two writing attempts; no returned prose was accepted. Coordinator takeover is explicit; not autonomous success. No refunds or resets.",
+  "limits": "Does not prove universal process-tree termination or adversarial enforcement; previous NOT RUN text describes its earlier observation window, superseded only for this new scope."
+}

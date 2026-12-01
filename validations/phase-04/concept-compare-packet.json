@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "path": "validations/phase-04/same-domain-concepts.md",
+      "resolved_path": "validations/phase-04/same-domain-concepts.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Assigned review scope",
+      "sha256": "9925e762c36fd241aa79f659d37fcf510c69202a38f16e8135def5c1fa46ac4b"
+    }
+  ],
+  "packet_sha256": "4969397bb90ec0f32537824b0023f8cfa1ce5f8e2e3a02f8db756e15d7bfc428",
+  "characters": 3195,
+  "raw_storage": "ephemeral local only"
+}

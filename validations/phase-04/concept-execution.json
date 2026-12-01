@@ -1,0 +1,42 @@
+{
+  "task_id": "concept-compare",
+  "attempt": 1,
+  "actor": "concept-critic",
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "elapsed_seconds": 78.325,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22ffd-ebfc-7801-9180-95e2c2954428"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 28311,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6434,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "packet_sha256": "4969397bb90ec0f32537824b0023f8cfa1ce5f8e2e3a02f8db756e15d7bfc428",
+  "foundation_input_snapshots": {
+    "concepts": {
+      "version": 1,
+      "sha256": "9925e762c36fd241aa79f659d37fcf510c69202a38f16e8135def5c1fa46ac4b"
+    },
+    "concept-compare-packet": {
+      "version": 1,
+      "sha256": "e40d168375a8bf17857d794a7f6a63233c82a7b78ef264197c5210dfadc92ca0"
+    }
+  },
+  "output_sha256": "af7e3f994046a0fc18ea609e95e6e8bc873232382418ec0bb457a3a63961906a",
+  "all_required_full_contents_supplied": true,
+  "raw_logs_storage": "ephemeral local only; normalized receipt retained"
+}
