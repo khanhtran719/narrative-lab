@@ -32,6 +32,10 @@ Mỗi entry có `path`, `section` (`FULL` khi toàn bản), `reason`, `required`
 
 `context_for(role, whole_script=...)` là deterministic selector, không đọc file hoặc ngăn agent tự mở file khác. `validate_task` yêu cầu input whole script và FULL record cho critic. Với runtime có tool/file allowlist dùng quyền thật; khi chưa có, chỉ có scope instruction + read receipts. Global/repo instructions vẫn được runtime nạp; không tuyên bố packet là toàn context model đã nhận.
 
+Trước dispatch, coordinator đối chiếu **nội dung packet thực** với từng entry required: đúng bytes toàn bản hoặc đúng excerpt đã khai; prose brief không thay structured brief nếu cả hai được yêu cầu. Hash manifest không chứng minh packet đã chứa nội dung. Chỉ launch sau khi add/start đều thành công; nếu lỗi phải dừng đường launch. Sau execution, reconcile scope đã đọc, output và attempt thật; thiếu input thì PARTIAL/BLOCKED, không dựng acceptance trọn gói. Dùng manifest/receipt hiện có, không tạo thêm lớp state.
+
+Comparative review chỉ khi task giao: current script/own brief trước, index và historical excerpts liên quan sau; không nạp điểm cũ hoặc toàn corpus mặc định. Ghi rõ excerpt và scope, không gọi informed comparison là blind. Index04.1 là snapshot lịch sử ứng viên, không tự cập nhật hay tự loại concept bằng similarity.
+
 ## Ranh giới vai
 
 A0 giữ state, một giọng, script/revision. A1 sở hữu research được giao, không tự chọn plot. A2 fresh context, output review riêng, không canon writes; author đổi vai vẫn self-review. A3 conditional, oracle riêng và không tự cấp legal/practitioner credential. Reuse global specialist hoặc generic assignment thay cài custom agent. Cấu hình yêu cầu phải ghi tách runtime identity quan sát được. Không chia chương cho nhiều writers; tối đa ba subagents khi thật cần theo runtime/global policy.

@@ -1,0 +1,23 @@
+{
+  "task_id": "forward",
+  "attempt": 1,
+  "inputs": {
+    "forward-input": {
+      "version": 1,
+      "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0"
+    },
+    "forward-packet": {
+      "version": 1,
+      "sha256": "2aa8b37342410962ee3dd28e99bf274dd6c2632c0408aa62a86fa8c694c0c0c7"
+    }
+  },
+  "outputs": {
+    "forward-output": {
+      "version": 1,
+      "sha256": "1c3b8fcde147cd644732bd8cc2a4d23267a0aa12046fdabaca231977a0b4d5e0"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Read entire actual output: employee remains employee; authority, colleague refusal and completed decision govern ending; salary is not capital recovery; own review explicitly self-review. Bounded fixture only, no full-script gate."
+}

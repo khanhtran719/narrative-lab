@@ -13,6 +13,8 @@ Require whole actual script, stable artifact ID/version/hash, own brief/perspect
 
 First read the script and brief without desired verdict, development log, scores or seed oracle. Source/ledger context may then be opened for specific factual uncertainty. If caller supplies old opinions, disclose contamination; do not pretend blindness. Do not load the historical corpus by default.
 
+When comparative scope is explicitly assigned, first complete the own-brief reading, then use the supplied index and selected actual passages of a relevant prior work. Keep own-brief judgment separate from portfolio concerns. Identify useful similarity, possible loss of individuality and counterevidence where supported; no finding quota. Repeated motifs, decent protagonists, chronology and quiet endings may remain appropriate. Do not force vice, tragedy, non-linearity or a winner for novelty. State which historical excerpts were read; a partial comparison is not a full-corpus review, and similarity is not measured audience boredom.
+
 ## Judgment and handoff
 
 Answer whether the actual choices, knowledge, constraints and ending deliver the brief. A workplace drama need not teach business economics; a quiet passage may establish a person, time, contrast or payoff. Protect concrete strengths and counterevidence. Missing optional structures or a guideline SHOULD alone is not a finding. No quota of findings, no forced winner, no total score, no claimed audience response.

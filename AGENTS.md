@@ -42,3 +42,7 @@ The user commissioned an approximately 30-minute Vietnamese script about the eco
 ## Current writing commission — FLAGSHIP-007
 
 The user commissioned an approximately 30-minute Vietnamese script about farm economics on baseline `9c2e2e8`. Use existing S1–S4 within `projects/FLAGSHIP-007/`. Farm type, place, period and characters are disclosed author decisions. Preserve historical artifacts and pending human acceptance of earlier commissions. This is writing, not Phase 04 engineering. Stop at this script's human-review handover; no publication, push or next flagship.
+
+## Current authorization — complete Phase 04
+
+After the04.1 audit handover at `4693cd0`, the user authorized completing the remaining Phase04 together. Follow [completion plan](docs/phase-04-completion-plan.md): bounded experimental S1/S2/S3/context improvements, research and writing validation on008–010, then comparative handover. Earlier stop rules are historical. Preserve all prior scripts, standards, experiments, receipts and audit04.1; only scoped entrypoint/navigation/skill edits in the plan are authorized. No production admission, global configuration, services/media, push or Phase05. G5 remains actual human acceptance, not permission to keep doing authorized internal work.

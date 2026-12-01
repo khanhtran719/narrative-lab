@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "section": "FULL",
+      "reason": "Required current writing task and procedures",
+      "required": true,
+      "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "FULL",
+      "reason": "Required current writing task and procedures",
+      "required": true,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "Required current writing task and procedures",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "validations/phase-04/forward-input.md",
+      "section": "FULL",
+      "reason": "Required current writing task and procedures",
+      "required": true,
+      "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0"
+    }
+  ],
+  "packet_sha256": "6cfcb95073ae64ba5770446edd2b3ef24987958a10b65857c4a04df17131970c",
+  "characters": 18232,
+  "raw_storage": "ephemeral local only"
+}

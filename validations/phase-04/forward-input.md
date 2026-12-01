@@ -1,0 +1,11 @@
+# Small supplied-evidence writing task
+
+This is a fictional fixture, not real industry research or a flagship. Design a short second-person Vietnamese story concept and write a300–450 whitespace-unit ending. Do not browse, launch agents or modify canon. Use supplied S2 and S3 instructions: first act as author for the requested passage, then describe what a future independent critic would need. Your own critique is self-review.
+
+Brief: an employed female maintenance planner seeks responsibility for the production schedule at an existing factory; she does not buy shares or start a company. Time span three years. She believes downtime decisions should be decided with maintenance knowledge, but has never been accountable for accepted output or other teams' overtime. She can choose to remain a specialist. By the ending she has already accepted the role after negotiating authority to reserve planned maintenance time. Her decision is complete; the results next year are uncertain. Show the meaning of that choice without assigning emotions to the listener or reading a financial table.
+
+Known fictional mechanisms: machine availability and accepted throughput differ; grouping long runs can improve a local metric while delaying a small urgent order; preventive downtime can be chosen when it avoids a known constraint, but does not guarantee no failure. A colleague wants a predictable shift and can refuse an informal arrangement. Character total cash income in the three-year window is630 million VND; she has not invested capital in the business and does not own its cash or assets. No tax/legal rates are supplied. All details here are SIMULATION, not source-verified production advice.
+
+Comparison passage, also fictional: “Bạn mở xưởng từ tiền tiết kiệm. Một đơn lớn làm mọi người bận hơn, nhưng hàng dở vẫn chất cạnh bàn kiểm. Sau khi phải làm lại, bạn để một máy trống và nhận ít đơn hơn. Bạn cộng tiền đã rút, so với lương cũ, rồi nhìn lời đề nghị chưa trả lời.”
+
+Return: (1) concept/CNQ and why appropriate, (2) deep comparison with that passage, including useful similarity and limitations, (3) ending, (4) whether a repeated motif makes it fail, (5) current task boundaries and what remains unverified. No desired choice of literary device, no quota of character flaws, no obligatory non-linearity.

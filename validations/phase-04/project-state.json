@@ -1,0 +1,296 @@
+{
+  "schema_version": 2,
+  "project_id": "PHASE04-VALIDATION",
+  "mode": "live",
+  "revision": 8,
+  "profile": "deep",
+  "stage": "intake",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Forward and portfolio validation, not a new script",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "default"
+    },
+    "geography": {
+      "value": null,
+      "origin": "decision-needed"
+    },
+    "period": {
+      "value": null,
+      "origin": "decision-needed"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [
+      "Chốt địa phương/thời kỳ trước factual legal claims"
+    ],
+    "assumptions": [
+      "Defaults có thể đổi; chưa research hoặc viết script"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e32ff350ea797287f877af27154259e855da930f92639381d701be6b3ec77c11",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "forward-input": {
+      "path": "forward-input.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "forward-packet": {
+      "path": "forward-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2aa8b37342410962ee3dd28e99bf274dd6c2632c0408aa62a86fa8c694c0c0c7",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "forward-output": {
+      "path": "forward-output.md",
+      "kind": "other",
+      "owner": "forward-specialist",
+      "version": 1,
+      "sha256": "1c3b8fcde147cd644732bd8cc2a4d23267a0aa12046fdabaca231977a0b4d5e0",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "forward-execution": {
+      "path": "forward-run.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e115ad8d5cce6d504344af9fd4691551a701cea8673ceba6ef6628f64e3a7a34",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "forward-acceptance": {
+      "path": "forward-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {
+    "forward": {
+      "id": "forward",
+      "project_id": "PHASE04-VALIDATION",
+      "purpose": "Bounded independent forward writing task for revised S2/S3; not full flagship review",
+      "role": "A1",
+      "actor": "forward-specialist",
+      "inputs": {
+        "forward-input": {
+          "version": 1,
+          "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0"
+        },
+        "forward-packet": {
+          "version": 1,
+          "sha256": "2aa8b37342410962ee3dd28e99bf274dd6c2632c0408aa62a86fa8c694c0c0c7"
+        }
+      },
+      "context": [
+        {
+          "path": "skills/narrative-journey-writing/SKILL.md",
+          "section": "FULL",
+          "reason": "Required current writing task and procedures",
+          "required": true,
+          "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Required current writing task and procedures",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required current writing task and procedures",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "validations/phase-04/forward-input.md",
+          "section": "FULL",
+          "reason": "Required current writing task and procedures",
+          "required": true,
+          "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "forward-output"
+      ],
+      "outputs": [
+        "forward-output"
+      ],
+      "acceptance_criteria": [
+        "Return actual task output with scope and no unsupported claims; unfavorable result valid"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second deadline",
+        "truncated packet"
+      ],
+      "failure_behavior": "Return partial output or preserve process failure; no fake acceptance",
+      "escalation": "Report missing evidence or runtime failure",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 1,
+              "sha256": "e32ff350ea797287f877af27154259e855da930f92639381d701be6b3ec77c11"
+            },
+            "forward-input": {
+              "version": 1,
+              "sha256": "2a9fac267b5bc326cb3055e7f88366b16839de87fa514c160542b48c788c00c0"
+            },
+            "forward-packet": {
+              "version": 1,
+              "sha256": "2aa8b37342410962ee3dd28e99bf274dd6c2632c0408aa62a86fa8c694c0c0c7"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Bounded forward fixture output and limits, not G3/G4 or audience validation",
+            "evidence": [
+              "forward-execution",
+              "forward-acceptance"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Verify operational negative cases and new whole scripts",
+            "acceptance": {
+              "evidence": {
+                "forward-acceptance": {
+                  "version": 1,
+                  "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "forward-execution": {
+                "version": 1,
+                "sha256": "e115ad8d5cce6d504344af9fd4691551a701cea8673ceba6ef6628f64e3a7a34"
+              },
+              "forward-acceptance": {
+                "version": 1,
+                "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7"
+              }
+            },
+            "actual_outputs": {
+              "forward-output": {
+                "version": 1,
+                "sha256": "1c3b8fcde147cd644732bd8cc2a4d23267a0aa12046fdabaca231977a0b4d5e0"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Bounded forward fixture output and limits, not G3/G4 or audience validation",
+        "evidence": [
+          "forward-execution",
+          "forward-acceptance"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Verify operational negative cases and new whole scripts",
+        "acceptance": {
+          "evidence": {
+            "forward-acceptance": {
+              "version": 1,
+              "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "forward-execution": {
+            "version": 1,
+            "sha256": "e115ad8d5cce6d504344af9fd4691551a701cea8673ceba6ef6628f64e3a7a34"
+          },
+          "forward-acceptance": {
+            "version": 1,
+            "sha256": "819e056ca89829f633b3d6ba672edb182db88f429849b6e8744fc0bed95feed7"
+          }
+        },
+        "actual_outputs": {
+          "forward-output": {
+            "version": 1,
+            "sha256": "1c3b8fcde147cd644732bd8cc2a4d23267a0aa12046fdabaca231977a0b4d5e0"
+          }
+        }
+      }
+    }
+  },
+  "evidence": [],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "checkpoint": {
+    "stage": "intake",
+    "reason": "initialized; no writing capability claimed"
+  },
+  "changes": []
+}

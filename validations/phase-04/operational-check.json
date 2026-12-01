@@ -1,0 +1,41 @@
+{
+  "scope": "Actual temporary launcher preflight; synthetic fixtures, no model subprocess for negative cases. Does not authenticate external models or enforce malicious coordinator behavior.",
+  "helper_sha256": "7bb0344c8a303f3a0c6e865012fb0da2ef8f741813a365462d56394135bf4903",
+  "cases": [
+    {
+      "case": "missing-full",
+      "result": "PASS",
+      "exit_code": 1,
+      "start_error": null,
+      "output": "",
+      "error": [
+        "AssertionError: Required task context omitted from actual packet: /private/tmp/n04-missing-full-4y6q1g7q/input.md"
+      ],
+      "no_process_log": true,
+      "reserved_seconds": 1
+    },
+    {
+      "case": "failed-start",
+      "result": "PASS",
+      "exit_code": 1,
+      "start_error": "retry limit reached",
+      "output": "",
+      "error": [
+        "AssertionError"
+      ],
+      "no_process_log": true,
+      "reserved_seconds": 2
+    },
+    {
+      "case": "valid",
+      "result": "PASS",
+      "exit_code": 0,
+      "start_error": null,
+      "output": "PREFLIGHT PASS; no process launched",
+      "error": [],
+      "no_process_log": true,
+      "reserved_seconds": 1
+    }
+  ],
+  "timeout": "NOT RUN in this continuation; existing foundation tests cover state-side timeout/failure accounting, not external timeout enforcement"
+}

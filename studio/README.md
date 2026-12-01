@@ -55,3 +55,7 @@ Dispatch chỉ được thực hiện sau `add_task` và `start` thành công. D
 Ledger pilot dùng JSON native; helper `integrity.py` không đọc mọi schema. Chỉ dùng helper khi đúng contract, hoặc kiểm phép tính native và lưu oracle/phạm vi. Không chuyển schema bằng cách bỏ mất giao dịch.
 
 [Bàn giao toàn Phase 03](../docs/phase-03-final-report.md) và [kịch bản pilot cuối](../projects/PILOT-003-01/final-script.md) đã có. Internal G1–G4 PASS trong phạm vi hồ sơ; G5 PENDING chờ người dùng, không tự mở phase tiếp.
+
+## Phase 04 — portfolio diversity validation
+
+[Audit04.1](../docs/phase-04.1-final-report.md) đã được bàn giao với blocker review độc lập. Người dùng sau đó cho phép [hoàn tất Phase04](../docs/phase-04-completion-plan.md). S1/S2/S3 có bổ sung nhỏ cho quyền/vị thế, chọn concept và comparative scope; standards/foundation/S4 giữ nguyên. Đây là thay đổi experimental cần actual output và forward evidence, chưa production admission. Historical index chỉ giúp chọn đoạn so sánh; không quota hoặc plot template.
