@@ -1,0 +1,132 @@
+{
+  "status": "PASS_IN_DECLARED_SCOPE",
+  "unit": "million VND",
+  "simulation": true,
+  "input_sha256": {
+    "ledger.json": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4",
+    "draft-v1.md": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c",
+    "candidate-script-v2.md": "de7ba3a29847b896d97fbeafddb58ffc73167682cad209838240613e438f4ef9",
+    "verify-ledger.py": "66fef67ee49ca0ef2b69f4c26329b4d003c43024207f8c15d7844f504e6f28c0"
+  },
+  "trace": [
+    {
+      "month": "2024-09",
+      "closing_cash": "222.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "192.0"
+    },
+    {
+      "month": "2024-10",
+      "closing_cash": "222.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "162.0"
+    },
+    {
+      "month": "2024-11",
+      "closing_cash": "236.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "146.0"
+    },
+    {
+      "month": "2024-12",
+      "closing_cash": "228.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "168.0"
+    },
+    {
+      "month": "2025-01",
+      "closing_cash": "210.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "180.0"
+    },
+    {
+      "month": "2025-02",
+      "closing_cash": "180.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "180.0"
+    },
+    {
+      "month": "2025-03",
+      "closing_cash": "204.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "114.0"
+    },
+    {
+      "month": "2025-04",
+      "closing_cash": "232.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "112.0"
+    },
+    {
+      "month": "2025-05",
+      "closing_cash": "242.0",
+      "receivable": "0",
+      "payable": "0.0",
+      "conservative_costs_before_collections_low": "152.0"
+    },
+    {
+      "month": "2025-06",
+      "closing_cash": "234.0",
+      "receivable": "30",
+      "payable": "12.0",
+      "conservative_costs_before_collections_low": "174.0"
+    }
+  ],
+  "totals": {
+    "sales": "22",
+    "fee_earned": "660",
+    "fee_collected": "630",
+    "broker_split_incurred": "264.0",
+    "broker_split_paid": "252.0",
+    "fixed_cost_paid": "240",
+    "marketing_paid": "108",
+    "founder_compensation_cost_paid": "36",
+    "founder_net_income": "30"
+  },
+  "closing_cash": "234.0",
+  "cash_after_payable_and_provision": "216.0",
+  "operating_simulation_surplus": "12.0",
+  "result_after_setup_and_depreciation": "-18.0",
+  "net_model_assets_after_provision": "276.0",
+  "personal_reserve_remaining": "60",
+  "minimum_costs_before_collections": "112.0",
+  "narration": {
+    "draft-v1.md": {
+      "whitespace_units": 5472,
+      "estimated_minutes": [
+        21.89,
+        24.87
+      ],
+      "measured_duration": false,
+      "chapters": 9
+    },
+    "candidate-script-v2.md": {
+      "whitespace_units": 5858,
+      "estimated_minutes": [
+        23.43,
+        26.63
+      ],
+      "measured_duration": false,
+      "chapters": 9
+    }
+  },
+  "baseline": {
+    "commit": "bc4943c2c70ec3ccf2a137afb2ed0cebed300de3",
+    "protected_files": 820,
+    "changed": []
+  },
+  "limitations": [
+    "Verifies only declared simulation arithmetic; prices, fees and transaction volume remain fictional.",
+    "Conservative timing test covers declared operating flows only, VAT assumed segregated.",
+    "Not statutory accounts, tax audit, market validation, literary review or G4 approval.",
+    "Narrative reconciliation and official legal scope require the separate author audit."
+  ]
+}

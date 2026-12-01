@@ -1,0 +1,64 @@
+{
+  "task_id": "n011-editorial-1",
+  "packet_sha256": "8434734f6d3e26985312359c0781040592b5f07f4a3a3cf27ca77705826d6907",
+  "sources": [
+    {
+      "path": "studio/core-identity.md",
+      "section": "FULL",
+      "reason": "scope",
+      "required": true,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+      "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "FULL",
+      "reason": "A2 task instructions",
+      "required": true,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "EDR1–4",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "projects/FLAGSHIP-011/brief-v2.json",
+      "section": "FULL",
+      "reason": "structured brief",
+      "required": true,
+      "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad",
+      "supplied_sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+    },
+    {
+      "path": "projects/FLAGSHIP-011/brief.md",
+      "section": "FULL",
+      "reason": "prose brief",
+      "required": true,
+      "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae",
+      "supplied_sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+    },
+    {
+      "path": "projects/FLAGSHIP-011/draft-v1.md",
+      "section": "FULL",
+      "reason": "FULL actual draft",
+      "required": true,
+      "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c",
+      "supplied_sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+    }
+  ],
+  "excluded": [
+    "desired verdict",
+    "development notes",
+    "old reviews",
+    "historical corpus"
+  ],
+  "optional_after_own_brief": [
+    "ledger.json",
+    "source-register.md"
+  ]
+}

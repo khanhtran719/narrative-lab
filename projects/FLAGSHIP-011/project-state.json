@@ -1,0 +1,1061 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-011",
+  "mode": "live",
+  "revision": 33,
+  "profile": "deep",
+  "stage": "review",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của một doanh nghiệp sale bất động sản tại Việt Nam",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 25,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "TP.HCM, khu Đông theo địa danh trước 01/07/2025",
+      "origin": "author-assumption"
+    },
+    "period": {
+      "value": "Học nghề 2018–2023; chuẩn bị 2024; doanh nghiệp 09/2024–06/2025",
+      "origin": "author-assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Only projects/FLAGSHIP-011 additions; preserve historical files, architecture, agents, skills and standards.",
+      "Independent full draft review; one principal revision; final integrity; G5 pending."
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Công ty TNHH môi giới căn hộ thứ cấp đã hoàn thành, không làm chủ đầu tư, không giữ cọc mua nhà. Nhân vật/giao dịch/giá/phí/số liệu đều mô phỏng."
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "47d500de14d2497a87ae19e0124f47883c3543640c4b743f46c25c579b3727a8",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "sources": {
+      "path": "source-register.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "g1-assessment-v2.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 2,
+      "sha256": "c8775e253cc11f25028b180f5e9dcd8d9f1c8856f02f5367c878d3a6bb594c2f",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "g1-assessment.json",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 1,
+          "sha256": "6f8229091d06832dbed607e16cfee6a758168759cf8fa0e3b3ac32e1f21db5a3",
+          "status": "FROZEN",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "journey-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8cb4e957edaa1d481efc3baa72174c19c7fcd490b254698eda9eaa6890af3c84",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+        }
+      },
+      "history": []
+    },
+    "execution-1": {
+      "path": "review-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f44d8605fa1e5390b1cfb0743bd9e62c12807cc9c3b1f699378822f58008217a",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "execution-2": {
+      "path": "review-execution-2.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1615f6618cbe00b0800abc7623bf34408d5b314e870f29d29e5b721470caed44",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "candidate": {
+      "path": "candidate-script-v2.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 2,
+      "sha256": "de7ba3a29847b896d97fbeafddb58ffc73167682cad209838240613e438f4ef9",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+        }
+      },
+      "history": [
+        {
+          "path": "candidate-script.md",
+          "kind": "script",
+          "owner": "author",
+          "version": 1,
+          "sha256": "e977d31069d0505ad48be4cb170b088cb0d069567c0cdf7888cf26f0e6942a05",
+          "status": "FROZEN",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "prose-brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "architecture": [
+              "all"
+            ],
+            "ledger": [
+              "all"
+            ],
+            "draft": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+            }
+          }
+        }
+      ]
+    },
+    "editorial-status": {
+      "path": "editorial-review.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "3068fa4410378e1d1fb485bddb45b6472283748617978179fa02e48a83405322",
+      "status": "FROZEN",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "execution-1": [
+          "all"
+        ],
+        "execution-2": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+        },
+        "execution-1": {
+          "version": 1,
+          "sha256": "f44d8605fa1e5390b1cfb0743bd9e62c12807cc9c3b1f699378822f58008217a"
+        },
+        "execution-2": {
+          "version": 1,
+          "sha256": "1615f6618cbe00b0800abc7623bf34408d5b314e870f29d29e5b721470caed44"
+        }
+      },
+      "history": []
+    },
+    "revision-log": {
+      "path": "revision-log-v2.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 2,
+      "sha256": "e28e7bb53d6de3d07e6651b00845ebc867e14ec1f58643a47df2d86ed2edf2c3",
+      "status": "FROZEN",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "candidate": [
+          "all"
+        ],
+        "editorial-status": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+        },
+        "candidate": {
+          "version": 2,
+          "sha256": "de7ba3a29847b896d97fbeafddb58ffc73167682cad209838240613e438f4ef9"
+        },
+        "editorial-status": {
+          "version": 1,
+          "sha256": "3068fa4410378e1d1fb485bddb45b6472283748617978179fa02e48a83405322"
+        }
+      },
+      "history": [
+        {
+          "path": "revision-log.md",
+          "kind": "other",
+          "owner": "author",
+          "version": 1,
+          "sha256": "bb6233d46f51ccf4ee74ed2f07c265e79886cbadcd74a3249815d3ebb8ac3a71",
+          "status": "STALE",
+          "dependencies": {
+            "draft": [
+              "all"
+            ],
+            "candidate": [
+              "all"
+            ],
+            "editorial-status": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "draft": {
+              "version": 1,
+              "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+            },
+            "candidate": {
+              "version": 1,
+              "sha256": "e977d31069d0505ad48be4cb170b088cb0d069567c0cdf7888cf26f0e6942a05"
+            },
+            "editorial-status": {
+              "version": 1,
+              "sha256": "3068fa4410378e1d1fb485bddb45b6472283748617978179fa02e48a83405322"
+            }
+          }
+        }
+      ]
+    },
+    "ledger-checker": {
+      "path": "verify-ledger.py",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "66fef67ee49ca0ef2b69f4c26329b4d003c43024207f8c15d7844f504e6f28c0",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "verification": {
+      "path": "verification.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "237058bcaee107a936066c4be5ecbfd94825c3c6c739601cba7dd09d06675abe",
+      "status": "FROZEN",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "candidate": [
+          "all"
+        ],
+        "ledger-checker": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+        },
+        "candidate": {
+          "version": 2,
+          "sha256": "de7ba3a29847b896d97fbeafddb58ffc73167682cad209838240613e438f4ef9"
+        },
+        "ledger-checker": {
+          "version": 1,
+          "sha256": "66fef67ee49ca0ef2b69f4c26329b4d003c43024207f8c15d7844f504e6f28c0"
+        }
+      },
+      "history": []
+    },
+    "integrity": {
+      "path": "integrity-review.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8ddd8ab86e90e97550f23aa1d6aba5aca52c537f5dc1daaf3bfbafe6b53ec395",
+      "status": "FROZEN",
+      "dependencies": {
+        "candidate": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "verification": [
+          "all"
+        ],
+        "revision-log": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "candidate": {
+          "version": 2,
+          "sha256": "de7ba3a29847b896d97fbeafddb58ffc73167682cad209838240613e438f4ef9"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+        },
+        "verification": {
+          "version": 1,
+          "sha256": "237058bcaee107a936066c4be5ecbfd94825c3c6c739601cba7dd09d06675abe"
+        },
+        "revision-log": {
+          "version": 2,
+          "sha256": "e28e7bb53d6de3d07e6651b00845ebc867e14ec1f58643a47df2d86ed2edf2c3"
+        }
+      },
+      "history": []
+    },
+    "handover": {
+      "path": "README.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "354d2a9ae18303f1632fb24ac606fa7b6d2a06f022a20c0f5ea64293cf22397c",
+      "status": "FROZEN",
+      "dependencies": {
+        "candidate": [
+          "all"
+        ],
+        "integrity": [
+          "all"
+        ],
+        "editorial-status": [
+          "all"
+        ],
+        "revision-log": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "candidate": {
+          "version": 2,
+          "sha256": "de7ba3a29847b896d97fbeafddb58ffc73167682cad209838240613e438f4ef9"
+        },
+        "integrity": {
+          "version": 1,
+          "sha256": "8ddd8ab86e90e97550f23aa1d6aba5aca52c537f5dc1daaf3bfbafe6b53ec395"
+        },
+        "editorial-status": {
+          "version": 1,
+          "sha256": "3068fa4410378e1d1fb485bddb45b6472283748617978179fa02e48a83405322"
+        },
+        "revision-log": {
+          "version": 2,
+          "sha256": "e28e7bb53d6de3d07e6651b00845ebc867e14ec1f58643a47df2d86ed2edf2c3"
+        }
+      },
+      "history": []
+    }
+  },
+  "tasks": {
+    "n011-editorial-1": {
+      "id": "n011-editorial-1",
+      "project_id": "FLAGSHIP-011",
+      "purpose": "Independent complete-script editorial critique against own brief",
+      "role": "A2",
+      "actor": "n011-independent-critic-1",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "scope",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "A2 task instructions",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "EDR1–4",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "structured brief",
+          "required": true,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "prose brief",
+          "required": true,
+          "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "FULL actual draft",
+          "required": true,
+          "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-raw"
+      ],
+      "outputs": [
+        "review-raw"
+      ],
+      "acceptance_criteria": [
+        "Full actual draft and brief read, actionable bounded evidence, strengths, scope and limits; no required favorable verdict"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 seconds",
+        "Missing complete input",
+        "No canon writes"
+      ],
+      "failure_behavior": "Preserve actual partial output and execution evidence; do not label self-review independent",
+      "escalation": "Coordinator reconciles scope within existing commission; no new permissions/config changes",
+      "status": "CANCELLED",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+            },
+            "g1": {
+              "version": 2,
+              "sha256": "c8775e253cc11f25028b180f5e9dcd8d9f1c8856f02f5367c878d3a6bb594c2f"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "8cb4e957edaa1d481efc3baa72174c19c7fcd490b254698eda9eaa6890af3c84"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "CLI launch failed before model session; no draft critique performed",
+            "evidence": [
+              "execution-1"
+            ],
+            "gaps": [
+              "Sandbox denied initializing in-process app-server client"
+            ],
+            "unresolved": [],
+            "next_action": "One permitted retry with explicit environment escalation and same read-only reviewer sandbox",
+            "evidence_inputs": {
+              "execution-1": {
+                "version": 1,
+                "sha256": "f44d8605fa1e5390b1cfb0743bd9e62c12807cc9c3b1f699378822f58008217a"
+              }
+            },
+            "actual_outputs": {}
+          }
+        },
+        {
+          "attempt": 2,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+            },
+            "g1": {
+              "version": 2,
+              "sha256": "c8775e253cc11f25028b180f5e9dcd8d9f1c8856f02f5367c878d3a6bb594c2f"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "8cb4e957edaa1d481efc3baa72174c19c7fcd490b254698eda9eaa6890af3c84"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+            },
+            "execution-1": {
+              "version": 1,
+              "sha256": "f44d8605fa1e5390b1cfb0743bd9e62c12807cc9c3b1f699378822f58008217a"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "Second CLI execution failed with HTTP429 before model review; no raw critique exists",
+            "evidence": [
+              "execution-1",
+              "execution-2"
+            ],
+            "gaps": [
+              "Independent full-script review unavailable; both lineage attempts consumed"
+            ],
+            "unresolved": [],
+            "next_action": "Preserve G3 pending; author may prepare separate candidate and scoped self-audit, without claiming independent approval",
+            "evidence_inputs": {
+              "execution-1": {
+                "version": 1,
+                "sha256": "f44d8605fa1e5390b1cfb0743bd9e62c12807cc9c3b1f699378822f58008217a"
+              },
+              "execution-2": {
+                "version": 1,
+                "sha256": "1615f6618cbe00b0800abc7623bf34408d5b314e870f29d29e5b721470caed44"
+              }
+            },
+            "actual_outputs": {}
+          }
+        }
+      ],
+      "output": {
+        "status": "FAILED",
+        "scope": "Second CLI execution failed with HTTP429 before model review; no raw critique exists",
+        "evidence": [
+          "execution-1",
+          "execution-2"
+        ],
+        "gaps": [
+          "Independent full-script review unavailable; both lineage attempts consumed"
+        ],
+        "unresolved": [],
+        "next_action": "Preserve G3 pending; author may prepare separate candidate and scoped self-audit, without claiming independent approval",
+        "evidence_inputs": {
+          "execution-1": {
+            "version": 1,
+            "sha256": "f44d8605fa1e5390b1cfb0743bd9e62c12807cc9c3b1f699378822f58008217a"
+          },
+          "execution-2": {
+            "version": 1,
+            "sha256": "1615f6618cbe00b0800abc7623bf34408d5b314e870f29d29e5b721470caed44"
+          }
+        },
+        "actual_outputs": {}
+      },
+      "retirement": {
+        "reason": "Both allowed attempts exhausted: environment initialization denial and HTTP429. Preserve receipts; no new identity to bypass retry limit."
+      }
+    }
+  },
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "coordinator-n011-g1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "26d6775d3460685615600f0a81dde9b9972389a17d6779cee5e1489552c69780"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+        }
+      },
+      "scope": "Desk research for fictional secondary-apartment brokerage, Vietnam09/2024–06/2025",
+      "limitations": "No fieldwork/practitioner sign-off, no universal fees or complete legal/tax compliance; primary bank page current rather than archived.",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "Vietnam statutory texts",
+          "CBRE",
+          "Savills",
+          "PropertyGuru",
+          "Vietcombank",
+          "VnExpress original interviews",
+          "Dan Tri original interviews",
+          "Cong Thuong original interviews",
+          "DKRA via VTC"
+        ],
+        "coverage": [
+          {
+            "domain": "business/occupational/market",
+            "question": "Who pays a broker and why does work not always turn into collectible fees?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Brokerage matching, uncertain conversion, contract-based fees and incentives drive story",
+            "gap": "Amounts and transaction outcomes simulated; no representative survey",
+            "locator": "research.md matrix; S01,S04–S11"
+          },
+          {
+            "domain": "legal",
+            "question": "What distinguishes compliant company and individual brokerage in selected period?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Do not equate incorporation or single company certificate with certification of every broker",
+            "gap": "Full tax/labor/property-specific legal audit not performed; no such procedural promise in script",
+            "locator": "S01 arts46,48,61–65; S02 art3; S03 arts18,38"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "scope_checked": true,
+          "jurisdiction": "Vietnam; HCMC",
+          "period": "09/2024–06/2025",
+          "entity": "Enterprise providing brokerage services, not exchange or developer",
+          "basis": "S01/S02/S03 with locators",
+          "limitations": "Only named provisions; no transaction legal advice",
+          "geography": "Vietnam; HCMC",
+          "model": "TNHH brokerage completed resale apartments",
+          "official_locator": "S01 arts46/48/61–65; S02 art3; S03 arts18/38/40"
+        }
+      },
+      "report": "g1",
+      "report_input": {
+        "version": 2,
+        "sha256": "c8775e253cc11f25028b180f5e9dcd8d9f1c8856f02f5367c878d3a6bb594c2f"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "coordinator-n011-g2",
+      "report": "g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "b8173cfe61a7cb09b8291f776ca9eff139c5650b0cc45adb43e351b8e4b634b9"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "a6da155a5448bd27b494beb0d97dc1f35d0d4b0aed81dd87d770464cc15201fb"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "51ca34bbc145ac3393582e033ba93a3cd23a6ccf035a3c7413975f3f878a40a4"
+        }
+      },
+      "scope": "Actual nine-stage design and native simulation",
+      "limitations": "Author design judgment; estimated duration, no audience data",
+      "result": "PASS",
+      "details": {
+        "promise": "Can a broker build a viable firm without controlling the property or the buyers funds?",
+        "scope": "2018–2023 experience;09/2024–06/2025 company",
+        "genre": "Vietnamese second-person immersive business journey25minutes",
+        "causality": "Success → inventory exclusivity → expensive stale demand → relinquishing control → co-brokerage → altered own housing choice",
+        "industry": "Nonowned property, seller incentives, finance boundaries and fee sharing",
+        "world": "Other people may wait, choose another district or decline loan; no forced bankruptcy",
+        "ending": "Renew own rental; salary not return of capital; next transactions uncertain",
+        "ambition": "Build a trusted brokerage and earn own home",
+        "vision": "Useful accurate inventory and transaction responsibility",
+        "experience_gap": "Individual closing skills do not produce predictable company turnover"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "8cb4e957edaa1d481efc3baa72174c19c7fcd490b254698eda9eaa6890af3c84"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 900
+  },
+  "checkpoint": {
+    "stage": "review",
+    "reason": "Complete original draft frozen for fresh-context A2 reading"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Author-selected place, period and brokerage model; user duration 25 minutes",
+      "invalidated": []
+    },
+    {
+      "artifact": "g1",
+      "version": 2,
+      "impact": "all",
+      "reason": "Correct receipt contract field names; no substantive research change",
+      "invalidated": []
+    },
+    {
+      "artifact": "candidate",
+      "version": 2,
+      "impact": "narrative",
+      "reason": "One local continuity correction after full author reread; preserve frozen candidate v1",
+      "invalidated": [
+        "revision-log"
+      ]
+    },
+    {
+      "artifact": "revision-log",
+      "version": 2,
+      "impact": "editorial",
+      "reason": "Record local continuity correction and current candidate path; no independent critique",
+      "invalidated": []
+    }
+  ]
+}

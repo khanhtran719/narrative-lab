@@ -1,0 +1,55 @@
+{
+  "task_id": "n011-editorial-1",
+  "attempt": 1,
+  "actor": "n011-independent-critic-1",
+  "outcome": "FAILED",
+  "exit_code": 1,
+  "started_unix_seconds": 1796113429.305635,
+  "elapsed_seconds": 0.194,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [],
+  "packet_sha256": "8434734f6d3e26985312359c0781040592b5f07f4a3a3cf27ca77705826d6907",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "7e7623be396bd75ec53e31f1f6689ce9c94a7656582392033e0bff38862df2ad"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "64811ddebe213d1b9ad41d59f882d4b3783bd5e8c508b1eee8a16aff094034ae"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "c9720a3a888a673a0f63d25b81650904bb3677d964d118531462d2310e04ed9c"
+    }
+  },
+  "add_start_reserve_verified_before_launch": true,
+  "all_required_contents_supplied": true,
+  "read_only_sandbox_requested": true,
+  "write_denial_probe": "NOT RUN; no canon write requested",
+  "output_sha256": null,
+  "raw_logs_storage": "temporary local only",
+  "command": [
+    "/Users/trankhanh/.local/bin/codex",
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "-m",
+    "gpt-6-astra",
+    "-c",
+    "model_reasoning_effort=\"ultra\"",
+    "-c",
+    "service_tier=\"priority\"",
+    "--json",
+    "-C",
+    "/Users/trankhanh/MyFolder/narrative-lab",
+    "-o",
+    "/private/tmp/n011-review-output.md",
+    "-"
+  ],
+  "cost": null
+}

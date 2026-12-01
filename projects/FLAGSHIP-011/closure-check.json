@@ -1,0 +1,19 @@
+{
+  "structural_errors": [],
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PENDING",
+    "G4": "PENDING",
+    "G5": "PENDING"
+  },
+  "stage": "review",
+  "local_links_checked": 37,
+  "broken_links": [],
+  "project_json_parsed": true,
+  "only_scope": "projects/FLAGSHIP-011",
+  "complete_commission": false,
+  "blocker": "No independent critique; two allowed attempts failed before reviewer output. G3/G4/G5 remain pending.",
+  "revision": 33,
+  "state_sha256": "cc035a6da2caadba72d5f0900cf959263e81e27a3275eb533bf36bd7c8fbfd26"
+}
