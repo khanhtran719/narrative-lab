@@ -1,0 +1,594 @@
+{
+  "method": "UTF-8; preserve line numbers; drop blank/headings and full-line italic framing; remaining nonblank lines are paragraph units. Search NFC+casefold exact regex above; no stemming or synonym expansion. Sentence-boundary proxy split at .!?; dialogue starts quote/dash. Whitespace units are not Vietnamese linguistic words. Counts are descriptive, not quality evidence. Gold excluded.",
+  "patterns": {
+    "ban_biet_nhung": "\\bbạn biết[^.!?\\n]*\\bnhưng\\b",
+    "khong_phai_ma": "\\bkhông phải[^.!?\\n]*\\bmà\\b",
+    "lan_dau_tien": "\\blần đầu tiên\\b",
+    "khi_con_lam_thue": "\\bkhi còn làm thuê\\b",
+    "bay_gio_ban_hieu": "\\bbây giờ[ ,]+bạn hiểu\\b",
+    "ban_khong_con": "\\bbạn không còn\\b"
+  },
+  "scripts": [
+    {
+      "id": "FLAGSHIP-001",
+      "path": "projects/FLAGSHIP-001/final-script.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+      "lines": 165,
+      "prose_whitespace_units": 3823,
+      "paragraph_count": 82,
+      "paragraph_median_units": 54.0,
+      "paragraph_max_units": 85,
+      "dialogue_paragraphs": 21,
+      "sentence_start_ban_proxy": 0,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": []
+      },
+      "chapter_end_lines": [],
+      "last_chapter_prose_units": null,
+      "last_chapter_money_marker_lines": []
+    },
+    {
+      "id": "FLAGSHIP-002",
+      "path": "projects/FLAGSHIP-002/final-script.md",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff",
+      "lines": 147,
+      "prose_whitespace_units": 3605,
+      "paragraph_count": 72,
+      "paragraph_median_units": 51.0,
+      "paragraph_max_units": 88,
+      "dialogue_paragraphs": 10,
+      "sentence_start_ban_proxy": 57,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": []
+      },
+      "chapter_end_lines": [],
+      "last_chapter_prose_units": null,
+      "last_chapter_money_marker_lines": []
+    },
+    {
+      "id": "FLAGSHIP-003",
+      "path": "projects/FLAGSHIP-003/final-script.md",
+      "sha256": "8b6000734bdfb170d7b927062850fb90880829798349904d452460805b7133fa",
+      "lines": 121,
+      "prose_whitespace_units": 5119,
+      "paragraph_count": 59,
+      "paragraph_median_units": 92,
+      "paragraph_max_units": 126,
+      "dialogue_paragraphs": 3,
+      "sentence_start_ban_proxy": 92,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": [
+          {
+            "line": 75,
+            "count": 1
+          }
+        ]
+      },
+      "chapter_end_lines": [],
+      "last_chapter_prose_units": null,
+      "last_chapter_money_marker_lines": []
+    },
+    {
+      "id": "FLAGSHIP-003-V2",
+      "path": "projects/FLAGSHIP-003-V2/final-script.md",
+      "sha256": "e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6",
+      "lines": 175,
+      "prose_whitespace_units": 6664,
+      "paragraph_count": 76,
+      "paragraph_median_units": 85.0,
+      "paragraph_max_units": 139,
+      "dialogue_paragraphs": 0,
+      "sentence_start_ban_proxy": 129,
+      "matches": {
+        "ban_biet_nhung": [
+          {
+            "line": 153,
+            "count": 1
+          }
+        ],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": [
+          {
+            "line": 15,
+            "count": 1
+          },
+          {
+            "line": 69,
+            "count": 1
+          }
+        ]
+      },
+      "chapter_end_lines": [
+        {
+          "chapter_line": 5,
+          "last_prose_line": 21
+        },
+        {
+          "chapter_line": 23,
+          "last_prose_line": 39
+        },
+        {
+          "chapter_line": 41,
+          "last_prose_line": 55
+        },
+        {
+          "chapter_line": 57,
+          "last_prose_line": 71
+        },
+        {
+          "chapter_line": 73,
+          "last_prose_line": 87
+        },
+        {
+          "chapter_line": 89,
+          "last_prose_line": 109
+        },
+        {
+          "chapter_line": 111,
+          "last_prose_line": 125
+        },
+        {
+          "chapter_line": 127,
+          "last_prose_line": 141
+        },
+        {
+          "chapter_line": 143,
+          "last_prose_line": 153
+        },
+        {
+          "chapter_line": 155,
+          "last_prose_line": 175
+        }
+      ],
+      "last_chapter_prose_units": 848,
+      "last_chapter_money_marker_lines": [
+        157,
+        159,
+        161,
+        163,
+        165,
+        167,
+        169,
+        171,
+        173,
+        175
+      ]
+    },
+    {
+      "id": "FLAGSHIP-004",
+      "path": "projects/FLAGSHIP-004/final-script.md",
+      "sha256": "4dee1a3785e42977195cc01afc273f540dcc04b41756f636e15ada251ac0915d",
+      "lines": 305,
+      "prose_whitespace_units": 6710,
+      "paragraph_count": 141,
+      "paragraph_median_units": 50,
+      "paragraph_max_units": 153,
+      "dialogue_paragraphs": 10,
+      "sentence_start_ban_proxy": 108,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [
+          {
+            "line": 121,
+            "count": 1
+          }
+        ],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": [
+          {
+            "line": 131,
+            "count": 1
+          }
+        ]
+      },
+      "chapter_end_lines": [
+        {
+          "chapter_line": 5,
+          "last_prose_line": 31
+        },
+        {
+          "chapter_line": 33,
+          "last_prose_line": 65
+        },
+        {
+          "chapter_line": 67,
+          "last_prose_line": 91
+        },
+        {
+          "chapter_line": 93,
+          "last_prose_line": 127
+        },
+        {
+          "chapter_line": 129,
+          "last_prose_line": 157
+        },
+        {
+          "chapter_line": 159,
+          "last_prose_line": 185
+        },
+        {
+          "chapter_line": 187,
+          "last_prose_line": 213
+        },
+        {
+          "chapter_line": 215,
+          "last_prose_line": 241
+        },
+        {
+          "chapter_line": 243,
+          "last_prose_line": 277
+        },
+        {
+          "chapter_line": 279,
+          "last_prose_line": 305
+        }
+      ],
+      "last_chapter_prose_units": 746,
+      "last_chapter_money_marker_lines": [
+        281,
+        283,
+        285,
+        287,
+        289,
+        291,
+        293,
+        297,
+        299
+      ]
+    },
+    {
+      "id": "PILOT-003-01",
+      "path": "projects/PILOT-003-01/final-script.md",
+      "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16",
+      "lines": 373,
+      "prose_whitespace_units": 6411,
+      "paragraph_count": 177,
+      "paragraph_median_units": 39,
+      "paragraph_max_units": 74,
+      "dialogue_paragraphs": 12,
+      "sentence_start_ban_proxy": 158,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [
+          {
+            "line": 25,
+            "count": 1
+          },
+          {
+            "line": 289,
+            "count": 1
+          }
+        ],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [
+          {
+            "line": 279,
+            "count": 1
+          }
+        ],
+        "ban_khong_con": [
+          {
+            "line": 261,
+            "count": 1
+          },
+          {
+            "line": 359,
+            "count": 1
+          }
+        ]
+      },
+      "chapter_end_lines": [
+        {
+          "chapter_line": 5,
+          "last_prose_line": 47
+        },
+        {
+          "chapter_line": 49,
+          "last_prose_line": 101
+        },
+        {
+          "chapter_line": 103,
+          "last_prose_line": 143
+        },
+        {
+          "chapter_line": 145,
+          "last_prose_line": 197
+        },
+        {
+          "chapter_line": 199,
+          "last_prose_line": 247
+        },
+        {
+          "chapter_line": 249,
+          "last_prose_line": 289
+        },
+        {
+          "chapter_line": 291,
+          "last_prose_line": 335
+        },
+        {
+          "chapter_line": 337,
+          "last_prose_line": 373
+        }
+      ],
+      "last_chapter_prose_units": 598,
+      "last_chapter_money_marker_lines": [
+        343,
+        345,
+        347,
+        349
+      ]
+    },
+    {
+      "id": "FLAGSHIP-005",
+      "path": "projects/FLAGSHIP-005/final-script.md",
+      "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060",
+      "lines": 437,
+      "prose_whitespace_units": 6327,
+      "paragraph_count": 206,
+      "paragraph_median_units": 31.0,
+      "paragraph_max_units": 81,
+      "dialogue_paragraphs": 14,
+      "sentence_start_ban_proxy": 129,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": []
+      },
+      "chapter_end_lines": [
+        {
+          "chapter_line": 7,
+          "last_prose_line": 49
+        },
+        {
+          "chapter_line": 51,
+          "last_prose_line": 95
+        },
+        {
+          "chapter_line": 97,
+          "last_prose_line": 133
+        },
+        {
+          "chapter_line": 135,
+          "last_prose_line": 171
+        },
+        {
+          "chapter_line": 173,
+          "last_prose_line": 225
+        },
+        {
+          "chapter_line": 227,
+          "last_prose_line": 269
+        },
+        {
+          "chapter_line": 271,
+          "last_prose_line": 319
+        },
+        {
+          "chapter_line": 321,
+          "last_prose_line": 361
+        },
+        {
+          "chapter_line": 363,
+          "last_prose_line": 387
+        },
+        {
+          "chapter_line": 389,
+          "last_prose_line": 437
+        }
+      ],
+      "last_chapter_prose_units": 759,
+      "last_chapter_money_marker_lines": [
+        397,
+        405,
+        407,
+        409,
+        411,
+        413,
+        415,
+        421,
+        437
+      ]
+    },
+    {
+      "id": "FLAGSHIP-006",
+      "path": "projects/FLAGSHIP-006/final-script.md",
+      "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "lines": 365,
+      "prose_whitespace_units": 6497,
+      "paragraph_count": 171,
+      "paragraph_median_units": 38,
+      "paragraph_max_units": 89,
+      "dialogue_paragraphs": 10,
+      "sentence_start_ban_proxy": 121,
+      "matches": {
+        "ban_biet_nhung": [
+          {
+            "line": 23,
+            "count": 1
+          }
+        ],
+        "khong_phai_ma": [
+          {
+            "line": 135,
+            "count": 1
+          }
+        ],
+        "lan_dau_tien": [],
+        "khi_con_lam_thue": [],
+        "bay_gio_ban_hieu": [],
+        "ban_khong_con": [
+          {
+            "line": 255,
+            "count": 1
+          }
+        ]
+      },
+      "chapter_end_lines": [
+        {
+          "chapter_line": 7,
+          "last_prose_line": 45
+        },
+        {
+          "chapter_line": 47,
+          "last_prose_line": 87
+        },
+        {
+          "chapter_line": 89,
+          "last_prose_line": 121
+        },
+        {
+          "chapter_line": 123,
+          "last_prose_line": 163
+        },
+        {
+          "chapter_line": 165,
+          "last_prose_line": 209
+        },
+        {
+          "chapter_line": 211,
+          "last_prose_line": 249
+        },
+        {
+          "chapter_line": 251,
+          "last_prose_line": 285
+        },
+        {
+          "chapter_line": 287,
+          "last_prose_line": 327
+        },
+        {
+          "chapter_line": 329,
+          "last_prose_line": 365
+        }
+      ],
+      "last_chapter_prose_units": 732,
+      "last_chapter_money_marker_lines": [
+        345,
+        347,
+        349,
+        351,
+        353,
+        355,
+        357
+      ]
+    },
+    {
+      "id": "FLAGSHIP-007",
+      "path": "projects/FLAGSHIP-007/final-script.md",
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+      "lines": 439,
+      "prose_whitespace_units": 6440,
+      "paragraph_count": 208,
+      "paragraph_median_units": 30.0,
+      "paragraph_max_units": 93,
+      "dialogue_paragraphs": 8,
+      "sentence_start_ban_proxy": 128,
+      "matches": {
+        "ban_biet_nhung": [],
+        "khong_phai_ma": [],
+        "lan_dau_tien": [
+          {
+            "line": 193,
+            "count": 1
+          }
+        ],
+        "khi_con_lam_thue": [
+          {
+            "line": 83,
+            "count": 1
+          },
+          {
+            "line": 389,
+            "count": 1
+          }
+        ],
+        "bay_gio_ban_hieu": [
+          {
+            "line": 247,
+            "count": 1
+          }
+        ],
+        "ban_khong_con": [
+          {
+            "line": 289,
+            "count": 1
+          }
+        ]
+      },
+      "chapter_end_lines": [
+        {
+          "chapter_line": 7,
+          "last_prose_line": 53
+        },
+        {
+          "chapter_line": 55,
+          "last_prose_line": 103
+        },
+        {
+          "chapter_line": 105,
+          "last_prose_line": 149
+        },
+        {
+          "chapter_line": 151,
+          "last_prose_line": 193
+        },
+        {
+          "chapter_line": 195,
+          "last_prose_line": 255
+        },
+        {
+          "chapter_line": 257,
+          "last_prose_line": 293
+        },
+        {
+          "chapter_line": 295,
+          "last_prose_line": 343
+        },
+        {
+          "chapter_line": 345,
+          "last_prose_line": 397
+        },
+        {
+          "chapter_line": 399,
+          "last_prose_line": 439
+        }
+      ],
+      "last_chapter_prose_units": 649,
+      "last_chapter_money_marker_lines": [
+        403,
+        409,
+        411,
+        413,
+        415,
+        417,
+        421,
+        423
+      ]
+    }
+  ]
+}

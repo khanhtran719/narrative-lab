@@ -1,0 +1,992 @@
+{
+  "schema": "audit-description-v1",
+  "baseline": "a415b83281457e4efbaa35e8a5bc5cd9f05cedaa",
+  "unit_note": "9 internal versions = 8 works; Gold external; categories are descriptive, not scoring or mandatory plot. Group locators support fields; read comparative-analysis for counterevidence.",
+  "fingerprints": [
+    {
+      "id": "FLAGSHIP-001",
+      "work_id": "FLAGSHIP-001",
+      "title": "Máy chưa sửa",
+      "source": "projects/FLAGSHIP-001/final-script.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Occupational workplace drama",
+            "central_question": "Khi chưa sửa được, Hạnh có báo và bàn giao đúng giới hạn không?",
+            "promise": "Theo một ca và việc giữ lời cập nhật",
+            "occupational_domain": "Sửa điện thoại",
+            "business_mechanism": "Nhận cọc–đặt parts–kiểm–hoàn cọc/đợi refund",
+            "perspective": "Ngôi ba gần Hạnh",
+            "time_span": "Từ trước thứ Sáu đến thứ Hai, hồi cố hơn một năm mở tiệm"
+          },
+          "evidence_locators": [
+            "L5–35",
+            "L135–165"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "Hạnh, chủ tiệm hơn một năm",
+            "capabilities": "Nhận triệu chứng, làm việc với supplier",
+            "ambition": "Muốn tự nhận ca và mức giá; giữ được ca Lan",
+            "vision": "Tự chịu quyết định nghề",
+            "motivation": "Giữ được việc và người bên cạnh",
+            "observed_personality": "Trì hoãn khi còn hy vọng; tự nhận ra câu nói để nhẹ mình",
+            "worldview": "Có thể cố thêm để hoàn tất",
+            "blind_spots": "Gộp mong muốn khách với ý mình; muốn Thu ở lại",
+            "personal_circumstances": "Tiệm thiếu tiền linh động, Thu chuyển chỗ",
+            "experience_gap": "Biết sửa khác biết báo điều chưa có kết quả"
+          },
+          "evidence_locators": [
+            "L21–35",
+            "L79–113",
+            "L145–151"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Lan cần máy sáng thứ Bảy",
+            "inciting_event": "Nhận ca có deadline và Thu sắp rời",
+            "major_decisions": "Nhận cọc/đặt; chờ; dừng và hoàn; ca mới gọi khi chưa biết",
+            "responsibility_changes": "Từ hai người tới tự trực tiệm",
+            "turning_points": "Linh kiện không đạt; Thu có đường riêng; Lan lấy máy",
+            "main_conflict": "Mong giữ khả năng sửa đối chọi quyền quyết của khách",
+            "escalation": "Parts/tiền/giờ người phụ cùng bị khóa",
+            "consequences": "Không thu phí ca; refund supplier còn chờ; Thu đi",
+            "recovery_or_deterioration": "Không phép màu phục hồi, chỉ hành vi cập nhật đổi",
+            "final_situation": "Ca mới chưa có kết quả, cuộc gọi đã đúng hẹn"
+          },
+          "evidence_locators": [
+            "L29–35",
+            "L79–113",
+            "L135–165"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Khách hỏi deadline",
+            "story_engine": "Dilemma thông tin và quan hệ",
+            "knowledge_delivery": "Hỏi triệu chứng, trao lựa chọn, theo tiền parts",
+            "time_structure": "Vài ngày, hồi cố ngắn",
+            "scene_summary_balance": "Cảnh thoại kéo dài hơn các journey sau",
+            "chapter_progression": "Không chương markdown; các lần gọi/đợi/bàn giao",
+            "supporting_character_functions": "Lan cần công việc riêng; Thu muốn học/chuyển phòng, không muốn làm chủ",
+            "recurring_motifs": "Điện thoại/cập nhật/đèn",
+            "ending_strategy": "Lặp tác vụ mới nhưng đổi hành vi, tương lai còn mở"
+          },
+          "evidence_locators": [
+            "L5–25",
+            "L83–109",
+            "L159–165"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Cọc/thuê/refund khác tiền sẵn",
+            "market_pressure": "Khách có mượn máy hoặc sửa nơi khác",
+            "occupational_pressure": "Giới hạn chẩn đoán và linh kiện",
+            "relationship_pressure": "Hạnh muốn giữ Thu, Lan tự chọn",
+            "personal_stakes": "Mất người cùng việc và tự trọng nghề",
+            "opportunity_cost": "Giờ chờ và vốn không dùng cho ca khác",
+            "investment_reflection": "Cash ngắn hạn, không annual return"
+          },
+          "evidence_locators": [
+            "L135–157"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-002",
+      "work_id": "FLAGSHIP-002",
+      "title": "Bên này sửa, bên kia đổi",
+      "source": "projects/FLAGSHIP-002/final-script.md",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Economic & occupational discovery",
+            "central_question": "Offer sửa có người chọn và bù công trực tiếp không?",
+            "promise": "Theo một phép thử dịch vụ trong cạnh tranh",
+            "occupational_domain": "Sửa điện thoại độc lập",
+            "business_mechanism": "Sửa/kiểm đối diện đổi máy; batch parts và công",
+            "perspective": "Ngôi hai Yến",
+            "time_span": "Sáu tuần, quầy mở 18 tháng"
+          },
+          "evidence_locators": [
+            "L5–19",
+            "L135–147"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "Yến có bốn năm làm thay cụm/kiểm",
+            "capabilities": "Thao tác nghề và tiếp nhận ca",
+            "ambition": "Giữ được phần việc sửa đáng làm",
+            "vision": "Có nhóm khách muốn giữ máy",
+            "motivation": "Duy trì giá trị nghề trong cạnh tranh",
+            "observed_personality": "Chủ động thử/đối chiếu; thay cách chào khi có phản hồi",
+            "worldview": "Tay nghề sửa có thể tạo offer đủ giá",
+            "blind_spots": "So giá bán đối thủ thay khoản bù; mã rẻ chưa chắc dùng hết",
+            "personal_circumstances": "Quầy đang hoạt động, đời sống ngoài quầy ít hiện diện",
+            "experience_gap": "Giá trị khách chọn và chi phí công ngoài thao tác"
+          },
+          "evidence_locators": [
+            "L5–19",
+            "L101–133"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Khách chọn đổi bù ít hơn sửa",
+            "inciting_event": "Vân đổi máy",
+            "major_decisions": "Thử offer, đặt lô parts, giữ giá/loại công đã chọn",
+            "responsibility_changes": "Tự quản công và phạm vi phép thử",
+            "turning_points": "Đối thủ đáp; parts không khớp mọi ca",
+            "main_conflict": "Khác biệt nhu cầu khách và chi phí dịch vụ",
+            "escalation": "Thêm công/stock không tự thêm giá trị được trả",
+            "consequences": "Một bộ K còn vốn nằm; việc từ chối không biết kết quả",
+            "recovery_or_deterioration": "Nhóm việc bù công trong hai tuần, chưa chứng minh cả tiệm",
+            "final_situation": "Giữ giá/offer cho kỳ tiếp"
+          },
+          "evidence_locators": [
+            "L19–41",
+            "L69–95",
+            "L123–147"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "So hai khoản khách phải bỏ ra",
+            "story_engine": "Competitive offer discovery",
+            "knowledge_delivery": "Khách phản hồi/đối thủ/đối chiếu mã",
+            "time_structure": "Tuần và cửa sổ đánh giá định trước",
+            "scene_summary_balance": "Nhiều tóm tắt thử và đoạn reconciliation",
+            "chapter_progression": "Không ##; tuần thay giai đoạn",
+            "supporting_character_functions": "Bình đổi offer; Vân/Oanh/Sơn chọn khác nhau",
+            "recurring_motifs": "Máy quen/parts K/bảng so",
+            "ending_strategy": "Đóng phép thử và giới hạn kết quả"
+          },
+          "evidence_locators": [
+            "L5–19",
+            "L69–95",
+            "L131–147"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Cash mua batch khác cost dùng",
+            "market_pressure": "Sửa cạnh tranh với đổi và không sửa",
+            "occupational_pressure": "Parts đúng loại, hậu kiểm và giờ mua",
+            "relationship_pressure": "Khách không phải đồng ý với thợ",
+            "personal_stakes": "Giữ nghề và công được trả, stakes ngoài nghề mỏng",
+            "opportunity_cost": "Công nghe/nhận/đối chiếu phải tính",
+            "investment_reflection": "L135–145 bù công không bằng profit toàn quầy"
+          },
+          "evidence_locators": [
+            "L123–147"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-003",
+      "work_id": "FLAGSHIP-003",
+      "title": "Tiệm bánh mì của Hạnh",
+      "source": "projects/FLAGSHIP-003/final-script.md",
+      "sha256": "8b6000734bdfb170d7b927062850fb90880829798349904d452460805b7133fa",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive business & career journey",
+            "central_question": "Hạnh có thể biến tay nghề thành công việc nuôi mình và có quyền chọn không?",
+            "promise": "Theo học nghề, mở quầy, mất cân bằng và phân công",
+            "occupational_domain": "Bánh mì mua vỏ/nhân và hoàn thiện bán",
+            "business_mechanism": "Bán lẻ/đơn nhóm, thời gian ăn và công nợ",
+            "perspective": "Ngôi hai Hạnh",
+            "time_span": "Học nghề rồi quầy riêng, nhiều tháng; không dùng counts để đo phút"
+          },
+          "evidence_locators": [
+            "L5–25",
+            "L99–121"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "26 tuổi, đóng gói xưởng in giảm ca",
+            "capabilities": "Tay nhanh, kiểm số lượng; học thao tác quầy",
+            "ambition": "Quầy riêng và phòng có bếp",
+            "vision": "Sản phẩm tốt, tự quyết công việc",
+            "motivation": "Tự lập và nơi ở cụ thể",
+            "observed_personality": "Quan sát, cố tự kiểm, tin đơn đều",
+            "worldview": "Giỏi việc có thể tổ chức quầy",
+            "blind_spots": "Đơn lớn/quen người không thành tiền đúng lúc",
+            "personal_circumstances": "28 triệu lúc chuyển nghề; phòng dùng bếp chung",
+            "experience_gap": "Điều phối giờ/nguồn/công người khác"
+          },
+          "evidence_locators": [
+            "L5–25",
+            "L91–97"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Người khách quay lại bánh thủng",
+            "inciting_event": "Xưởng giảm ca, vào tiệm",
+            "major_decisions": "Học, mở quầy, nhận nhóm, đổi terms và giao Mai",
+            "responsibility_changes": "Từ phụ việc tới trả công/giữ lịch người khác",
+            "turning_points": "Bánh tới giờ ăn khác lúc gói; công nợ; Mai đòi lịch chắc",
+            "main_conflict": "Đơn đều đối chọi chất lượng khi dùng và cash",
+            "escalation": "Tăng công trước thu",
+            "consequences": "Mất thời gian/phòng mới chậm, khách không trở lại hết",
+            "recovery_or_deterioration": "Tìm nhóm nhỏ có người mua, Mai tự xử lý",
+            "final_situation": "Hạnh đi lò, Mai bán; phòng vẫn cũ"
+          },
+          "evidence_locators": [
+            "L63–97",
+            "L99–121"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Lỗi cụ thể trước hàng khách",
+            "story_engine": "Accumulation→business→delegation",
+            "knowledge_delivery": "Nếm bánh lúc người mua ăn; đặt/giao/nhận",
+            "time_structure": "Chronological, nén tháng",
+            "scene_summary_balance": "Paragraph dài, vài đoạn thoại",
+            "chapter_progression": "Không ##, stages thể hiện qua thời gian",
+            "supporting_character_functions": "Phượng dạy; Mai có lịch; Thu có lịch xưởng",
+            "recurring_motifs": "Bánh thủng/giấy gói/bếp",
+            "ending_strategy": "Payoff người phụ xử lý và chủ đi học nghề tiếp"
+          },
+          "evidence_locators": [
+            "L5–19",
+            "L63–81",
+            "L119–121"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Phải ứng nguyên liệu/công",
+            "market_pressure": "Nhóm nhỏ không tự mua vì khen",
+            "occupational_pressure": "Vỏ/nhân/gói/giờ ăn",
+            "relationship_pressure": "Mai muốn biết giờ để nhận việc khác",
+            "personal_stakes": "Phòng riêng và đời sống chủ",
+            "opportunity_cost": "Tiền/công so việc xưởng, thời gian ngày nghỉ",
+            "investment_reflection": "Draw không tự hoàn vốn; kết còn công việc"
+          },
+          "evidence_locators": [
+            "L91–121"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-003-V2",
+      "work_id": "FLAGSHIP-003",
+      "title": "Những buổi sáng tự mình chọn",
+      "source": "projects/FLAGSHIP-003-V2/final-script.md",
+      "sha256": "e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive business/career/life journey",
+            "central_question": "Một quầy nuôi chủ trong thị trường đổi ra sao?",
+            "promise": "Sáu hành trình và cái giá toàn đầu tư",
+            "occupational_domain": "Bánh mì TP Thủ Đức",
+            "business_mechanism": "Bán lẻ và đơn xưởng; vốn/AR/lô hàng",
+            "perspective": "Ngôi hai Hạnh",
+            "time_span": "2023 học nghề, 2024 kinh doanh"
+          },
+          "evidence_locators": [
+            "L3–21",
+            "L157–175"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "26 tuổi từ xưởng in giảm ca",
+            "capabilities": "Đóng gói nhanh, mười tháng học quầy",
+            "ambition": "Tiệm tự chọn và chỗ ở có bếp",
+            "vision": "Đơn chắc giúp ổn định rồi có thời gian",
+            "motivation": "Quyền tự chủ, ăn cùng mẹ ở chỗ tốt hơn",
+            "observed_personality": "Tin số lớn dù điều khoản không đảm bảo; khó bỏ khi đã mua tủ",
+            "worldview": "Khách đều giảm bất định",
+            "blind_spots": "Tăng năng lực trước khi chắc tiền/đầu ra",
+            "personal_circumstances": "Mẹ khám, quỹ phòng bị chuyển vào tiệm",
+            "experience_gap": "Nghề giỏi khác trả công/thu/đổi lối khách"
+          },
+          "evidence_locators": [
+            "L11–21",
+            "L75–109",
+            "L145–175"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Học từ bánh thủng",
+            "inciting_event": "Cơ hội khách quanh xưởng",
+            "major_decisions": "Trial, thuê, mua tủ, góp thêm, dừng hợp đồng, thu nhỏ lô",
+            "responsibility_changes": "Chịu ngân sách Mai và lịch giao",
+            "turning_points": "12 triệu chậm; cắt ca và rào đường; quỹ phòng mất",
+            "main_conflict": "Đơn lớn tạo nghĩa vụ trong thế giới không đợi",
+            "escalation": "Giá/tuyến/khách thay khi chưa phục hồi vốn",
+            "consequences": "Khách mất, tủ dư, thu nhập cá nhân thiếu",
+            "recovery_or_deterioration": "Nhóm nhỏ trả nhanh; chậm, nhiều trial không mua",
+            "final_situation": "Counteroffer thuê, đi xem phòng; chưa hẹn chuyển"
+          },
+          "evidence_locators": [
+            "L25–69",
+            "L75–141",
+            "L145–175"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Lỗi nghề + mốc tháng",
+            "story_engine": "Business survival trong hệ khách/lịch thay đổi",
+            "knowledge_delivery": "Ăn thử đúng thời điểm; chữ ký, lô và quỹ",
+            "time_structure": "Chronological 10 chương",
+            "scene_summary_balance": "Tóm tắt dày hơn V1; đoạn dài",
+            "chapter_progression": "Tủ/AR→world shock→khách nhỏ→quyền vắng→thuê mới",
+            "supporting_character_functions": "Mai có giờ/việc riêng; Phượng từ chối; Thu không đổi được terms",
+            "recurring_motifs": "Bếp/tủ/giấy gói/lịch",
+            "ending_strategy": "Đối chiếu vốn, nhà, đời sống và hai thương lượng còn mở"
+          },
+          "evidence_locators": [
+            "L7–21",
+            "L91–141",
+            "L145–175"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Cash chưa về, phải trả supplier/Mai",
+            "market_pressure": "Ca xưởng, đường, mưa, giá cùng thay",
+            "occupational_pressure": "Đổi nguồn phải thử vị, hai chuyến có minimum",
+            "relationship_pressure": "Mai không chờ, mẹ có lịch",
+            "personal_stakes": "6 triệu phòng nhập vốn, bỏ cơ hội phòng",
+            "opportunity_cost": "Lương cũ 7 triệu là giả định có điều kiện",
+            "investment_reflection": "Vốn/draw/tài sản/cọc và tiền riêng khác nhau"
+          },
+          "evidence_locators": [
+            "L91–125",
+            "L157–175"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-004",
+      "work_id": "FLAGSHIP-004",
+      "title": "Ngày khách không gọi nữa",
+      "source": "projects/FLAGSHIP-004/final-script.md",
+      "sha256": "4dee1a3785e42977195cc01afc273f540dcc04b41756f636e15ada251ac0915d",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive software business/career",
+            "central_question": "Có thể bán hệ thống khách tự tiếp quản và sống bằng năng lực đội không?",
+            "promise": "Từ code đúng tới bàn giao đúng cả kinh tế",
+            "occupational_domain": "Custom software theo dự án, TP.HCM",
+            "business_mechanism": "Dự án khảo sát/xây/chuyển giao và hỗ trợ, không SaaS",
+            "perspective": "Ngôi hai Duy",
+            "time_span": "2018–2024, công ty 2023–2024"
+          },
+          "evidence_locators": [
+            "L3–31",
+            "L59–91",
+            "L245–305"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "Developer rồi lead, lương 32 triệu trước nghỉ",
+            "capabilities": "Hiểu ca kho và phần mềm, khách tin",
+            "ambition": "Đội giải được công việc và không khóa khách vào mình",
+            "vision": "Hệ thống có thể tiếp quản, bán tiếp năng lực",
+            "motivation": "Quyền làm/định giá điều thấy cần",
+            "observed_personality": "Tự làm nhanh, giao khách cho mình giữ, phòng thủ trước test",
+            "worldview": "Có thể làm tốt hơn cách quản lý lạnh với giờ",
+            "blind_spots": "Năng lực kỹ thuật/khách thích thành chắc ngân sách",
+            "personal_circumstances": "Trang có nghề riêng; quỹ sống hai năm",
+            "experience_gap": "Sales, quyền dữ liệu/code, onboarding, tính công mình"
+          },
+          "evidence_locators": [
+            "L27–31",
+            "L61–81",
+            "L103–119",
+            "L193–213"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Xuất kho hai lần",
+            "inciting_event": "Muốn thay cách bàn giao",
+            "major_decisions": "Nghỉ, khảo sát, tuyển sớm, thu phí discovery, bàn giao thật",
+            "responsibility_changes": "Lead→người trả lương và giữ quyền access",
+            "turning_points": "Hàng trả chưa bán; scope mất sales; Vân đi; giai đoạn hai bị hủy",
+            "main_conflict": "Vision khách tự chủ và kinh tế công ty",
+            "escalation": "Nonbillable/burn trong khi đội bận",
+            "consequences": "Mất cơ hội, mất phí hỗ trợ; quỹ cá nhân gần hết",
+            "recovery_or_deterioration": "Giao từng đợt, đội làm cùng; chưa chắc năm sau",
+            "final_situation": "Khách tiếp quản, đề xuất giữ đào tạo và công founder"
+          },
+          "evidence_locators": [
+            "L35–91",
+            "L151–213",
+            "L217–277",
+            "L281–305"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Lỗi duplicate có hậu quả vật lý",
+            "story_engine": "Vision thành công làm giảm phụ thuộc và revenue",
+            "knowledge_delivery": "Chẩn đoán ca nghiệp vụ, thử phục hồi, thương lượng",
+            "time_structure": "Chronological nhiều năm, 10 chương",
+            "scene_summary_balance": "Cảnh kỹ thuật xen sales/montage",
+            "chapter_progression": "Lỗi→đội→cam kết vượt pipeline→bán rõ→tiếp quản→định giá công",
+            "supporting_character_functions": "Vân có career, Trang đi Đà Nẵng; Lan hỏi đúng lúc, Huy có giờ ít",
+            "recurring_motifs": "Số điện thoại/người tiếp nhận/case hàng trả",
+            "ending_strategy": "CNQ payoff trước recap, đề xuất có điều kiện"
+          },
+          "evidence_locators": [
+            "L7–19",
+            "L95–127",
+            "L173–179",
+            "L245–277"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Busy chưa billable; công chủ chưa trả",
+            "market_pressure": "Ngân sách khách và hệ thống nhóm công ty đổi",
+            "occupational_pressure": "Concurrent changes/restore/IP/data",
+            "relationship_pressure": "Trang có lịch/đời riêng, đội chờ founder",
+            "personal_stakes": "Hai năm sống từ tiền riêng",
+            "opportunity_cost": "Lương cũ so kết quả công ty trước công",
+            "investment_reflection": "Cash/equity không giá bán, giá mới có thể mất khách"
+          },
+          "evidence_locators": [
+            "L151–213",
+            "L237–305"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "PILOT-003-01",
+      "work_id": "PILOT-003-01",
+      "title": "Đường may còn chừa lại",
+      "source": "projects/PILOT-003-01/final-script.md",
+      "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive occupational/business/life",
+            "central_question": "Lan sống bằng nhìn cả món đồ và người mặc thế nào?",
+            "promise": "Làm chủ công việc khác làm tốt một công đoạn",
+            "occupational_domain": "Sửa/chỉnh trang phục Nha Trang",
+            "business_mechanism": "Dịch vụ sửa, thử bán đồ cũ rồi rút",
+            "perspective": "Ngôi hai Lan",
+            "time_span": "2022–2024, 15 tháng tiệm tới 12/2024"
+          },
+          "evidence_locators": [
+            "L7–47",
+            "L127–143",
+            "L337–373"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "31 tuổi, bảy năm công nhân may",
+            "capabilities": "May công đoạn, nghe máy, giữ đường",
+            "ambition": "Quyết cả chiếc áo, học dựng mẫu",
+            "vision": "Giữ đồ đáng dùng cho người mặc",
+            "motivation": "Bản sắc nghề, tự quyết và học hơn",
+            "observed_personality": "Tự hào công đã sửa; chần chừ giảm giá",
+            "worldview": "Đồ đẹp/tận dụng được sẽ có người muốn",
+            "blind_spots": "Thị hiếu/cỡ và công không được trả",
+            "personal_circumstances": "Lớp học hoãn, cần nơi thử đủ riêng tư",
+            "experience_gap": "May công đoạn khác fitting, dịch vụ khác tồn kho"
+          },
+          "evidence_locators": [
+            "L47–101",
+            "L207–247",
+            "L351–359"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Quần đẹp đứng nhưng không vừa ngồi",
+            "inciting_event": "Đến Sương sửa rồi muốn học",
+            "major_decisions": "Học ngoài giờ, mở tiệm, mua lô40, dọn lỗ, trial chỗ mới",
+            "responsibility_changes": "Nhận yêu cầu→định giá→chịu hàng chưa có người",
+            "turning_points": "Quần cắt theo lời; lô sửa trước không vừa; Vy chuyển online",
+            "main_conflict": "Muốn tạo cái mới nhưng giờ/cầu có hạn",
+            "escalation": "Tồn kho chiếm giờ và mất khách dịch vụ",
+            "consequences": "Lỗ lô, công mất, khách gần nơi khác, lớp học lại hoãn",
+            "recovery_or_deterioration": "Dừng mua, nhận đúng ca, thử địa điểm còn bất lợi",
+            "final_situation": "Giữ mong học, chưa chốt thuê/học, có áo hẹn sáng mai"
+          },
+          "evidence_locators": [
+            "L63–85",
+            "L199–283",
+            "L285–335",
+            "L337–373"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Kinh nghiệm người mặc trước người làm",
+            "story_engine": "Dịch vụ có người→sản phẩm tưởng tượng→trở lại nghề có chủ đích",
+            "knowledge_delivery": "Thử ngồi/giày, tháo, chọn zip, khách không mua",
+            "time_structure": "Chronological 8 chương",
+            "scene_summary_balance": "Cảnh chi tiết cơ thể, khoảng phân cúc, montage bán",
+            "chapter_progression": "Học→tiệm→giá→hàng tồn→cứu/bỏ→kênh→còn chừa",
+            "supporting_character_functions": "Sương có lịch, Vy có giá treo và kênh, khách không hứa quay lại",
+            "recurring_motifs": "Rèm/ghim/phần vải chừa",
+            "ending_strategy": "Financial recap rồi khát vọng học và hai tin chưa trả"
+          },
+          "evidence_locators": [
+            "L7–45",
+            "L93–97",
+            "L219–245",
+            "L337–373"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Giờ không thu tiền, tồn kho7 thu5 chưa công",
+            "market_pressure": "Shop đổi kênh, thích đồ chưa chắc mua",
+            "occupational_pressure": "Cắt khó đảo ngược, fitting không thể qua một ảnh",
+            "relationship_pressure": "Mentor không luôn có mặt, Vy không bỏ vốn",
+            "personal_stakes": "Học và quyền làm đẹp cả món đồ",
+            "opportunity_cost": "Giờ học/bán/khách mất",
+            "investment_reflection": "Draw78 không vốn40 hoàn về; còn vốn/quỹ/cọc"
+          },
+          "evidence_locators": [
+            "L153–191",
+            "L235–263",
+            "L343–359"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-005",
+      "work_id": "FLAGSHIP-005",
+      "title": "Chỗ trống trên chuyền",
+      "source": "projects/FLAGSHIP-005/final-script.md",
+      "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive manufacturing business journey",
+            "central_question": "Liên xây chuyền linh hoạt mà không lấp bằng mọi đơn thế nào?",
+            "promise": "Hiểu năng lực nhóm và giá khoảng trống",
+            "occupational_domain": "May–hoàn thiện gia công Hải Phòng",
+            "business_mechanism": "Phí gia công, khách giữ nguyên liệu; không bán lẻ áo",
+            "perspective": "Ngôi hai Liên",
+            "time_span": "2022–2024, hồi cố chín năm nghề, 30 tháng xưởng"
+          },
+          "evidence_locators": [
+            "L5–45",
+            "L85–109",
+            "L405–437"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "34 tuổi, thợ và hỗ trợ mẫu",
+            "capabilities": "Nghe máy, đọc mã quen, chia thao tác",
+            "ambition": "Nhóm nhỏ biết nhiều công đoạn, tự chịu sản phẩm",
+            "vision": "Lô vừa khó xếp chuyền lớn có chỗ làm tốt",
+            "motivation": "Quyền làm nghề và thời gian đời mình",
+            "observed_personality": "Tin tay nghề, thích kín lịch, khó buông kiểm",
+            "worldview": "Máy nhanh và đơn đều có vẻ là năng suất",
+            "blind_spots": "Mẫu cá nhân khác chuyền; vật liệu khác phá ước lượng",
+            "personal_circumstances": "Nhi có chuyến riêng, quỹ sống90 ngoài vốn300",
+            "experience_gap": "Cân công suất/thưởng/quyền dừng/cam kết khách"
+          },
+          "evidence_locators": [
+            "L17–45",
+            "L99–133",
+            "L149–171",
+            "L365–383"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Áo chưa tay giữa nhiều bán thành phẩm",
+            "inciting_event": "Nhìn cơ hội nhóm nhỏ đổi mã",
+            "major_decisions": "Trial, lập xưởng, thêm người/máy, nhận hai lô sát, đổi incentives",
+            "responsibility_changes": "Thợ→người định giá/giữ việc cho7 người",
+            "turning_points": "Vải mới và overlap, Hòa cảnh báo; nhóm phải học",
+            "main_conflict": "Năng suất cá nhân đối chọi throughput và quyền giữ lịch",
+            "escalation": "Rework→khách chuyển việc→lấp giá thấp→không giờ học",
+            "consequences": "Công/mối/đệm hao, không reset sau thu tiền",
+            "recovery_or_deterioration": "Trial đúng vật liệu/nhóm, nhận có giới hạn, phục hồi từng đợt",
+            "final_situation": "Counteroffer giữ chỗ, máy trống có chủ trả"
+          },
+          "evidence_locators": [
+            "L53–171",
+            "L175–309",
+            "L323–437"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Nghịch lý nhiều người nhanh mà áo chưa xong",
+            "story_engine": "Flow và incentive qua thay mã",
+            "knowledge_delivery": "Thử sản xuất nhóm, hàng dồn, quyền giữ hàng",
+            "time_structure": "Chronological 10 chương",
+            "scene_summary_balance": "Thoại/đoạn ngắn trong crisis, summary recovery",
+            "chapter_progression": "Mẫu→xưởng→đơn đều→lỗi→giữ người→học→trial→nghỉ→hợp đồng",
+            "supporting_character_functions": "Thu muốn thưởng; Hòa cần quyền; Dũng giữ linh hoạt; Nhi tự đặt vé",
+            "recurring_motifs": "Áo dở/chỗ trống/máy chưa bật",
+            "ending_strategy": "Đề nghị→recap→năng lực nhóm→counteroffer→callback"
+          },
+          "evidence_locators": [
+            "L9–25",
+            "L175–225",
+            "L273–309",
+            "L391–437"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Công trả trước AR; máy và đệm, không phải vải bán lẻ",
+            "market_pressure": "Mã/đơn/terms từ bên giao không chắc",
+            "occupational_pressure": "Vật liệu/mẫu/throughput/rework",
+            "relationship_pressure": "Thưởng xung đột quyền dừng, nghỉ cần người thay",
+            "personal_stakes": "Chuyến Nhi trì hoãn, đời chủ sau cửa xưởng",
+            "opportunity_cost": "Thu nhập cũ, giờ dạy và ngày sản lượng giảm",
+            "investment_reflection": "260 tiền công không hoàn vốn300; cash175 khác profit"
+          },
+          "evidence_locators": [
+            "L99–133",
+            "L273–309",
+            "L365–437"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-006",
+      "work_id": "FLAGSHIP-006",
+      "title": "Chuyến về",
+      "source": "projects/FLAGSHIP-006/final-script.md",
+      "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive transport business journey",
+            "central_question": "Làm lịch xe đáng tin cho khách nhỏ đáng giá gì?",
+            "promise": "Hiểu bán sẵn sàng chứ không chỉ bán tải",
+            "occupational_domain": "Vận tải khô B2B miền Bắc",
+            "business_mechanism": "Một xe và thuê hãng khác, cước dịch vụ toàn trách nhiệm",
+            "perspective": "Ngôi hai Quân",
+            "time_span": "Cuối2021 khảo sát, 2022–2023 công ty; hồi cố8 năm"
+          },
+          "evidence_locators": [
+            "L5–45",
+            "L87–109",
+            "L331–365"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "Điều phối tám năm trước làm chủ",
+            "capabilities": "Chọn xe/lịch, mạng lưới nghề",
+            "ambition": "Tuyến đều phục vụ cơ sở nhỏ, có thể thêm xe",
+            "vision": "Ghép hai chiều chia tiết kiệm và trả công tốt",
+            "motivation": "Tự chịu dịch vụ mình thiết kế",
+            "observed_personality": "Tin sơ đồ đẹp và không muốn xe rỗng",
+            "worldview": "Điều phối giỏi sẽ lấp được hai chiều",
+            "blind_spots": "Giờ kho, lịch dự phòng và availability không tự theo ý",
+            "personal_circumstances": "Lan giữ việc riêng; quỹ sống160 ngoài vốn480",
+            "experience_gap": "Đứng chủ nợ xe/giữ cam kết thay xử lý hộ"
+          },
+          "evidence_locators": [
+            "L23–45",
+            "L87–109",
+            "L167–209",
+            "L273–285"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Chủ cũ cho xe về rỗng",
+            "inciting_event": "Cơ sở nhỏ thiếu lịch đều",
+            "major_decisions": "Thử hãng trước mua, vay, nhận ghép, thuê dự phòng, trả cho giữ lịch",
+            "responsibility_changes": "Điều phối→chủ chịu mọi bên giao nhận",
+            "turning_points": "Kho giữ xe; hư kiện; xe sửa; đối tác hết xe",
+            "main_conflict": "Lấp tải đối chọi giữ buổi sáng đã bán",
+            "escalation": "Chuyến hiện tại lấy công suất tương lai",
+            "consequences": "Mất khách/chênh chi/quan hệ, vẫn nợ xe",
+            "recovery_or_deterioration": "Bán lịch/terms, mạng hãng có giới hạn, Thảo giúp",
+            "final_situation": "Cho Bình về; xe thứ hai chưa mua; khách bị từ chối còn nhu cầu"
+          },
+          "evidence_locators": [
+            "L49–163",
+            "L167–251",
+            "L253–365"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Quyết định chủ cũ khó hiểu",
+            "story_engine": "Không gian–thời gian và option capacity",
+            "knowledge_delivery": "Thử tuyến, hỏi kho, đối chiếu kiện, thương lượng",
+            "time_structure": "Chronological 9 chương",
+            "scene_summary_balance": "Cảnh chuyến bị giữ dài, mùa/khách nén",
+            "chapter_progression": "Trial→vốn→khớp→kẹt→dấu vết→sửa→bán lịch→quyết",
+            "supporting_character_functions": "Bình muốn về đều; Trang chịu khách mình; Dũng có lịch; Lan không làm miễn phí",
+            "recurring_motifs": "Sơ đồ thiếu giờ/xe rỗng",
+            "ending_strategy": "Quyết callback→recap→tương lai chưa ký→người khác chờ"
+          },
+          "evidence_locators": [
+            "L9–21",
+            "L167–209",
+            "L261–321",
+            "L331–365"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Vay xe, dầu trước cước, duty cố định",
+            "market_pressure": "Dầu/khách/kho không do Quân đặt",
+            "occupational_pressure": "Thể tích, thứ tự dỡ, thời gian lái/đợi, dự phòng",
+            "relationship_pressure": "Cam kết Bình/Trang/Lan không cùng tối ưu",
+            "personal_stakes": "Thời gian vợ, quỹ bù sống",
+            "opportunity_cost": "Mất cước về để giữ sáng mai; lương cũ",
+            "investment_reflection": "Draw252, vốn480, cash/AR/debt không cộng thành lời"
+          },
+          "evidence_locators": [
+            "L97–163",
+            "L253–305",
+            "L343–365"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "FLAGSHIP-007",
+      "work_id": "FLAGSHIP-007",
+      "title": "Mùa chưa bán",
+      "source": "projects/FLAGSHIP-007/final-script.md",
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive agricultural business/life journey",
+            "central_question": "Sau một vụ tốt, sống qua nhiều mùa bằng gì?",
+            "promise": "Trải nghiệm quyền quyết trên đất thuê và đầu ra có hạn",
+            "occupational_domain": "Rau ngoài trời Đơn Dương",
+            "business_mechanism": "Trồng tự bán, đầu mối và phần hợp đồng theo chuẩn",
+            "perspective": "Ngôi hai Minh",
+            "time_span": "01/2023–05/2025, hồi cố bảy năm nghề"
+          },
+          "evidence_locators": [
+            "L5–45",
+            "L71–103",
+            "L401–439"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "31 tuổi, vườn ươm/đội rau bảy năm",
+            "capabilities": "Nhìn rễ, nước, tổ chức mùa/nhân công",
+            "ambition": "Vườn của mình nuôi dài hạn, quyết cả cây lẫn giá",
+            "vision": "Đồng đều và năng suất tăng quyền thương lượng",
+            "motivation": "Quyền thử/can thiệp toàn vườn",
+            "observed_personality": "Tự hào lô đẹp, chờ giá, biết vẫn đổi cây thuận tiện",
+            "worldview": "Giỏi trồng đủ để bớt chịu giá",
+            "blind_spots": "Sản lượng bán được, correlated crops, đất thuê không vô hạn",
+            "personal_circumstances": "Nhung có career/quỹ riêng; quỹ sống bị góp thêm",
+            "experience_gap": "Khâu gom/phân hạng/khách, rủi ro nhiều mùa"
+          },
+          "evidence_locators": [
+            "L15–45",
+            "L167–193",
+            "L303–329"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Cây giống có ngày phải nhận",
+            "inciting_event": "Muốn tự quyết giống và việc bán",
+            "major_decisions": "Thuê, trồng, mở rộng, chờ giá, tự bán, góp thêm/trả đất, thử hợp đồng",
+            "responsibility_changes": "Thợ→chủ thuê đất→người chia rủi ro kênh",
+            "turning_points": "Giá giảm cùng mùa; mất saleable yield; đất yếu; nhận theo chuẩn",
+            "main_conflict": "Sinh học/giá/thị trường không cùng lịch chủ",
+            "escalation": "Mở rộng khóa tiền và mùa, giải pháp bán lẻ lấy công chăm",
+            "consequences": "Lỗ/vốn thêm/công cải tạo bỏ lại/quỹ sống16",
+            "recovery_or_deterioration": "Thu hẹp, đổi họ cây, phân kỳ/kênh; chưa hồi hết",
+            "final_situation": "Gia hạn chưa rõ, khay cây vẫn lớn và cơ hội có thể bỏ"
+          },
+          "evidence_locators": [
+            "L57–193",
+            "L197–343",
+            "L347–439"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "Nguồn cây hỏi ngày, chưa ai hỏi khách",
+            "story_engine": "Biologic clock + correlated market + lease horizon",
+            "knowledge_delivery": "Phân hạng/thu/trì hoãn/tự giao/đổi cây",
+            "time_structure": "Chronological9 chương; C8 lùi tới10/2024 để giải ô thử",
+            "scene_summary_balance": "Chờ giá kéo dài, phục hồi nhiều lứa nén",
+            "chapter_progression": "Đất→cân→đồng loạt→chờ→bán→đất yếu→hẹn→gia hạn",
+            "supporting_character_functions": "Vân không chờ; Bảy có hàng khác; Huyền có chuẩn; Nhung thăng tiến; Liên có gia đình",
+            "recurring_motifs": "Rễ/đất trống/cây đẹp",
+            "ending_strategy": "Thuê→recap→Nhung cầm lái→dạy người mới→cây vượt bầu"
+          },
+          "evidence_locators": [
+            "L9–23",
+            "L175–247",
+            "L347–397",
+            "L401–439"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Vòng cây dài, góp thêm20, vốn260",
+            "market_pressure": "Nhiều vườn cùng bán, giá/chuẩn không do chủ chọn",
+            "occupational_pressure": "Cỡ hàng, tuổi cây, nước/đất/họ cây, lao động theo vụ",
+            "relationship_pressure": "Vợ giữ ranh quỹ, nhóm công không đứng chờ",
+            "personal_stakes": "Quỹ riêng/thay nơi ở/làm nghề trên đất người khác",
+            "opportunity_cost": "Chờ giá mất lượng bán, giữ hợp đồng bỏ upside",
+            "investment_reflection": "Doanh thu gần tỷ khác draw110/cash99/giá trị tài sản"
+          },
+          "evidence_locators": [
+            "L91–103",
+            "L303–339",
+            "L381–439"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    },
+    {
+      "id": "GOLD-REFERENCE-001",
+      "work_id": "GOLD-REFERENCE-001",
+      "title": "Kinh Tế của Quán Phở — Chuyện Lợi",
+      "source": "KinhTeQuanPho.Script.csv",
+      "sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af",
+      "status": "INTERPRETATION_OF_SCRIPT",
+      "groups": {
+        "identity": {
+          "fields": {
+            "genre": "Immersive business journey theo transcript",
+            "central_question": "Biết lượng hàng của quán có đủ để tự sống bằng một quán không?",
+            "promise": "Theo nghề giao hàng tới người vận hành và xét lại thu nhập",
+            "occupational_domain": "Phở, Hà Nội trong lời kể",
+            "business_mechanism": "Nguyên liệu–bát bán–chi cố định–công mẹ/con",
+            "perspective": "Ngôi hai không đặt tên",
+            "time_span": "Sáu năm giao hàng hồi cố,13 tháng vận hành trong phần tổng kết"
+          },
+          "evidence_locators": [
+            "CSV2–36 @00:00:02.520–00:01:21.560",
+            "CSV729–769 @00:26:37.389–00:28:11.709"
+          ]
+        },
+        "protagonist": {
+          "fields": {
+            "initial_position": "Người giao hàng sạp thịt, chưa biết nấu",
+            "capabilities": "Biết lượng giao và công nợ từng quán",
+            "ambition": "Tự đứng quán với lợi thế quan sát",
+            "vision": "Quán có cơ hội nếu hiểu lượng bán và vận hành",
+            "motivation": "Đổi vị thế từ giao sang chủ",
+            "observed_personality": "Quan sát số lâu dài, không vay ngân hàng, tự cược tiền mẹ/con",
+            "worldview": "Dữ liệu lượng hàng giúp thấy cơ hội",
+            "blind_spots": "Biết đầu vào chưa đủ tay nghề/nghĩa vụ/đời sống chủ",
+            "personal_circumstances": "Mẹ nghỉ công nhân cùng góp vốn và làm",
+            "experience_gap": "Người quan sát công nợ thành người xin hạn"
+          },
+          "evidence_locators": [
+            "CSV2–36 @00:00:02.520–00:01:21.560",
+            "CSV101–173 @00:03:37.972–00:06:13.135"
+          ]
+        },
+        "journey": {
+          "fields": {
+            "initial_situation": "Giao xương và thấy quán tăng/giảm",
+            "inciting_event": "Cơ hội từ quán và khảo sát lại",
+            "major_decisions": "Huy động mẹ, nhận tài sản/thuê, học nghề, thích nghi giá/kênh, trả công mẹ",
+            "responsibility_changes": "Giao hàng→đầu tư→chủ cùng lao động gia đình",
+            "turning_points": "Sai mẻ thử, nghĩa vụ mở cửa, công nợ, mất chỗ/biến mùa",
+            "main_conflict": "Lượng bán đối diện chi phí/công/nhu cầu ngoài quyền",
+            "escalation": "Thiếu trước mở, áp lực sau thành quả, luật/khách/chi phí",
+            "consequences": "Công mẹ chưa trả, vốn chưa hoàn, thuê tăng tương lai",
+            "recovery_or_deterioration": "Quán hoạt động qua mùa, không chắc thu nhập chủ",
+            "final_situation": "Trả công mẹ, ghi tiền và tiếp tục ngày bán"
+          },
+          "evidence_locators": [
+            "CSV65–100 @00:02:22.292–00:03:40.612",
+            "CSV174–330 @00:06:10.695–00:11:53.738",
+            "CSV410–428 @00:14:45.541–00:15:31.021",
+            "CSV650–769 @00:23:42.666–00:28:11.709"
+          ]
+        },
+        "mechanics": {
+          "fields": {
+            "opening_strategy": "2 giờ sáng trong việc đang làm",
+            "story_engine": "Chuyển vị thế và nhiều cơ chế môi trường",
+            "knowledge_delivery": "Quan sát lượng, thử nghề, giấy tờ, đổi giá và lượng",
+            "time_structure": "Chặng theo nghề/đầu tư/vận hành",
+            "scene_summary_balance": "Đan cảnh và giải thích trực tiếp khá nhiều",
+            "chapter_progression": "Kiến thức cũ quay lại thành giới hạn mới",
+            "supporting_character_functions": "Mẹ vừa vốn vừa lao động; supplier giữ terms; khách chọn",
+            "recurring_motifs": "Cân xương/sổ lượng và nợ",
+            "ending_strategy": "So công/vốn/lương thay thế rồi quyết định đã làm, tương lai còn chi phí"
+          },
+          "evidence_locators": [
+            "CSV2–36 @00:00:02.520–00:01:21.560",
+            "CSV214–330 @00:07:41.655–00:11:53.738",
+            "CSV729–769 @00:26:37.389–00:28:11.709"
+          ]
+        },
+        "dimensions": {
+          "fields": {
+            "financial_pressure": "Vốn mẹ/con, chi trước mở, công nợ",
+            "market_pressure": "Mùa/giá/khách đổi kênh",
+            "occupational_pressure": "Chưa nấu biết→mẻ thử→vận hành",
+            "relationship_pressure": "Lao động mẹ không miễn phí",
+            "personal_stakes": "Tiền mẹ và13 tháng lao động",
+            "opportunity_cost": "Lương giao hàng so thu nhập hai người",
+            "investment_reflection": "Nguồn đưa phép tính cuối; audit chỉ phân tích chức năng, không xác minh số"
+          },
+          "evidence_locators": [
+            "CSV101–173 @00:03:37.972–00:06:13.135",
+            "CSV410–428 @00:14:45.541–00:15:31.021",
+            "CSV614–631 @00:22:24.585–00:23:05.586",
+            "CSV729–769 @00:26:37.389–00:28:11.709"
+          ]
+        }
+      },
+      "limitations": "Không chẩn đoán tâm lý, suy audience effect hoặc xác minh factual claims ngành. Động cơ/CNQ là diễn giải hành động, không mọi câu đều là lời tự nhận của nhân vật."
+    }
+  ]
+}

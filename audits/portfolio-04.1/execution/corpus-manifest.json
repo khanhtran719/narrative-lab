@@ -1,0 +1,86 @@
+{
+  "baseline": "a415b83281457e4efbaa35e8a5bc5cd9f05cedaa",
+  "scope": "Nine internal versions, eight works, plus one gold reference. Audit-only; defaults in foundation brief.json are unused writing-schema metadata. No writing gates claimed.",
+  "scripts": [
+    {
+      "id": "FLAGSHIP-001",
+      "work_id": "FLAGSHIP-001",
+      "path": "projects/FLAGSHIP-001/final-script.md",
+      "sha256": "2137f72ffaf7c471c1d64ec992de646eba66013f749c781f325832a262a6b018",
+      "lines": 165,
+      "bytes": 23198
+    },
+    {
+      "id": "FLAGSHIP-002",
+      "work_id": "FLAGSHIP-002",
+      "path": "projects/FLAGSHIP-002/final-script.md",
+      "sha256": "142be52bd53d89aa618ab9e542a94e4c5868ed0b1c7fb2960058a58d64fe6eff",
+      "lines": 147,
+      "bytes": 21960
+    },
+    {
+      "id": "FLAGSHIP-003",
+      "work_id": "FLAGSHIP-003",
+      "path": "projects/FLAGSHIP-003/final-script.md",
+      "sha256": "8b6000734bdfb170d7b927062850fb90880829798349904d452460805b7133fa",
+      "lines": 121,
+      "bytes": 31396
+    },
+    {
+      "id": "FLAGSHIP-003-V2",
+      "work_id": "FLAGSHIP-003",
+      "path": "projects/FLAGSHIP-003-V2/final-script.md",
+      "sha256": "e1033f609c3cbaa8776837a4e2b2b2df0152554c8d4c5054594d18bde1455aa6",
+      "lines": 175,
+      "bytes": 41198
+    },
+    {
+      "id": "FLAGSHIP-004",
+      "work_id": "FLAGSHIP-004",
+      "path": "projects/FLAGSHIP-004/final-script.md",
+      "sha256": "4dee1a3785e42977195cc01afc273f540dcc04b41756f636e15ada251ac0915d",
+      "lines": 305,
+      "bytes": 41726
+    },
+    {
+      "id": "PILOT-003-01",
+      "work_id": "PILOT-003-01",
+      "path": "projects/PILOT-003-01/final-script.md",
+      "sha256": "90371d89f7120c485462c135ac45a7e2412cb30bdc7bd29c0415011418570c16",
+      "lines": 373,
+      "bytes": 39635
+    },
+    {
+      "id": "FLAGSHIP-005",
+      "work_id": "FLAGSHIP-005",
+      "path": "projects/FLAGSHIP-005/final-script.md",
+      "sha256": "29cd78a9699cb994a25f3044e29420561a0ca6eb542743cc8208042561e66060",
+      "lines": 437,
+      "bytes": 39683
+    },
+    {
+      "id": "FLAGSHIP-006",
+      "work_id": "FLAGSHIP-006",
+      "path": "projects/FLAGSHIP-006/final-script.md",
+      "sha256": "caa9a8129989774094d7d293e186c2912ecf42b9be8e426354eee5b4e86523e4",
+      "lines": 365,
+      "bytes": 40096
+    },
+    {
+      "id": "FLAGSHIP-007",
+      "work_id": "FLAGSHIP-007",
+      "path": "projects/FLAGSHIP-007/final-script.md",
+      "sha256": "78f7670472988b55d05fcd3f6526e2f49cb980e4672975827551587163e5d984",
+      "lines": 439,
+      "bytes": 39791
+    }
+  ],
+  "gold": {
+    "id": "GOLD-REFERENCE-001",
+    "rights": "local read only; no raw redistribution",
+    "path": "KinhTeQuanPho.Script.csv",
+    "sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af",
+    "lines": 770,
+    "bytes": 65216
+  }
+}
