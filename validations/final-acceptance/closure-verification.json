@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Saigon",
+  "baseline": "d74f63ea5c00f760d87d483c30625b0906a0be11",
+  "head_before_handover_commit": "f7246c6d44244826c622e774567df9cfcc5d93fa",
+  "status": "PASS",
+  "scope": "Final acceptance docs/evidence only; independent report is frozen raw output; no runtime or literary revalidation claimed",
+  "protected_files": 801,
+  "protected_mismatches": [],
+  "global_fingerprints_unchanged": {
+    "config.toml": true,
+    "AGENTS.md": true
+  },
+  "changed_paths": [
+    "docs/final-system-acceptance.md",
+    "docs/known-limitations.md",
+    "docs/maintenance-guide.md",
+    "docs/system-overview.md",
+    "docs/user-guide.md",
+    "validations/final-acceptance/acceptance-matrix.md",
+    "validations/final-acceptance/baseline-manifest.json",
+    "validations/final-acceptance/brief-v2.json",
+    "validations/final-acceptance/brief.json",
+    "validations/final-acceptance/closure-verification.json",
+    "validations/final-acceptance/independent-review.md",
+    "validations/final-acceptance/project-state.json",
+    "validations/final-acceptance/repository-inspection.json",
+    "validations/final-acceptance/review-acceptance.json",
+    "validations/final-acceptance/review-execution.json",
+    "validations/final-acceptance/review-input.md",
+    "validations/final-acceptance/review-packet.json",
+    "validations/final-acceptance/verification-results.json"
+  ],
+  "outside_allowlist": [],
+  "new_json_errors": [],
+  "navigation_links_checked": 108,
+  "navigation_link_errors": [],
+  "new_navigation_whitespace_errors": [],
+  "baseline_states": [
+    {
+      "path": "audits/portfolio-04.1/execution/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PENDING",
+        "G2": "PENDING",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-005/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-006/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-007/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-008/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-009/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-010/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "projects/PILOT-003-01/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "path": "validations/phase-04/project-state.json",
+      "errors": [],
+      "gates": {
+        "G1": "PENDING",
+        "G2": "PENDING",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      }
+    }
+  ],
+  "acceptance_state": {
+    "errors": [],
+    "tasks": {
+      "acceptance-review-1": "COMPLETE"
+    },
+    "budget": {
+      "limit_seconds": 1800,
+      "reserved_seconds": 450
+    },
+    "gates": {
+      "G1": "PENDING",
+      "G2": "PENDING",
+      "G3": "PENDING",
+      "G4": "PENDING",
+      "G5": "PENDING"
+    },
+    "scope": "Non-writing audit state; writing gates intentionally PENDING"
+  },
+  "review_input_unchanged": true,
+  "changed_after_independent_review": [
+    {
+      "path": "docs/final-system-acceptance.md",
+      "reviewed_sha256": "8fe9e4b9d5a61b51adf301115b746cb0a06c39750aa581d6783a789d0a98a379",
+      "current_sha256": "1c536ff157dadc0feb9ddf96296b423197cde225e69c03a7e90d941e4dcf8430"
+    },
+    {
+      "path": "docs/system-overview.md",
+      "reviewed_sha256": "72e9dbca6a0da6c7776a383d917d119a3ddaced036e23b268f5325f1486d08c7",
+      "current_sha256": "0c7d75c42fc65aa1a5265adf514df13cec7f42edccd9f612177e9227d6a17d53"
+    }
+  ],
+  "new_artifact_sha256": {
+    "docs/final-system-acceptance.md": "1c536ff157dadc0feb9ddf96296b423197cde225e69c03a7e90d941e4dcf8430",
+    "docs/known-limitations.md": "9092bce9128741bc140bc91d96feb4cb5822f39e31cdc987a0f8b8e45ee36f3b",
+    "docs/maintenance-guide.md": "be8117c2267a0f4f195741bbace63207a9368afc14e5fdd710ddcdbf5981b9b6",
+    "docs/system-overview.md": "0c7d75c42fc65aa1a5265adf514df13cec7f42edccd9f612177e9227d6a17d53",
+    "docs/user-guide.md": "9f78dd4f7a6d9a7bb6f75209736cb004da737ad844ede9e193d42066a8deb899",
+    "validations/final-acceptance/acceptance-matrix.md": "2ff4a3b6da004b422e326f0b153130f7de691ab90937731f4a541736ce1c3be4",
+    "validations/final-acceptance/baseline-manifest.json": "b0890d1da276d8a33d361fff7b897afe8390a86a89f9c5c694e90e0d0abcc1f7",
+    "validations/final-acceptance/brief-v2.json": "c1dc5ec863e0ed2be364c2b67ea3debe5e62a2826af51ab5388a05852ba1849f",
+    "validations/final-acceptance/brief.json": "b93fccaddec4cdadb3ffa28b6bd51f1a626f62ab1bfaeb43908e08bffc6b2303",
+    "validations/final-acceptance/independent-review.md": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64",
+    "validations/final-acceptance/project-state.json": "7cda4bdc3260557b4b2f3f133b3f83cd1586f2e0b58a4084d4340f144e89b608",
+    "validations/final-acceptance/repository-inspection.json": "f522e7dba389741f7cae7e039531d805572f7ba842df831c8bffba2a4368d794",
+    "validations/final-acceptance/review-acceptance.json": "d9b7ac8d2f0cc5944567aba6eaaa510e61c8a2c8859d701f29663266c56ffef4",
+    "validations/final-acceptance/review-execution.json": "9c67804af561d7de044307e2a2da74b5cf4871b38184d67dad7f3184cc895f6e",
+    "validations/final-acceptance/review-input.md": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe",
+    "validations/final-acceptance/review-packet.json": "9d251f92308dfac4539079ee8e26f3e419d5c0bb94247f9844d0d86ee734a9aa",
+    "validations/final-acceptance/verification-results.json": "378654661455ba2fe3d61e45144b827602dd6b02cb27eb8c81788d362ebcf173"
+  },
+  "critical_check_failures": [],
+  "git_whitespace_check": {
+    "full_command": [
+      "git",
+      "diff",
+      "--check",
+      "d74f63ea5c00f760d87d483c30625b0906a0be11"
+    ],
+    "full_exit_code": 2,
+    "full_output": "validations/final-acceptance/review-input.md:625: trailing whitespace.\n+45: \nvalidations/final-acceptance/review-input.md:626: trailing whitespace.\n+46: \nvalidations/final-acceptance/review-input.md:636: trailing whitespace.\n+108: \nvalidations/final-acceptance/review-input.md:637: trailing whitespace.\n+109: \nvalidations/final-acceptance/review-input.md:651: trailing whitespace.\n+123: \nvalidations/final-acceptance/review-input.md:652: trailing whitespace.\n+124: \nvalidations/final-acceptance/review-input.md:660: trailing whitespace.\n+148: \nvalidations/final-acceptance/review-input.md:661: trailing whitespace.\n+149: \nvalidations/final-acceptance/review-input.md:698: trailing whitespace.\n+186: \nvalidations/final-acceptance/review-input.md:699: trailing whitespace.\n+187: \nvalidations/final-acceptance/review-input.md:727: trailing whitespace.\n+268: \nvalidations/final-acceptance/review-input.md:728: trailing whitespace.\n+269: \nvalidations/final-acceptance/review-input.md:736: trailing whitespace.\n+277: \nvalidations/final-acceptance/review-input.md:737: trailing whitespace.\n+278: \nvalidations/final-acceptance/review-input.md:754: trailing whitespace.\n+295: \nvalidations/final-acceptance/review-input.md:755: trailing whitespace.\n+296: \nvalidations/final-acceptance/review-input.md:761: trailing whitespace.\n+302: \nvalidations/final-acceptance/review-input.md:762: trailing whitespace.\n+303: \nvalidations/final-acceptance/review-input.md:769: trailing whitespace.\n+310: \nvalidations/final-acceptance/review-input.md:770: trailing whitespace.\n+311: \nvalidations/final-acceptance/review-input.md:776: trailing whitespace.\n+317: \nvalidations/final-acceptance/review-input.md:777: trailing whitespace.\n+318: \nvalidations/final-acceptance/review-input.md:802: trailing whitespace.\n+343: \nvalidations/final-acceptance/review-input.md:803: trailing whitespace.\n+344: \nvalidations/final-acceptance/review-input.md:814: trailing whitespace.\n+475: \nvalidations/final-acceptance/review-input.md:815: trailing whitespace.\n+476: \nvalidations/final-acceptance/review-input.md:824: trailing whitespace.\n+485: \nvalidations/final-acceptance/review-input.md:825: trailing whitespace.\n+486: \nvalidations/final-acceptance/review-input.md:834: trailing whitespace.\n+495: \nvalidations/final-acceptance/review-input.md:835: trailing whitespace.\n+496: \nvalidations/final-acceptance/review-input.md:886: trailing whitespace.\n+547: \nvalidations/final-acceptance/review-input.md:887: trailing whitespace.\n+548: \nvalidations/final-acceptance/review-input.md:935: trailing whitespace.\n+700: \nvalidations/final-acceptance/review-input.md:936: trailing whitespace.\n+701: \nvalidations/final-acceptance/review-input.md:942: trailing whitespace.\n+707: \nvalidations/final-acceptance/review-input.md:943: trailing whitespace.\n+708: \nvalidations/final-acceptance/review-input.md:952: trailing whitespace.\n+717: \nvalidations/final-acceptance/review-input.md:953: trailing whitespace.\n+718: \nvalidations/final-acceptance/review-input.md:966: trailing whitespace.\n+731: \nvalidations/final-acceptance/review-input.md:967: trailing whitespace.\n+732: \nvalidations/final-acceptance/review-input.md:972: trailing whitespace.\n+737: \nvalidations/final-acceptance/review-input.md:973: trailing whitespace.\n+738: \nvalidations/final-acceptance/review-input.md:995: trailing whitespace.\n+760: \nvalidations/final-acceptance/review-input.md:996: trailing whitespace.\n+761: \nvalidations/final-acceptance/review-input.md:1022: trailing whitespace.\n+787: \nvalidations/final-acceptance/review-input.md:1023: trailing whitespace.\n+788: \nvalidations/final-acceptance/review-input.md:1040: trailing whitespace.\n+41: \nvalidations/final-acceptance/review-input.md:1046: trailing whitespace.\n+47: \nvalidations/final-acceptance/review-input.md:1051: trailing whitespace.\n+52: \nvalidations/final-acceptance/review-input.md:1056: trailing whitespace.\n+57: \nvalidations/final-acceptance/review-input.md:1064: trailing whitespace.\n+65: \nvalidations/final-acceptance/review-input.md:1072: trailing whitespace.\n+73: \nvalidations/final-acceptance/review-input.md:1076: trailing whitespace.\n+77: \nvalidations/final-acceptance/review-input.md:1083: trailing whitespace.\n+84: \nvalidations/final-acceptance/review-input.md:1093: trailing whitespace.\n+94: \nvalidations/final-acceptance/review-input.md:1111: trailing whitespace.\n+141: \nvalidations/final-acceptance/review-input.md:1115: trailing whitespace.\n+145: \nvalidations/final-acceptance/review-input.md:1130: trailing whitespace.\n+160: \nvalidations/final-acceptance/review-input.md:1151: trailing whitespace.\n+207: \nvalidations/final-acceptance/review-input.md:1159: trailing whitespace.\n+215: \nvalidations/final-acceptance/review-input.md:1166: trailing whitespace.\n+222: \nvalidations/final-acceptance/review-input.md:1170: trailing whitespace.\n+226: \nvalidations/final-acceptance/review-input.md:1188: trailing whitespace.\n+244: \nvalidations/final-acceptance/review-input.md:1197: trailing whitespace.\n+253: \nvalidations/final-acceptance/review-input.md:1211: trailing whitespace.\n+267: \nvalidations/final-acceptance/review-input.md:1212: trailing whitespace.\n+268: \n",
+    "frozen_packet_numbered_blank_lines": [
+      {
+        "line": 625,
+        "content": "45: "
+      },
+      {
+        "line": 626,
+        "content": "46: "
+      },
+      {
+        "line": 636,
+        "content": "108: "
+      },
+      {
+        "line": 637,
+        "content": "109: "
+      },
+      {
+        "line": 651,
+        "content": "123: "
+      },
+      {
+        "line": 652,
+        "content": "124: "
+      },
+      {
+        "line": 660,
+        "content": "148: "
+      },
+      {
+        "line": 661,
+        "content": "149: "
+      },
+      {
+        "line": 698,
+        "content": "186: "
+      },
+      {
+        "line": 699,
+        "content": "187: "
+      },
+      {
+        "line": 727,
+        "content": "268: "
+      },
+      {
+        "line": 728,
+        "content": "269: "
+      },
+      {
+        "line": 736,
+        "content": "277: "
+      },
+      {
+        "line": 737,
+        "content": "278: "
+      },
+      {
+        "line": 754,
+        "content": "295: "
+      },
+      {
+        "line": 755,
+        "content": "296: "
+      },
+      {
+        "line": 761,
+        "content": "302: "
+      },
+      {
+        "line": 762,
+        "content": "303: "
+      },
+      {
+        "line": 769,
+        "content": "310: "
+      },
+      {
+        "line": 770,
+        "content": "311: "
+      },
+      {
+        "line": 776,
+        "content": "317: "
+      },
+      {
+        "line": 777,
+        "content": "318: "
+      },
+      {
+        "line": 802,
+        "content": "343: "
+      },
+      {
+        "line": 803,
+        "content": "344: "
+      },
+      {
+        "line": 814,
+        "content": "475: "
+      },
+      {
+        "line": 815,
+        "content": "476: "
+      },
+      {
+        "line": 824,
+        "content": "485: "
+      },
+      {
+        "line": 825,
+        "content": "486: "
+      },
+      {
+        "line": 834,
+        "content": "495: "
+      },
+      {
+        "line": 835,
+        "content": "496: "
+      },
+      {
+        "line": 886,
+        "content": "547: "
+      },
+      {
+        "line": 887,
+        "content": "548: "
+      },
+      {
+        "line": 935,
+        "content": "700: "
+      },
+      {
+        "line": 936,
+        "content": "701: "
+      },
+      {
+        "line": 942,
+        "content": "707: "
+      },
+      {
+        "line": 943,
+        "content": "708: "
+      },
+      {
+        "line": 952,
+        "content": "717: "
+      },
+      {
+        "line": 953,
+        "content": "718: "
+      },
+      {
+        "line": 966,
+        "content": "731: "
+      },
+      {
+        "line": 967,
+        "content": "732: "
+      },
+      {
+        "line": 972,
+        "content": "737: "
+      },
+      {
+        "line": 973,
+        "content": "738: "
+      },
+      {
+        "line": 995,
+        "content": "760: "
+      },
+      {
+        "line": 996,
+        "content": "761: "
+      },
+      {
+        "line": 1022,
+        "content": "787: "
+      },
+      {
+        "line": 1023,
+        "content": "788: "
+      },
+      {
+        "line": 1040,
+        "content": "41: "
+      },
+      {
+        "line": 1046,
+        "content": "47: "
+      },
+      {
+        "line": 1051,
+        "content": "52: "
+      },
+      {
+        "line": 1056,
+        "content": "57: "
+      },
+      {
+        "line": 1064,
+        "content": "65: "
+      },
+      {
+        "line": 1072,
+        "content": "73: "
+      },
+      {
+        "line": 1076,
+        "content": "77: "
+      },
+      {
+        "line": 1083,
+        "content": "84: "
+      },
+      {
+        "line": 1093,
+        "content": "94: "
+      },
+      {
+        "line": 1111,
+        "content": "141: "
+      },
+      {
+        "line": 1115,
+        "content": "145: "
+      },
+      {
+        "line": 1130,
+        "content": "160: "
+      },
+      {
+        "line": 1151,
+        "content": "207: "
+      },
+      {
+        "line": 1159,
+        "content": "215: "
+      },
+      {
+        "line": 1166,
+        "content": "222: "
+      },
+      {
+        "line": 1170,
+        "content": "226: "
+      },
+      {
+        "line": 1188,
+        "content": "244: "
+      },
+      {
+        "line": 1197,
+        "content": "253: "
+      },
+      {
+        "line": 1211,
+        "content": "267: "
+      },
+      {
+        "line": 1212,
+        "content": "268: "
+      }
+    ],
+    "only_numbered_blank_lines": true,
+    "scoped_command": [
+      "git",
+      "diff",
+      "--check",
+      "d74f63ea5c00f760d87d483c30625b0906a0be11",
+      "--",
+      ".",
+      ":!validations/final-acceptance/review-input.md"
+    ],
+    "scoped_exit_code": 0,
+    "scoped_output": "",
+    "disposition": "Preserve exact reviewed packet bytes; accepted snapshot whitespace exception, not full diff PASS"
+  },
+  "command": "python3 /private/tmp/narrative-acceptance-final-check.py",
+  "checker_source": "from pathlib import Path\nimport json,hashlib,subprocess,re,sys\nR=Path('/Users/trankhanh/MyFolder/narrative-lab');P=R/'validations/final-acceptance';sys.path.insert(0,str(R));from studio import foundation as f\nsha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()\nm=json.loads((P/'baseline-manifest.json').read_text()); baseline=m['baseline']\nprotected=[p for p,h in m['protected_files'].items() if not (R/p).is_file() or sha(R/p)!=h]\nglobal_check={str(Path(p).name):sha(Path(p))==h for p,h in m['global_config_sha256'].items()}\nchanged=subprocess.check_output(['git','diff','--name-only',baseline],cwd=R,text=True).splitlines()+subprocess.check_output(['git','ls-files','--others','--exclude-standard'],cwd=R,text=True).splitlines();changed=sorted(set(changed))\nallowed=m['allowed_new_paths']; outside=[p for p in changed if not any(p==a or (a.endswith('/') and p.startswith(a)) for a in allowed)]\nnewfiles=[R/p for p in changed if (R/p).is_file()]; json_errors=[]\nfor p in newfiles:\n if p.suffix=='.json':\n  try: json.loads(p.read_text())\n  except ValueError as e: json_errors.append({'file':str(p.relative_to(R)),'error':str(e)})\nnav=[R/'docs'/n for n in ['final-system-acceptance.md','system-overview.md','user-guide.md','maintenance-guide.md','known-limitations.md']]+[P/'acceptance-matrix.md']\nlinks=[];bad=[];white=[]\nfor p in nav:\n for i,line in enumerate(p.read_text().splitlines(),1):\n  if line.rstrip()!=line:white.append({'file':str(p.relative_to(R)),'line':i})\n for t in re.findall(r'\\]\\(([^)]+)\\)',p.read_text()):\n  if '://' in t or t.startswith('#'):continue\n  path=t.split('#')[0]; path=re.sub(r':\\d+$','',path);q=(p.parent/path).resolve();ok=q.is_file() or (q==P/'closure-verification.json' and '--write' in sys.argv)\n  if ok and '#' in t:\n   anchor=t.split('#',1)[1];headings=[re.sub(r'[^\\w\\- ]','',l.lstrip('#').strip().lower()).replace(' ','-') for l in q.read_text().splitlines() if l.startswith('#')];ok=anchor in headings\n  links.append({'file':str(p.relative_to(R)),'target':t,'pass':ok})\n  if not ok:bad.append(links[-1])\nstates=[]\nfor rel in m['protected_files']:\n if rel.endswith('/project-state.json'):\n  root=(R/rel).parent;s=f.load(root);states.append({'path':rel,'errors':f.validate(s,root),'gates':f.gates(s,root)})\ns=f.load(P);acceptance_state={'errors':f.validate(s,P),'tasks':{k:v['status'] for k,v in s['tasks'].items()},'budget':s['budget'],'gates':f.gates(s,P),'scope':'Non-writing audit state; writing gates intentionally PENDING'}\npacket=json.loads((P/'review-packet.json').read_text());review_snapshot_ok=sha(P/'review-input.md')==packet['packet_sha256']; changed_since_review=[]\nfor x in packet['sources']:\n if sha(R/x['path'])!=x['sha256']: changed_since_review.append({'path':x['path'],'reviewed_sha256':x['sha256'],'current_sha256':sha(R/x['path'])})\ndiffcheck=subprocess.run(['git','diff','--check',baseline],cwd=R,text=True,capture_output=True)\npacket_whitespace=[{'line':i,'content':l} for i,l in enumerate((P/'review-input.md').read_text().splitlines(),1) if l.rstrip()!=l]\nonly_numbered_blanks=all(re.fullmatch(r'\\d+: ',x['content']) for x in packet_whitespace)\nscoped_diffcheck=subprocess.run(['git','diff','--check',baseline,'--','.',':!validations/final-acceptance/review-input.md'],cwd=R,text=True,capture_output=True)\nwhitespace_record={'full_command':['git','diff','--check',baseline],'full_exit_code':diffcheck.returncode,'full_output':diffcheck.stdout+diffcheck.stderr,'frozen_packet_numbered_blank_lines':packet_whitespace,'only_numbered_blank_lines':only_numbered_blanks,'scoped_command':['git','diff','--check',baseline,'--','.',':!validations/final-acceptance/review-input.md'],'scoped_exit_code':scoped_diffcheck.returncode,'scoped_output':scoped_diffcheck.stdout+scoped_diffcheck.stderr,'disposition':'Preserve exact reviewed packet bytes; accepted snapshot whitespace exception, not full diff PASS'}\ncritical=[]\nif not only_numbered_blanks or scoped_diffcheck.returncode: critical.append('Unexpected whitespace outside frozen input exception')\nif protected:critical.append('Protected baseline file changed')\nif not all(global_check.values()):critical.append('Scoped global files changed')\nif outside:critical.append('Changed file outside allowlist')\nif json_errors or bad or white:critical.append('New documentation/JSON validation failure')\nif any(x['errors'] for x in states) or acceptance_state['errors']:critical.append('Invalid registered state')\nif not review_snapshot_ok:critical.append('Frozen independent review input changed')\nif any(x['gates']['G5']!='PENDING' for x in states):critical.append('Unexpected historical human gate change')\nif any(t['status']=='RUNNING' for t in s['tasks'].values()):critical.append('Acceptance task still running')\nreceipt={'date':'2026-12-01','timezone':'Asia/Saigon','baseline':baseline,'head_before_handover_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip(),'status':'PASS' if not critical else 'FAIL','scope':'Final acceptance docs/evidence only; independent report is frozen raw output; no runtime or literary revalidation claimed','protected_files':len(m['protected_files']),'protected_mismatches':protected,'global_fingerprints_unchanged':global_check,'changed_paths':changed,'outside_allowlist':outside,'new_json_errors':json_errors,'navigation_links_checked':len(links),'navigation_link_errors':bad,'new_navigation_whitespace_errors':white,'baseline_states':states,'acceptance_state':acceptance_state,'review_input_unchanged':review_snapshot_ok,'changed_after_independent_review':changed_since_review,'new_artifact_sha256':{str(p.relative_to(R)):sha(p) for p in newfiles if p.name!='closure-verification.json'},'critical_check_failures':critical,'git_whitespace_check':whitespace_record,'command':'python3 /private/tmp/narrative-acceptance-final-check.py','checker_source':Path(__file__).read_text(),'limits':['Checks source files and Markdown targets/selected anchors, not rendered Mermaid or all historical anchors.','Frozen packet embeds original relative links as source text; excluded from navigation-link lint.','No full Git-history secret scan or source-truth/listening/practitioner revalidation.','Final report and any allowed docs amended after review are coordinator rechecked, no second independent review.']}\nif '--write' in sys.argv: (P/'closure-verification.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\\n')\nprint(json.dumps({k:receipt[k] for k in ['status','protected_files','protected_mismatches','global_fingerprints_unchanged','outside_allowlist','new_json_errors','navigation_links_checked','navigation_link_errors','new_navigation_whitespace_errors','acceptance_state','changed_after_independent_review','critical_check_failures']},ensure_ascii=False,indent=2))\nsys.exit(0 if not critical else 1)\n",
+  "limits": [
+    "Checks source files and Markdown targets/selected anchors, not rendered Mermaid or all historical anchors.",
+    "Frozen packet embeds original relative links as source text; excluded from navigation-link lint.",
+    "No full Git-history secret scan or source-truth/listening/practitioner revalidation.",
+    "Final report and any allowed docs amended after review are coordinator rechecked, no second independent review."
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": 2,
+  "project_id": "FINAL-SYSTEM-ACCEPTANCE",
+  "mode": "live",
+  "revision": 9,
+  "profile": "deep",
+  "stage": "intake",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Independent final system acceptance audit; not a writing project",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Bounded independent review of system acceptance conclusions and practical operating documents",
+      "origin": "user"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "default"
+    },
+    "geography": {
+      "value": null,
+      "origin": "decision-needed"
+    },
+    "period": {
+      "value": null,
+      "origin": "decision-needed"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Read-only reviewer; no product fixes; one attempt; preserve baseline; no G5 mutation"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [
+      "Chốt địa phương/thời kỳ trước factual legal claims"
+    ],
+    "assumptions": [
+      "Genre, duration, perspective, source minimum and identity requirements are unused schema-required writing defaults for this non-writing task; no G1-G5 readiness or new script is claimed."
+    ],
+    "minimum_source_origins": 8,
+    "task_kind": "system_acceptance_audit"
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "c1dc5ec863e0ed2be364c2b67ea3debe5e62a2826af51ab5388a05852ba1849f",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "b93fccaddec4cdadb3ffa28b6bd51f1a626f62ab1bfaeb43908e08bffc6b2303",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "review-input": {
+      "path": "review-input.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-packet": {
+      "path": "review-packet.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9d251f92308dfac4539079ee8e26f3e419d5c0bb94247f9844d0d86ee734a9aa",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "independent-review": {
+      "path": "independent-review.md",
+      "kind": "evidence",
+      "owner": "acceptance-reviewer-1",
+      "version": 1,
+      "sha256": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-execution": {
+      "path": "review-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9c67804af561d7de044307e2a2da74b5cf4871b38184d67dad7f3184cc895f6e",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-acceptance": {
+      "path": "review-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d9b7ac8d2f0cc5944567aba6eaaa510e61c8a2c8859d701f29663266c56ffef4",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {
+    "acceptance-review-1": {
+      "id": "acceptance-review-1",
+      "project_id": "FINAL-SYSTEM-ACCEPTANCE",
+      "purpose": "Independent bounded system acceptance review; not a script G3 review",
+      "role": "A3",
+      "actor": "acceptance-reviewer-1",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "c1dc5ec863e0ed2be364c2b67ea3debe5e62a2826af51ab5388a05852ba1849f"
+        },
+        "review-input": {
+          "version": 1,
+          "sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe"
+        },
+        "review-packet": {
+          "version": 1,
+          "sha256": "9d251f92308dfac4539079ee8e26f3e419d5c0bb94247f9844d0d86ee734a9aa"
+        }
+      },
+      "context": [
+        {
+          "path": "review-input.md",
+          "section": "FULL",
+          "required": true,
+          "reason": "All bounded input bytes supplied",
+          "sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "independent-review"
+      ],
+      "outputs": [
+        "independent-review"
+      ],
+      "acceptance_criteria": [
+        "Actual completed review of supplied scope with supported verdict, findings and limits; no favorable verdict required"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second external timeout",
+        "material missing input"
+      ],
+      "failure_behavior": "Preserve partial output and actual failure; no retry in this acceptance scope",
+      "escalation": "Coordinator records limitation and assesses verdict; no baseline fixes",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "c1dc5ec863e0ed2be364c2b67ea3debe5e62a2826af51ab5388a05852ba1849f"
+            },
+            "review-input": {
+              "version": 1,
+              "sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe"
+            },
+            "review-packet": {
+              "version": 1,
+              "sha256": "9d251f92308dfac4539079ee8e26f3e419d5c0bb94247f9844d0d86ee734a9aa"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Independent bounded system acceptance review of frozen packet; no script gate or human acceptance",
+            "gaps": [],
+            "unresolved": [],
+            "evidence": [
+              "review-execution",
+              "independent-review"
+            ],
+            "next_action": "Coordinator closes docs and baseline verification; user decides system acceptance",
+            "acceptance": {
+              "evidence": {
+                "review-acceptance": {
+                  "version": 1,
+                  "sha256": "d9b7ac8d2f0cc5944567aba6eaaa510e61c8a2c8859d701f29663266c56ffef4"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "review-execution": {
+                "version": 1,
+                "sha256": "9c67804af561d7de044307e2a2da74b5cf4871b38184d67dad7f3184cc895f6e"
+              },
+              "independent-review": {
+                "version": 1,
+                "sha256": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64"
+              }
+            },
+            "actual_outputs": {
+              "independent-review": {
+                "version": 1,
+                "sha256": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Independent bounded system acceptance review of frozen packet; no script gate or human acceptance",
+        "gaps": [],
+        "unresolved": [],
+        "evidence": [
+          "review-execution",
+          "independent-review"
+        ],
+        "next_action": "Coordinator closes docs and baseline verification; user decides system acceptance",
+        "acceptance": {
+          "evidence": {
+            "review-acceptance": {
+              "version": 1,
+              "sha256": "d9b7ac8d2f0cc5944567aba6eaaa510e61c8a2c8859d701f29663266c56ffef4"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "review-execution": {
+            "version": 1,
+            "sha256": "9c67804af561d7de044307e2a2da74b5cf4871b38184d67dad7f3184cc895f6e"
+          },
+          "independent-review": {
+            "version": 1,
+            "sha256": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64"
+          }
+        },
+        "actual_outputs": {
+          "independent-review": {
+            "version": 1,
+            "sha256": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64"
+          }
+        }
+      }
+    }
+  },
+  "evidence": [],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "checkpoint": {
+    "stage": "intake",
+    "reason": "initialized; no writing capability claimed"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Explicit non-writing audit objective; retain unused schema defaults with disclosure",
+      "invalidated": []
+    }
+  ]
+}

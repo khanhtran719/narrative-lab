@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-01",
+  "baseline": "d74f63ea5c00f760d87d483c30625b0906a0be11",
+  "environment": {
+    "python": "3.9.13 (main, Jun 22 2025, 18:09:46) \n[Clang 16.0.0 (clang-1600.0.26.3)]",
+    "executable": "/Users/trankhanh/.pyenv/versions/3.9.13/bin/python3"
+  },
+  "commands": [
+    {
+      "id": "foundation",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/foundation",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "duration_seconds": 1.084,
+      "test_methods_run": 62,
+      "status": "CURRENT RUN PASS",
+      "stdout": "",
+      "stderr": "test_F77_existing_output_and_old_acceptance_are_not_current_work (test_hardening.HardeningTests) ... ok\ntest_F77_produced_and_reused_with_current_acceptance (test_hardening.HardeningTests) ... ok\ntest_F77_snapshot_changes_invalidate_acceptance (test_hardening.HardeningTests) ... ok\ntest_F77_wrong_task_old_attempt_and_unchanged_production (test_hardening.HardeningTests) ... ok\ntest_F78_exhausted_partial_not_offered_as_startable (test_hardening.HardeningTests) ... ok\ntest_F78_positive_but_insufficient_budget_detected_before_dispatch (test_hardening.HardeningTests) ... ok\ntest_F78_retirement_replacement_keeps_attempts_outputs_budget (test_hardening.HardeningTests) ... ok\ntest_F78_running_retirement_rejected_and_pending_replacement_allowed (test_hardening.HardeningTests) ... ok\ntest_F78_stale_pending_not_offered_as_startable (test_hardening.HardeningTests) ... ok\ntest_F79_completed_receipt_supersession_preserves_history_but_reports_stale (test_hardening.HardeningTests) ... ok\ntest_F79_execution_receipt_supersession_requires_new_assessment (test_hardening.HardeningTests) ... ok\ntest_F80_bad_execution_receipt_rejected_before_commit (test_hardening.HardeningTests) ... ok\ntest_F80_malformed_completion_and_resolution_never_commit (test_hardening.HardeningTests) ... ok\ntest_F80_malformed_gate_details_never_commit (test_hardening.HardeningTests) ... ok\ntest_F80_valid_legal_human_and_schema1_fails_closed (test_hardening.HardeningTests) ... ok\ntest_F81_all_noncentral_is_not_research_readiness (test_hardening.HardeningTests) ... ok\ntest_F81_central_partial_and_scoped_peripheral_gap (test_hardening.HardeningTests) ... ok\ntest_F82_critical_or_material_hold_transfer_and_current_resolution (test_hardening.HardeningTests) ... ok\ntest_F82_minor_not_global_blocker_duplicates_conflicts_rejected (test_hardening.HardeningTests) ... ok\ntest_F82_new_review_cannot_erase_old_unresolved_finding (test_hardening.HardeningTests) ... ok\ntest_F82_review_critical_cannot_disappear_in_handoff (test_hardening.HardeningTests) ... ok\ntest_HR1_historical_G2_survives_genre_change_then_requires_recheck (test_hardening.HardeningTests) ... ok\ntest_HR2_malformed_acceptance_never_persists_on_partial_paths (test_hardening.HardeningTests) ... ok\ntest_FND004_initial_valid (test_state.FoundationTests) ... ok\ntest_FND005_cannot_jump_to_accepted (test_state.FoundationTests) ... ok\ntest_FND006_stale_draft_hash (test_state.FoundationTests) ... ok\ntest_FND007_missing_file (test_state.FoundationTests) ... ok\ntest_FND008_financial_selective (test_state.FoundationTests) ... ok\ntest_FND009_typo_preserves_research_but_review_not_reused (test_state.FoundationTests) ... ok\ntest_FND010_critical_blocks (test_state.FoundationTests) ... ok\ntest_FND011_disclosed_hold_blocks (test_state.FoundationTests) ... ok\ntest_FND012_resolution_requires_current_recheck (test_state.FoundationTests) ... ok\ntest_FND013_no_human_acceptance (test_state.FoundationTests) ... ok\ntest_FND014_self_review_rejected (test_state.FoundationTests) ... ok\ntest_FND015_research_context_excludes_corpus (test_state.FoundationTests) ... ok\ntest_FND016_critic_needs_actual_full_script (test_state.FoundationTests) ... ok\ntest_FND018_ownership_conflict (test_state.FoundationTests) ... ok\ntest_FND019_partial_recovery_and_budget_preserved (test_state.FoundationTests) ... ok\ntest_FND020_acknowledgement_not_complete (test_state.FoundationTests) ... ok\ntest_FND021_reservation_not_reset_by_retry (test_state.FoundationTests) ... ok\ntest_FND022_unavailable_reviewer_not_self_fallback (test_state.FoundationTests) ... ok\ntest_FND023_interrupted_active_reconciles (test_state.FoundationTests) ... ok\ntest_FND024_corrupt_json_not_overwritten (test_state.FoundationTests) ... ok\ntest_atomic_failure_preserves_state (test_state.FoundationTests) ... ok\ntest_complete_requires_nonempty_scope_and_acceptance (test_state.FoundationTests) ... ok\ntest_declared_duration_is_not_default (test_state.FoundationTests) ... ok\ntest_fixture_verdict_rejected_in_live_project (test_state.FoundationTests) ... ok\ntest_g4_stale_unrelated_work_does_not_block_current_final (test_state.FoundationTests) ... ok\ntest_init_does_not_overwrite (test_state.FoundationTests) ... ok\ntest_invalid_evidence_shape_fail_closed (test_state.FoundationTests) ... ok\ntest_lite_does_not_bypass_eight_or_coverage (test_state.FoundationTests) ... ok\ntest_path_and_schema_fail_closed (test_state.FoundationTests) ... ok\ntest_resume_reopens_failed_prerequisite_before_human_acceptance (test_state.FoundationTests) ... ok\ntest_resume_reports_superseded_completed_task_without_rewriting_history (test_state.FoundationTests) ... ok\ntest_resume_uses_ready_gate_not_stale_checkpoint_label (test_state.FoundationTests) ... ok\ntest_review_R1_stale_latest_hold_never_revives_old_pass (test_state.FoundationTests) ... ok\ntest_review_R2_actual_draft_owner_cannot_self_review (test_state.FoundationTests) ... ok\ntest_review_R3_gate_artifact_kind_enforced (test_state.FoundationTests) ... ok\ntest_review_R3_kind_identity_cannot_silently_change (test_state.FoundationTests) ... ok\ntest_review_R4_malformed_resolution_is_rejected_without_write (test_state.FoundationTests) ... ok\ntest_stale_writer_and_existing_lock (test_state.FoundationTests) ... ok\ntest_two_concurrent_writers_cannot_both_commit (test_state.FoundationTests) ... ok\n\n----------------------------------------------------------------------\nRan 62 tests in 0.966s\n\nOK\n",
+      "scope": "synthetic deterministic mechanics",
+      "limitations": "No literary, source-truth, live dispatch or human validation."
+    },
+    {
+      "id": "editorial-integrity",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/editorial",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "duration_seconds": 0.461,
+      "test_methods_run": 17,
+      "status": "CURRENT RUN PASS",
+      "stdout": "",
+      "stderr": "test_caller_decimal_context_cannot_change_result (test_contract.LedgerContractTests) ... ok\ntest_cli_exit_status_and_never_rewrites_input (test_contract.LedgerContractTests) ... ok\ntest_decimal_arithmetic_matches_integer_cents (test_contract.LedgerContractTests) ... ok\ntest_deep_json_returns_blocked_without_traceback (test_contract.LedgerContractTests) ... ok\ntest_strict_shapes_precision_and_unknown_inputs (test_contract.LedgerContractTests) ... ok\ntest_zero_and_upper_precision_no_rounding (test_contract.LedgerContractTests) ... ok\ntest_current_primary_G2_requires_primary_fields_even_when_fresh (test_integration.EditorialIntegrationTests) ... ok\ntest_missing_whole_read_and_author_identity_cannot_grant_review (test_integration.EditorialIntegrationTests) ... ok\ntest_review_handoff_resolution_current_final_and_human_pending (test_integration.EditorialIntegrationTests) ... ok\ntest_advance_is_obligation_not_earned_revenue (test_integrity.IntegrityTests) ... ok\ntest_cannot_collect_or_earn_more_than_obligation (test_integrity.IntegrityTests) ... ok\ntest_duplicate_or_reverse_chronology_rejected (test_integrity.IntegrityTests) ... ok\ntest_invalid_inputs_rejected_and_untouched (test_integrity.IntegrityTests) ... ok\ntest_owner_draw_and_equipment_are_not_operating_expense (test_integrity.IntegrityTests) ... ok\ntest_profit_is_not_cash_and_owner_labor_unknown (test_integrity.IntegrityTests) ... ok\ntest_same_totals_different_timing (test_integrity.IntegrityTests) ... ok\ntest_valid_full_flows_and_labor_scoped (test_integrity.IntegrityTests) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.366s\n\nOK\n",
+      "scope": "synthetic deterministic mechanics",
+      "limitations": "No literary, source-truth, live dispatch or human validation."
+    },
+    {
+      "id": "closure",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/phase03",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "duration_seconds": 0.096,
+      "test_methods_run": 8,
+      "status": "CURRENT RUN PASS",
+      "stdout": "",
+      "stderr": "test_gate_report_requires_evidence_kind (test_closure_hardening.ClosureTests) ... ok\ntest_git_directory_itself_symlinked_is_excluded (test_closure_hardening.ClosureTests) ... ok\ntest_init_excludes_other_init_until_commit (test_closure_hardening.ClosureTests) ... ok\ntest_init_respects_existing_apply_lock (test_closure_hardening.ClosureTests) ... ok\ntest_new_reviewer_output_cannot_later_become_script (test_closure_hardening.ClosureTests) ... ok\ntest_numeric_task_identity_rejected_before_roundtrip (test_closure_hardening.ClosureTests) ... ok\ntest_resolved_git_alias_is_not_an_artifact (test_closure_hardening.ClosureTests) ... ok\ntest_validation_rejects_nonstring_task_identity (test_closure_hardening.ClosureTests) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.022s\n\nOK\n",
+      "scope": "synthetic deterministic mechanics",
+      "limitations": "No literary, source-truth, live dispatch or human validation."
+    },
+    {
+      "id": "phase04",
+      "command": [
+        "python3",
+        "validations/phase-04/verify-completion.py"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "duration_seconds": 0.319,
+      "test_methods_run": null,
+      "status": "CURRENT RUN PASS",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"errors\": [],\n  \"projects\": [\n    {\n      \"project\": \"FLAGSHIP-008\",\n      \"draft_sha256\": \"36deb52c1a79221dba3b1cf3b1ed38e87555ad74ef0ddbe7658f96655275425e\",\n      \"final_sha256\": \"72582026500cb48223fc700427907b9feb2e2e7a4713e824786064b0e6bd6287\",\n      \"draft_units\": 8427,\n      \"final_units\": 7290,\n      \"whole_file_estimate_minutes\": [\n        29.16,\n        34.71\n      ],\n      \"chapters\": 8\n    },\n    {\n      \"project\": \"FLAGSHIP-009\",\n      \"draft_sha256\": \"19c35010753aa3c537bff1246fb931cd55f3a776ab5402be2423dee70218064b\",\n      \"final_sha256\": \"e2aa86878489881f724ee17cd7edb07f40f37f097b136479e3cf67aa1f0c8a5e\",\n      \"draft_units\": 8101,\n      \"final_units\": 6894,\n      \"whole_file_estimate_minutes\": [\n        27.58,\n        32.83\n      ],\n      \"chapters\": 8\n    },\n    {\n      \"project\": \"FLAGSHIP-010\",\n      \"draft_sha256\": \"8deab37d87e45c134d2886dd6ec35da1d6bf226068a2f92df1c7dad3104f1339\",\n      \"final_sha256\": \"98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873\",\n      \"draft_units\": 6470,\n      \"final_units\": 6576,\n      \"whole_file_estimate_minutes\": [\n        26.3,\n        31.31\n      ],\n      \"chapters\": 8\n    }\n  ],\n  \"protected_baseline\": {\n    \"ref\": \"4693cd0\",\n    \"unchanged_files\": 666,\n    \"authorized_existing_edits\": [\n      \"AGENTS.md\",\n      \"skills/narrative-editorial-review/SKILL.md\",\n      \"skills/narrative-industry-research/SKILL.md\",\n      \"skills/narrative-journey-writing/SKILL.md\",\n      \"studio/README.md\",\n      \"studio/intake-and-context.md\"\n    ],\n    \"unexpected_changes\": []\n  }\n}\n",
+      "stderr": "",
+      "scope": "current Phase04 artifact and ledger verification",
+      "limitations": "No literary, source-truth, live dispatch or human validation."
+    },
+    {
+      "id": "walkthrough",
+      "command": [
+        "python3",
+        "tests/foundation/walkthrough.py",
+        "/private/tmp/narrative-final-acceptance-walkthrough"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "duration_seconds": 0.463,
+      "test_methods_run": null,
+      "status": "CURRENT RUN PASS",
+      "stdout": "{\n  \"mode\": \"synthetic\",\n  \"result\": \"PASS_CONTRACT_WALKTHROUGH\",\n  \"not_claimed\": \"No actual source/editorial/human validation\",\n  \"trace\": [\n    {\n      \"step\": \"intake_and_profile\",\n      \"revision\": 0,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 1200,\n        \"gates\": {\n          \"G1\": \"PENDING\",\n          \"G2\": \"PENDING\",\n          \"G3\": \"PENDING\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"intake\",\n          \"reason\": \"initialized; no writing capability claimed\"\n        },\n        \"partial_artifacts\": [],\n        \"stale_tasks\": [],\n        \"action\": \"CONFIRM_SCOPE_OR_PLAN_RESEARCH\"\n      }\n    },\n    {\n      \"step\": \"interrupted_running_task_requires_reconcile\",\n      \"revision\": 4,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 1100,\n        \"gates\": {\n          \"G1\": \"PENDING\",\n          \"G2\": \"PENDING\",\n          \"G3\": \"PENDING\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"research\",\n          \"reason\": \"Begin synthetic research contract\"\n        },\n        \"partial_artifacts\": [\n          \"research\"\n        ],\n        \"stale_tasks\": [],\n        \"action\": \"RECONCILE_RUNNING_TASK\",\n        \"tasks\": [\n          \"research\"\n        ]\n      }\n    },\n    {\n      \"step\": \"partial_recovery_preserves_work\",\n      \"revision\": 5,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 1100,\n        \"gates\": {\n          \"G1\": \"PENDING\",\n          \"G2\": \"PENDING\",\n          \"G3\": \"PENDING\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"research\",\n          \"reason\": \"Begin synthetic research contract\"\n        },\n        \"partial_artifacts\": [\n          \"research\"\n        ],\n        \"stale_tasks\": [],\n        \"action\": \"CONTINUE_PARTIAL\",\n        \"tasks\": [\n          \"research\"\n        ]\n      }\n    },\n    {\n      \"step\": \"stale_partial_requires_retirement\",\n      \"revision\": 6,\n      \"resume\": {\n        \"status\": \"BLOCKED\",\n        \"remaining_seconds\": 1100,\n        \"gates\": {\n          \"G1\": \"PENDING\",\n          \"G2\": \"PENDING\",\n          \"G3\": \"PENDING\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"research\",\n          \"reason\": \"Begin synthetic research contract\"\n        },\n        \"partial_artifacts\": [\n          \"research\"\n        ],\n        \"stale_tasks\": [],\n        \"action\": \"RETIRE_OR_REPLAN_TASK\",\n        \"tasks\": [\n          \"research\"\n        ],\n        \"reasons\": {\n          \"research\": \"task inputs stale/missing\"\n        },\n        \"startable_tasks\": [],\n        \"recovery\": \"Retire with reason; preserve attempts/reservations. Replacement requires current inputs and remaining lineage attempts.\"\n      }\n    },\n    {\n      \"step\": \"replacement_current_acceptance_preserves_budget\",\n      \"revision\": 12,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 1000,\n        \"gates\": {\n          \"G1\": \"PENDING\",\n          \"G2\": \"PENDING\",\n          \"G3\": \"PENDING\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"research\",\n          \"reason\": \"Begin synthetic research contract\"\n        },\n        \"partial_artifacts\": [],\n        \"stale_tasks\": [],\n        \"action\": \"COMPLETE_RESEARCH_READINESS\"\n      }\n    },\n    {\n      \"step\": \"execution_receipt_supersession_invalidates_G3\",\n      \"revision\": 33,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 800,\n        \"gates\": {\n          \"G1\": \"PASS\",\n          \"G2\": \"PASS\",\n          \"G3\": \"HOLD\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"review\",\n          \"reason\": \"Actual short synthetic draft frozen\"\n        },\n        \"partial_artifacts\": [],\n        \"stale_tasks\": [],\n        \"action\": \"OBTAIN_INDEPENDENT_REVIEW\"\n      }\n    },\n    {\n      \"step\": \"disclosure_does_not_release_hold\",\n      \"revision\": 40,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 800,\n        \"gates\": {\n          \"G1\": \"PASS\",\n          \"G2\": \"PASS\",\n          \"G3\": \"PASS\",\n          \"G4\": \"HOLD\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"final_integrity\",\n          \"reason\": \"Final exists, assessment not acceptance\"\n        },\n        \"partial_artifacts\": [],\n        \"stale_tasks\": [],\n        \"action\": \"RECHECK_FINAL_INTEGRITY\"\n      }\n    },\n    {\n      \"step\": \"old_integrity_receipt_stale_after_version_change\",\n      \"revision\": 41,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 800,\n        \"gates\": {\n          \"G1\": \"PASS\",\n          \"G2\": \"PASS\",\n          \"G3\": \"PASS\",\n          \"G4\": \"PENDING\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"final_integrity\",\n          \"reason\": \"Final exists, assessment not acceptance\"\n        },\n        \"partial_artifacts\": [],\n        \"stale_tasks\": [],\n        \"action\": \"RECHECK_FINAL_INTEGRITY\"\n      }\n    },\n    {\n      \"step\": \"stop_with_G5_pending\",\n      \"revision\": 45,\n      \"resume\": {\n        \"status\": \"PENDING\",\n        \"remaining_seconds\": 800,\n        \"gates\": {\n          \"G1\": \"PASS\",\n          \"G2\": \"PASS\",\n          \"G3\": \"PASS\",\n          \"G4\": \"PASS\",\n          \"G5\": \"PENDING\"\n        },\n        \"checkpoint\": {\n          \"stage\": \"human_acceptance\",\n          \"reason\": \"Fixture internal readiness only; no human receipt\"\n        },\n        \"partial_artifacts\": [],\n        \"stale_tasks\": [],\n        \"action\": \"AWAIT_DESIGNATED_HUMAN\"\n      }\n    }\n  ],\n  \"final_state_sha256\": \"8a52a755fd14debe88e345f1c91eb2bbf4e4df6045a890d50982f302208fe168\",\n  \"artifact_hashes\": {\n    \"brief-v2.md\": \"75895d7bb67656e4b9be64b8ee2b1e7819e17347fd361b2abc68c779fe80aad8\",\n    \"research-v2.md\": \"70407f6115291796115fb4f1be150ac680386f65f695f71a08b1e755abf62876\",\n    \"acceptance-research-current-v1.md\": \"4c5a28126a2da88b2eb5e5b20be255dd348c342046bcc52a56828b611442df07\",\n    \"review-G1-v1.md\": \"8eb4804bb8ee954093e52ca810882b2a93ce71a30f17fdf41cd4dcc58769fbd8\",\n    \"architecture-v1.md\": \"2674578f9ac332b3035e8462f47495fb377fd5715bc057ffeea26052b2b9cc56\",\n    \"acceptance-architecture-v1.md\": \"d54d18ed70633f58ab752c9f008561ccaa49d2dd9d02383cb8ae412899a3ebad\",\n    \"review-G2-v1.md\": \"ac4560b9ab4a628a747b621ba44a84ced7980211368ca3bf6a40f834eb84f3ce\",\n    \"draft-v1.md\": \"1916a31147d05935b96cef3bf53a84ed6b3fe9a40b299e8b58ffbad88df4ca70\",\n    \"review-G3-v1.md\": \"73d14b391aedbead84c946bb27ede13c3adc7b6fd052fa9f1f66ca6c89c8c5a2\",\n    \"acceptance-critique-v1.md\": \"ca80dd043760c7142d7425d1b3e1a894ec0b81563b818b57c3b9285981c30bf7\",\n    \"execution-G3-v2.md\": \"63a0fae6627d40624ed60a325190b9f52edc15cc2f4847f3fa4235dc4dc8f51e\",\n    \"final-v2.md\": \"e4b2bfd214303c9fed5686c3ceb94bffdd32ad31bacc86ff3c9bfb066c7e0f66\",\n    \"review-G4-v2.md\": \"e75880ed413dfcd9e61f7193dcb2d34cf799c29732329d47e2736ed2e5b44391\"\n  },\n  \"stage\": \"human_acceptance\",\n  \"gates\": {\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PENDING\"\n  },\n  \"reserved_seconds\": 400\n}\n",
+      "stderr": "",
+      "scope": "synthetic deterministic mechanics",
+      "limitations": "No literary, source-truth, live dispatch or human validation."
+    },
+    {
+      "id": "native-pilot",
+      "command": [
+        "python3",
+        "projects/PILOT-003-01/verify-ledger.py"
+      ],
+      "cwd": "repository root",
+      "exit_code": 0,
+      "expected_exit": 0,
+      "duration_seconds": 0.032,
+      "test_methods_run": null,
+      "status": "CURRENT RUN PASS",
+      "stdout": "{\n  \"input\": \"ledger-v2.json\",\n  \"sha256\": \"2de337be306fbbc144b71afd93ccff364d2950d1ac1d479b8e5f4a63e712c9f8\",\n  \"simulation\": true,\n  \"result\": \"PASS\",\n  \"checks\": [\n    {\n      \"check\": \"savings split\",\n      \"computed\": \"60\",\n      \"declared\": \"60\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"setup cash\",\n      \"computed\": \"14\",\n      \"declared\": \"14\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P1 opening continuity\",\n      \"computed\": \"14\",\n      \"declared\": \"14\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P1 ending cash\",\n      \"computed\": \"12\",\n      \"declared\": \"12\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P2 opening continuity\",\n      \"computed\": \"12\",\n      \"declared\": \"12\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P2 ending cash\",\n      \"computed\": \"20.30\",\n      \"declared\": \"20.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P3 opening continuity\",\n      \"computed\": \"20.3\",\n      \"declared\": \"20.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P3 ending cash\",\n      \"computed\": \"20.3\",\n      \"declared\": \"20.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P4 opening continuity\",\n      \"computed\": \"20.3\",\n      \"declared\": \"20.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P4 ending cash\",\n      \"computed\": \"25.3\",\n      \"declared\": \"25.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P5 opening continuity\",\n      \"computed\": \"25.3\",\n      \"declared\": \"25.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P5 ending cash\",\n      \"computed\": \"18.3\",\n      \"declared\": \"18.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"service total\",\n      \"computed\": \"234\",\n      \"declared\": \"234\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"goods total\",\n      \"computed\": \"5.9\",\n      \"declared\": \"5.9\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"operating cost\",\n      \"computed\": \"146\",\n      \"declared\": \"146\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"three trial units sold/no remainder\",\n      \"computed\": \"0\",\n      \"declared\": \"0\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"trial net\",\n      \"computed\": \"0.30\",\n      \"declared\": \"0.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P2 trial receipts\",\n      \"computed\": \"0.9\",\n      \"declared\": \"0.9\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P2 trial purchase\",\n      \"computed\": \"0.45\",\n      \"declared\": \"0.45\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P2 trial material\",\n      \"computed\": \"0.15\",\n      \"declared\": \"0.15\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"forty unit reconciliation\",\n      \"computed\": \"40\",\n      \"declared\": \"40\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"forty lot receipts\",\n      \"computed\": \"5\",\n      \"declared\": \"5\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"forty lot cash loss\",\n      \"computed\": \"2\",\n      \"declared\": \"2\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"all owned goods receipts\",\n      \"computed\": \"5.9\",\n      \"declared\": \"5.9\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"all owned goods outlay\",\n      \"computed\": \"7.60\",\n      \"declared\": \"7.60\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P3 inventory at purchase cost\",\n      \"computed\": \"4.20\",\n      \"declared\": \"4.2\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"P4 inventory exhausted\",\n      \"computed\": \"0\",\n      \"declared\": \"0\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"cash operating surplus before setup/equipment/owner labor\",\n      \"computed\": \"86.30\",\n      \"declared\": \"86.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"whole journey closing cash\",\n      \"computed\": \"18.30\",\n      \"declared\": \"18.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"last period closing cash\",\n      \"computed\": \"18.3\",\n      \"declared\": \"18.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"cash increase since setup\",\n      \"computed\": \"4.3\",\n      \"declared\": \"4.3\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"equipment historical cost\",\n      \"computed\": \"20\",\n      \"declared\": \"20\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"owner withdrawals\",\n      \"computed\": \"78\",\n      \"declared\": \"78\",\n      \"pass\": true\n    },\n    {\n      \"check\": \"personal reserve whole period\",\n      \"computed\": \"17\",\n      \"declared\": \"17\",\n      \"pass\": true\n    }\n  ],\n  \"limits\": [\n    \"Native arithmetic only; author implementation, independent auditor checked predecessor by hand\",\n    \"No monthly personal reserve or daily business liquidity established\",\n    \"No real prices, economic profit, depreciation, source truth, legal compliance or human outcome verified\"\n  ]\n}\n",
+      "stderr": "",
+      "scope": "native declared arithmetic",
+      "limitations": "Not a prose, source-truth, source-rights or human-acceptance test."
+    },
+    {
+      "id": "negative-liquidity-fixture",
+      "command": [
+        "python3",
+        "studio/integrity.py",
+        "tests/editorial/fixtures/timing-ledger.json"
+      ],
+      "cwd": "repository root",
+      "exit_code": 1,
+      "expected_exit": 1,
+      "duration_seconds": 0.036,
+      "test_methods_run": null,
+      "status": "CURRENT RUN PASS",
+      "stdout": "{\n  \"status\": \"FAIL\",\n  \"simulation\": true,\n  \"unit\": \"million VND\",\n  \"scope\": \"Declared arithmetic and event order only; not narrative, factual, legal or accounting approval\",\n  \"balances\": {\n    \"cash\": \"60\",\n    \"receivables\": \"0\",\n    \"payables\": \"0\",\n    \"advances\": \"0\",\n    \"debt\": \"0\",\n    \"assets\": \"0\",\n    \"owner_capital\": \"20\"\n  },\n  \"earned_revenue\": \"100\",\n  \"incurred_costs\": \"60\",\n  \"owner_draws\": \"0\",\n  \"operating_surplus\": \"40\",\n  \"economic_surplus\": null,\n  \"findings\": [\n    {\n      \"event\": \"P1\",\n      \"code\": \"NEGATIVE_CASH\",\n      \"cash\": \"-40\"\n    }\n  ],\n  \"trace\": [\n    {\n      \"event\": \"I1\",\n      \"date\": \"2026-06-01\",\n      \"balances\": {\n        \"cash\": \"20\",\n        \"receivables\": \"100\",\n        \"payables\": \"0\",\n        \"advances\": \"0\",\n        \"debt\": \"0\",\n        \"assets\": \"0\",\n        \"owner_capital\": \"20\"\n      }\n    },\n    {\n      \"event\": \"C1\",\n      \"date\": \"2026-06-02\",\n      \"balances\": {\n        \"cash\": \"20\",\n        \"receivables\": \"100\",\n        \"payables\": \"60\",\n        \"advances\": \"0\",\n        \"debt\": \"0\",\n        \"assets\": \"0\",\n        \"owner_capital\": \"20\"\n      }\n    },\n    {\n      \"event\": \"P1\",\n      \"date\": \"2026-06-10\",\n      \"balances\": {\n        \"cash\": \"-40\",\n        \"receivables\": \"100\",\n        \"payables\": \"0\",\n        \"advances\": \"0\",\n        \"debt\": \"0\",\n        \"assets\": \"0\",\n        \"owner_capital\": \"20\"\n      }\n    },\n    {\n      \"event\": \"R1\",\n      \"date\": \"2026-06-30\",\n      \"balances\": {\n        \"cash\": \"60\",\n        \"receivables\": \"0\",\n        \"payables\": \"0\",\n        \"advances\": \"0\",\n        \"debt\": \"0\",\n        \"assets\": \"0\",\n        \"owner_capital\": \"20\"\n      }\n    }\n  ]\n}\n",
+      "stderr": "",
+      "scope": "expected negative fixture",
+      "limitations": "Not a prose, source-truth, source-rights or human-acceptance test."
+    },
+    {
+      "id": "official-skill-narrative-editorial-review",
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "skills/narrative-editorial-review"
+      ],
+      "cwd": "repository root",
+      "exit_code": 1,
+      "expected_exit": 0,
+      "duration_seconds": 0.027,
+      "test_methods_run": null,
+      "status": "BLOCKED",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py\", line 10, in <module>\n    import yaml\nModuleNotFoundError: No module named 'yaml'\n",
+      "scope": "official skill metadata validator",
+      "limitations": "Not a prose, source-truth, source-rights or human-acceptance test."
+    },
+    {
+      "id": "official-skill-narrative-industry-research",
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "skills/narrative-industry-research"
+      ],
+      "cwd": "repository root",
+      "exit_code": 1,
+      "expected_exit": 0,
+      "duration_seconds": 0.028,
+      "test_methods_run": null,
+      "status": "BLOCKED",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py\", line 10, in <module>\n    import yaml\nModuleNotFoundError: No module named 'yaml'\n",
+      "scope": "official skill metadata validator",
+      "limitations": "Not a prose, source-truth, source-rights or human-acceptance test."
+    },
+    {
+      "id": "official-skill-narrative-integrity-audit",
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "skills/narrative-integrity-audit"
+      ],
+      "cwd": "repository root",
+      "exit_code": 1,
+      "expected_exit": 0,
+      "duration_seconds": 0.036,
+      "test_methods_run": null,
+      "status": "BLOCKED",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py\", line 10, in <module>\n    import yaml\nModuleNotFoundError: No module named 'yaml'\n",
+      "scope": "official skill metadata validator",
+      "limitations": "Not a prose, source-truth, source-rights or human-acceptance test."
+    },
+    {
+      "id": "official-skill-narrative-journey-writing",
+      "command": [
+        "python3",
+        "/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "skills/narrative-journey-writing"
+      ],
+      "cwd": "repository root",
+      "exit_code": 1,
+      "expected_exit": 0,
+      "duration_seconds": 0.022,
+      "test_methods_run": null,
+      "status": "BLOCKED",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/trankhanh/.codex/skills/.system/skill-creator/scripts/quick_validate.py\", line 10, in <module>\n    import yaml\nModuleNotFoundError: No module named 'yaml'\n",
+      "scope": "official skill metadata validator",
+      "limitations": "Not a prose, source-truth, source-rights or human-acceptance test."
+    },
+    {
+      "id": "yaml-safe-parse",
+      "command": [
+        "ruby",
+        "-ryaml",
+        "-rjson",
+        "-rdate",
+        "-e",
+        "files=JSON.parse(STDIN.read); errors=[]; files.each do |p|; begin; YAML.safe_load(File.read(p), permitted_classes: [Date, Time], aliases: true); rescue => e; errors << {path:p,error:e.class.to_s,message:e.message}; end; end; puts JSON.generate({files:files.length,errors:errors,ruby:RUBY_VERSION,psych:Psych::VERSION}); exit(errors.empty? ? 0 : 1)"
+      ],
+      "stdin_files": [
+        "experiments/EXP-001/run-manifest.yaml",
+        "projects/FLAGSHIP-001/narrative-ledger.yaml",
+        "projects/FLAGSHIP-001/world-model.yaml",
+        "projects/FLAGSHIP-002/knowledge-progression-map.yaml",
+        "projects/FLAGSHIP-002/narrative-ledger-v0.2.yaml",
+        "projects/FLAGSHIP-002/narrative-ledger.yaml",
+        "projects/FLAGSHIP-002/world-model.yaml",
+        "projects/FLAGSHIP-003-V2/ledger.yaml",
+        "projects/FLAGSHIP-003-V2/world-model.yaml",
+        "projects/FLAGSHIP-003/ledger.yaml",
+        "projects/FLAGSHIP-004/ledger.yaml",
+        "research/corpus/CASE-001/metadata.yaml",
+        "research/corpus/CASE-001/narrative-map.yaml",
+        "research/corpus/CASE-002/metadata.yaml",
+        "research/corpus/CASE-002/narrative-map.yaml",
+        "research/corpus/CASE-003/metadata.yaml",
+        "research/corpus/CASE-003/narrative-map.yaml",
+        "research/corpus/CASE-004/metadata.yaml",
+        "research/corpus/CASE-004/narrative-map.yaml",
+        "research/corpus/CASE-005/metadata.yaml",
+        "research/corpus/CASE-005/narrative-map.yaml",
+        "research/synthesis/narrative-diversity-matrix.yaml",
+        "templates/case-metadata.yaml",
+        "templates/knowledge-progression-map.yaml",
+        "templates/narrative-map.yaml"
+      ],
+      "exit_code": 0,
+      "status": "CURRENT RUN PASS",
+      "duration_seconds": 0.103,
+      "test_methods_run": null,
+      "stdout": "{\"files\":25,\"errors\":[],\"ruby\":\"2.7.6\",\"psych\":\"3.1.0\"}\n",
+      "stderr": "",
+      "scope": "tracked YAML syntax using installed Ruby/Psych",
+      "limitations": "No schema or semantic validation; not official skill validator."
+    }
+  ]
+}

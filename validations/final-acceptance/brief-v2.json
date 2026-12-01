@@ -1,0 +1,48 @@
+{
+  "topic": {
+    "value": "Independent final system acceptance audit; not a writing project",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Bounded independent review of system acceptance conclusions and practical operating documents",
+    "origin": "user"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": null,
+    "origin": "decision-needed"
+  },
+  "period": {
+    "value": null,
+    "origin": "decision-needed"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Read-only reviewer; no product fixes; one attempt; preserve baseline; no G5 mutation"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Chốt địa phương/thời kỳ trước factual legal claims"
+  ],
+  "assumptions": [
+    "Genre, duration, perspective, source minimum and identity requirements are unused schema-required writing defaults for this non-writing task; no G1-G5 readiness or new script is claimed."
+  ],
+  "minimum_source_origins": 8,
+  "task_kind": "system_acceptance_audit"
+}

@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-01",
+  "tracked_files": 801,
+  "json_files": 266,
+  "json_errors": [],
+  "markdown_local_targets_checked": 1047,
+  "missing_local_targets": [
+    {
+      "path": "benchmarks/calibration/rubric-calibration-revision1.md",
+      "target": "script-quality-rubric.md"
+    },
+    {
+      "path": "benchmarks/calibration/rubric-calibration-revision1.md",
+      "target": "calibration/protocol.md"
+    },
+    {
+      "path": "benchmarks/calibration/rubric-candidate-v0.1.md",
+      "target": "script-quality-rubric.md"
+    },
+    {
+      "path": "benchmarks/calibration/rubric-candidate-v0.1.md",
+      "target": "calibration/protocol.md"
+    }
+  ],
+  "secret_pattern_candidates": [],
+  "absolute_local_paths_file_count": 28,
+  "absolute_local_paths_sample": [
+    "audits/portfolio-04.1/execution/audit-draft-frozen.json",
+    "audits/portfolio-04.1/voice-analysis.md",
+    "docs/phase-01-portability.md",
+    "docs/phase-02.5-final-report.md",
+    "experiments/EXP-001/prompts.md",
+    "experiments/EXP-001/review-prompt.md",
+    "experiments/EXP-001/run-manifest.yaml",
+    "projects/FLAGSHIP-003-V2/editorial-review.md",
+    "projects/FLAGSHIP-004/editorial-review.md",
+    "projects/FLAGSHIP-005/source-register.md",
+    "projects/FLAGSHIP-006/review/audit-attempt1-failed.json",
+    "projects/FLAGSHIP-006/review/critic-attempt1-failed.json"
+  ],
+  "tracked_symlinks": [],
+  "gold": {
+    "available": true,
+    "tracked": false,
+    "sha256": "d7a05ce7dc87a988eb825f741068bf7796051803c5d797270999089ad6c9e4af"
+  },
+  "states": [
+    {
+      "path": "audits/portfolio-04.1/execution/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PENDING",
+        "G2": "PENDING",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "BLOCKED",
+        "remaining_seconds": 0,
+        "gates": {
+          "G1": "PENDING",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "intake",
+          "reason": "initialized; no writing capability claimed"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "BUDGET_EXHAUSTED",
+        "tasks": [
+          "corpus-1",
+          "corpus-2",
+          "corpus-3",
+          "portfolio-redteam"
+        ],
+        "reasons": {
+          "corpus-1": "budget exhausted",
+          "corpus-2": "budget exhausted",
+          "corpus-3": "budget exhausted",
+          "portfolio-redteam": "budget exhausted"
+        },
+        "startable_tasks": [],
+        "recovery": "Retire with reason; preserve attempts/reservations. Replacement requires current inputs and remaining lineage attempts."
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-005/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 900,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "G4 scoped pass; deliver current final to user. G5 stays pending, no inferred acceptance."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-006/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 0,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Scoped G4 completed; deliver exact final for actual user review, not inferred approval"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-007/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 450,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Scoped integrity complete; final offered to user, no assumed human approval"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-008/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 150,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Exact final scoped G4 passed; stop for actual human review without assigning G5"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [
+          "research-008"
+        ],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-009/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 150,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Exact final scoped G4 passed; stop for actual human review without assigning G5"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [
+          "research-009"
+        ],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-010/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 150,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Exact final scoped G4 passed; stop for actual human review without assigning G5"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "projects/PILOT-003-01/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 1350,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "human_acceptance",
+          "reason": "Internal G1-G4 ready; user has not yet reviewed this final version; stop for G5"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "AWAIT_DESIGNATED_HUMAN"
+      }
+    },
+    {
+      "path": "validations/phase-04/project-state.json",
+      "schema": 2,
+      "errors": [],
+      "gates": {
+        "G1": "PENDING",
+        "G2": "PENDING",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      },
+      "resume": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "PENDING",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "intake",
+          "reason": "initialized; no writing capability claimed"
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "CONFIRM_SCOPE_OR_PLAN_RESEARCH"
+      }
+    }
+  ],
+  "manual_skill_metadata": [
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "manual_metadata_pass": true,
+      "official": "BLOCKED missing PyYAML"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "manual_metadata_pass": true,
+      "official": "BLOCKED missing PyYAML"
+    },
+    {
+      "path": "skills/narrative-integrity-audit/SKILL.md",
+      "manual_metadata_pass": true,
+      "official": "BLOCKED missing PyYAML"
+    },
+    {
+      "path": "skills/narrative-industry-research/SKILL.md",
+      "manual_metadata_pass": true,
+      "official": "BLOCKED missing PyYAML"
+    }
+  ],
+  "limits": [
+    "Pattern scan is not proof of no secrets; no values emitted. No full history secret scan.",
+    "Local path existence only, not every anchor/rendered Markdown.",
+    "Actual-source truth/legal efficacy not revalidated.",
+    "Native ledger schemas preserved; integrity helper is not forced onto old models."
+  ]
+}

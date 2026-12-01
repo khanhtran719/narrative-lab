@@ -1,0 +1,70 @@
+{
+  "task_id": "acceptance-review-1",
+  "attempt": 1,
+  "actor": "acceptance-reviewer-1",
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "started_unix_seconds": 1796108892.155103,
+  "elapsed_seconds": 152.95,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a2306e-b9ed-7c83-843b-b092a7f7202c"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 74805,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17624,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "packet_sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "c1dc5ec863e0ed2be364c2b67ea3debe5e62a2826af51ab5388a05852ba1849f"
+    },
+    "review-input": {
+      "version": 1,
+      "sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe"
+    },
+    "review-packet": {
+      "version": 1,
+      "sha256": "9d251f92308dfac4539079ee8e26f3e419d5c0bb94247f9844d0d86ee734a9aa"
+    }
+  },
+  "add_start_reserve_verified_before_launch": true,
+  "all_required_contents_supplied": true,
+  "read_only_sandbox_requested": true,
+  "write_denial_probe": "NOT RUN; no canon write requested",
+  "output_sha256": "dc662de452383a41ccf9ddb08c59bb7e1085e2ab8ccd554ab2d042dd8a4e8e64",
+  "raw_logs_storage": "temporary local only; no full environment/model logs committed",
+  "command": [
+    "/Users/trankhanh/.local/bin/codex",
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "-m",
+    "gpt-6-astra",
+    "-c",
+    "model_reasoning_effort=\"ultra\"",
+    "-c",
+    "service_tier=\"priority\"",
+    "--json",
+    "-C",
+    "/Users/trankhanh/MyFolder/narrative-lab",
+    "-o",
+    "/private/tmp/narrative-acceptance-review-output.md",
+    "-"
+  ],
+  "cost": null
+}

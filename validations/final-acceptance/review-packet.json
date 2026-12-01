@@ -1,0 +1,149 @@
+{
+  "sources": [
+    {
+      "path": "docs/final-system-acceptance.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "8fe9e4b9d5a61b51adf301115b746cb0a06c39750aa581d6783a789d0a98a379",
+      "supplied_sha256": "8fe9e4b9d5a61b51adf301115b746cb0a06c39750aa581d6783a789d0a98a379",
+      "supplied_characters": 13815
+    },
+    {
+      "path": "validations/final-acceptance/acceptance-matrix.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "2ff4a3b6da004b422e326f0b153130f7de691ab90937731f4a541736ce1c3be4",
+      "supplied_sha256": "2ff4a3b6da004b422e326f0b153130f7de691ab90937731f4a541736ce1c3be4",
+      "supplied_characters": 20019
+    },
+    {
+      "path": "docs/system-overview.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "72e9dbca6a0da6c7776a383d917d119a3ddaced036e23b268f5325f1486d08c7",
+      "supplied_sha256": "72e9dbca6a0da6c7776a383d917d119a3ddaced036e23b268f5325f1486d08c7",
+      "supplied_characters": 10309
+    },
+    {
+      "path": "docs/user-guide.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "9f78dd4f7a6d9a7bb6f75209736cb004da737ad844ede9e193d42066a8deb899",
+      "supplied_sha256": "9f78dd4f7a6d9a7bb6f75209736cb004da737ad844ede9e193d42066a8deb899",
+      "supplied_characters": 8139
+    },
+    {
+      "path": "docs/maintenance-guide.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "be8117c2267a0f4f195741bbace63207a9368afc14e5fdd710ddcdbf5981b9b6",
+      "supplied_sha256": "be8117c2267a0f4f195741bbace63207a9368afc14e5fdd710ddcdbf5981b9b6",
+      "supplied_characters": 6543
+    },
+    {
+      "path": "docs/known-limitations.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "9092bce9128741bc140bc91d96feb4cb5822f39e31cdc987a0f8b8e45ee36f3b",
+      "supplied_sha256": "9092bce9128741bc140bc91d96feb4cb5822f39e31cdc987a0f8b8e45ee36f3b",
+      "supplied_characters": 3995
+    },
+    {
+      "path": "studio/contracts.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+      "supplied_sha256": "f83e1afb8efb0374c7d9d9f11fa1142759d5511302e515d2245f769f1de11f67",
+      "supplied_characters": 13287
+    },
+    {
+      "path": "studio/foundation.py",
+      "section": "33-46,99-124,141-187,241-344,465-548,653-790",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "776b0439a0f6b4bf7d47576ca8f846f9864af29ae592c847ecb45bfb8788dc98",
+      "supplied_sha256": "2a104b2bcdd10d1e67d42b6827236c0f375121d3410485e540160920ecfc456b",
+      "supplied_characters": 26091
+    },
+    {
+      "path": "tests/foundation/test_hardening.py",
+      "section": "32-101,131-170,197-268",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "e02a5605f9daef82b175b0a553aba5e3d0ac169109f84c5ba8dce446c808ea0a",
+      "supplied_sha256": "988bbe969aac11cf665651953d246782d39ca506202e354c4a4d74fad4ac1c12",
+      "supplied_characters": 12909
+    },
+    {
+      "path": "tests/phase03/test_closure_hardening.py",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "d14d9074db6cdb086fa286646058ed707da0018767b141259eb3448bee79d66a",
+      "supplied_sha256": "d14d9074db6cdb086fa286646058ed707da0018767b141259eb3448bee79d66a",
+      "supplied_characters": 5057
+    },
+    {
+      "path": "validations/final-acceptance/verification-results.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "378654661455ba2fe3d61e45144b827602dd6b02cb27eb8c81788d362ebcf173",
+      "supplied_sha256": "378654661455ba2fe3d61e45144b827602dd6b02cb27eb8c81788d362ebcf173",
+      "supplied_characters": 34668
+    },
+    {
+      "path": "validations/final-acceptance/repository-inspection.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "f522e7dba389741f7cae7e039531d805572f7ba842df831c8bffba2a4368d794",
+      "supplied_sha256": "f522e7dba389741f7cae7e039531d805572f7ba842df831c8bffba2a4368d794",
+      "supplied_characters": 9988
+    },
+    {
+      "path": "projects/PILOT-003-01/review/dispatch-reconciliation.md",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "75a4c3aa772fe64f5ff023d40ecf3f4b910735af58d1fe0aea492305cafb3996",
+      "supplied_sha256": "75a4c3aa772fe64f5ff023d40ecf3f4b910735af58d1fe0aea492305cafb3996",
+      "supplied_characters": 1289
+    },
+    {
+      "path": "validations/phase-04/operational-recheck.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "2ff01dded5a5f3f83e94b6295582aba313b95674a90d5cc2893225063af6d567",
+      "supplied_sha256": "2ff01dded5a5f3f83e94b6295582aba313b95674a90d5cc2893225063af6d567",
+      "supplied_characters": 1296
+    },
+    {
+      "path": "validations/phase-04/timeout-observation.json",
+      "section": "FULL",
+      "required": true,
+      "reason": "Bounded acceptance evidence",
+      "sha256": "d2b000e7ed087a529d1c4cf0f23462f7fe41a3444540ad03b3d81ad775313fdd",
+      "supplied_sha256": "d2b000e7ed087a529d1c4cf0f23462f7fe41a3444540ad03b3d81ad775313fdd",
+      "supplied_characters": 1983
+    }
+  ],
+  "packet_sha256": "9f8e3f18197d11b84afed64406e0dd151356f3c0d6883a6949c1c932fa43e0fe",
+  "packet_bytes": 190031,
+  "scope": "Frozen acceptance draft and selected actual implementation/evidence; excludes raw Gold, secrets, full history and desired verdict",
+  "role_source_sha256": "6b4dcd8f5a25ecc5dc2e4671810f763b6de7736dd194d1ea1836e98ac4bdc36c",
+  "requested_configuration": {
+    "model": "gpt-6-astra",
+    "effort": "ultra",
+    "tier": "priority"
+  },
+  "serving_model": "not independently attested"
+}
