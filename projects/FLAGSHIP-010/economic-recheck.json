@@ -1,0 +1,56 @@
+{
+  "classification": "SIMULATION",
+  "unit": "million VND",
+  "purpose": "Explicit bounded end-2024 cluster recheck supporting revised C7; not additional cash transactions, not observed performance or causal estimate",
+  "perspective": "hypothetical incremental cluster contribution of store D; selected goods/store/shared operating costs only; before tax/depreciation and capital recovery",
+  "months": [
+    {
+      "period": "2024-10",
+      "store_sales": 550,
+      "goods_cost": 440,
+      "direct_store_cost": 82,
+      "additional_shared_cost": 10,
+      "lost_old_store_contribution_range": [
+        12,
+        24
+      ],
+      "cluster_range": [
+        -6,
+        6
+      ]
+    },
+    {
+      "period": "2024-11",
+      "store_sales": 570,
+      "goods_cost": 454,
+      "direct_store_cost": 82,
+      "additional_shared_cost": 10,
+      "lost_old_store_contribution_range": [
+        14,
+        26
+      ],
+      "cluster_range": [
+        -2,
+        10
+      ]
+    },
+    {
+      "period": "2024-12",
+      "store_sales": 552,
+      "goods_cost": 439,
+      "direct_store_cost": 82,
+      "additional_shared_cost": 9,
+      "lost_old_store_contribution_range": [
+        10,
+        22
+      ],
+      "cluster_range": [
+        0,
+        12
+      ]
+    }
+  ],
+  "formula": "store_sales - goods_cost - direct_store_cost - additional_shared_cost - lost_old_store_contribution; larger lost contribution gives lower bound",
+  "relation_to_ledger": "Selected analytical subsets of annual operating/sales activity; do not add them again to cash totals. Allocation and counterfactual ranges are author assumptions. Annual cash ledger unchanged. These three months do not establish investment return or full store P&L.",
+  "narrative_limit": "Quarterly continuation is a fictional management decision with ongoing monitoring and exit alternatives, not a demonstrated profitable outcome. Earlier signed lease obligations remain to be considered; no legal termination right or fee asserted."
+}

@@ -1,0 +1,54 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "coordinator-g1-010",
+  "targets": {
+    "brief": {
+      "version": 3,
+      "sha256": "d2ff8cb5d8048073616496ba44f2b33b1bed964416bcfb0e0c0c6899f86ebf1a"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "b435c9e33a12f0ae5c29ff45f6f644ee1ff555dd95682c173e3fafa1d40f48d0"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "136bcdd175a2647173ab8a6139e76976f5facad125377dd2b8378a7a5fc7ef28"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "cb8c132af6ffe221400c8d26739481e9b1a4a7c1f13747a3cac48528e361c37a"
+    }
+  },
+  "scope": "Substantive desk-research readiness for selected fictional mechanisms; no market/legal validation",
+  "limitations": "No practitioner validation; legal claims narrowed out. Original research gaps preserved.",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "Worldpanel",
+      "Masan/WCM",
+      "GS1",
+      "ECR study",
+      "Sapo operator case",
+      "Seven-Eleven Japan",
+      "USDA/FAS",
+      "VTC interviews via SGGP"
+    ],
+    "coverage": [
+      {
+        "domain": "occupational/business",
+        "question": "Cơ chế nghề, quyền và nguồn lực tạo quyết định trong concept đã chọn",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Choose model and causal constraints described in research; all transaction outcomes simulated",
+        "gap": "No fieldwork or full legal compliance; exact contractual authority is fiction, not statutory claim",
+        "locator": "research.md; source-register.md; brief.md"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "No material statutory proposition is used in chosen brief. Internal permissions are fictional facts, not legal efficacy opinions; full compliance remains unverified. Reopen if script depends on a legal claim."
+    }
+  }
+}

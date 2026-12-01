@@ -1,0 +1,18 @@
+{
+  "project": "FLAGSHIP-010",
+  "date": "2026-12-01",
+  "actor": "coordinator",
+  "method": "Exact stdlib whitespace/line-diff counts; semantic and source-scope checks recorded separately in integrity-review.md",
+  "draft_sha256": "8deab37d87e45c134d2886dd6ec35da1d6bf226068a2f92df1c7dad3104f1339",
+  "final_sha256": "98af2e7e8412868b5c0f52d5c3a442c12616f35007e64481c91521bafe73a873",
+  "draft_units": 6470,
+  "final_units": 6576,
+  "narration_units": 6479,
+  "estimated_minutes": [
+    26.3,
+    31.31
+  ],
+  "duration_measured": false,
+  "revision_added_lines": 18,
+  "revision_removed_lines": 14
+}

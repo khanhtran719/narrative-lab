@@ -1,0 +1,39 @@
+{
+  "gate": "G2",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "coordinator-g2-010",
+  "targets": {
+    "brief": {
+      "version": 3,
+      "sha256": "d2ff8cb5d8048073616496ba44f2b33b1bed964416bcfb0e0c0c6899f86ebf1a"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "b435c9e33a12f0ae5c29ff45f6f644ee1ff555dd95682c173e3fafa1d40f48d0"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "e1375097b8e828ecfc4387e41ba8baf21093f049a949e55584527137d8544d3a"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "6c9915f864e8fa6ccf8bb3175fe66c656f3146a14ff1ae257e8c3ee7b0db6688"
+    }
+  },
+  "scope": "Architecture ready for full draft, not a verdict on unwritten prose",
+  "limitations": "Author judgment, no audience or external editorial validation; numbers entirely simulation",
+  "result": "PASS",
+  "details": {
+    "promise": "An,38 tuổi, đã cùng bạn góp vốnSơn điều hành ba cửa hàng nhỏ sáu năm. Muốn tạo chuỗi có thể phục vụ khu dân cư mới mà trưởng điểm không phải đợi chủ ở mọi quyết định. Có hiểu người mua và kinh nghiệm mặt bằng; chưa hiểu hết việc quyền đặt hàng, dữliệu và hậu cần thay đổi khi mở cụm mới. Sở hữu60%,Sơn40% là giả định đãcó; công ty hiện hữu, không franchise. Hàng đóng gói,hóa phẩm gia dụng,không nấu ăn tại chỗ,không dựa rượu/thuốc lá. TrưởngđiểmHuyền muốn được điều chỉnh nhóm hàng theo người mua;Sơn muốn tính đủ vốn tồn kho trước giữ tốcđộ mở.\nCNQ: Làm sao biết mình đang gây dựng thêm một mạng lưới phục vụ, thay vì chỉ dời khách và tiền từ cửa hàng này sang cửa hàng khác? Mở từ3đến5điểm có chọnlọc, khôngbắtbuộcđóngcửa haychuyểnthànhfounder. Ngôi hai25–35phút, giaiđoạn2022–2024. Từngđơn,giá,mặtbằngvà quyềnphânchia làSIMULATION; không gán số chuỗi lớn vào mô hình nhỏ.",
+    "scope": "2022–2024; ba cửa hàng đã hoạt động trước truyện",
+    "genre": "Immersive business/career/life journey, second-person Vietnamese",
+    "causality": "Eight linked functions with deletion tests in journey-design.md",
+    "industry": "Research mechanisms affect choices, not just nouns",
+    "world": "Market/other actors have independent constraints; outcomes fictional",
+    "ending": "Completed decision, continuing consequences, costs remain visible",
+    "ambition": "Concrete desire and consequential choices in brief/architecture",
+    "vision": "Plausible differentiation tied to actual competence",
+    "experience_gap": "Authority and system responsibility exceed prior role"
+  }
+}

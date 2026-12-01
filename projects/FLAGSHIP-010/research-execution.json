@@ -1,0 +1,36 @@
+{
+  "task_id": "research-010",
+  "attempt": 1,
+  "actor": "researcher-010",
+  "outcome": "TIMEOUT",
+  "exit_code": -15,
+  "elapsed_seconds": 450.039,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a22fda-6288-77d1-964a-fea02e325c79"
+    }
+  ],
+  "packet_sha256": "eea7a8c917e1a1771833616d46de83e3c926736de06e7563789531dfc1c04fe3",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "208344dff8fe9c14686a3d2d80ae9ecdc2bfbe174120d6ba8a93bc71415a4ab4"
+    },
+    "research-assignment": {
+      "version": 1,
+      "sha256": "59a973bb4e91630722684c152e69dd201b2a273a3efb4afff70537c8082d1543"
+    },
+    "research-010-packet": {
+      "version": 1,
+      "sha256": "38d5c7358b7d4ef245f935db50ab28ffc99b0ea0405d2821d5c2b3306c4e30e2"
+    }
+  },
+  "output_sha256": null,
+  "all_required_full_contents_supplied": true,
+  "raw_logs_storage": "ephemeral local only; normalized receipt retained"
+}

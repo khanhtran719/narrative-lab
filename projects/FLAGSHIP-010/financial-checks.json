@@ -1,0 +1,104 @@
+{
+  "project": "FLAGSHIP-010",
+  "ledger_sha256": "6c9915f864e8fa6ccf8bb3175fe66c656f3146a14ff1ae257e8c3ee7b0db6688",
+  "status": "PASS",
+  "checks": [
+    {
+      "claim": "2022 cash",
+      "actual": 800,
+      "expected": 800,
+      "status": "PASS"
+    },
+    {
+      "claim": "2023 cash",
+      "actual": 700,
+      "expected": 700,
+      "status": "PASS"
+    },
+    {
+      "claim": "2024 cash",
+      "actual": 800,
+      "expected": 800,
+      "status": "PASS"
+    },
+    {
+      "claim": "cash continuity 2023",
+      "actual": 800,
+      "expected": 800,
+      "status": "PASS"
+    },
+    {
+      "claim": "cash continuity 2024",
+      "actual": 700,
+      "expected": 700,
+      "status": "PASS"
+    },
+    {
+      "claim": "An capital contribution",
+      "actual": 240,
+      "expected": 240,
+      "status": "PASS"
+    },
+    {
+      "claim": "An distribution",
+      "actual": 180,
+      "expected": 180,
+      "status": "PASS"
+    },
+    {
+      "claim": "An wage illustration",
+      "actual": 864,
+      "expected": 864,
+      "status": "PASS"
+    },
+    {
+      "claim": "no capital return",
+      "actual": 0,
+      "expected": 0,
+      "status": "PASS"
+    },
+    {
+      "claim": "first month cluster illustration",
+      "actual": -5,
+      "expected": -5,
+      "status": "PASS"
+    },
+    {
+      "claim": "2024-10 cluster range",
+      "actual": [
+        -6,
+        6
+      ],
+      "expected": [
+        -6,
+        6
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "2024-11 cluster range",
+      "actual": [
+        -2,
+        10
+      ],
+      "expected": [
+        -2,
+        10
+      ],
+      "status": "PASS"
+    },
+    {
+      "claim": "2024-12 cluster range",
+      "actual": [
+        0,
+        12
+      ],
+      "expected": [
+        0,
+        12
+      ],
+      "status": "PASS"
+    }
+  ],
+  "limits": "Declared simulated arithmetic only. No daily liquidity, full accounting, taxes, market feasibility, investment return or source truth established."
+}
