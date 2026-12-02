@@ -1,0 +1,40 @@
+{
+  "scope": "Author draft text checks; not independent or audience assessment",
+  "sha256": "4365c478be72ad972fd6fbe82a453fb0d3d752a850a0f3ebc9a1aaa0ee57006a",
+  "body_whitespace_units": 3382,
+  "chapter_units": [
+    547,
+    496,
+    573,
+    589,
+    697,
+    480
+  ],
+  "estimated_minutes_at_250_to_220_units_per_minute": [
+    13.53,
+    15.37
+  ],
+  "checks": {
+    "six_chapters": true,
+    "fiction_framing": true,
+    "coherent_explicit_timeline": true,
+    "no_citation_markers_in_narration": true,
+    "no_code_fences": true,
+    "no_placeholder": true
+  },
+  "manual_review_notes": [
+    "January initial AI-assisted export works; bounded benefit, not universal productivity claim",
+    "March accepted work and test dataset omission precede April pilot failure",
+    "Six changed appointments include legitimate edits; script does not claim all six were wrong",
+    "Rollback feature and reconcile changed data separately; no irreversible notifications magically undone",
+    "June recovery does not return reassigned notifications role",
+    "September stale preview problem is distinct from April rebuilding template; late recheck and update atomic in fictional rules",
+    "November personal choice to keep profession, not guarantee against displacement"
+  ],
+  "limits": [
+    "No software implementation executed",
+    "No human narration measurement",
+    "No Vietnamese practitioner interview",
+    "Final version must be rechecked after revision"
+  ]
+}
