@@ -1,0 +1,65 @@
+{
+  "status": "COMPLETE",
+  "full_read": true,
+  "read_scope": [
+    "Reviewer: n013-independent-critic-1; task: n013-editorial-1. Review văn bản theo own brief, không đọc lịch sử phát triển hay thiết kế của tác giả.",
+    "Đã đọc toàn bộ core-identity.md, editorial-standard-v1.0.md và skill narrative-editorial-review trong packet.",
+    "Đã đọc brief-v2.json, SHA256 508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645, và brief.md, SHA256 2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45.",
+    "Đã đọc toàn bộ draft-v1.md, SHA256 34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721. Kiểm tra chỉ đọc trên đúng file xác nhận hash khớp packet.",
+    "Chương 1: Năng lực xử lý giao diện giữa các đội dẫn tới mong muốn đứng tên hợp đồng; câu hỏi giữ người của Dũng lập tức đặt giá cho vị thế mới.",
+    "Chương 2: Khảo sát lúc chín giờ bỏ sót khung giờ vận chuyển, khiến cùng một lượng vật tư phát sinh nhiều lượt công.",
+    "Chương 3: Quân có thể ra mua cà phê khi Dũng tự hướng dẫn thợ, nhưng sáu mươi triệu bị giữ vẫn khiến căn phòng riêng phải chờ.",
+    "Chương 4: Quân biết Hà không có quyền duyệt giá nhưng vẫn chọn làm; đối chiếu cuối kỳ tách một trăm triệu đề nghị khỏi sáu mươi triệu được nhận.",
+    "Chương 5: Lùi một đợt vật tư tám ngày đổi lấy mất ưu đãi và giảm khoảng đệm; mặt ốp mới chỉ được thử bằng khả năng nhìn vào.",
+    "Chương 6: Khoảng mở nhìn được nhưng không thao tác được dẫn tới chi phí quay lại và thiếu ngủ ảnh hưởng công việc hôm sau.",
+    "Chương 7: Người vận hành trực tiếp thử mẫu khiến Quân chấp nhận đường chia nhìn thấy; khách cũng phải đổi lịch và cách sử dụng mặt bằng.",
+    "Chương 8: Đối chiếu tiền không đóng hành trình bằng tuyên bố hoàn vốn; việc xem ánh sáng căn phòng mới nối khát vọng riêng với thói quen kiểm tra thực tế.",
+    "Đếm thân tám chương, loại tiêu đề và lời giới thiệu: 5.445 đơn vị tách bằng khoảng trắng; ước tính 21,78–24,75 phút theo giả định 250–220 đơn vị/phút."
+  ],
+  "strengths": [
+    "Ambition, vision và experience gap đều cụ thể: Quân muốn tham gia quyết định từ đầu, đã giỏi hiện trường nhưng chưa chịu toàn bộ rủi ro giá, vốn và nghĩa vụ sau bàn giao. Căn phòng có cửa sổ tạo một cái giá riêng xuyên suốt.",
+    "Sai lầm lớn ở chương 4 có agency: Quân hiểu giới hạn thẩm quyền rồi vẫn chọn tiến hành. Hà, giám đốc và Dũng có lợi ích, trách nhiệm và ký ức khác nhau; không ai bị biến thành phản diện tiện dụng.",
+    "Kinh tế đi qua hành động nghề: vận chuyển lặp, giữ đội, vật tư chưa dùng được, phát sinh chưa duyệt, tín dụng nhà cung cấp, tiền giữ lại và sửa chữa sau bàn giao đều đổi lựa chọn.",
+    "Có cầu nối cho giai đoạn phục hồi: khách đến qua công trình đã sử dụng, phạm vi phù hợp, giao việc lần lượt và thu theo mốc. Văn bản không dùng một khách bất ngờ để xóa khó khăn.",
+    "Mô-típ tiếp cận kỹ thuật phát triển qua ba mức khác nhau: không chắn cửa, nhìn thấy được, rồi thao tác bảo trì được. Đây là thay đổi hiểu biết được trả bằng trải nghiệm, không chỉ bằng lời tuyên bố.",
+    "Kết giữ được cả nghĩa vụ nghề và mong muốn đời sống. Phân biệt số dư, vốn đã đưa vào, khoản phải thu và tiền sống giúp tránh một chiến thắng tài chính được kết luận quá sớm."
+  ],
+  "findings": [
+    {
+      "id": "N013-A2-001",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft-v1.md@34cc9af6, chương 4: “hệ vật liệu đã chọn có điều kiện và thời gian chờ riêng”.",
+      "summary": "Nguyên nhân phải chờ thi công sàn còn trừu tượng: đoạn văn không xác định điều kiện nào chưa đạt và vì sao vấn đề xuất hiện ở thời điểm này.",
+      "impact": "Mắt xích giữa hiện trạng công trường, thời gian chờ và quyết định giữ hay chuyển đội chưa cụ thể bằng những ràng buộc nghề ở các cảnh khác.",
+      "proposed_change": "Bổ sung ngắn tình trạng thực tế khiến phần sàn chưa thể làm và quan hệ của nó với trình tự vừa thay đổi hoặc lần kiểm tra này. Chỉ cần làm rõ nguyên nhân, không cần mở một đoạn giảng kỹ thuật.",
+      "verification": "Hậu kiểm đoạn sửa phải trả lời được: đang thiếu điều kiện gì, vì sao chưa có điều kiện ấy, và vì sao tăng người không giải quyết được. Chưa thực hiện hậu kiểm.",
+      "limitation": "Đây là nhận xét về độ rõ của nhân quả, không xác nhận tình tiết kỹ thuật sai. Chi phí giữ người và quyền quyết định của Dũng đã được thể hiện rõ."
+    },
+    {
+      "id": "N013-A2-002",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft-v1.md@34cc9af6, chương 5: “Không ai vỗ vai khen bạn xử lý hay”; chương 7: “Bạn không thắng bằng một lời thuyết phục đẹp”.",
+      "summary": "Một vài lời bình cuối cảnh giải thích lại cách đánh giá hành động sau khi lựa chọn và cái giá đã được dựng đủ.",
+      "impact": "Nhịp kể chuyển thêm một lần từ hành động sang bình luận về ý nghĩa của chính cảnh đó. Sự lặp này rõ nhất sau việc lùi giao vật tư và thử mẫu bảo trì.",
+      "proposed_change": "Rà gọn có chọn lọc các câu chốt ý ở hai cảnh này, ưu tiên giữ hành động, phản ứng của người liên quan và hệ quả cụ thể. Bảo vệ những câu phân biệt tiền thu, vốn và doanh thu vốn mang thông tin mới.",
+      "verification": "Sau lượt gọn, mỗi cảnh vẫn xác định được Quân chọn gì, ai chịu bất tiện và điều gì thay đổi; lời bình còn lại phải bổ sung ý chưa có trong hành động. Chưa thực hiện hậu kiểm.",
+      "limitation": "Các câu trên có chức năng hạ giọng chiến thắng, nên không cần loại bỏ đồng loạt. Đây là đề nghị nhịp văn cục bộ; chưa có dữ liệu đọc/nghe để kết luận tác động tới khán giả."
+    }
+  ],
+  "overall": "Bản thảo thể hiện rõ lời hứa về hành trình chủ thầu: tham vọng có căn nguyên, nghề có đời sống, cơ chế kinh tế làm thay đổi lựa chọn và kết còn giữ được điều được/mất. Không phát hiện lỗi Major hoặc Critical trong phạm vi đọc này; hai finding là chỉnh sửa cục bộ. Thân bài hơi dưới mốc 5.500 đơn vị của brief và gần 25 phút ở đầu chậm của giả định tốc độ; thời lượng thực chưa được đo.",
+  "limitations": [
+    "Source verification: NOT RUN. Nhân vật, giao dịch và số tiền được xét như mô phỏng; không xác minh nguồn, luật, tính đúng kỹ thuật hay đối soát ledger.",
+    "Thời lượng chỉ là phép ước tính từ số đơn vị cách trắng, không phải kết quả đọc thành tiếng. Không suy luận retention hoặc phản ứng khán giả.",
+    "Packet không nêu ID tác giả; lượt này sử dụng identity reviewer/task được giao, không kiểm chứng hồ sơ thực thi của tác giả.",
+    "Không sửa văn bản, chấm điểm, đọc dự án khác hoặc đưa ra tuyên bố nghiệm thu."
+  ]}

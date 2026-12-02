@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-02",
+  "baseline": "53e7cf98af78efb650a8b768ea14cac738580591",
+  "baseline_files": 873,
+  "baseline_changed": [],
+  "foundation_errors": [],
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PENDING"
+  },
+  "stage": "human_acceptance",
+  "artifact_bindings": {
+    "brief": {
+      "version": 2,
+      "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "36a58a0b9b82b855422348626ffaf877a0cf2ef886572c0d33bc452c39731112"
+    },
+    "architecture": {
+      "version": 2,
+      "sha256": "2fbe784efb6a0cbb2059a6eba6e5be6e04cf817a387989c4dca384369d46719a"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "c7447f92e0077a7f798e347cd253b2b3a24a10f9111cbbb63d176301a58cc098"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721"
+    },
+    "review-G3": {
+      "version": 1,
+      "sha256": "e85a4a72c7c59039c9052169c53d7df8039075dfbe734708e49b9478e2a8a67c"
+    },
+    "execution": {
+      "version": 1,
+      "sha256": "3f6d9d7af13032fe38d813601d80669964e059d51a94d4a1ac5c1e7724d92f39"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "f84e996b25266dc10a9ad694825724893d362ca859f00cec7a908181c93b1820"
+    },
+    "revision": {
+      "version": 1,
+      "sha256": "a8eecdb5fab1ccddbdf1793247b7fa484906ac46c082f910dc0d28b4e4d464f5"
+    },
+    "integrity": {
+      "version": 1,
+      "sha256": "4be100149eba647a6110b423bd4dcab757dc4515e9c767913eaf8f98865c105e"
+    },
+    "metrics": {
+      "version": 1,
+      "sha256": "76c5c62c9675a6f06dcf5eeace7154d23b2d422cef0b2aa05420e50b3aa7825f"
+    },
+    "arithmetic": {
+      "version": 1,
+      "sha256": "e97b4281931dcacb19e2b2632126ad88cf809effa26523ec26e490e61cc7bac2"
+    }
+  },
+  "json_files_parsed": [
+    "baseline-manifest.json",
+    "project-state.json",
+    "review-task-acceptance.json",
+    "brief-v2.json",
+    "arithmetic-replay.json",
+    "editorial-review.json",
+    "review-packet.json",
+    "brief.json",
+    "author-check-notes.json",
+    "final-metrics.json",
+    "review-execution-2.json",
+    "review-execution-1.json",
+    "baseline-verification.json",
+    "ledger.json"
+  ],
+  "local_markdown_links_checked": 23,
+  "missing_local_links": [],
+  "final_body_units": 5635,
+  "estimated_minutes": [
+    22.54,
+    25.61
+  ],
+  "measured_listening": "NOT RUN",
+  "research_retrieval_batches": 16,
+  "research_batch_limit": 18,
+  "source_origins": 8,
+  "independence": "Fresh ephemeral CLI full-draft critic; final self-audit disclosed",
+  "reserved_delegated_seconds": 900,
+  "status": "PASS_IN_SCOPE",
+  "limits": [
+    "No claim of practitioner/human acceptance",
+    "Sources are documented reads with scope, not all URLs live rechecked during closure",
+    "Arithmetical consistency does not verify prices, tax compliance or investment return",
+    "No runtime behavior changes or new standards/agents/skills"
+  ]
+}

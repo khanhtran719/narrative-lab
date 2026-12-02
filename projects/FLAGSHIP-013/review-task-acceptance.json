@@ -1,0 +1,27 @@
+{
+  "task_id": "n013-editorial-1",
+  "attempt": 2,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721"
+    }
+  },
+  "outputs": {
+    "review-G3": {
+      "version": 1,
+      "sha256": "e85a4a72c7c59039c9052169c53d7df8039075dfbe734708e49b9478e2a8a67c"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Fresh ephemeral CLI completed; full eight-chapter observations and quote locators matched frozen actual draft; raw JSON preserved. Delivery accepted, not literary/human approval. Packet omitted explicit author ID: state/launch confirm author and reviewer identities differ; scope still independent textual critique, no final review."
+}

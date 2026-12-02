@@ -1,0 +1,21 @@
+{
+  "final_sha256": "f84e996b25266dc10a9ad694825724893d362ca859f00cec7a908181c93b1820",
+  "draft_sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721",
+  "body_units": 5635,
+  "draft_body_units": 5445,
+  "units_definition": "Whitespace-separated body units; excludes title, framing and chapter headings",
+  "speed_assumption_units_per_minute": [
+    220,
+    250
+  ],
+  "estimated_minutes": [
+    22.54,
+    25.61
+  ],
+  "measured_listening": "NOT RUN",
+  "chapters": 8,
+  "revision_blocks": 9,
+  "lines_added": 16,
+  "lines_removed": 10,
+  "whole_final_read": "Author textual read of chapters1–8 and all changed passages; not independent final review"
+}

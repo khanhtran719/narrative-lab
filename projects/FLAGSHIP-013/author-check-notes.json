@@ -1,0 +1,37 @@
+{
+  "actor": "author",
+  "kind": "self-review",
+  "target_sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721",
+  "observations": [
+    {
+      "id": "SELF-01",
+      "locator": "C5 panel installation after July payment paragraph",
+      "issue": "Story order can imply new July work after May acceptance/settlement although model includes original panel in B1 incurred cost.",
+      "resolution_proposed": "Specify panel decision belongs to original May completion, recalled while viewing photographs in July; no transaction/date changes."
+    },
+    {
+      "id": "SELF-02",
+      "locator": "C4 final settlement; C8 financial reflection",
+      "issue": "Cash and disputed price explained, but actual B1 direct cost/contribution not narrated; small insertion can reveal margin consumed beyond merely late payment.",
+      "resolution_proposed": "State860 direct cost and100 remainder from agreed960, before common running costs/warranty/owner work, without calling this profit."
+    },
+    {
+      "id": "SELF-03",
+      "locator": "C6 June2024 after May31 warranty anniversary",
+      "issue": "Release inJune after formal12month period can be mistaken for all quality responsibility ending; currently final paragraphs already distinguish.",
+      "resolution_proposed": "Retain distinction; clarify May31 acceptance/June agreed release only if needed by final read."
+    }
+  ],
+  "checks_not_claimed": [
+    "Independent critique",
+    "practitioner validation",
+    "measured reading time"
+  ],
+  "comparative_scope": {
+    "FLAGSHIP-004": "actual excerpt lines187–220 this continuation; prior bounded excerpt187–330 at intake",
+    "FLAGSHIP-005": "actual lines227–270",
+    "FLAGSHIP-012": "actual lines317–375",
+    "limitations": "Author comparison of selected passages, not independent portfolio judgment or whole-corpus review",
+    "observation": "013 carries similar cash/retained-capital distinctions because domain needs them. Distinct event engine: trade interfaces, occupied access, commissioning and repairability. Window/living-space wish repeats a generic personal motif in012; reduce literal window callback in revision and keep cost of shared rental/rest rather than mimic a home-improvement payoff."
+  }
+}

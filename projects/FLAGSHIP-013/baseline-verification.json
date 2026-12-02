@@ -1,0 +1,9 @@
+{
+  "kind": "baseline-preservation",
+  "baseline": "53e7cf98af78efb650a8b768ea14cac738580591",
+  "count": 873,
+  "changed": [],
+  "status": "PASS",
+  "scope": "All pre-existing tracked files in baseline manifest, not proof no external state changed",
+  "method": "SHA-256 of actual local bytes versus recorded baseline"
+}

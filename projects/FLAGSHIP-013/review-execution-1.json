@@ -1,0 +1,36 @@
+{
+  "task_id": "n013-editorial-1",
+  "attempt": 1,
+  "actor": "n013-independent-critic-1",
+  "outcome": "FAILED",
+  "exit_code": 1,
+  "started_unix_seconds": 1796140264.073193,
+  "elapsed_seconds": 0.374,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [],
+  "packet_sha256": "a5fa5f10db03517475157059ff87d2f6b84457eeccf69f93c6c3e8b755bee09d",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "508deb5a4d74f83d271bce89227234d89681d87dfc0023bc9f652ea91c814645"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "2ecd65c76dc5acfe3f4f1cb6306249f833c6d94469925a7861bf9ccbf0174c45"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "34cc9af6b0d298830aeaddbfef1050c0b87ff1c8fbe8e1d6de0a90dc38fcd721"
+    }
+  },
+  "add_start_reserve_verified_before_launch": true,
+  "all_required_contents_supplied": true,
+  "read_only_sandbox_requested": true,
+  "write_denial_probe": "NOT RUN; no canon writes requested",
+  "output_sha256": null,
+  "raw_logs_storage": "temporary local only",
+  "cost": null
+}
