@@ -1,0 +1,63 @@
+{
+  "actor": "author",
+  "review_type": "self-review of final after two independent draft reviews",
+  "targets": {
+    "final": {
+      "version": 1,
+      "sha256": "619c825e06b3abf20b4ec8384df58c047b55ecfea1154654e1101a87d2984957"
+    },
+    "brief": {
+      "version": 3,
+      "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+    },
+    "ledger-supplement": {
+      "version": 1,
+      "sha256": "9eae3a0f58dff1d1e0655378edb4ac703c5f67f176f2d6a29015c61e8fb40f78"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+    },
+    "review-G3": {
+      "version": 1,
+      "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca"
+    },
+    "audit-draft": {
+      "version": 1,
+      "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+    },
+    "revision-log": {
+      "version": 1,
+      "sha256": "c95300b1a47b0a84fee47e5779133e9012a5f5f0733bce2dd9108c10118bab5f"
+    },
+    "final-verification": {
+      "version": 1,
+      "sha256": "ee4c8d49dc66e097d3989e83f518a60b8ce975715eeb0389abf4ef48600697b9"
+    },
+    "final-integrity": {
+      "version": 1,
+      "sha256": "2a5bb9844b4b2861ac4ccda8e3a7b0b21bffa2de8f24e604111f0cc07d7ba906"
+    }
+  },
+  "details": {
+    "rechecks": "Author self-review of all eight final chapters and changed passages; scoped chronology, authority, causal recovery, source-claim limits and financial interpretation. 123 frozen-ledger arithmetic checks replayed identically plus 30 additional checks, including supplement bridges, final length, preserved hashes and local links. A2-01/02/03 and A3-01 addressed in revision-log; independent reviewers only read draft.",
+    "claims": "SIMULATED quotes 780k/620k and120/45 finishing minutes; sold620k order included in September112 cakes and69.44m, not extra revenue. Actual cash generation85 differs from advance-adjusted77; final97 excludes8 to leave89 before fiscal shortfall. Draws72 not recovered capital; no market, tax-profit or resale claim. No confirmed Critical or material HOLD remains within checked scope.",
+    "limits": "Monthly cash does not prove daily liquidity; no measured read, listener response, fieldwork or practitioner validation. No original-source re-retrieval in final pass or full tax/legal/safety compliance. Sources and simulation boundaries retained. Estimated23.96–27.22minutes at predeclared220–250 body whitespace units/minute. Human G5 remains PENDING."
+  }
+}

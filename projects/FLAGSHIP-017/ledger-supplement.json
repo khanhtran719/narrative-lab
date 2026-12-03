@@ -1,0 +1,76 @@
+{
+  "status": "SIMULATION; additive clarification and one order scenario, not observed transactions or market prices",
+  "unit": "million VND; minutes and counts labelled",
+  "base_ledger": "ledger.json",
+  "base_ledger_sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+  "immutable_base": "Original 12 monthly transactions, summary values and draft review remain unchanged. Read this supplement with the base ledger.",
+  "A3-01": {
+    "clarifies_field": "summary.cash_generation_after_fiscal_reservation_before_draws",
+    "original_value": 77,
+    "correct_definition": "Cash generation after fiscal-reserve transfers and excluding the increase in unearned customer advances, before owner draws; not accounting or economic profit.",
+    "actual_receipts": 995,
+    "purchases": 376,
+    "operating_payments": 486,
+    "fiscal_transfers": 48,
+    "actual_cash_generation_before_owner_draws": 85,
+    "increase_in_customer_advances": 8,
+    "advance_adjusted_cash_generation_before_owner_draws": 77,
+    "owner_draws": 72,
+    "actual_cash_increase_after_draws": 13,
+    "advance_adjusted_cash_increase_after_draws": 5,
+    "relations": [
+      "995 - 376 - 486 - 48 = 85",
+      "85 - 8 = 77",
+      "85 - 72 = 13 = 97 - 84",
+      "77 - 72 = 5 = 89 - 84"
+    ]
+  },
+  "closing_order_group": {
+    "date": "2024-12-31",
+    "undelivered_order_face_value": 16,
+    "advances_received": 8,
+    "assumed_aggregate_advance_fraction": 0.5,
+    "remaining_contract_value_not_yet_collected": 8,
+    "scope": "Explicit author assumption for this closing group; not inferred merely from the typical 50% policy. Undelivered balance is future contract consideration, not earned 2024 revenue or a receivable for completed work."
+  },
+  "bus_cake": {
+    "script_locator": "final-script.md §6, Đầu tháng chín",
+    "month": "2024-09",
+    "same_base_filling_size": true,
+    "options": {
+      "raised_bus_not_sold": {
+        "quoted_price": 0.78,
+        "allocated_finishing_minutes_approximately": 120
+      },
+      "drawn_bus_selected": {
+        "sold_price": 0.62,
+        "allocated_finishing_minutes": 45
+      }
+    },
+    "planning_not_measurement": "Finishing allocations assumed for Duyên and this design. No measured productivity, universal pricing rule or safety timing implied. Baking/cooling/consultation are not all included in this finishing block.",
+    "included_in_base_monthly_sales": true,
+    "delivered_cakes": 1,
+    "revenue_already_included": 0.62,
+    "remaining_september_whole_cakes": 111,
+    "remaining_september_whole_cake_sales": 68.82,
+    "increment_to_base_revenue": 0,
+    "increment_to_base_costs": 0,
+    "settlement": "Order completed and fully paid during September under base monthly settlement assumption. No new month-end advance or receivable added.",
+    "margin_limit": "No per-order net margin claim. Other costs stay within monthly purchases/consumption/payroll; they are not derived from the difference between these two quotes."
+  },
+  "brownie": {
+    "classification": "SIMULATION",
+    "scope": "Hân owns a small brownie batch; thin top and soft chocolate interior are fictional product characteristics, not a new recipe, measured test or shelf-life rule.",
+    "accounting": "Retail brownie sales and test waste are subsets of existing retail pastry sales and consumption, not additional revenue/cost rows."
+  },
+  "month_end_liquidity": {
+    "lowest_month_end_operating_cash": 53,
+    "month": "2024-08",
+    "daily_minimum": "NOT MODELLED; final narration now says month-end comparison"
+  },
+  "limitations": [
+    "No human or practitioner validation.",
+    "No complete legal/tax compliance or food-safety certification.",
+    "No resale valuation or economic profit calculation."
+  ]
+}

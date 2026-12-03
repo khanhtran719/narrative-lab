@@ -1,0 +1,221 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "base ledger replay exit",
+      "observed": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "check": "base ledger receipt reproduced exactly",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "actual receipts",
+      "observed": "995",
+      "expected": "995",
+      "pass": true
+    },
+    {
+      "check": "actual cash generation",
+      "observed": "85",
+      "expected": "85",
+      "pass": true
+    },
+    {
+      "check": "advance increase",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "adjusted generation",
+      "observed": "77",
+      "expected": "77",
+      "pass": true
+    },
+    {
+      "check": "77 historical field now defined",
+      "observed": "77",
+      "expected": "77",
+      "pass": true
+    },
+    {
+      "check": "actual increase after draws",
+      "observed": "13",
+      "expected": "13",
+      "pass": true
+    },
+    {
+      "check": "actual balance bridge",
+      "observed": "13",
+      "expected": "13",
+      "pass": true
+    },
+    {
+      "check": "adjusted increase after draws",
+      "observed": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "check": "adjusted balance bridge",
+      "observed": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "check": "explicit closing advance assumption",
+      "observed": "8.0",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "closing advances match ledger",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "undelivered consideration remaining",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "September count subset",
+      "observed": "112",
+      "expected": "112",
+      "pass": true
+    },
+    {
+      "check": "September revenue subset",
+      "observed": "69.44",
+      "expected": "69.44",
+      "pass": true
+    },
+    {
+      "check": "bus revenue already included",
+      "observed": "0.62",
+      "expected": "0.62",
+      "pass": true
+    },
+    {
+      "check": "no added revenue",
+      "observed": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "check": "finishing allocation difference minutes",
+      "observed": "75",
+      "expected": "75",
+      "pass": true
+    },
+    {
+      "check": "quote difference million VND, not profit",
+      "observed": "0.16",
+      "expected": "0.16",
+      "pass": true
+    },
+    {
+      "check": "lowest month-end",
+      "observed": "2024-08",
+      "expected": "2024-08",
+      "pass": true
+    },
+    {
+      "check": "lowest closing cash",
+      "observed": "53",
+      "expected": "53",
+      "pass": true
+    },
+    {
+      "check": "base ledger unchanged",
+      "observed": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+      "expected": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+      "pass": true
+    },
+    {
+      "check": "draft unchanged",
+      "observed": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+      "expected": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+      "pass": true
+    },
+    {
+      "check": "protected baseline files unchanged",
+      "observed": "[]",
+      "expected": "[]",
+      "pass": true
+    },
+    {
+      "check": "registered artifacts and history match recorded hashes",
+      "observed": "[]",
+      "expected": "[]",
+      "pass": true
+    },
+    {
+      "check": "local markdown file links resolve (no remote or anchor validation)",
+      "observed": "[]",
+      "expected": "[]",
+      "pass": true
+    },
+    {
+      "check": "chapter sequence",
+      "observed": "['1', '2', '3', '4', '5', '6', '7', '8']",
+      "expected": "['1', '2', '3', '4', '5', '6', '7', '8']",
+      "pass": true
+    },
+    {
+      "check": "meta sentence removed",
+      "observed": "False",
+      "expected": "False",
+      "pass": true
+    },
+    {
+      "check": "brownie setup and callback",
+      "observed": "2",
+      "expected": "2",
+      "pass": true
+    }
+  ],
+  "base_ledger_arithmetic_checks": 123,
+  "additional_checks": 30,
+  "protected_files_checked": 987,
+  "inputs_sha256": {
+    "final-script.md": "619c825e06b3abf20b4ec8384df58c047b55ecfea1154654e1101a87d2984957",
+    "draft-v1.md": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+    "ledger.json": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+    "ledger-supplement.json": "9eae3a0f58dff1d1e0655378edb4ac703c5f67f176f2d6a29015c61e8fb40f78",
+    "research.md": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01",
+    "revision-log.md": "c95300b1a47b0a84fee47e5779133e9012a5f5f0733bce2dd9108c10118bab5f",
+    "editorial-raw-1.json": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca",
+    "integrity-raw-1.json": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395",
+    "editorial-execution-1.json": "450473406f3ec37a69554f5ada426232f5110ae987188295280e1ad9a33577f1",
+    "integrity-execution-1.json": "83ce3756ee8843b8fbc154a87c3514803e39df9f0e4657d080d73fb584931985",
+    "verify-final.py": "dc3bd7ad9718b865945a9166d61cf25bb9505016fd2e602a775afa949766b8f0"
+  },
+  "duration": {
+    "body_whitespace_units": 5989,
+    "draft_body_whitespace_units": 5940,
+    "count_method": "exclude title, framing and chapter headings; whitespace split, not lexical Vietnamese words",
+    "predeclared_units_per_minute": [
+      220,
+      250
+    ],
+    "estimated_minutes": [
+      23.96,
+      27.22
+    ],
+    "measured_reading": "NOT RUN"
+  },
+  "revision_size": {
+    "removed_or_replaced_lines": 14,
+    "added_or_replacement_lines": 20,
+    "body_units_delta": 49
+  },
+  "limits": "No market, legal compliance, safety, source re-retrieval, human listening or literary validation. Month-end arithmetic is not daily liquidity. Textual judgment recorded separately by author."
+}
