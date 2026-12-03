@@ -1,0 +1,49 @@
+{
+  "check": {
+    "exit_code": 0,
+    "result": {
+      "errors": [],
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "stage": "human_acceptance"
+    }
+  },
+  "resume": {
+    "exit_code": 0,
+    "result": {
+      "status": "PENDING",
+      "remaining_seconds": 900,
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      },
+      "checkpoint": {
+        "stage": "human_acceptance",
+        "reason": "G1–G4 passed within recorded scope; await designated user on exact final hash619c825e06b3abf20b4ec8384df58c047b55ecfea1154654e1101a87d2984957. No G5 granted."
+      },
+      "partial_artifacts": [],
+      "stale_tasks": [],
+      "action": "AWAIT_DESIGNATED_HUMAN"
+    }
+  },
+  "record_type": "coordinator handover verification, not human acceptance",
+  "date_local": "2026-12-04",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "stage": "human_acceptance",
+  "state_revision": 41,
+  "state_sha256": "c34604b255372b9cecc596b9ebfa175193c96cd6e1e65b289c0c188ac9ecc4a0",
+  "final_sha256": "619c825e06b3abf20b4ec8384df58c047b55ecfea1154654e1101a87d2984957",
+  "tasks": {
+    "n017-editorial-1": "COMPLETE",
+    "n017-integrity-1": "COMPLETE"
+  },
+  "limitations": "Gates and hashes establish scoped evidence consistency, not measured narration, literary quality or publication approval. G5 remains PENDING."
+}
