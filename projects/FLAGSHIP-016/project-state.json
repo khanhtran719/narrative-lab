@@ -1,0 +1,415 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-016",
+  "mode": "live",
+  "revision": 14,
+  "profile": "deep",
+  "stage": "drafting",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của một quán cà phê ở Đà Lạt",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 25,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "Đà Lạt, Việt Nam",
+      "origin": "user"
+    },
+    "period": {
+      "value": "Chuẩn bị năm 2023; quán hư cấu vận hành tại Đà Lạt, Lâm Đồng suốt năm 2024",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Chỉ projects/FLAGSHIP-016; không sửa architecture/agents/skills/standards hoặc lịch sử",
+      "Một writer toàn bản; critique context độc lập; G5 chờ người thật",
+      "Không push/publish hoặc next commission"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Ngôi hai, người nghe phổ thông; Linh và quán 24 chỗ trên mặt bằng thuê là lựa chọn tác giả",
+      "Tối thiểu 8 họ nguồn hữu ích độc lập; đã dùng 11/24 batch retrieval, gồm failures/retries",
+      "Deep 1800 giây reservation, tối đa 450 giây/task; chưa phải telemetry chi phí",
+      "Số tiền, giá, lượng bán và hành vi người mua trong truyện là mô phỏng; không lời khuyên đầu tư"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v3.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 3,
+      "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "7b46630cf0739f323e014632e7fc5a3f8f34106f4df1b1b1088a7e80e6971866",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        },
+        {
+          "path": "brief-v2.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 2,
+          "sha256": "cb879a94bddde3cdad36b0d52fe0b0fa2b6854e62cea7551f398fbc1f43a98d6",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "brief",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        }
+      },
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "g1-assessment-v2.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 2,
+      "sha256": "f0ca5e8d3f7ca397bab0f22b3d773911657b40237882f4010c7af756daa04914",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "g1-assessment.json",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 1,
+          "sha256": "19ecd14909e0cd9b944da414a8b557ffc17b3b24b87ef0ac3fc88ac4671bc605",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "story-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "383c93bddc9910387154daeeac7117da5fb37d4e93ca3cc5760203d1a41fc4f6",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {},
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n016-coordinator-G1",
+      "report": "g1",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        }
+      },
+      "scope": "Nine origin families and central mechanism coverage; narrow historical legal scope",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "S01-operator-media-family",
+          "S02-TuoiTre-observation",
+          "S03-MarriedBeans",
+          "S04-LaViet-founder",
+          "S05-iPOS-Nestle",
+          "S06-SCA-survey",
+          "S07-ICO",
+          "S08-LaMarzocco",
+          "S09-FoodSafetyLaw"
+        ],
+        "coverage": [
+          {
+            "question": "Q1",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Kỹ thuật không xác lập nhu cầu; sai lầm thử mẫu được kể như hư cấu",
+            "gap": "Không có khảo sát địa chỉ thật",
+            "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện",
+            "domain": "occupational"
+          },
+          {
+            "question": "Q2",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Khác mục đích và giờ mua; không quy chung người Đà Lạt",
+            "gap": "Không ước lượng tỷ lệ khách",
+            "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện",
+            "domain": "market"
+          },
+          {
+            "question": "Q3",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Cân/nếm/chỉnh/vệ sinh tham gia vào capacity",
+            "gap": "Không đo throughput thật",
+            "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện",
+            "domain": "delivery"
+          },
+          {
+            "question": "Q4",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Ledger có vốn/hàng tồn/công chủ/tiền dự trữ",
+            "gap": "Không xác định thuế thực hoặc payback",
+            "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện",
+            "domain": "economics"
+          },
+          {
+            "question": "Q5",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Giá nhập và lịch người mua là lực bên ngoài",
+            "gap": "Biến cố và hồi phục cụ thể là SIMULATION",
+            "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện",
+            "domain": "world"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "geography": "Đà Lạt, Lâm Đồng, Việt Nam",
+          "period": "2023–2024",
+          "model": "Quán đồ uống pha chế tại chỗ; chỉ giữ nghĩa vụ nước/dụng cụ/nguyên liệu",
+          "official_locator": "research.md S09: Luật55/2010 Điều28–30/71; VBHN61/2025 trang1,17–18 đối chiếu quy định giữ lại",
+          "scope_checked": true
+        }
+      },
+      "report_input": {
+        "version": 2,
+        "sha256": "f0ca5e8d3f7ca397bab0f22b3d773911657b40237882f4010c7af756daa04914"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n016-coordinator-G2",
+      "report": "g2",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        }
+      },
+      "scope": "Complete scoped journey design before manuscript",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Theo người giỏi pha học cách bán và duy trì quán cho người mua có mục đích riêng",
+        "ambition": "Sống được bằng quán có chỗ phát triển nghề, giữ một buổi tối đời sống",
+        "vision": "Ban đầu giải thích để khách thích gu mình; về sau tổ chức đúng lựa chọn và thời gian",
+        "experience_gap": "Tay nghề có thật nhưng chưa chịu chi phí mẫu thử lệch, hàng tồn và phục vụ giờ cao điểm",
+        "scope": "2023 chuẩn bị,12 tháng2024,8 chương dự kiến5700units; không padding",
+        "genre": "Kinh tế/nghề/đời sống ngôi hai, không lecture hoặc lời khuyên",
+        "causality": "Menu và thành công dẫn máy/ca; giá nhập và mua lô làm tồn; quyền phụ trách đổi trải nghiệm, hồi từng bước",
+        "industry": "Nếm/chỉnh hạt/rửa/tách quy trình/đơn và khách không thể đổi tên sang homestay",
+        "world": "Giá nhà rang và lịch người mua có đời riêng; không một nguyên nhân giải thích mọi lượng bán",
+        "ending": "Nguồn lực và phần nghề giữ được đối chiếu chi phí, chưa hoàn vốn; người mua giữ quyền chọn"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "383c93bddc9910387154daeeac7117da5fb37d4e93ca3cc5760203d1a41fc4f6"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 0
+  },
+  "checkpoint": {
+    "stage": "drafting",
+    "reason": "G2 actual design and financial mechanism reviewed"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "User commission25min and disclosed bounded research defaults",
+      "invalidated": []
+    },
+    {
+      "artifact": "brief",
+      "version": 3,
+      "impact": "all",
+      "reason": "Current cafe commission only; historical baseline preserved",
+      "invalidated": []
+    },
+    {
+      "artifact": "g1",
+      "version": 2,
+      "impact": "all",
+      "reason": "Current cafe commission only; historical baseline preserved",
+      "invalidated": []
+    }
+  ]
+}

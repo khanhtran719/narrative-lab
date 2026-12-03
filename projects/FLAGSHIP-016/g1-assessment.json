@@ -1,0 +1,68 @@
+{
+  "gate": "G1",
+  "result": "PASS in bounded scope",
+  "details": {
+    "source_origins": [
+      "S01-operator-media-family",
+      "S02-TuoiTre-observation",
+      "S03-MarriedBeans",
+      "S04-LaViet-founder",
+      "S05-iPOS-Nestle",
+      "S06-SCA-survey",
+      "S07-ICO",
+      "S08-LaMarzocco",
+      "S09-FoodSafetyLaw"
+    ],
+    "coverage": [
+      {
+        "question": "Q1",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Kỹ thuật không xác lập nhu cầu; sai lầm thử mẫu được kể như hư cấu",
+        "gap": "Không có khảo sát địa chỉ thật",
+        "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện"
+      },
+      {
+        "question": "Q2",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Khác mục đích và giờ mua; không quy chung người Đà Lạt",
+        "gap": "Không ước lượng tỷ lệ khách",
+        "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện"
+      },
+      {
+        "question": "Q3",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Cân/nếm/chỉnh/vệ sinh tham gia vào capacity",
+        "gap": "Không đo throughput thật",
+        "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện"
+      },
+      {
+        "question": "Q4",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Ledger có vốn/hàng tồn/công chủ/tiền dự trữ",
+        "gap": "Không xác định thuế thực hoặc payback",
+        "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện"
+      },
+      {
+        "question": "Q5",
+        "central": true,
+        "status": "COVERED",
+        "implication": "Giá nhập và lịch người mua là lực bên ngoài",
+        "gap": "Biến cố và hồi phục cụ thể là SIMULATION",
+        "locator": "research.md: Câu hỏi, phản chứng và tác dụng đối với truyện"
+      }
+    ],
+    "legal": {
+      "applicable": true,
+      "geography": "Đà Lạt, Lâm Đồng, Việt Nam",
+      "period": "2023–2024",
+      "model": "Quán đồ uống pha chế tại chỗ; chỉ giữ nghĩa vụ nước/dụng cụ/nguyên liệu",
+      "official_locator": "research.md S09: Luật55/2010 Điều28–30/71; VBHN61/2025 trang1,17–18 đối chiếu quy định giữ lại",
+      "scope_checked": true
+    }
+  },
+  "limits": "Không complete legal compliance, địa chỉ/giá/sản lượng chưa có fieldwork; gaps được loại khỏi factual claims"
+}
