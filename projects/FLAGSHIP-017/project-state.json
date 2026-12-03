@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-017",
   "mode": "live",
-  "revision": 20,
+  "revision": 31,
   "profile": "deep",
-  "stage": "review",
+  "stage": "revision",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -282,6 +282,72 @@
         }
       },
       "history": []
+    },
+    "review-G3": {
+      "path": "editorial-raw-1.json",
+      "kind": "evidence",
+      "owner": "n017-independent-editorial-1",
+      "version": 1,
+      "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-execution": {
+      "path": "editorial-execution-1.json",
+      "kind": "evidence",
+      "owner": "n017-independent-editorial-1",
+      "version": 1,
+      "sha256": "450473406f3ec37a69554f5ada426232f5110ae987188295280e1ad9a33577f1",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-acceptance": {
+      "path": "editorial-task-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6d95daabe7251510b2750e66ce0b0db07fab3c29e45e6e493346584b7bb1f181",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-draft": {
+      "path": "integrity-raw-1.json",
+      "kind": "evidence",
+      "owner": "n017-independent-integrity-1",
+      "version": 1,
+      "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity-execution": {
+      "path": "integrity-execution-1.json",
+      "kind": "evidence",
+      "owner": "n017-independent-integrity-1",
+      "version": 1,
+      "sha256": "83ce3756ee8843b8fbc154a87c3514803e39df9f0e4657d080d73fb584931985",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity-acceptance": {
+      "path": "integrity-task-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dfb20b6245f4b4f7b73ac81569ad83b2a3019358baeacdf564d2e17f19d03614",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
     }
   },
   "tasks": {
@@ -372,7 +438,7 @@
       ],
       "failure_behavior": "Preserve real partial/error, do not manufacture completion",
       "escalation": "Retain pending gate for missing material scope",
-      "status": "RUNNING",
+      "status": "COMPLETE",
       "attempts": [
         {
           "attempt": 1,
@@ -414,10 +480,79 @@
               "version": 1,
               "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
             }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Full supplied draft and own-brief critique",
+            "evidence": [
+              "review-G3",
+              "editorial-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Author resolves selected findings in one targeted revision; final assessment remains pending",
+            "acceptance": {
+              "evidence": {
+                "editorial-acceptance": {
+                  "version": 1,
+                  "sha256": "6d95daabe7251510b2750e66ce0b0db07fab3c29e45e6e493346584b7bb1f181"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "review-G3": {
+                "version": 1,
+                "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca"
+              },
+              "editorial-execution": {
+                "version": 1,
+                "sha256": "450473406f3ec37a69554f5ada426232f5110ae987188295280e1ad9a33577f1"
+              }
+            },
+            "actual_outputs": {
+              "review-G3": {
+                "version": 1,
+                "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca"
+              }
+            }
           }
         }
       ],
-      "output": null
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Full supplied draft and own-brief critique",
+        "evidence": [
+          "review-G3",
+          "editorial-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Author resolves selected findings in one targeted revision; final assessment remains pending",
+        "acceptance": {
+          "evidence": {
+            "editorial-acceptance": {
+              "version": 1,
+              "sha256": "6d95daabe7251510b2750e66ce0b0db07fab3c29e45e6e493346584b7bb1f181"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "review-G3": {
+            "version": 1,
+            "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca"
+          },
+          "editorial-execution": {
+            "version": 1,
+            "sha256": "450473406f3ec37a69554f5ada426232f5110ae987188295280e1ad9a33577f1"
+          }
+        },
+        "actual_outputs": {
+          "review-G3": {
+            "version": 1,
+            "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca"
+          }
+        }
+      }
     },
     "n017-integrity-1": {
       "id": "n017-integrity-1",
@@ -518,7 +653,7 @@
       ],
       "failure_behavior": "Preserve real partial/error, do not manufacture completion",
       "escalation": "Retain pending gate for missing material scope",
-      "status": "RUNNING",
+      "status": "COMPLETE",
       "attempts": [
         {
           "attempt": 1,
@@ -560,10 +695,79 @@
               "version": 1,
               "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
             }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Full supplied draft/native ledger/dossier boundary audit; original sources NOT RUN",
+            "evidence": [
+              "audit-draft",
+              "integrity-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Author resolves selected findings in one targeted revision; final assessment remains pending",
+            "acceptance": {
+              "evidence": {
+                "integrity-acceptance": {
+                  "version": 1,
+                  "sha256": "dfb20b6245f4b4f7b73ac81569ad83b2a3019358baeacdf564d2e17f19d03614"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "audit-draft": {
+                "version": 1,
+                "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+              },
+              "integrity-execution": {
+                "version": 1,
+                "sha256": "83ce3756ee8843b8fbc154a87c3514803e39df9f0e4657d080d73fb584931985"
+              }
+            },
+            "actual_outputs": {
+              "audit-draft": {
+                "version": 1,
+                "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+              }
+            }
           }
         }
       ],
-      "output": null
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Full supplied draft/native ledger/dossier boundary audit; original sources NOT RUN",
+        "evidence": [
+          "audit-draft",
+          "integrity-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Author resolves selected findings in one targeted revision; final assessment remains pending",
+        "acceptance": {
+          "evidence": {
+            "integrity-acceptance": {
+              "version": 1,
+              "sha256": "dfb20b6245f4b4f7b73ac81569ad83b2a3019358baeacdf564d2e17f19d03614"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "audit-draft": {
+            "version": 1,
+            "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+          },
+          "integrity-execution": {
+            "version": 1,
+            "sha256": "83ce3756ee8843b8fbc154a87c3514803e39df9f0e4657d080d73fb584931985"
+          }
+        },
+        "actual_outputs": {
+          "audit-draft": {
+            "version": 1,
+            "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+          }
+        }
+      }
     }
   },
   "evidence": [
@@ -715,6 +919,168 @@
         "version": 1,
         "sha256": "64d06b7886ce2137d9c1f3e874098cfc8c86fea006936944823721366ae79007"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n017-independent-editorial-1",
+      "execution_id": "ephemeral-01a23d01-e782-7552-a27a-83746dc5575e",
+      "report": "review-G3",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+        }
+      },
+      "scope": "Actual complete draft reviewed; architecture snapshot binds manuscript dependency, not a claim reviewer read design notes",
+      "limitations": "Independent AI review of draft only. See raw scope. Original-source verification/listening NOT RUN by reviewers. No human acceptance.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Nhân vật có năng lực và giới hạn đáng tin. Thói quen sửa đường viền, quên giờ bắt đầu và ngại báo công nối tham vọng thẩm mỹ với sai lầm kinh doanh; không cần làm Duyên vụng nghề để tạo xung đột.",
+          "Nhân vật phụ có quyền lựa chọn: Ngà ưu tiên vị, cách chia và ngân sách; khách cần giao trước giờ tan ca không thể nhường; Hân yêu cầu được làm hết trước khi bị sửa và chọn hướng chuyên môn riêng. Các nhân vật này không chỉ xuất hiện để xác nhận Duyên đúng.",
+          "Chuỗi bánh tồn → nhận thêm thiết kế riêng → quá tải → điều chỉnh giá, phạm vi và đào tạo có quan hệ nhân quả rõ. Những lựa chọn gây mất mát vừa tầm câu chuyện: mất đơn, mất lớp học, giảm khoản riêng và tiếp tục ở cùng chị gái.",
+          "Cơ chế nghề đủ đặc thù: cốt cần nguội, hoàn thiện bị gián đoạn, bánh trang trí chiếm chỗ lạnh khác cốt, giờ sinh nhật không dịch theo lịch bếp, vận chuyển và thời điểm sử dụng ảnh hưởng khả năng nhận đơn. Không chỉ thay danh từ ngành vào một câu chuyện kinh doanh chung.",
+          "Phân biệt kinh tế được giữ tốt trong văn bản: tiền ứng tạo nghĩa vụ; doanh thu không phải thu nhập chủ; tiền mặt cuối kỳ không phải lãi sạch; giá mua thiết bị không phải giá thu hồi. Sáu triệu mỗi tháng và bảy mươi hai triệu cả năm khớp về phép tính.",
+          "Mở ở tháng tư rồi quay về chuẩn bị tiệm tạo một câu hỏi được trả ở Chương 4. Ngôi hai phần lớn bám hành động, điều Duyên biết và những lựa chọn có thể thực hiện. Kết bằng chiếc bánh đã cắt đáng giữ: nó trả lời tầm nhìn ban đầu mà không xóa tham vọng, công việc ngày mai hay giới hạn tiền bạc."
+        ],
+        "findings": [
+          {
+            "id": "A2-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-v1.md, Chương 3: “Một chiếc bánh năm trăm rưỡi”; Chương 4: “Kết quả khiến bạn ngại gửi cho khách”; Chương 8: “Bạn gửi mẫu và giá mới.”",
+            "summary": "Bước ngoặt định giá còn thiếu một đối chiếu cụ thể. Bản thảo cho giá và nguyên liệu của một chiếc bánh, cho thời gian dự kiến của nhóm đơn khác, nhưng không theo một trường hợp xuyên suốt để thấy giá hoặc phạm vi công thay đổi thế nào.",
+            "impact": "Câu hỏi trung tâm về bán sự chăm chút mà không bán rẻ thời gian đã có lời đáp về tổ chức, nhưng phần đánh đổi giữa ngân sách khách và công người làm còn trừu tượng. Đây là khoảng thiếu cụ thể, không phải bằng chứng tiền trong truyện mâu thuẫn.",
+            "proposed_change": "Chọn một đơn làm điểm đối chiếu ngắn: công tư vấn và hoàn thiện, giá hoặc phạm vi trước–sau, chi tiết khách giữ hoặc bỏ. Có thể dùng đơn xe buýt hoặc đơn cuối của Ngà; thay một đoạn giải thích hiện có để giữ nhịp. Mọi con số bổ sung cần nhất quán trong mô phỏng.",
+            "verification": "Đọc riêng trường hợp được bổ sung phải giải thích được khách trả thêm cho phần nào, hoặc vì sao giữ ngân sách vẫn giảm được công không thu tiền; không nhầm phần còn lại sau nguyên liệu với lợi nhuận.",
+            "limitation": "Phản chứng: Chương 4 đã có dự tính một trăm phút, một chiếc ngốn gần gấp đôi và khách bỏ đi sau báo giá. Chương 6 cũng thể hiện cá nhân hóa có giới hạn. Vì vậy đây là đề nghị làm sắc bước ngoặt, không phải yêu cầu thêm bảng tài chính hay kết luận bản thảo thiếu tư duy kinh tế."
+          },
+          {
+            "id": "A2-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-v1.md, Chương 5: “một loại bánh nướng cắt miếng theo mẻ nhỏ”; Chương 7: “Lần đầu cắt nhìn được mà cân lại lệch.”",
+            "summary": "Dòng bánh Hân tự phụ trách giữ vai trò quan trọng trong hành trình nghề và giải phóng thời gian cho Duyên, nhưng món bánh vẫn không có tên hoặc đặc tính nhận diện đủ rõ.",
+            "impact": "Người đọc thấy Hân trưởng thành qua thao tác và quyền quyết định, song sản phẩm làm nên hướng nghề riêng của cô còn mờ hơn những chiếc bánh tạo hình của Duyên.",
+            "proposed_change": "Cho món bánh một tên cụ thể cùng một đặc tính cảm quan hoặc thao tác Hân đang làm chủ, rồi nối lại đúng món ấy ở cảnh chia phần Chương 7. Không cần thêm công thức hoặc biến đoạn này thành hướng dẫn kỹ thuật.",
+            "verification": "Sau sửa, có thể nhận diện món Hân phụ trách, hiểu điểm chất lượng cô đang cải thiện và nhận ra cùng sản phẩm đó khi nó trở lại ở Chương 7.",
+            "limitation": "Phản chứng: cạnh bánh khô, điều chỉnh trộn và thời gian nướng, loại khay không đạt, cân phần cắt đều đã là chi tiết nghề hữu ích. Finding này không phủ nhận tính đặc thù bánh ngọt của toàn truyện."
+          },
+          {
+            "id": "A2-03",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-v1.md, Chương 4: “Không có cảnh một vị khách cứu tiệm bằng lời cảm động.” và “Thứ bảy không dài thêm.”; Chương 8: “Nó buộc mỗi ý muốn có chỗ trong một ngày có giới hạn.”",
+            "summary": "Có lúc lời bình bước ra ngoài trải nghiệm của Duyên để giải thích cách câu chuyện được kể. Câu “Không có cảnh…” là trường hợp rõ nhất; một số câu chốt tiếp tục nhắc lại giới hạn thời gian sau khi hành động đã thể hiện đủ.",
+            "impact": "Điểm nhìn ngôi hai bị ngắt cục bộ bởi giọng tác giả bàn về truyện. Việc nhiều đoạn cùng chốt lại một bài học về thời gian làm giảm độ phân biệt giữa các nhịp suy ngẫm.",
+            "proposed_change": "Bỏ câu “Không có cảnh…” và giữ nguyên thông tin ai nhận đúng giờ, ai phải đổi lịch. Rà các câu chốt từ Chương 4 đến Chương 8, lược những câu chỉ diễn giải lại lựa chọn vừa thấy; bảo vệ hình ảnh bánh đã cắt ở kết.",
+            "verification": "Chương 4 vẫn rõ trách nhiệm với khách mà không gọi tên một “cảnh” giả định. Mỗi đoạn suy ngẫm được giữ phải bổ sung một ý hoặc cái giá mới, thay vì chỉ nhắc lại ngày làm việc hữu hạn.",
+            "limitation": "Phản chứng: phần lớn ngôi hai tự nhiên; lời giải thích về tiền ứng, vốn và thu nhập giúp người nghe phổ thông theo được cơ chế. Không nên cắt đồng loạt lời bình hoặc các giới hạn tài chính cần thiết. Đây là đánh giá nhịp văn bản, không phải dữ liệu phản ứng khán giả."
+          }
+        ],
+        "disposition": "Preserve critique unchanged; author adjudicates and checks exact final before G4",
+        "execution_receipt": {
+          "editorial-execution": {
+            "version": 1,
+            "sha256": "450473406f3ec37a69554f5ada426232f5110ae987188295280e1ad9a33577f1"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "0097ce59d5be35ebd227c781d518be01e3c685863db3d84dfe77d61444fe66ca"
+      }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n017-independent-integrity-1",
+      "execution_id": "ephemeral-01a23d01-e782-7cf1-bb85-61b4440e9fa4",
+      "report": "audit-draft",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        }
+      },
+      "scope": "Actual complete draft reviewed; architecture snapshot binds manuscript dependency, not a claim reviewer read design notes",
+      "limitations": "Independent AI review of draft only. See raw scope. Original-source verification/listening NOT RUN by reviewers. No human acceptance.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Bản thảo giữ đúng ranh giới giữa doanh thu đã giao, thực thu, tiền ứng và tiền chủ lấy về; kết 89 triệu không bị gọi là lợi nhuận sạch hoặc hoàn vốn.",
+          "Cảnh công suất cho thấy nút thắt nằm ở công riêng, tư vấn và lịch giao; sự nhường giờ của khách được thừa nhận là chi phí của khách.",
+          "Claim an toàn được giữ hẹp: nhân vật từ chối điều kiện chưa bảo đảm, không đưa công thức bảo quản chung hoặc suy đầy đủ tuân thủ từ giấy tờ.",
+          "Nguồn hậu kỳ, dữ liệu mô phỏng và các phần chưa khảo sát được phân biệt; không suy doanh số thật hoặc retention từ câu chuyện."
+        ],
+        "findings": [
+          {
+            "id": "A3-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "ledger"
+            ],
+            "locator": "ledger.json, SHA256 0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558, summary.cash_generation_after_fiscal_reservation_before_draws",
+            "summary": "Tên trường ghi 77 chưa thể hiện rằng đã loại phần tăng tiền ứng trước. Dòng tiền thực trước rút chủ, sau chuyển dự trữ là 995−376−486−48=85; 77 là 85−8 tăng ứng trước.",
+            "impact": "Có thể khiến người dùng ledger nhầm dòng tiền thực với dòng tiền đã điều chỉnh nghĩa vụ khách hàng. Không làm sai số dư 97, số dư sau loại ứng 89 hoặc kết luận trong draft.",
+            "proposed_change": "Giữ 77 và đổi tên hoặc bổ sung định nghĩa rõ là sau loại biến động ứng trước; nếu trường muốn biểu thị dòng tiền thực thì dùng 85 và trình bày riêng điều chỉnh −8. Disposition: mở, chưa sửa trong audit.",
+            "verification": "Sau làm rõ, phải đối chiếu đồng thời được 85−72=13=97−84 và 77−72=5=89−84; không đổi các giao dịch tháng.",
+            "limitation": "Đây là thiếu rõ nghĩa của trường tổng hợp, không phải lỗi phép tính hoặc claim trọng yếu sai trong manuscript."
+          }
+        ],
+        "disposition": "Preserve critique unchanged; author adjudicates and checks exact final before G4",
+        "execution_receipt": {
+          "integrity-execution": {
+            "version": 1,
+            "sha256": "83ce3756ee8843b8fbc154a87c3514803e39df9f0e4657d080d73fb584931985"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+      }
     }
   ],
   "findings": [],
@@ -726,8 +1092,8 @@
     "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "Whole draft frozen before separate-context editorial and integrity reviews"
+    "stage": "revision",
+    "reason": "Independent full-draft reviews retained; one author owns targeted revision"
   },
   "changes": [
     {

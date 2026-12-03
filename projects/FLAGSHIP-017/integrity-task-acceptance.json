@@ -1,0 +1,31 @@
+{
+  "task_id": "n017-integrity-1",
+  "attempt": 1,
+  "inputs": {
+    "prose-brief": {
+      "version": 1,
+      "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+    }
+  },
+  "outputs": {
+    "audit-draft": {
+      "version": 1,
+      "sha256": "961168039b3ff7075b9b6a40ffc7abc0e92b9be13bbce8bdb4e21bc5a0fa0395"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read full actual reviewer output after runtime completion; passage-specific read evidence checked against frozen manuscript, observations/limits retained, input/output hashes and distinct execution confirmed. Review task completion is not approval or finding resolution."
+}
