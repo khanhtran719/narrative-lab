@@ -1,0 +1,70 @@
+{
+  "task_id": "n017-integrity-1",
+  "packet_sha256": "f4457a5ec4e61f3de165fcb6a9c5f71242ece347b361d0bc3a05c5bc4ada7eaf",
+  "sources": [
+    {
+      "path": "studio/core-identity.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+      "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "skills/narrative-integrity-audit/SKILL.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+      "supplied_sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/brief.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7",
+      "supplied_sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/draft-v1.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+      "supplied_sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/ledger.json",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+      "supplied_sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/research.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01",
+      "supplied_sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+    }
+  ],
+  "excluded": [
+    "desired verdict",
+    "prior scores",
+    "author revision intent",
+    "historical corpus"
+  ],
+  "instructions": "Independent integrity auditor A3, actor n017-independent-integrity-1; author is author. Generic specialist with S4, not a custom global role. All required materials follow inline. Audit actual manuscript vs native simulated ledger and scoped research. Recompute independently, may use Python read-only tools with inline data; do not alter any file or launch network/other agents. Check capital380=300+80; setup210+inventory6+operating84; monthly cash vs revenue with advances, all twelve periods, waste subset not double cost, owner72 vs capital, closing97 less8 advances=89 before any fiscal shortfall, tax48 reserve unverified sufficiency, personal reserve56, lease/assets remaining. Check cake quantities/capacity and timeline (opening flashforwardApr then2023/Jan-Mar thenApr; December client year return), claims about safety/cooling and final numbers. Given dossier is source summaries, original-source validation NOT RUN; do not imply independently verified law/full compliance or medical credential. Identify material unsupported claim with precise narrower remedy or missing evidence, no blanket failure because all fiction is unobserved. Return Vietnamese schema JSON, exact observed calculations in read_scope; findings IDs A3-01 etc, affected [draft],[ledger] or [research]. Status COMPLETE means audit complete, not all questions legally verified. No desired outcome or quota. No script editing/subdelegation. 450seconds.\n",
+  "reconstruction": "Listed files supplied FULL in order, SHA256 bound; manifest alone does not establish reading"
+}

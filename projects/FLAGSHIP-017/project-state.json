@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-017",
   "mode": "live",
-  "revision": 14,
+  "revision": 20,
   "profile": "deep",
-  "stage": "drafting",
+  "stage": "review",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -234,9 +234,338 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        }
+      },
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "n017-editorial-1": {
+      "id": "n017-editorial-1",
+      "project_id": "FLAGSHIP-017",
+      "purpose": "Whole-script independent editorial critique",
+      "role": "A2",
+      "actor": "n017-independent-editorial-1",
+      "inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+          "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "brief-v3.json",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe",
+          "supplied_sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7",
+          "supplied_sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+          "supplied_sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-G3"
+      ],
+      "outputs": [
+        "review-G3"
+      ],
+      "acceptance_criteria": [
+        "Actual full reading and version-bound findings, strengths, counterevidence and limits"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450second deadline",
+        "missing input"
+      ],
+      "failure_behavior": "Preserve real partial/error, do not manufacture completion",
+      "escalation": "Retain pending gate for missing material scope",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 3,
+              "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "26f109287879eaa6ad925ce675c466afbfdb37ee1e9d7cf38a065938738c4ea3"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+            },
+            "ledger-check": {
+              "version": 1,
+              "sha256": "750b774071264ec8f88d1a845011d238201750fc0ee079e5024e26648325fe36"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "64d06b7886ce2137d9c1f3e874098cfc8c86fea006936944823721366ae79007"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+            }
+          }
+        }
+      ],
+      "output": null
+    },
+    "n017-integrity-1": {
+      "id": "n017-integrity-1",
+      "project_id": "FLAGSHIP-017",
+      "purpose": "Independent financial and claim-scope audit",
+      "role": "A3",
+      "actor": "n017-independent-integrity-1",
+      "inputs": {
+        "prose-brief": {
+          "version": 1,
+          "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-integrity-audit/SKILL.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+          "supplied_sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7",
+          "supplied_sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+          "supplied_sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+        },
+        {
+          "path": "ledger.json",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+          "supplied_sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "reason": "Required context for assigned review",
+          "required": true,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01",
+          "supplied_sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "audit-draft"
+      ],
+      "outputs": [
+        "audit-draft"
+      ],
+      "acceptance_criteria": [
+        "Actual full reading and version-bound findings, strengths, counterevidence and limits"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450second deadline",
+        "missing input"
+      ],
+      "failure_behavior": "Preserve real partial/error, do not manufacture completion",
+      "escalation": "Retain pending gate for missing material scope",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 3,
+              "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "26f109287879eaa6ad925ce675c466afbfdb37ee1e9d7cf38a065938738c4ea3"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+            },
+            "ledger-check": {
+              "version": 1,
+              "sha256": "750b774071264ec8f88d1a845011d238201750fc0ee079e5024e26648325fe36"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "64d06b7886ce2137d9c1f3e874098cfc8c86fea006936944823721366ae79007"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+            }
+          }
+        }
+      ],
+      "output": null
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -394,11 +723,11 @@
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 0
+    "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "drafting",
-    "reason": "G2 reviewed; one author writes entire manuscript"
+    "stage": "review",
+    "reason": "Whole draft frozen before separate-context editorial and integrity reviews"
   },
   "changes": [
     {

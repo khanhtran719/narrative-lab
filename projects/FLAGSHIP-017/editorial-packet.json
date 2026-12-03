@@ -1,0 +1,62 @@
+{
+  "task_id": "n017-editorial-1",
+  "packet_sha256": "897b75586aa46e51530e012030ee0b6a7dc6d4de9874add3a1f4f3bbcd03bc98",
+  "sources": [
+    {
+      "path": "studio/core-identity.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+      "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/brief-v3.json",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe",
+      "supplied_sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/brief.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7",
+      "supplied_sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+    },
+    {
+      "path": "projects/FLAGSHIP-017/draft-v1.md",
+      "section": "FULL",
+      "reason": "Required context for assigned review",
+      "required": true,
+      "sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020",
+      "supplied_sha256": "b0477b72d4a3e426926fda50de15fa65ddaa871571e6b2ea71061bea4a4b4020"
+    }
+  ],
+  "excluded": [
+    "desired verdict",
+    "prior scores",
+    "author revision intent",
+    "historical corpus"
+  ],
+  "instructions": "Independent Vietnamese narrative critic A2, actor n017-independent-editorial-1; author is author, not you. Generic specialist with S3, not a named global custom role. All required input bytes follow. Read the complete eight-chapter manuscript first against its actual 25-minute pastry-shop-in-TPHCM brief. Return one concrete observation per chapter in read_scope, then strengths, precise actionable findings and counterevidence. Evaluate character, ambition/vision/gap, choices, distinct pastry mechanisms, economics, cause/effect, rhythm, second-person naturalness, repetition/exposition, ending and story scope. No desired verdict, quotas, total scores or fabricated audience impact. No historical comparative task assigned. Do not open other projects, previous scores, development notes or desired revision; all required material is supplied inline. No writing canon or tools needed. Output Vietnamese JSON matching schema, findings affected IDs [draft], stable IDs A2-01 etc, exact chapter/short quote. Mark material unverified factual doubts HOLD rather than invent facts. Critique COMPLETE means read/review done, not approval. Source verification, practitioner/human reading NOT RUN. 450-second deadline; no subdelegation.\n",
+  "reconstruction": "Listed files supplied FULL in order, SHA256 bound; manifest alone does not establish reading"
+}
