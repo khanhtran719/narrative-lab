@@ -1,0 +1,31 @@
+{
+  "task_id": "n016-integrity-1",
+  "attempt": 1,
+  "inputs": {
+    "prose-brief": {
+      "version": 1,
+      "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+    }
+  },
+  "outputs": {
+    "audit-draft": {
+      "version": 1,
+      "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read whole raw JSON and independent recomputations, checked figures against native oracle; genuine separate ephemeral execution within450s; one material HOLD preserved, not treated as a passing final audit. COMPLETE means audit delivered including finding."
+}

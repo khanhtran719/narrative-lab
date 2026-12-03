@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-016",
   "mode": "live",
-  "revision": 14,
+  "revision": 30,
   "profile": "deep",
-  "stage": "drafting",
+  "stage": "revision",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -232,9 +232,534 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        }
+      },
+      "history": []
+    },
+    "review-G3": {
+      "path": "editorial-raw-1.json",
+      "kind": "evidence",
+      "owner": "n016-independent-editorial-1",
+      "version": 1,
+      "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-execution": {
+      "path": "editorial-execution-1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "5db35d2127a011bacf2159a0de314d6e17e33a308842152b3966c8d05dfa0d99",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-acceptance": {
+      "path": "editorial-task-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "22d8c2284b3f3e81cbc586cb3db1aea141faecfee1a40179bf17e03bba4c9d1e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-draft": {
+      "path": "integrity-raw-1.json",
+      "kind": "evidence",
+      "owner": "n016-independent-integrity-1",
+      "version": 1,
+      "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity-execution": {
+      "path": "integrity-execution-1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "decab9cf8ee30b5a982bc2b6a4b59a7cdb5b617a9896edb1828ed35628eb266e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity-acceptance": {
+      "path": "integrity-task-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "040f04cdbcf894da4591a1a03cc2989d5c9739b879e96f77221a1b1e5f0dfc9c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "n016-editorial-1": {
+      "id": "n016-editorial-1",
+      "project_id": "FLAGSHIP-016",
+      "purpose": "Whole-script independent critique",
+      "role": "A2",
+      "actor": "n016-independent-editorial-1",
+      "inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+          "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "brief-v3.json",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390",
+          "supplied_sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00",
+          "supplied_sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b",
+          "supplied_sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-G3"
+      ],
+      "outputs": [
+        "review-G3"
+      ],
+      "acceptance_criteria": [
+        "Actual complete reading, exact scope, material findings and limitations; no fabricated validation"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450second deadline",
+        "missing input"
+      ],
+      "failure_behavior": "Preserve real partial/error; no manufactured output",
+      "escalation": "Retain pending gate for missing material scope",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 3,
+              "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+            },
+            "g1": {
+              "version": 2,
+              "sha256": "f0ca5e8d3f7ca397bab0f22b3d773911657b40237882f4010c7af756daa04914"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "383c93bddc9910387154daeeac7117da5fb37d4e93ca3cc5760203d1a41fc4f6"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Full frozen eight-chapter manuscript and own brief",
+            "evidence": [
+              "review-G3",
+              "editorial-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Author accepts two Minor fixes; final source/integrity scope still pending",
+            "acceptance": {
+              "evidence": {
+                "editorial-acceptance": {
+                  "version": 1,
+                  "sha256": "22d8c2284b3f3e81cbc586cb3db1aea141faecfee1a40179bf17e03bba4c9d1e"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "review-G3": {
+                "version": 1,
+                "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+              },
+              "editorial-execution": {
+                "version": 1,
+                "sha256": "5db35d2127a011bacf2159a0de314d6e17e33a308842152b3966c8d05dfa0d99"
+              }
+            },
+            "actual_outputs": {
+              "review-G3": {
+                "version": 1,
+                "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Full frozen eight-chapter manuscript and own brief",
+        "evidence": [
+          "review-G3",
+          "editorial-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Author accepts two Minor fixes; final source/integrity scope still pending",
+        "acceptance": {
+          "evidence": {
+            "editorial-acceptance": {
+              "version": 1,
+              "sha256": "22d8c2284b3f3e81cbc586cb3db1aea141faecfee1a40179bf17e03bba4c9d1e"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "review-G3": {
+            "version": 1,
+            "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+          },
+          "editorial-execution": {
+            "version": 1,
+            "sha256": "5db35d2127a011bacf2159a0de314d6e17e33a308842152b3966c8d05dfa0d99"
+          }
+        },
+        "actual_outputs": {
+          "review-G3": {
+            "version": 1,
+            "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+          }
+        }
+      }
+    },
+    "n016-integrity-1": {
+      "id": "n016-integrity-1",
+      "project_id": "FLAGSHIP-016",
+      "purpose": "Independent native-ledger and claim-scope audit",
+      "role": "A3",
+      "actor": "n016-independent-integrity-1",
+      "inputs": {
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-integrity-audit/SKILL.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+          "supplied_sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00",
+          "supplied_sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b",
+          "supplied_sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        },
+        {
+          "path": "ledger.json",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887",
+          "supplied_sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8",
+          "supplied_sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "audit-draft"
+      ],
+      "outputs": [
+        "audit-draft"
+      ],
+      "acceptance_criteria": [
+        "Actual complete reading, exact scope, material findings and limitations; no fabricated validation"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450second deadline",
+        "missing input"
+      ],
+      "failure_behavior": "Preserve real partial/error; no manufactured output",
+      "escalation": "Retain pending gate for missing material scope",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 3,
+              "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+            },
+            "g1": {
+              "version": 2,
+              "sha256": "f0ca5e8d3f7ca397bab0f22b3d773911657b40237882f4010c7af756daa04914"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "383c93bddc9910387154daeeac7117da5fb37d4e93ca3cc5760203d1a41fc4f6"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Whole draft and native ledger, source-summary scope; original-source verification NOT RUN",
+            "evidence": [
+              "audit-draft",
+              "integrity-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Resolve material A3-HOLD-01 by narrower final cash claim and recheck; do not grant G4 yet",
+            "acceptance": {
+              "evidence": {
+                "integrity-acceptance": {
+                  "version": 1,
+                  "sha256": "040f04cdbcf894da4591a1a03cc2989d5c9739b879e96f77221a1b1e5f0dfc9c"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "audit-draft": {
+                "version": 1,
+                "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+              },
+              "integrity-execution": {
+                "version": 1,
+                "sha256": "decab9cf8ee30b5a982bc2b6a4b59a7cdb5b617a9896edb1828ed35628eb266e"
+              }
+            },
+            "actual_outputs": {
+              "audit-draft": {
+                "version": 1,
+                "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Whole draft and native ledger, source-summary scope; original-source verification NOT RUN",
+        "evidence": [
+          "audit-draft",
+          "integrity-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Resolve material A3-HOLD-01 by narrower final cash claim and recheck; do not grant G4 yet",
+        "acceptance": {
+          "evidence": {
+            "integrity-acceptance": {
+              "version": 1,
+              "sha256": "040f04cdbcf894da4591a1a03cc2989d5c9739b879e96f77221a1b1e5f0dfc9c"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "audit-draft": {
+            "version": 1,
+            "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+          },
+          "integrity-execution": {
+            "version": 1,
+            "sha256": "decab9cf8ee30b5a982bc2b6a4b59a7cdb5b617a9896edb1828ed35628eb266e"
+          }
+        },
+        "actual_outputs": {
+          "audit-draft": {
+            "version": 1,
+            "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+          }
+        }
+      }
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -375,6 +900,84 @@
         "version": 1,
         "sha256": "383c93bddc9910387154daeeac7117da5fb37d4e93ca3cc5760203d1a41fc4f6"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n016-independent-editorial-1",
+      "execution_id": "ephemeral-01a23ce8-c62f-7212-b228-98b3783e4b24",
+      "report": "review-G3",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        }
+      },
+      "scope": "All eight actual draft chapters supplied in full; eight distinct passage observations attest reading",
+      "limitations": "Fresh AI context, not human; original sources/ledger/listening not checked by A2; final not yet written",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Ambition, vision và experience gap cùng hiện diện: Linh muốn một quán phục vụ người quay lại và có chỗ phát triển nghề, nhưng đánh giá quá cao sức thuyết phục của kiến thức pha chế.",
+          "Linh có năng lực và có sai lầm tồn dư. Mua máy không giải quyết hết hàng chờ; mua rẻ không bảo đảm mất ít tiền; hiểu Hòa không kéo được chị về lịch cũ.",
+          "Vy, Thành và khách có mục tiêu riêng. Đặc biệt, yêu cầu được pha và nếm của Vy nối thuyết phục việc đào tạo với quyền tự quyết sau này.",
+          "Chi tiết nghề tham gia trực tiếp vào lựa chọn: đổi hạt trên máy xay, nếm đầu ca, sữa đã mở, vị khi nguội, phân luồng nhận ly và chi phí học nghề. Chúng không chỉ trang trí bối cảnh.",
+          "Các khái niệm kinh tế được gắn với giao dịch và vật thể. Kịch bản giữ được phân biệt giữa mua hàng, dùng hàng, rút tiền sinh hoạt và thu hồi vốn.",
+          "Ngôi hai giữ quyền biết hợp lý; câu ngắn và đối thoại tạo nhịp rõ. Kết bảo toàn cả tham vọng nghề lẫn cái giá của việc làm chủ, không ép lựa chọn mở rộng hoặc đóng cửa."
+        ],
+        "findings": [
+          {
+            "id": "A2-MIN-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-v1.md, Chương 5: “lượng hạt ấy không nằm lâu” → “một phần không còn đạt mức bạn muốn bán”; snapshot được định danh trong overall.",
+            "summary": "Quyết định mua 40 kg có động cơ rõ nhưng thiếu một mốc tiêu thụ dự kiến và kết quả tồn thực tế. Vì vậy, phần tiết kiệm chuyển thành tổn thất mới được kể bằng kết luận, chưa đủ cụ thể để xét chính quyết định này.",
+            "impact": "Biến cố tồn kho quan trọng nhất còn mờ ở cơ chế định lượng: chưa phân biệt rõ mua quá nhiều, mua sai cơ cấu hạt hay giữ một phần lâu hơn dự tính.",
+            "proposed_change": "Bổ sung ngắn một mốc dự kiến dùng hết lô hoặc phần hạt liên quan, rồi một kết quả thực tế về lượng còn, thời gian nằm lại hoặc giá trị phải loại khỏi hàng bán. Chọn thông số mô phỏng phục vụ nguyên nhân đã định; không thêm bài giảng về bảo quản.",
+            "verification": "Từ đoạn đã sửa, có thể giải thích vì sao dự báo ban đầu hợp lý với Linh và điều gì khiến nó lệch; phân biệt được tiền còn trong tồn kho với phần thực sự mất. Không biến tiêu chuẩn chất lượng riêng của quán thành hạn sử dụng phổ quát.",
+            "limitation": "Counterevidence: lượng bán giảm từ khoảng 2.500 xuống 1.900 ly đã được nêu, và văn bản phân biệt đúng tồn kho với tiền mất. Thiếu thông số không chứng minh lô 40 kg phi lý hoặc diễn biến chất lượng sai. Disposition: đề nghị làm rõ cục bộ."
+          },
+          {
+            "id": "A2-MIN-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-v1.md, Chương 8, đoạn từ “Cả năm, hơn chín trăm bốn mươi triệu” đến “tiền có thể dùng cho quán còn hơn tám mươi lăm triệu”; liên quan tiền đầu kỳ ở Chương 2 và máy xay ở Chương 4.",
+            "summary": "Kết toán cuối năm có nhiều phân biệt đúng nhưng chưa nối thành một dòng tiền tổng hợp. So sánh quỹ đầu và cuối năm vẫn đòi tự suy ngược qua khoản chủ rút, mua máy và tiền dành cho nghĩa vụ thuế.",
+            "impact": "Kết quả kinh tế của một năm chưa được phát biểu rõ bằng chính các con số đã đưa ra. Đoạn kết dành nhiều câu giới hạn cách hiểu nhưng thiếu một câu xác định quán đã tạo hoặc tiêu bao nhiêu tiền qua vận hành.",
+            "proposed_change": "Thêm một cầu nối ngắn bằng số mô phỏng đã đối chiếu: tiền vận hành tạo ra trước khoản chủ rút và mua máy, rồi dẫn tới quỹ cuối kỳ. Xác định nhất quán cách xử lý tiền thuế để riêng; có thể gộp bớt câu giải thích lặp để giữ nhịp kết.",
+            "verification": "Phép nối tiền đầu kỳ, dòng tiền vận hành, khoản rút của chủ và chi đầu tư phải khớp tiền cuối kỳ trong cùng phạm vi. Không cộng giá trị tồn kho hoặc máy vào tiền mặt, không gọi dòng tiền này là lợi nhuận sau tiền công chủ.",
+            "limitation": "Counterevidence: kịch bản đã nói rõ 72 triệu sinh hoạt không đồng nghĩa thu hồi vốn, tài sản không đổi lại thành tiền theo nguyên giá và công chủ chưa được tính đủ. Đây là vấn đề trình bày kết quả, không phải kết luận số tiền sai hoặc quán thua lỗ. Disposition: đề nghị bổ sung một cầu nối, giữ cảnh cuối."
+          }
+        ],
+        "disposition": "Accept A2-MIN-01 lot-consumption bridge and A2-MIN-02 annual operating-cash bridge; preserve ending and agency",
+        "execution_receipt": {
+          "editorial-execution": {
+            "version": 1,
+            "sha256": "5db35d2127a011bacf2159a0de314d6e17e33a308842152b3966c8d05dfa0d99"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+      }
     }
   ],
   "findings": [],
@@ -383,11 +986,11 @@
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 0
+    "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "drafting",
-    "reason": "G2 actual design and financial mechanism reviewed"
+    "stage": "revision",
+    "reason": "G3 independent whole-manuscript critique complete; wait for running integrity task before changing its inputs"
   },
   "changes": [
     {

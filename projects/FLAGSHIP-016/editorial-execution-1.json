@@ -1,0 +1,51 @@
+{
+  "task_id": "n016-editorial-1",
+  "attempt": 1,
+  "actor": "n016-independent-editorial-1",
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "started_unix_seconds": 1796318217.2683241,
+  "elapsed_seconds": 272.014,
+  "requested_model": "gpt-6-astra",
+  "requested_effort": "ultra",
+  "requested_tier": "priority",
+  "serving_model": "not independently attested",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a23ce8-c62f-7212-b228-98b3783e4b24"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 41293,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24414,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "packet_sha256": "b972d562a2674dfcfdee92b0350ea1ca44fd06c2065f23be2591b2b276d3d9f7",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 3,
+      "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+    }
+  },
+  "add_start_reserve_verified_before_launch": true,
+  "all_required_contents_supplied": true,
+  "read_only_sandbox_requested": true,
+  "write_denial_probe": "NOT RUN; no canon writes requested",
+  "output_sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e",
+  "raw_logs_storage": "temporary local only",
+  "cost": null
+}

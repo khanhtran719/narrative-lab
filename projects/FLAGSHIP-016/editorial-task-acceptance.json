@@ -1,0 +1,27 @@
+{
+  "task_id": "n016-editorial-1",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 3,
+      "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+    }
+  },
+  "outputs": {
+    "review-G3": {
+      "version": 1,
+      "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Read complete reviewer JSON: eight chapter observations match frozen text, two scoped Minor findings, six strengths, no critical/HOLD; exact input/output/packet hashes and distinct ephemeral execution confirmed. Task COMPLETE is actual critique delivered, not approval."
+}
