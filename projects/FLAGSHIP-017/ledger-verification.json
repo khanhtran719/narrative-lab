@@ -1,0 +1,746 @@
+{
+  "ledger_sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+  "checks": [
+    {
+      "check": "capital allocation",
+      "observed": "380",
+      "expected": "380",
+      "pass": true
+    },
+    {
+      "check": "opening business uses",
+      "observed": "300",
+      "expected": "300",
+      "pass": true
+    },
+    {
+      "check": "2024-01 opening cash",
+      "observed": "84",
+      "expected": "84",
+      "pass": true
+    },
+    {
+      "check": "2024-01 opening inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-01 opening advances",
+      "observed": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "check": "2024-01 product mix",
+      "observed": "58.0",
+      "expected": "58",
+      "pass": true
+    },
+    {
+      "check": "2024-01 cake price times units",
+      "observed": "38.5",
+      "expected": "38.50",
+      "pass": true
+    },
+    {
+      "check": "2024-01 inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-01 receipts vs revenue",
+      "observed": "61",
+      "expected": "61",
+      "pass": true
+    },
+    {
+      "check": "2024-01 cash roll",
+      "observed": "74",
+      "expected": "74",
+      "pass": true
+    },
+    {
+      "check": "2024-01 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-02 opening cash",
+      "observed": "74",
+      "expected": "74",
+      "pass": true
+    },
+    {
+      "check": "2024-02 opening inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-02 opening advances",
+      "observed": "3",
+      "expected": "3",
+      "pass": true
+    },
+    {
+      "check": "2024-02 product mix",
+      "observed": "61.0",
+      "expected": "61",
+      "pass": true
+    },
+    {
+      "check": "2024-02 cake price times units",
+      "observed": "44.0",
+      "expected": "44.00",
+      "pass": true
+    },
+    {
+      "check": "2024-02 inventory",
+      "observed": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "check": "2024-02 receipts vs revenue",
+      "observed": "60",
+      "expected": "60",
+      "pass": true
+    },
+    {
+      "check": "2024-02 cash roll",
+      "observed": "63",
+      "expected": "63",
+      "pass": true
+    },
+    {
+      "check": "2024-02 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-03 opening cash",
+      "observed": "63",
+      "expected": "63",
+      "pass": true
+    },
+    {
+      "check": "2024-03 opening inventory",
+      "observed": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "check": "2024-03 opening advances",
+      "observed": "2",
+      "expected": "2",
+      "pass": true
+    },
+    {
+      "check": "2024-03 product mix",
+      "observed": "70.0",
+      "expected": "70",
+      "pass": true
+    },
+    {
+      "check": "2024-03 cake price times units",
+      "observed": "53.2",
+      "expected": "53.20",
+      "pass": true
+    },
+    {
+      "check": "2024-03 inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-03 receipts vs revenue",
+      "observed": "72",
+      "expected": "72",
+      "pass": true
+    },
+    {
+      "check": "2024-03 cash roll",
+      "observed": "59",
+      "expected": "59",
+      "pass": true
+    },
+    {
+      "check": "2024-03 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-04 opening cash",
+      "observed": "59",
+      "expected": "59",
+      "pass": true
+    },
+    {
+      "check": "2024-04 opening inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-04 opening advances",
+      "observed": "4",
+      "expected": "4",
+      "pass": true
+    },
+    {
+      "check": "2024-04 product mix",
+      "observed": "78.0",
+      "expected": "78",
+      "pass": true
+    },
+    {
+      "check": "2024-04 cake price times units",
+      "observed": "60.9",
+      "expected": "60.90",
+      "pass": true
+    },
+    {
+      "check": "2024-04 inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-04 receipts vs revenue",
+      "observed": "79",
+      "expected": "79",
+      "pass": true
+    },
+    {
+      "check": "2024-04 cash roll",
+      "observed": "59",
+      "expected": "59",
+      "pass": true
+    },
+    {
+      "check": "2024-04 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-05 opening cash",
+      "observed": "59",
+      "expected": "59",
+      "pass": true
+    },
+    {
+      "check": "2024-05 opening inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-05 opening advances",
+      "observed": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "check": "2024-05 product mix",
+      "observed": "85.0",
+      "expected": "85",
+      "pass": true
+    },
+    {
+      "check": "2024-05 cake price times units",
+      "observed": "67.2",
+      "expected": "67.2",
+      "pass": true
+    },
+    {
+      "check": "2024-05 inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-05 receipts vs revenue",
+      "observed": "85",
+      "expected": "85",
+      "pass": true
+    },
+    {
+      "check": "2024-05 cash roll",
+      "observed": "65",
+      "expected": "65",
+      "pass": true
+    },
+    {
+      "check": "2024-05 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-06 opening cash",
+      "observed": "65",
+      "expected": "65",
+      "pass": true
+    },
+    {
+      "check": "2024-06 opening inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-06 opening advances",
+      "observed": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "check": "2024-06 product mix",
+      "observed": "74.0",
+      "expected": "74",
+      "pass": true
+    },
+    {
+      "check": "2024-06 cake price times units",
+      "observed": "55.2",
+      "expected": "55.2",
+      "pass": true
+    },
+    {
+      "check": "2024-06 inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-06 receipts vs revenue",
+      "observed": "72",
+      "expected": "72",
+      "pass": true
+    },
+    {
+      "check": "2024-06 cash roll",
+      "observed": "58",
+      "expected": "58",
+      "pass": true
+    },
+    {
+      "check": "2024-06 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-07 opening cash",
+      "observed": "58",
+      "expected": "58",
+      "pass": true
+    },
+    {
+      "check": "2024-07 opening inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-07 opening advances",
+      "observed": "3",
+      "expected": "3",
+      "pass": true
+    },
+    {
+      "check": "2024-07 product mix",
+      "observed": "72.0",
+      "expected": "72",
+      "pass": true
+    },
+    {
+      "check": "2024-07 cake price times units",
+      "observed": "54.0",
+      "expected": "54.0",
+      "pass": true
+    },
+    {
+      "check": "2024-07 inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-07 receipts vs revenue",
+      "observed": "73",
+      "expected": "73",
+      "pass": true
+    },
+    {
+      "check": "2024-07 cash roll",
+      "observed": "54",
+      "expected": "54",
+      "pass": true
+    },
+    {
+      "check": "2024-07 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-08 opening cash",
+      "observed": "54",
+      "expected": "54",
+      "pass": true
+    },
+    {
+      "check": "2024-08 opening inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-08 opening advances",
+      "observed": "4",
+      "expected": "4",
+      "pass": true
+    },
+    {
+      "check": "2024-08 product mix",
+      "observed": "79.0",
+      "expected": "79",
+      "pass": true
+    },
+    {
+      "check": "2024-08 cake price times units",
+      "observed": "60.0",
+      "expected": "60.0",
+      "pass": true
+    },
+    {
+      "check": "2024-08 inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-08 receipts vs revenue",
+      "observed": "79",
+      "expected": "79",
+      "pass": true
+    },
+    {
+      "check": "2024-08 cash roll",
+      "observed": "53",
+      "expected": "53",
+      "pass": true
+    },
+    {
+      "check": "2024-08 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-09 opening cash",
+      "observed": "53",
+      "expected": "53",
+      "pass": true
+    },
+    {
+      "check": "2024-09 opening inventory",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-09 opening advances",
+      "observed": "4",
+      "expected": "4",
+      "pass": true
+    },
+    {
+      "check": "2024-09 product mix",
+      "observed": "88.00",
+      "expected": "88",
+      "pass": true
+    },
+    {
+      "check": "2024-09 cake price times units",
+      "observed": "69.44",
+      "expected": "69.44",
+      "pass": true
+    },
+    {
+      "check": "2024-09 inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-09 receipts vs revenue",
+      "observed": "90",
+      "expected": "90",
+      "pass": true
+    },
+    {
+      "check": "2024-09 cash roll",
+      "observed": "59",
+      "expected": "59",
+      "pass": true
+    },
+    {
+      "check": "2024-09 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-10 opening cash",
+      "observed": "59",
+      "expected": "59",
+      "pass": true
+    },
+    {
+      "check": "2024-10 opening inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-10 opening advances",
+      "observed": "6",
+      "expected": "6",
+      "pass": true
+    },
+    {
+      "check": "2024-10 product mix",
+      "observed": "106.0",
+      "expected": "106",
+      "pass": true
+    },
+    {
+      "check": "2024-10 cake price times units",
+      "observed": "91.0",
+      "expected": "91.00",
+      "pass": true
+    },
+    {
+      "check": "2024-10 inventory",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "2024-10 receipts vs revenue",
+      "observed": "108",
+      "expected": "108",
+      "pass": true
+    },
+    {
+      "check": "2024-10 cash roll",
+      "observed": "71",
+      "expected": "71",
+      "pass": true
+    },
+    {
+      "check": "2024-10 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-11 opening cash",
+      "observed": "71",
+      "expected": "71",
+      "pass": true
+    },
+    {
+      "check": "2024-11 opening inventory",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "2024-11 opening advances",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "2024-11 product mix",
+      "observed": "102.0",
+      "expected": "102",
+      "pass": true
+    },
+    {
+      "check": "2024-11 cake price times units",
+      "observed": "85.8",
+      "expected": "85.80",
+      "pass": true
+    },
+    {
+      "check": "2024-11 inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-11 receipts vs revenue",
+      "observed": "101",
+      "expected": "101",
+      "pass": true
+    },
+    {
+      "check": "2024-11 cash roll",
+      "observed": "80",
+      "expected": "80",
+      "pass": true
+    },
+    {
+      "check": "2024-11 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "2024-12 opening cash",
+      "observed": "80",
+      "expected": "80",
+      "pass": true
+    },
+    {
+      "check": "2024-12 opening inventory",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-12 opening advances",
+      "observed": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "check": "2024-12 product mix",
+      "observed": "114.0",
+      "expected": "114",
+      "pass": true
+    },
+    {
+      "check": "2024-12 cake price times units",
+      "observed": "96.2",
+      "expected": "96.20",
+      "pass": true
+    },
+    {
+      "check": "2024-12 inventory",
+      "observed": "8",
+      "expected": "8",
+      "pass": true
+    },
+    {
+      "check": "2024-12 receipts vs revenue",
+      "observed": "115",
+      "expected": "115",
+      "pass": true
+    },
+    {
+      "check": "2024-12 cash roll",
+      "observed": "97",
+      "expected": "97",
+      "pass": true
+    },
+    {
+      "check": "2024-12 waste subset",
+      "observed": "True",
+      "expected": "True",
+      "pass": true
+    },
+    {
+      "check": "annual earned_revenue",
+      "observed": "987",
+      "expected": "987",
+      "pass": true
+    },
+    {
+      "check": "annual purchases",
+      "observed": "376",
+      "expected": "376",
+      "pass": true
+    },
+    {
+      "check": "annual consumed",
+      "observed": "374",
+      "expected": "374",
+      "pass": true
+    },
+    {
+      "check": "annual operating_payments",
+      "observed": "486",
+      "expected": "486",
+      "pass": true
+    },
+    {
+      "check": "annual fiscal_reserve",
+      "observed": "48",
+      "expected": "48",
+      "pass": true
+    },
+    {
+      "check": "annual owner_draws",
+      "observed": "72",
+      "expected": "72",
+      "pass": true
+    },
+    {
+      "check": "annual whole_cakes_delivered",
+      "observed": "1276",
+      "expected": "1276",
+      "pass": true
+    },
+    {
+      "check": "year end cash",
+      "observed": "97",
+      "expected": "97",
+      "pass": true
+    },
+    {
+      "check": "exclude unearned advances",
+      "observed": "89",
+      "expected": "89",
+      "pass": true
+    },
+    {
+      "check": "year end bridge",
+      "observed": "97",
+      "expected": "97",
+      "pass": true
+    },
+    {
+      "check": "personal reserve",
+      "observed": "56",
+      "expected": "56",
+      "pass": true
+    },
+    {
+      "check": "cash generation",
+      "observed": "77",
+      "expected": "77",
+      "pass": true
+    },
+    {
+      "check": "April finishing minutes",
+      "observed": "475",
+      "expected": "475",
+      "pass": true
+    }
+  ],
+  "count": 123,
+  "result": "PASS",
+  "scope": "Simulated stocks/flows and one capacity arithmetic scenario. Monthly nonnegative cash does not establish daily liquidity. Fiscal reserve is not tax clearance. No accounting profit, market prices or resale value verified."
+}

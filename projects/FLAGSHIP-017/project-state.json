@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-017",
   "mode": "live",
-  "revision": 8,
+  "revision": 14,
   "profile": "deep",
-  "stage": "architecture",
+  "stage": "drafting",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -142,6 +142,98 @@
       "dependencies": {},
       "dependency_inputs": {},
       "history": []
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "story-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        }
+      },
+      "history": []
+    },
+    "ledger-check": {
+      "path": "ledger-verification.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "750b774071264ec8f88d1a845011d238201750fc0ee079e5024e26648325fe36",
+      "status": "READY",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "64d06b7886ce2137d9c1f3e874098cfc8c86fea006936944823721366ae79007",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
     }
   },
   "tasks": {},
@@ -250,6 +342,50 @@
         "version": 1,
         "sha256": "26f109287879eaa6ad925ce675c466afbfdb37ee1e9d7cf38a065938738c4ea3"
       }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n017-coordinator-G2",
+      "report": "g2",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "867324c52b894e1826c3bcb2cc3090a6aa19fc12dbc7652f2bc769ecee70192b"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "0f27849e203e05240800e77f832165c6c20e1bbc37e3f936bbe3ea2a9548d558"
+        }
+      },
+      "scope": "Architecture, ledger scope, causal dependencies and bounded difference from016",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Giá của sự chăm chút theo dịp và quyền chọn thời gian làm bánh",
+        "ambition": "Tiệm bánh có ý nghĩa riêng trong mức chi tiếp cận được",
+        "vision": "Không phải bỏ cá nhân hóa mà tìm giới hạn có thể làm thật",
+        "experience_gap": "Biết làm bánh nhưng chưa định giá công tư vấn/đổi mẫu và lịch giao",
+        "scope": "Cuối2023 và12tháng2024;8 chương khoảng5850units",
+        "genre": "Economic occupational life journey ngôi hai",
+        "causality": "Đơn theo dịp tạo giới hạn công; bán sẵn để lấp ngày vắng tạo hao hụt; tùy biến có biên giảm công nhưng mất khách",
+        "industry": "Cốt/nhân/trang trí/giữ lạnh/đúng dịp không thể thay bằng ly cà phê",
+        "world": "Khách có sinh nhật, kế hoạch, phương án thay thế; người làm có lịch và kỹ năng riêng",
+        "ending": "Thu nhập không là hoàn vốn; đơn chưa giao còn nghĩa vụ, giá trị nghề bên cạnh công bỏ ra"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "64d06b7886ce2137d9c1f3e874098cfc8c86fea006936944823721366ae79007"
+      }
     }
   ],
   "findings": [],
@@ -261,8 +397,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "architecture",
-    "reason": "G1 substantively checked before story design"
+    "stage": "drafting",
+    "reason": "G2 reviewed; one author writes entire manuscript"
   },
   "changes": [
     {
