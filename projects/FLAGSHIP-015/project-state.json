@@ -1,0 +1,710 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-015",
+  "mode": "live",
+  "revision": 18,
+  "profile": "deep",
+  "stage": "review",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của một homestay ở Đà Lạt",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 20,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "Thành phố Đà Lạt, Lâm Đồng theo địa giới năm2024",
+      "origin": "user"
+    },
+    "period": {
+      "value": "Chuẩn bị cuối2023; vận hành01–12/2024",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Không thay architecture/agents/skills/standards hoặc historical artifacts",
+      "Một tác giả; critic fresh context; human acceptance PENDING",
+      "Không push/publish; chỉ commission này"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Ngôi hai; nhà ở có bốn phòng cho khách du lịch thuê, chủ cùng cư trú; không khách sạn/thuê nguyên villa",
+      "Hộ kinh doanh nhỏ, quyền dùng nhà của gia đình được đồng ý; không phát sinh tiền thuê mô phỏng",
+      "Nhân vật/giá/sản lượng/diễn biến là SIMULATION, không báo giá đầu tư",
+      "Tối đa18 web batches kể cả failed fetch/retry; minimum6 distinct useful origins",
+      "Deep do tài chính và regulatory scope,1800giây delegated budget,450giây/lượt; không đo thời gian tác giả"
+    ],
+    "minimum_source_origins": 6
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "09b420124b6565f1f99a4f0e212d4a61f148f1834a8dca4f800ff7acd8b2923e",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "brief",
+      "owner": "author",
+      "version": 1,
+      "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "readiness-g1.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b167fa425a39144c4643355c743431ec03f09393cbfafc14e15b0081724dc8da",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger": {
+      "path": "ledger.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e0d4952043f26f78871a586e77da572387550a2964fc3ec41c37539d29860d92",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "readiness-g2.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f80195d7e8859bf394307eb9f6b3f7f52dd42da0d79639af9d2738a2ba6b6c3f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "e0d4952043f26f78871a586e77da572387550a2964fc3ec41c37539d29860d92"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+        }
+      },
+      "history": []
+    }
+  },
+  "tasks": {
+    "n015-editorial-1": {
+      "id": "n015-editorial-1",
+      "project_id": "FLAGSHIP-015",
+      "purpose": "Whole-script independent critique",
+      "role": "A2",
+      "actor": "n015-independent-editorial-1",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+          "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032",
+          "supplied_sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059",
+          "supplied_sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837",
+          "supplied_sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-G3"
+      ],
+      "outputs": [
+        "review-G3"
+      ],
+      "acceptance_criteria": [
+        "Actual complete reading, exact scope, material findings and limitations; no fabricated validation"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450second deadline",
+        "missing input"
+      ],
+      "failure_behavior": "Preserve real partial/error; no manufactured output",
+      "escalation": "Retain pending gate for missing material scope",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "b167fa425a39144c4643355c743431ec03f09393cbfafc14e15b0081724dc8da"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "e0d4952043f26f78871a586e77da572387550a2964fc3ec41c37539d29860d92"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "f80195d7e8859bf394307eb9f6b3f7f52dd42da0d79639af9d2738a2ba6b6c3f"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+            }
+          }
+        }
+      ],
+      "output": null
+    },
+    "n015-integrity-1": {
+      "id": "n015-integrity-1",
+      "project_id": "FLAGSHIP-015",
+      "purpose": "Independent native-ledger and claim-scope audit",
+      "role": "A3",
+      "actor": "n015-independent-integrity-1",
+      "inputs": {
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-integrity-audit/SKILL.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+          "supplied_sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059",
+          "supplied_sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837",
+          "supplied_sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+        },
+        {
+          "path": "ledger.json",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2",
+          "supplied_sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "reason": "Required assigned review context",
+          "required": true,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a",
+          "supplied_sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "audit-draft"
+      ],
+      "outputs": [
+        "audit-draft"
+      ],
+      "acceptance_criteria": [
+        "Actual complete reading, exact scope, material findings and limitations; no fabricated validation"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450second deadline",
+        "missing input"
+      ],
+      "failure_behavior": "Preserve real partial/error; no manufactured output",
+      "escalation": "Retain pending gate for missing material scope",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "b167fa425a39144c4643355c743431ec03f09393cbfafc14e15b0081724dc8da"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "e0d4952043f26f78871a586e77da572387550a2964fc3ec41c37539d29860d92"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "f80195d7e8859bf394307eb9f6b3f7f52dd42da0d79639af9d2738a2ba6b6c3f"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "e394c234b6558131ae7c6a02e21c258ab8e3264bd398f347c8cc038914709837"
+            }
+          }
+        }
+      ],
+      "output": null
+    }
+  },
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n015-coordinator-G1",
+      "report": "g1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        }
+      },
+      "scope": "Q1–Q6 and narrowed factual legal claims; not operational legal advice",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "operator accounts (S01/S02 grouped)",
+          "VTV reporting",
+          "VTOS ESRT",
+          "Booking partner contract",
+          "Gio operator advertorial",
+          "official legal texts (grouped)"
+        ],
+        "coverage": [
+          {
+            "domain": "market",
+            "question": "Kinh tế đêm phòng không bán được?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Lịch theo tháng thay holiday extrapolation",
+            "gap": "Không mẫu công suất",
+            "locator": "research.md / Q1"
+          },
+          {
+            "domain": "business",
+            "question": "Lợi thế nhà sẵn có che gì?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Giữ công và riêng tư trong ending",
+            "gap": "Không giá thuê đại diện",
+            "locator": "research.md / Q2"
+          },
+          {
+            "domain": "occupation",
+            "question": "Phòng sẵn bán đòi hỏi gì?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Kiểm phòng và đồ vải",
+            "gap": "Không định mức thời gian",
+            "locator": "research.md / Q3"
+          },
+          {
+            "domain": "finance",
+            "question": "Giá thành tiền dùng được?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Tách phí, cọc, quỹ thuế",
+            "gap": "Hợp đồng và lượng là simulation",
+            "locator": "research.md / Q4"
+          },
+          {
+            "domain": "causality",
+            "question": "Phục hồi từ khách nào?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Phân khúc ở nhiều đêm, giới hạn cầu",
+            "gap": "Không đo hiệu quả",
+            "locator": "research.md / Q5"
+          },
+          {
+            "domain": "legal",
+            "question": "Nghĩa vụ được nói tới phạm vi nào?",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Không miễn giấy phép/thuế; loại chi tiết chưa kiểm",
+            "gap": "Không cấp signoff địa chỉ",
+            "locator": "research.md / Q6"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "geography": "Đà Lạt, Việt Nam theo địa giới2024",
+          "period": "2024",
+          "model": "Nhà gia đình có4 phòng du lịch, chủ cùng sống; hộ kinh doanh",
+          "official_locator": "research.md L01–L03; exact tax/permit advice removed; tax reserve only",
+          "scope_checked": true
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "b167fa425a39144c4643355c743431ec03f09393cbfafc14e15b0081724dc8da"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n015-coordinator-G2",
+      "report": "g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "f8dc0962de58734c50c34c2dbb0ecacc25d6a96ad2b704baedb3690a88979032"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "64329d63224890395e32f51e2794f40030b3795c549801d74993997219782059"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "30779b6f42d527bd293ac31354140b02ca3f4f078dc52aa51adf865d0f5ac31a"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "e0d4952043f26f78871a586e77da572387550a2964fc3ec41c37539d29860d92"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "b2644c4caf443d2d61536002207aca11da1f6dacb9fa8a059b976c94c47eb7a2"
+        }
+      },
+      "scope": "Actual7chapter architecture and native cash model, not prose-quality verdict",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Kinh tế4phòng và quyền sống trong nhà",
+        "scope": "Một vòng01–12/2024,7chương~20phút",
+        "genre": "Immersive economic business-life journey, second person",
+        "causality": "Lịch bán, turnover, lựa chọn giá/khách, sửa ẩm và ranh giới nhà ảnh hưởng lẫn nhau",
+        "industry": "Đêm phòng mất theo ngày, đồ vải, điều kiện đặt, kênh phân phối",
+        "world": "Khách/lịch nghỉ/mưa/quyền gia đình độc lập protagonist",
+        "ending": "Đối chiếu tiền-công-quyền dùng nhà, quyết định giữ lịch nghỉ chưa bảo đảm năm2",
+        "ambition": "Tạo nơi ở chậm sống được với4phòng",
+        "vision": "Tận dụng kỹ năng và căn nhà nhưng phải thiết kế lời hứa khả thi",
+        "experience_gap": "Quen đặt phòng, chưa gánh cả vòng công, vốn và private space"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "f80195d7e8859bf394307eb9f6b3f7f52dd42da0d79639af9d2738a2ba6b6c3f"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 900
+  },
+  "checkpoint": {
+    "stage": "review",
+    "reason": "Whole manuscript frozen before independent full-script critique"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Disclosed model and historical legal scope",
+      "invalidated": []
+    }
+  ]
+}
