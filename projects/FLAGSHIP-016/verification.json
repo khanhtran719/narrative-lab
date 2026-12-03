@@ -1,0 +1,86 @@
+{
+  "scope": "Static manuscript, native finance and provenance verification; no software behavior changed",
+  "baseline": "d32a45ff019d6674c2b40b809614854832fb3bfb",
+  "baseline_files": 954,
+  "baseline_changed": [],
+  "final_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+  "draft_sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b",
+  "body_whitespace_units": 5874,
+  "chapter_units": [
+    707,
+    809,
+    699,
+    647,
+    829,
+    770,
+    682,
+    731
+  ],
+  "duration_minutes_estimated_250_to_220": [
+    23.5,
+    26.7
+  ],
+  "headings_and_framing_excluded": true,
+  "measured_narration": false,
+  "checks": {
+    "954_baseline_files_preserved": true,
+    "frozen_draft_preserved": true,
+    "original_ledger_preserved": true,
+    "eight_chapters": true,
+    "six_chapters_unchanged": true,
+    "framing_present": true,
+    "material_cash_claim_removed_and_replaced": true,
+    "no_placeholder": true,
+    "no_runtime_markers_in_narration": true,
+    "independent_packet_integrity": true,
+    "native_ledger_checks": 166
+  },
+  "review_executions": {
+    "editorial": {
+      "input_output_hashes": "PASS",
+      "all_required_text_present": true,
+      "thread_id": "01a23ce8-c62f-7212-b228-98b3783e4b24",
+      "elapsed_seconds": 272.014,
+      "full_read_reported": true,
+      "actual_final_read": false,
+      "usage_reported": {
+        "input_tokens": 41293,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24414,
+        "reasoning_output_tokens": 0
+      },
+      "cost": null,
+      "serving_model": "not independently attested"
+    },
+    "integrity": {
+      "input_output_hashes": "PASS",
+      "all_required_text_present": true,
+      "thread_id": "01a23ce8-c62f-7aa3-a507-264c7e34faed",
+      "elapsed_seconds": 347.991,
+      "full_read_reported": true,
+      "actual_final_read": false,
+      "usage_reported": {
+        "input_tokens": 218139,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 25238,
+        "reasoning_output_tokens": 0
+      },
+      "cost": null,
+      "serving_model": "not independently attested"
+    }
+  },
+  "reservation_seconds": 900,
+  "reservation_limit_seconds": 1800,
+  "author_final_full_read": "Read all eight chapters after revision in tool output before frozen registration; specific claim checks in integrity-audit.md",
+  "not_run": [
+    "Human acceptance",
+    "Measured narration",
+    "Original-source independent recheck by A3",
+    "Practitioner review",
+    "Full legal/tax assessment",
+    "Every intraday transaction",
+    "Liquidation valuation"
+  ]
+}

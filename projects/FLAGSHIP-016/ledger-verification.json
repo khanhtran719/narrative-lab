@@ -1,0 +1,23 @@
+{
+  "output": {
+    "status": "PASS in declared simulation",
+    "checks": 166,
+    "ledger_file": "ledger.json",
+    "annual_sales": 944150000,
+    "closing_operating_balance_not_tax_clearance": 85650000,
+    "restricted_reserve": 24000000,
+    "owner_draws": 72000000,
+    "not_verified": [
+      "market inputs",
+      "actual tax",
+      "accounting/economic profit",
+      "asset resale",
+      "intraday liquidity",
+      "measured audience/narration"
+    ]
+  },
+  "ledger_sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887",
+  "supplement_sha256": "eb161f1291932b0d2930bcec25aacac77d4a105c7a0606591820e12304991cd8",
+  "checker_sha256": "d81da5a72b1bdbeeca4dfaedd9e7d85b549d048419a7ebb352638e536edadddb",
+  "scope": "Declared simulation, not factual business data"
+}

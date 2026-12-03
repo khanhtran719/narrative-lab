@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-016",
   "mode": "live",
-  "revision": 30,
+  "revision": 46,
   "profile": "deep",
-  "stage": "revision",
+  "stage": "human_acceptance",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -342,6 +342,190 @@
       "owner": "author",
       "version": 1,
       "sha256": "040f04cdbcf894da4591a1a03cc2989d5c9739b879e96f77221a1b1e5f0dfc9c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger-supplement": {
+      "path": "ledger-supplement.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "eb161f1291932b0d2930bcec25aacac77d4a105c7a0606591820e12304991cd8",
+      "status": "READY",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "review-G3": [
+          "all"
+        ],
+        "audit-draft": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        },
+        "review-G3": {
+          "version": 1,
+          "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+        },
+        "audit-draft": {
+          "version": 1,
+          "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+        }
+      },
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "prose-brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "ledger-supplement": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        },
+        "ledger-supplement": {
+          "version": 1,
+          "sha256": "eb161f1291932b0d2930bcec25aacac77d4a105c7a0606591820e12304991cd8"
+        }
+      },
+      "history": []
+    },
+    "editorial-readable": {
+      "path": "editorial-review.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4f8e6c7cb2cf7074e5a185ffe0f6108193d2f869b42a6400f3b65c80092d8f4c",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "audit-draft-readable": {
+      "path": "integrity-draft-review.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dbc8865aecd97dfa83215e689f1013e4caa8bb1cda4f41d25c3dd89c88b5f921",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "revision-log": {
+      "path": "revision-log.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "3377b3bfdc543884e1cc375f6764505e01c66e1e282ea0307cc92ea38a711fa6",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity-final": {
+      "path": "integrity-audit.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8615bff5d94bb2906151ea447df20d49c645b9c8d38b7d3dba3f1cfc4dc06c1f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "verification": {
+      "path": "verification.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "14f3920f9f0e1d7d7fb89f4136ab40e2273c765ec44e10e81b8b7bac600701b4",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger-verification": {
+      "path": "ledger-verification.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "518dc59b591ad4f7dd77a8e15ea719640b502d256d9f62ba9c9a84790aedbda7",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger-checker": {
+      "path": "verify-ledger.py",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d81da5a72b1bdbeeca4dfaedd9e7d85b549d048419a7ebb352638e536edadddb",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "g4-final": {
+      "path": "g4-final-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b1b309c7fe0bdf9e671bcbf2facc2871c52a724e8372ad3cb7323c53a4d3ea25",
       "status": "READY",
       "dependencies": {},
       "dependency_inputs": {},
@@ -978,9 +1162,236 @@
         "version": 1,
         "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n016-independent-integrity-1",
+      "execution_id": "ephemeral-01a23ce8-c62f-7aa3-a507-264c7e34faed",
+      "report": "audit-draft",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        }
+      },
+      "scope": "Supplemental independent full-draft integrity review, alongside separate A2 literary critique; raw A3 includes exact arithmetic and material HOLD",
+      "limitations": "A3 checked text/ledger/dossier summaries, not original sources or human narration; does not replace A2 literary judgment",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "Các số tiền được kể trong bản thảo khớp phép tính lại; hàng mua, hàng tiêu dùng và tài sản được phân biệt nhất quán.",
+          "Kết truyện giữ rõ khoản rút sinh hoạt khác hoàn vốn, tài sản trên mặt bằng thuê chưa chắc thu hồi được và hợp đồng thuê vẫn tiếp tục.",
+          "Bản thảo không quy riêng sự phục hồi cho một mẹo phục vụ; hồ sơ giữ giới hạn nguồn, thời kỳ và dữ liệu mô phỏng."
+        ],
+        "findings": [
+          {
+            "id": "A3-HOLD-01",
+            "severity": "Major",
+            "confirmed": false,
+            "material_hold": true,
+            "affected": [
+              "draft"
+            ],
+            "locator": "projects/FLAGSHIP-016/draft-v1.md, SHA256 d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b, §8: 'tiền có thể dùng cho quán còn hơn tám mươi lăm triệu' và 'Bạn không thiếu tiền ngay ngày mai'; đối chiếu ledger.json: definitions.reserve, closing.",
+            "summary": "HOLD hẹp về kết luận tiền khả dụng và khả năng chi trả: ledger xác lập số dư 85,65 triệu sau một khoản tách riêng tùy định 24 triệu, nhưng chưa xác lập nghĩa vụ thuế thực hoặc thời điểm phải nộp.",
+            "impact": "Nếu nghĩa vụ thuế chưa nộp vượt 24 triệu, phần vượt phải lấy từ tiền vận hành hoặc nguồn khác chưa có trong mô hình. Vì vậy số dư tính đúng chưa đủ chứng minh toàn bộ 85,65 triệu khả dụng hay khẳng định không thiếu tiền ở thời điểm kế tiếp. Đây là thiếu căn cứ cho kết luận, không phải bằng chứng quán thực sự thiếu tiền hoặc tính sai thuế.",
+            "proposed_change": "Thu hẹp hai câu ngay tại §8: gọi 85,65 triệu là 'số dư tiền vận hành sau khi tách 24 triệu dự trữ', nêu phần thuế phải bổ sung nếu có còn làm giảm số dư; bỏ hoặc thay câu 'không thiếu tiền ngay ngày mai' bằng nhận định rằng sổ mô phỏng kết năm còn tiền đệm nhưng nghĩa vụ chưa chốt vẫn ảnh hưởng phần có thể sử dụng. Không cần mở rộng thành thẩm định toàn bộ pháp luật để thực hiện cách sửa này.",
+            "verification": "Đọc lại đúng phiên bản sửa của §8 và các câu kết phụ thuộc: còn đúng 85,65 triệu số dư vận hành, 24 triệu dự trữ, không biến dự trữ thành thuế đã nộp hoặc đủ thuế, không giữ kết luận chi trả vô điều kiện. Nếu muốn giữ kết luận mạnh, cần bổ sung căn cứ xác định nghĩa vụ và lịch đến hạn trong đúng phạm vi rồi tính lại dòng tiền.",
+            "limitation": "Bản thảo đã nhắc 'nghĩa vụ chưa chốt', 'chưa quyết toán' và chưa hoàn vốn; đây là phản chứng quan trọng chống cách đọc rằng tác giả cố tuyên bố lợi nhuận sau thuế. Tuy nhiên các cảnh báo đó chưa giới hạn rõ hai câu kết luận nêu trên. Không giả định mức thuế hay khẳng định khoản 24 triệu thiếu."
+          }
+        ],
+        "disposition": "Audit delivered; acknowledge A3-HOLD-01 and narrow final cash claim before G4. First canonical import was rejected because origin lacked this linked independent G3 record; no material finding was discarded.",
+        "execution_receipt": {
+          "integrity-execution": {
+            "version": 1,
+            "sha256": "decab9cf8ee30b5a982bc2b6a4b59a7cdb5b617a9896edb1828ed35628eb266e"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n016-coordinator-G4",
+      "report": "g4-final",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "8bf211abcadbf30655a9789d384a795a9c8c8943c12ddf8d6c259928b5c9b390"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "6c104ccda5e5fafdd1a81dc70e81976d288f1274708a5957e732fc94f6949e00"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "a0931ed05d63903e157bb6a0f109bffb67dae8d33f39b2a27d698741d04c6af8"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "8bf642d25f6bbb2c8e0eb37f3b4705a8b0b2c3dd3acd7b18e13bb62510f29154"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+        },
+        "ledger-supplement": {
+          "version": 1,
+          "sha256": "eb161f1291932b0d2930bcec25aacac77d4a105c7a0606591820e12304991cd8"
+        },
+        "review-G3": {
+          "version": 1,
+          "sha256": "0e3fba04f7c3d0bf18b8cba6ec8fa3b4f6bd93d8b7c58d7c496dac80f8ddd66e"
+        },
+        "audit-draft": {
+          "version": 1,
+          "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+        },
+        "integrity-final": {
+          "version": 1,
+          "sha256": "8615bff5d94bb2906151ea447df20d49c645b9c8d38b7d3dba3f1cfc4dc06c1f"
+        },
+        "verification": {
+          "version": 1,
+          "sha256": "14f3920f9f0e1d7d7fb89f4136ab40e2273c765ec44e10e81b8b7bac600701b4"
+        },
+        "ledger-verification": {
+          "version": 1,
+          "sha256": "518dc59b591ad4f7dd77a8e15ea719640b502d256d9f62ba9c9a84790aedbda7"
+        },
+        "revision-log": {
+          "version": 1,
+          "sha256": "3377b3bfdc543884e1cc375f6764505e01c66e1e282ea0307cc92ea38a711fa6"
+        }
+      },
+      "scope": "Frozen final and scoped current evidence; tax amount remains unknown, unsupported availability claim removed",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "rechecks": "Full exact final read, C5/C8 diff, original draft/ledger hashes, 166 native checks incl lot subset and annual cash bridge, actual independent packets/outputs, all954baseline hashes; material HOLD resolved by actual narrowing.",
+        "claims": "PASS in scope: simulation cash/stock/units, chronology, conditional final operating balance, draw versus capital, source/fiction boundaries and limited historical food-safety statements. Tax liability and audience response not established.",
+        "limits": "Author self-review after independent draft critique and integrity audit; neither agent read this final. No human/listening, practitioner or complete legal/tax validation; not publication approval."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "b1b309c7fe0bdf9e671bcbf2facc2871c52a724e8372ad3cb7323c53a4d3ea25"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "A3-HOLD-01",
+      "severity": "Major",
+      "confirmed": false,
+      "material_hold": true,
+      "affected": [
+        "draft"
+      ],
+      "summary": "HOLD hẹp về kết luận tiền khả dụng và khả năng chi trả: ledger xác lập số dư 85,65 triệu sau một khoản tách riêng tùy định 24 triệu, nhưng chưa xác lập nghĩa vụ thuế thực hoặc thời điểm phải nộp.",
+      "locator": "projects/FLAGSHIP-016/draft-v1.md, SHA256 d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b, §8: 'tiền có thể dùng cho quán còn hơn tám mươi lăm triệu' và 'Bạn không thiếu tiền ngay ngày mai'; đối chiếu ledger.json: definitions.reserve, closing.",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "audit-draft": {
+            "version": 1,
+            "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C8 replaces unconditional available-money/next-day solvency claims with conditional operating balance and explicit tax reserve shortfall; C5 narrowed to modeled purchases/rent/labor. Historical draft retained unchanged.",
+        "evidence": {
+          "integrity-final": {
+            "version": 1,
+            "sha256": "8615bff5d94bb2906151ea447df20d49c645b9c8d38b7d3dba3f1cfc4dc06c1f"
+          },
+          "verification": {
+            "version": 1,
+            "sha256": "14f3920f9f0e1d7d7fb89f4136ab40e2273c765ec44e10e81b8b7bac600701b4"
+          },
+          "ledger-verification": {
+            "version": 1,
+            "sha256": "518dc59b591ad4f7dd77a8e15ea719640b502d256d9f62ba9c9a84790aedbda7"
+          },
+          "revision-log": {
+            "version": 1,
+            "sha256": "3377b3bfdc543884e1cc375f6764505e01c66e1e282ea0307cc92ea38a711fa6"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887"
+          },
+          "ledger-supplement": {
+            "version": 1,
+            "sha256": "eb161f1291932b0d2930bcec25aacac77d4a105c7a0606591820e12304991cd8"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "A3-HOLD-01",
+          "severity": "Major",
+          "confirmed": false,
+          "material_hold": true,
+          "affected": [
+            "draft"
+          ],
+          "summary": "HOLD hẹp về kết luận tiền khả dụng và khả năng chi trả: ledger xác lập số dư 85,65 triệu sau một khoản tách riêng tùy định 24 triệu, nhưng chưa xác lập nghĩa vụ thuế thực hoặc thời điểm phải nộp.",
+          "locator": "projects/FLAGSHIP-016/draft-v1.md, SHA256 d791f7665b034d981c312e838e3e3d47cb1c25545fd60815c5b033bd2dbec39b, §8: 'tiền có thể dùng cho quán còn hơn tám mươi lăm triệu' và 'Bạn không thiếu tiền ngay ngày mai'; đối chiếu ledger.json: definitions.reserve, closing.",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "audit-draft": {
+                "version": 1,
+                "sha256": "dfc7f3a724d78f89c08adff2a77d2cfa50e691c6196f7189956341d748b3748a"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
@@ -989,8 +1400,8 @@
     "reserved_seconds": 900
   },
   "checkpoint": {
-    "stage": "revision",
-    "reason": "G3 independent whole-manuscript critique complete; wait for running integrity task before changing its inputs"
+    "stage": "human_acceptance",
+    "reason": "Internal G1-G4 satisfied in scope; final ready for actual user review; G5 stays pending"
   },
   "changes": [
     {

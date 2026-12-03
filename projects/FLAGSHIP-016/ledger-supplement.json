@@ -1,0 +1,49 @@
+{
+  "status": "SIMULATION, added author detail for A2-MIN-01; original monthly ledger unchanged",
+  "base_ledger_sha256": "daf683612d98c8ba10afd131ad24af9bc8a8559bdc06b1f86557b27a6ca05887",
+  "unit": "kg and VND",
+  "scope": "Only the June40kg lot, not all ingredients in the cafe",
+  "purchase": {
+    "kg": 40,
+    "allocated_price_per_kg": 380000,
+    "cost": 15200000,
+    "blend_kg": 30,
+    "filter_kg": 10
+  },
+  "forecast": {
+    "filter_use_by_weeks": 6,
+    "basis": "Fictional May filter orders projected forward, not total cup count"
+  },
+  "June": {
+    "blend_used_kg": 18,
+    "filter_used_kg": 4,
+    "blend_end_kg": 12,
+    "filter_end_kg": 6,
+    "lot_end_value": 6840000
+  },
+  "July": {
+    "blend_used_kg": 12,
+    "filter_used_kg": 2,
+    "filter_discarded_kg": 4,
+    "filter_discard_value": 1520000,
+    "lot_end_kg": 0,
+    "lot_end_value": 0
+  },
+  "bounds": {
+    "June_total_inventory": 15000000,
+    "July_total_waste": 2500000,
+    "July_other_waste": 980000,
+    "June_lot_recipe_use": 8360000,
+    "July_lot_recipe_use": 5320000
+  },
+  "claim_scope": "Discard is fictional sensory quality decision after checking recipe, not expiry/safety rule or universal roast-age threshold. Remaining aggregate inventory includes other purchases; never infer remaining lot kilos from total stock value. No new revenue, cash injection, supplier return or changed payment date.",
+  "cash_bridge": {
+    "opening_operating_cash": 95000000,
+    "operating_cash_after_purchases_expenses_fiscal_reserve_before_draw_capex": 74650000,
+    "draws": 72000000,
+    "extra_equipment": 12000000,
+    "closing_operating_balance_not_unconditional_available_cash": 85650000,
+    "separate_fiscal_reserve": 24000000,
+    "actual_tax_liability": "UNKNOWN; any reserve shortfall reduces usable operating balance"
+  }
+}
