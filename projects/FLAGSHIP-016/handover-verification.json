@@ -1,0 +1,34 @@
+{
+  "check": {
+    "errors": [],
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "stage": "human_acceptance"
+  },
+  "resume": {
+    "status": "PENDING",
+    "remaining_seconds": 900,
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "checkpoint": {
+      "stage": "human_acceptance",
+      "reason": "Internal G1-G4 satisfied in scope; final ready for actual user review; G5 stays pending"
+    },
+    "partial_artifacts": [],
+    "stale_tasks": [],
+    "action": "AWAIT_DESIGNATED_HUMAN"
+  },
+  "local_document_links": "PASS",
+  "final_sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+  "scope": "After all manuscript/evidence files and README; no G5 acceptance; external links already read to research scope, not rechecked universally"
+}
