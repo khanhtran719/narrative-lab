@@ -1,0 +1,283 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-017",
+  "mode": "live",
+  "revision": 8,
+  "profile": "deep",
+  "stage": "architecture",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Kinh tế của một tiệm bánh ngọt ở TP.HCM",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 25,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "TP.HCM, Việt Nam",
+      "origin": "user"
+    },
+    "period": {
+      "value": "Chuẩn bị cuối 2023; vận hành tháng 1–12/2024",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "Chỉ projects/FLAGSHIP-017; không sửa architecture/agents/skills/standards hoặc lịch sử",
+      "Một writer toàn bản; critique context độc lập; G5 chờ người thật",
+      "Không push/publish hoặc next commission"
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [],
+    "assumptions": [
+      "Bối cảnh Tân Bình theo địa giới 2024; mô hình hộ kinh doanh hư cấu sản xuất bánh tại chỗ, bán mang đi",
+      "Ngôi hai, người nghe phổ thông; giá và tài chính là mô phỏng",
+      "24 batch research; đã dùng9 gồm failure; dừng đủ cơ chế có giới hạn",
+      "Deep reservation1800s, max450s/task; chưa human/practitioner validation"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v3.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 3,
+      "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "aca6d033fbb5e47b36d443234d97cd27597dfdbaf148e4032d3a884f061842a6",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        },
+        {
+          "path": "brief-v2.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 2,
+          "sha256": "c4f18768081b6926ccf7e726557433cdd0e390d67d308d5394273e777b47cb3b",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        }
+      },
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "g1-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "26f109287879eaa6ad925ce675c466afbfdb37ee1e9d7cf38a065938738c4ea3",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    }
+  },
+  "tasks": {},
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "n017-coordinator-G1",
+      "report": "g1",
+      "targets": {
+        "brief": {
+          "version": 3,
+          "sha256": "ffa514d80de870be9850bed91200a093c8fd698e25e2444145b355cb85073cfe"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "dc1f8d1626ef9ad15a30abe77902ea0959d4b3c2561658398c77c9dbcc8b6eb7"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e81e9543b8d8722d065ac7741a05b0db34afa0011e43989e4a78ed899bad8f01"
+        }
+      },
+      "scope": "Nine source origins, actual scoped reading, central mechanism coverage; no market validation",
+      "limitations": "Coordinator assessment; no human/practitioner validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "S01-ChezNana",
+          "S02-Dulce",
+          "S03-Bittersweet",
+          "S04-Savor",
+          "S05-Rich",
+          "S06-Puratos",
+          "S07-KingArthur",
+          "S08-FoodSafety",
+          "S09-FoodSafetyLaw"
+        ],
+        "coverage": [
+          {
+            "domain": "occupation",
+            "question": "Q1",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Lịch kỹ năng và hoàn thiện giới hạn công suất",
+            "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+            "locator": "research.md: Câu hỏi và coverage; S01–S09"
+          },
+          {
+            "domain": "market",
+            "question": "Q2",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Đặt riêng và bán sẵn tranh nguồn lực",
+            "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+            "locator": "research.md: Câu hỏi và coverage; S01–S09"
+          },
+          {
+            "domain": "economics",
+            "question": "Q3",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Công chủ/tiền ứng không phải lãi",
+            "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+            "locator": "research.md: Câu hỏi và coverage; S01–S09"
+          },
+          {
+            "domain": "safety",
+            "question": "Q4",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Giữ lạnh và điều kiện giao hạn chế lựa chọn",
+            "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+            "locator": "research.md: Câu hỏi và coverage; S01–S09"
+          },
+          {
+            "domain": "people",
+            "question": "Q5",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Khách có dịp, người làm có lịch riêng",
+            "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+            "locator": "research.md: Câu hỏi và coverage; S01–S09"
+          },
+          {
+            "domain": "law",
+            "question": "Q6",
+            "central": false,
+            "status": "COVERED",
+            "implication": "Chỉ giữ nghĩa vụ cơ bản có nguồn",
+            "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+            "locator": "research.md: Câu hỏi và coverage; S01–S09"
+          }
+        ],
+        "legal": {
+          "applicable": true,
+          "geography": "Tân Bình, TP.HCM, Việt Nam năm2024",
+          "period": "2023–2024",
+          "model": "Hộ kinh doanh hư cấu sản xuất bánh và bán mang đi; Điều22 cơ bản, không complete compliance",
+          "official_locator": "research.md S09: Luật55/2010 Điều19–22/25–26; VBHN61 PDF1,13–17 đối chiếu",
+          "scope_checked": true
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "26f109287879eaa6ad925ce675c466afbfdb37ee1e9d7cf38a065938738c4ea3"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 0
+  },
+  "checkpoint": {
+    "stage": "architecture",
+    "reason": "G1 substantively checked before story design"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "User commission25min and disclosed bounded research defaults",
+      "invalidated": []
+    },
+    {
+      "artifact": "brief",
+      "version": 3,
+      "impact": "all",
+      "reason": "Current pastry commission only; historical baseline preserved",
+      "invalidated": []
+    }
+  ]
+}

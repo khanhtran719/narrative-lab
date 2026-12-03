@@ -1,0 +1,77 @@
+{
+  "source_origins": [
+    "S01-ChezNana",
+    "S02-Dulce",
+    "S03-Bittersweet",
+    "S04-Savor",
+    "S05-Rich",
+    "S06-Puratos",
+    "S07-KingArthur",
+    "S08-FoodSafety",
+    "S09-FoodSafetyLaw"
+  ],
+  "coverage": [
+    {
+      "domain": "occupation",
+      "question": "Q1",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Lịch kỹ năng và hoàn thiện giới hạn công suất",
+      "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+      "locator": "research.md: Câu hỏi và coverage; S01–S09"
+    },
+    {
+      "domain": "market",
+      "question": "Q2",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Đặt riêng và bán sẵn tranh nguồn lực",
+      "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+      "locator": "research.md: Câu hỏi và coverage; S01–S09"
+    },
+    {
+      "domain": "economics",
+      "question": "Q3",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Công chủ/tiền ứng không phải lãi",
+      "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+      "locator": "research.md: Câu hỏi và coverage; S01–S09"
+    },
+    {
+      "domain": "safety",
+      "question": "Q4",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Giữ lạnh và điều kiện giao hạn chế lựa chọn",
+      "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+      "locator": "research.md: Câu hỏi và coverage; S01–S09"
+    },
+    {
+      "domain": "people",
+      "question": "Q5",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Khách có dịp, người làm có lịch riêng",
+      "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+      "locator": "research.md: Câu hỏi và coverage; S01–S09"
+    },
+    {
+      "domain": "law",
+      "question": "Q6",
+      "central": false,
+      "status": "COVERED",
+      "implication": "Chỉ giữ nghĩa vụ cơ bản có nguồn",
+      "gap": "Không fieldwork; cơ chế không xác minh mọi giá/khối lượng/thuế",
+      "locator": "research.md: Câu hỏi và coverage; S01–S09"
+    }
+  ],
+  "legal": {
+    "applicable": true,
+    "geography": "Tân Bình, TP.HCM, Việt Nam năm2024",
+    "period": "2023–2024",
+    "model": "Hộ kinh doanh hư cấu sản xuất bánh và bán mang đi; Điều22 cơ bản, không complete compliance",
+    "official_locator": "research.md S09: Luật55/2010 Điều19–22/25–26; VBHN61 PDF1,13–17 đối chiếu",
+    "scope_checked": true
+  }
+}
