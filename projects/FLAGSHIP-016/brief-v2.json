@@ -1,0 +1,53 @@
+{
+  "topic": {
+    "value": "Kinh tế của một quán cà phê ở Đà Lạt",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 25,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Đà Lạt, Việt Nam",
+    "origin": "user"
+  },
+  "period": {
+    "value": "Dự kiến chuẩn bị2023, vận hành2024; chốt sau research",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Chỉ projects/FLAGSHIP-016; không sửa architecture/agents/skills/standards hoặc lịch sử",
+    "Một writer toàn bản; critique context độc lập; G5 chờ người thật",
+    "Không push/publish hoặc next commission"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Chốt địa phương/thời kỳ trước factual legal claims"
+  ],
+  "assumptions": [
+    "Ngôi hai, người nghe phổ thông, journey kinh tế/nghề/đời sống",
+    "Tối thiểu8xuất xứ hữu ích độc lập cho25phút",
+    "Bound24batch retrieval bao gồm retries/failures; đã dùng1batch discovery",
+    "Deep1800giây delegated reservation, tối đa450giây/task; không token/cost quota",
+    "Mô hình/place/nhân vật/số tiền cụ thể do tác giả chọn sau research; không giả interviews"
+  ],
+  "minimum_source_origins": 8
+}

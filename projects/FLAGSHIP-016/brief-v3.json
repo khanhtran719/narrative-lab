@@ -1,0 +1,50 @@
+{
+  "topic": {
+    "value": "Kinh tế của một quán cà phê ở Đà Lạt",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 25,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Đà Lạt, Việt Nam",
+    "origin": "user"
+  },
+  "period": {
+    "value": "Chuẩn bị năm 2023; quán hư cấu vận hành tại Đà Lạt, Lâm Đồng suốt năm 2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "Chỉ projects/FLAGSHIP-016; không sửa architecture/agents/skills/standards hoặc lịch sử",
+    "Một writer toàn bản; critique context độc lập; G5 chờ người thật",
+    "Không push/publish hoặc next commission"
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [],
+  "assumptions": [
+    "Ngôi hai, người nghe phổ thông; Linh và quán 24 chỗ trên mặt bằng thuê là lựa chọn tác giả",
+    "Tối thiểu 8 họ nguồn hữu ích độc lập; đã dùng 11/24 batch retrieval, gồm failures/retries",
+    "Deep 1800 giây reservation, tối đa 450 giây/task; chưa phải telemetry chi phí",
+    "Số tiền, giá, lượng bán và hành vi người mua trong truyện là mô phỏng; không lời khuyên đầu tư"
+  ],
+  "minimum_source_origins": 8
+}
