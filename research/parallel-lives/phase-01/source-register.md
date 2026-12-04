@@ -186,7 +186,7 @@ Locator: abstract fragment about action/inaction. SOURCE: Lead về time horizon
 
 ## Market sources
 
-M01–M26 và metadata/URL/locator nằm duy nhất tại [market register](market-and-audience-research.md); R01–R12 được tái sử dụng, không đếm thêm origin. I004–I017 ở [internal notes](internal-reference-notes.md). Một format/kênh không phải nhiều observations độc lập.
+M01–M25 và metadata/URL/locator nằm duy nhất tại [market register](market-and-audience-research.md); R01–R12 được tái sử dụng, không đếm thêm origin. I004–I017 ở [internal notes](internal-reference-notes.md). Một format/kênh không phải nhiều observations độc lập.
 
 ## Access exceptions và exclusion
 

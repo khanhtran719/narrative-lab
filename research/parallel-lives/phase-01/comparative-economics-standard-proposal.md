@@ -31,7 +31,7 @@ Giữ giá100/vốn60. c = vật tư, f = chi phí chung trả trước quyết 
 |S1 vật tư thấp|65|0|0|95|95|5|Đủ|
 |S2 vật tư cao|75|0|0|85|85|15|Không đủ;85 của Tú chỉ có điều kiện, chưa đạt được|
 |S3 chi phí chung|70|5|0|85|85|15|Không đủ; không lén cấp vốn|
-|S4 phí bridge|70|0|1|90|89|10 trước phí|Giả phí trả sau ngày60; khác base|
+|S4 phí bridge|70|0|1|90|89|10 trước phí|Giả phí trả cuối ngày60 sau tiền khách; khác base|
 
 S5 đổi lịch nhận cọc của hai bên, giữ lịch vật tư: An phải trả70 ngày0 từ60, chỉ nhận10 ngày34; quỹ4 ngày không đủ bắc tới34. Tú60+50−40=70 ngày0,−30=40 ngày30,+50=90 ngày60. Exposure đảo, An không thực hiện được lịch cũ nếu chưa thương lượng lại. Lợi thế thanh khoản đi theo hợp đồng, không theo phẩm chất/tên người.
 

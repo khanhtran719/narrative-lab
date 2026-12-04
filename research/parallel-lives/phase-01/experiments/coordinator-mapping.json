@@ -1,0 +1,33 @@
+{
+  "reviewer_excluded": true,
+  "mapping": {
+    "EXP-PL-001": {
+      "Q17": "chronological",
+      "Q42": "block lives",
+      "Q63": "reunion first"
+    },
+    "EXP-PL-002": {
+      "Q08": "one person alternate lives",
+      "Q55": "two people shared world"
+    },
+    "EXP-PL-003": {
+      "Q21": "decisions foreground",
+      "Q70": "motivation and identity through action"
+    },
+    "EXP-PL-004": {
+      "Q14": "seeded biased narrator",
+      "Q89": "causal fairness asymmetric outcomes"
+    },
+    "EXP-PL-005": {
+      "Q33": "explanation",
+      "Q61": "decision",
+      "Q94": "parallel consequence"
+    },
+    "EXP-PL-006": {
+      "Q06": "financial recap",
+      "Q39": "encounter",
+      "Q58": "decisive action",
+      "Q82": "emotional echo"
+    }
+  }
+}
