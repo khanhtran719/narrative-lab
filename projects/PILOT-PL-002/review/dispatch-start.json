@@ -1,0 +1,38 @@
+{
+  "task_id": "PL23-S3-01",
+  "revision_after_start": 17,
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "packet_sha256": "fd0dbadd066d9ccf014de333f92b10c64a0e8a748ca8a3e468f0b20ff283dcfd",
+  "packet_bytes": 52435,
+  "full_draft_verbatim_in_packet": true,
+  "required_context": [
+    {
+      "path": "draft-v1.md",
+      "section": "FULL",
+      "reason": "whole actual frozen script",
+      "required": true
+    },
+    {
+      "path": "brief-v2.json",
+      "section": "FULL",
+      "reason": "own brief",
+      "required": true
+    },
+    {
+      "path": "review/review-brief.md",
+      "section": "FULL",
+      "reason": "neutral review remit",
+      "required": true
+    },
+    {
+      "path": "review/packet.txt",
+      "section": "FULL",
+      "reason": "core,S3,EDR,own brief and whole script verbatim",
+      "required": true
+    }
+  ],
+  "neutrality": "Fresh CLI packet; no author findings/research synthesis/architecture/old reviews. Existing global instructions may load; not double-blind or OS ACL assertion."
+}

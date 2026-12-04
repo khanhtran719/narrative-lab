@@ -1,0 +1,13 @@
+{
+  "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f",
+  "sections": 11,
+  "whitespace_units": 5727,
+  "estimator": 195,
+  "estimated_minutes": 29.369230769230768,
+  "sensitivity_minutes": [
+    27.271428571428572,
+    31.816666666666666
+  ],
+  "scope": "Narration body excluding title/framing/headings",
+  "measured_reading": false
+}

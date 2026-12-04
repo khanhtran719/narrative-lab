@@ -1,0 +1,9 @@
+{
+  "task_id": "PL23-S3-01",
+  "attempt": 2,
+  "observed": "HTTP429 Too Many Requests",
+  "execution_id": "01a2401a-b9ab-7432-b175-9c26f0d292c8",
+  "cli_internal_reconnections": 5,
+  "independent_report_produced": false,
+  "disposition": "FAILED;second lineage attempt used;no new task/output alias to bypass bound;G3 remains pending"
+}

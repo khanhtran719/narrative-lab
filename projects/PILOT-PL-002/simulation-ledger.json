@@ -1,0 +1,35 @@
+{
+  "kind": "story-only simulation,not studio.integrity economic schema",
+  "currency": "VND",
+  "period": "Story September–November2026",
+  "events": [
+    {
+      "id": "M01",
+      "at": "C01",
+      "from": "Lan personal funds",
+      "to": "father personal account",
+      "amount": 3000000,
+      "type": "received family gift for transport/meal/living reserve",
+      "confirmed_in_story": "Father voice message confirms received"
+    },
+    {
+      "id": "M02",
+      "at": "C03/C05/C07",
+      "amount_spent_from_named_transfer": 0,
+      "scope": "Named reserve remains uncommitted through C07; treatment allocation separate and not quantified",
+      "type": "balance checkpoint"
+    }
+  ],
+  "arithmetic": {
+    "named_transfer_in": 3000000,
+    "named_transfer_out_through_C07": 0,
+    "named_reserve_at_C07": 3000000
+  },
+  "excluded_unknown": [
+    "father treatment savings amount and medical price",
+    "Lan and Hanh incomes",
+    "Lan return-travel expense paid separately",
+    "later household/reserve expenditures"
+  ],
+  "limits": "Only named transfer balance throughC07;not total family liquidity,affordability,profit,networth or marketprice. Later balance unspecified,not assumedunchanged."
+}

@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "value": "Ngày em đổi ca — hai chị em trong một thế giới",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Parallel Lives — experimental research",
+    "origin": "user"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "Bắc Ninh–Hạ Long, Việt Nam; địa điểm/cơ sở cụ thể hư cấu",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "Tháng 9–11/2026",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "Ngôi ba giới hạn, chuyển giữa Lan và Hạnh trong một thế giới",
+    "origin": "assumption"
+  },
+  "genre": "parallel-lives",
+  "references": [
+    "research/research-packet.md"
+  ],
+  "constraints": [
+    "Một author toàn bản; không hai timeline; người cha có agency",
+    "Không luật/lương/giá y tế/điều trị cụ thể hoặc bảo đảm khỏi",
+    "Không production admission/push/publication/pilot003"
+  ],
+  "identity_requirements": [],
+  "questions": [],
+  "assumptions": [
+    "A01–A05 trong research/research-packet.md; author lựa chọn, không user-supplied facts",
+    "Default30phút,195whitespace units/phút,sensitivity180–210; chưa đo nghe"
+  ],
+  "minimum_source_origins": 8
+}

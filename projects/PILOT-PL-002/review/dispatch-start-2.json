@@ -1,0 +1,12 @@
+{
+  "task_id": "PL23-S3-01",
+  "attempt": 2,
+  "revision_after_start": 21,
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 900
+  },
+  "packet_sha256": "fd0dbadd066d9ccf014de333f92b10c64a0e8a748ca8a3e468f0b20ff283dcfd",
+  "inputs_unchanged": true,
+  "reason": "One bounded retry after author audit/cooldown;preserve attempt1 failure and reservation"
+}

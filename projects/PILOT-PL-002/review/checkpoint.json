@@ -1,0 +1,32 @@
+{
+  "status": "PARTIAL_HANDOVER",
+  "project": "PILOT-PL-002",
+  "completed": [
+    "8origin writer-ready research",
+    "G1authorassessment",
+    "11scene architecture andG2authorassessment",
+    "11section whole frozen draft",
+    "author claim/chronology/money recheck",
+    "two bounded freshCLI dispatches with actualfailure receipts"
+  ],
+  "not_completed": [
+    "independent whole-script review",
+    "targeted revision responding to actual review",
+    "current final andG4 assessment",
+    "human acceptance"
+  ],
+  "blocked_by": "Both review attempts serviceHTTP429;no review output",
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 900
+  },
+  "attempts_used": 2,
+  "next_owner": "coordinator after serviceavailability and explicit lineage-aware replan",
+  "next_action": "Do not restart exhausted task or relabel authorcheck. A future review must receive same whole frozen draft or explicitly versioned derivative plus neutral brief;then writer revises andcurrentS4;G5 only actualhuman.",
+  "preserve": [
+    "pilot001andallpriorpendingacceptances",
+    "frozen draft andpacket",
+    "bothfailedexecutionreceipts"
+  ],
+  "no_automatic_pilot003": true
+}

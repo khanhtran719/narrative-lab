@@ -1,0 +1,54 @@
+{
+  "source_origins": [
+    "Samsung",
+    "ILO-MOLISA-2016",
+    "WebMD-Vinmec",
+    "NEI-NIH",
+    "Marriott",
+    "Sofitel-Accor",
+    "HelpAge",
+    "Canon"
+  ],
+  "coverage": [
+    {
+      "domain": "hotel",
+      "question": "Q1 lịch và quyền bàn giao",
+      "status": "COVERED",
+      "central": true,
+      "implication": "Cơ sở hư cấu có người duyệt; việc treo có người tiếp",
+      "gap": "Không fieldwork/đại diện toàn ngành",
+      "locator": "research/research-packet.md Q1;S05–06"
+    },
+    {
+      "domain": "factory",
+      "question": "Q2 học nghề và ca làm",
+      "status": "COVERED",
+      "central": true,
+      "implication": "Kiểm theo hướng dẫn, không tự thành kỹ sư",
+      "gap": "Không xác minh chương trình cụ thể/thu nhập",
+      "locator": "research/research-packet.md Q2;S01,S02,S08"
+    },
+    {
+      "domain": "care",
+      "question": "Q3 hỗ trợ sau can thiệp mắt",
+      "status": "COVERED",
+      "central": true,
+      "implication": "Bác sĩ tư vấn/cha quyết; có người đưa về và theo dõi riêng",
+      "gap": "Không hồ sơ lâm sàng/giá/thuốc/tiên lượng",
+      "locator": "research/research-packet.md Q3;S03–04"
+    },
+    {
+      "domain": "agency",
+      "question": "Q4/Q5 thông tin,tiền và quyền từ chối",
+      "status": "COVERED",
+      "central": true,
+      "implication": "Nhiều chủ thể có lịch riêng;tiền là dự phòng",
+      "gap": "Không số liệu xã hội học hoặc dịch vụ địa phương đã xác minh",
+      "locator": "research/research-packet.md Q4–Q5;S04,S07"
+    }
+  ],
+  "legal": {
+    "applicable": false,
+    "reason": "Không dùng quyền nghỉ,phụ cấp,BHYT,quyền ký pháp lý hoặc thủ tục luật định. Thỏa thuận lịch/nơi ở trong gia đình và nơi làm hư cấu; medical chỉ support principles, không điều trị/giá."
+  }
+}

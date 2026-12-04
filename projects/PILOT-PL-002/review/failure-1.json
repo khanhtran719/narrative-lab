@@ -1,0 +1,9 @@
+{
+  "task_id": "PL23-S3-01",
+  "attempt": 1,
+  "observed": "HTTP429 Too Many Requests",
+  "execution_id": "01a24018-54a3-7e42-849c-fb1e1691d380",
+  "cli_internal_reconnections": 5,
+  "independent_report_produced": false,
+  "disposition": "FAILED;450seconds reservation retained;one lineage attempt remains. No model/global changes to bypass limit."
+}

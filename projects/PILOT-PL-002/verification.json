@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-04",
+  "type": "Author mechanical checks plus separately documented author content audit;not independentreview",
+  "baseline": "5f03daab539220b94d4e65d9cd70e671ce981fd5",
+  "draft_sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f",
+  "checks": [
+    {
+      "check": "Foundation schema and actual artifact snapshots",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Honest gate boundary",
+      "status": "PASS",
+      "detail": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PENDING",
+        "G4": "PENDING",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "check": "Protected baseline",
+      "status": "PASS",
+      "detail": {
+        "count": 1255,
+        "changed": []
+      }
+    },
+    {
+      "check": "Global fingerprints",
+      "status": "PASS",
+      "detail": {
+        "count": 2,
+        "changed": []
+      }
+    },
+    {
+      "check": "Authorized edit scope",
+      "status": "PASS",
+      "detail": {
+        "outside": [],
+        "paths": 27
+      }
+    },
+    {
+      "check": "JSON parse",
+      "status": "PASS",
+      "detail": {
+        "files": 17,
+        "errors": []
+      }
+    },
+    {
+      "check": "Relative Markdown file targets",
+      "status": "PASS",
+      "detail": {
+        "count": 26,
+        "broken": [],
+        "absolute": [],
+        "scope": "Path existence,not remote URLs or heading-anchor validation"
+      }
+    },
+    {
+      "check": "Frozen draft and duration line-based recount",
+      "status": "PASS",
+      "detail": {
+        "units": 5727,
+        "chapters": 11,
+        "estimated_minutes": 29.369230769230768,
+        "sensitivity": [
+          27.271428571428572,
+          31.816666666666666
+        ],
+        "measured": false
+      }
+    },
+    {
+      "check": "Whole-script dispatch and actual failure bindings",
+      "status": "PASS",
+      "detail": {
+        "execution_ids": [
+          "01a24018-54a3-7e42-849c-fb1e1691d380",
+          "01a2401a-b9ab-7432-b175-9c26f0d292c8"
+        ],
+        "report_produced": false,
+        "elapsed_seconds": 62.786,
+        "model_actual": "UNAVAILABLE"
+      }
+    },
+    {
+      "check": "No retry reset or false task success",
+      "status": "PASS",
+      "detail": {
+        "task_status": "CANCELLED",
+        "attempts": 2,
+        "budget": {
+          "limit_seconds": 1800,
+          "reserved_seconds": 900
+        },
+        "next_action": "OBTAIN_INDEPENDENT_REVIEW",
+        "limitation": "Resume names missing review;does not authorize third attempt for exhausted lineage"
+      }
+    },
+    {
+      "check": "Source register completeness and declared origin count",
+      "status": "PASS",
+      "detail": {
+        "origins": [
+          "Samsung",
+          "ILO-MOLISA-2016",
+          "WebMD-Vinmec",
+          "NEI-NIH",
+          "Marriott",
+          "Sofitel-Accor",
+          "HelpAge",
+          "Canon"
+        ],
+        "scope": "Register consistency only;semantic coverage is authorG1,not independentsourceverification"
+      }
+    },
+    {
+      "check": "Named transfer arithmetic and illustrative calendar",
+      "status": "PASS",
+      "detail": {
+        "currency": "VND",
+        "balance_through_C07": 3000000,
+        "scope": "Fictional named transfer only;calendar example supports chronology,not historicalevent verification"
+      }
+    },
+    {
+      "check": "No trailing spaces or symlink portability errors",
+      "status": "PASS",
+      "detail": {
+        "trailing_space_files": [],
+        "symlinks": []
+      }
+    }
+  ],
+  "overall": "PASS_IN_CHECKED_SCOPE",
+  "delivery_status": "PARTIAL_REVIEW_BLOCKED",
+  "known_format_exception": "Default git diff --check flags one blank line at EOF of frozenreviewpacket;preserved exactdispatched bytes;scoped command disables onlyblank-at-eof",
+  "not_run": [
+    "Independent whole-script editorialreview:bothdispatchesfailedHTTP429",
+    "Review-drivenrevision andcurrentfinalG4",
+    "Humanacceptance",
+    "Measuredreading/listening,audienceresponse,retention",
+    "Practitioner/clinical/legalcompliancereview",
+    "Runtime regression tests:no runtime changes"
+  ],
+  "manual_scope_pointer": "claim-and-chronology.md",
+  "prior_check_failure": "First globalfingerprint check omitted tilde expansion;corrected andrerun,see review/operations-log.md",
+  "scoped_git_whitespace": {
+    "status": "PASS",
+    "command": "git -c core.whitespace=-blank-at-eof diff --cached --check",
+    "exception": "Original frozen packet extra blank line at EOF retained;default check failure recorded"
+  }
+}

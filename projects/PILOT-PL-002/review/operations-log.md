@@ -1,0 +1,8 @@
+# Operations evidence
+
+1. S3attempt1: dispatched only after Foundationadd/start reserved450seconds;actual exit1,HTTP429,51.522seconds,no report. CLI internal reconnects5 are transport retries within one process/attempt,not five independent reviews. Raw receipt/failure retained,model_actual UNAVAILABLE. Budget is reservation,not elapsedusage.
+2. First preliminary baseline check failed to expand `~` in global-file paths (FileNotFoundError). Corrected by Path.expanduser; rerun observed1255baselinefiles and2globalfingerprints unchanged. This was check-script error,not a changedglobal file. Final verification will rerun against manifest. No false preliminary PASS saved.
+3. Read-only was requested for fresh CLI reviewer; no filesystem-denial enforcement test. Native collaboration was not exposed in this runtime; same existingCLI route as001,no config/modeloverride. Failure is service429,not automatic approval-review rejection.
+
+4. S3attempt2: same unchanged packet,registered/start beforedispatch;exit1,HTTP429,11.264seconds,no report. Attempts1+2 reserve900/1800seconds,total measuredprocess62.786seconds. Retired exhausted task with histories;no newtask/outputalias to reset. G3/G4/G5 remainPENDING. [Contract](../../../studio/contracts.md) states: “Tối đa hai attempts trong cả lineage task → replacement, không refund/reset.” This bounds retries; serviceavailability is the actual blocker,not userapproval.
+5. Default `git diff --cached --check` reported one extra blankline at EOF of frozen `review/packet.txt`. Preserve exact bytes supplied to both attempts and its registeredhash. Scoped whitespace check excludes only blank-at-EOF;no global/gitconfiguration edits. This cosmetic exception is recorded,not a silent all-checks-pass claim.
