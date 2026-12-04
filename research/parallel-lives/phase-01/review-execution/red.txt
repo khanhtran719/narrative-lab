@@ -1,0 +1,36 @@
+test_cli_registers_true_genre_without_founder_or_perspective_defaults (test_parallel_lives.ParallelLivesRegistrationTests) ... FAIL
+test_other_genres_and_unknown_genre_keep_existing_contract (test_parallel_lives.ParallelLivesRegistrationTests) ... ok
+test_real_apply_review_reserves_before_dispatch_and_rejects_duplicate_start (test_parallel_lives.ParallelLivesRegistrationTests) ... ERROR
+
+======================================================================
+ERROR: test_real_apply_review_reserves_before_dispatch_and_rejects_duplicate_start (test_parallel_lives.ParallelLivesRegistrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/narrative-lab/tests/foundation/test_parallel_lives.py", line 43, in test_real_apply_review_reserves_before_dispatch_and_rejects_duplicate_start
+    f.initialize(self.root, 'SYNTH-PL', 'Fixture review', mode='synthetic',
+  File "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py", line 146, in initialize
+    return _initialize_locked(root, project_id, topic, mode, genre, duration,
+  File "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py", line 155, in _initialize_locked
+    need(genre in {'primary', 'workplace-drama'}, 'unsupported genre label; use explicit brief extension')
+  File "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py", line 26, in need
+    raise ContractError(message)
+foundation.ContractError: unsupported genre label; use explicit brief extension
+
+======================================================================
+FAIL: test_cli_registers_true_genre_without_founder_or_perspective_defaults (test_parallel_lives.ParallelLivesRegistrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/trankhanh/MyFolder/narrative-lab/tests/foundation/test_parallel_lives.py", line 31, in test_cli_registers_true_genre_without_founder_or_perspective_defaults
+    self.assertEqual(0, result.returncode, result.stderr + result.stdout)
+AssertionError: 0 != 2 : usage: foundation.py [-h] [--revision REVISION] [--project PROJECT]
+                     [--topic TOPIC] [--mode {live,synthetic}]
+                     [--genre {primary,workplace-drama}] [--duration DURATION]
+                     [--profile {lite,standard,deep}]
+                     {init,check,resume,apply} root [action]
+foundation.py: error: argument --genre: invalid choice: 'parallel-lives' (choose from 'primary', 'workplace-drama')
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.096s
+
+FAILED (failures=1, errors=1)

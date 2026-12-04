@@ -15,6 +15,11 @@ IMPACTS = {'all', 'brief', 'research', 'financial', 'narrative', 'editorial'}
 STATUS = {'PARTIAL', 'READY', 'FROZEN', 'STALE'}
 TASK_STATUS = {'PENDING', 'RUNNING', 'COMPLETE', 'PARTIAL', 'BLOCKED', 'FAILED', 'CANCELLED'}
 PROFILES = {'lite': (600, 180), 'standard': (1200, 300), 'deep': (1800, 450)}
+GENRE_OBJECTIVES = {
+    'primary': 'Immersive Business, Career & Life Journey Storytelling',
+    'workplace-drama': 'Workplace drama',
+    'parallel-lives': 'Parallel Lives — experimental research',
+}
 
 
 class ContractError(ValueError):
@@ -152,7 +157,7 @@ def _initialize_locked(root, project_id, topic, mode, genre, duration,
     duration_supplied = duration is not None
     duration = 30 if duration is None else duration
     need(profile in PROFILES and mode in {'live', 'synthetic'}, 'invalid profile/mode')
-    need(genre in {'primary', 'workplace-drama'}, 'unsupported genre label; use explicit brief extension')
+    need(genre in GENRE_OBJECTIVES, 'unsupported genre label')
     need(isinstance(duration, (int, float)) and 0 < duration <= 180, 'invalid duration')
     need(isinstance(topic, str) and topic.strip() and project_id.strip(), 'topic/project required')
     need(not (root / 'project-state.json').exists() and not (root / 'brief.json').exists(),
@@ -160,13 +165,13 @@ def _initialize_locked(root, project_id, topic, mode, genre, duration,
     root.mkdir(parents=True, exist_ok=True)
     brief = {'topic': {'value': topic, 'origin': 'user'},
              'audience': {'value': 'Người nghe phổ thông', 'origin': 'default'},
-             'objective': {'value': 'Immersive Business, Career & Life Journey Storytelling'
-                           if genre == 'primary' else 'Workplace drama',
+             'objective': {'value': GENRE_OBJECTIVES[genre],
                            'origin': 'default' if genre == 'primary' else 'user'},
              'duration_minutes': {'value': duration, 'origin': 'user' if duration_supplied else 'default'},
              'geography': {'value': geography, 'origin': 'user' if geography else 'decision-needed'},
              'period': {'value': period, 'origin': 'user' if period else 'decision-needed'},
-             'perspective': {'value': 'second-person', 'origin': 'default'},
+             'perspective': {'value': 'brief-defined' if genre == 'parallel-lives' else 'second-person',
+                             'origin': 'default'},
              'genre': genre, 'references': [], 'constraints': [],
              'identity_requirements': ['ambition', 'vision', 'experience_gap'] if genre == 'primary' else [],
              'questions': ['Chốt địa phương/thời kỳ trước factual legal claims'] if not geography or not period else [],
@@ -554,7 +559,7 @@ def validate(s, root):
         need(s['stage'] in STAGES and s['profile'] in PROFILES and s['mode'] in {'live','synthetic'}, 'invalid state identity')
         need(s['project_id'] and s['author_id'] and isinstance(s['designated_humans'], list), 'missing identities')
         b = s['brief']
-        need(b['genre'] in {'primary','workplace-drama'} and b['duration_minutes']['value'] > 0, 'invalid brief')
+        need(b['genre'] in GENRE_OBJECTIVES and b['duration_minutes']['value'] > 0, 'invalid brief')
         need(b['minimum_source_origins'] >= 1, 'invalid source minimum')
         if b['genre'] == 'primary':
             need(set(['ambition','vision','experience_gap']) <= set(b['identity_requirements']), 'lost narrative identity')
@@ -764,7 +769,7 @@ def main():
     p.add_argument('command',choices=['init','check','resume','apply']);p.add_argument('root',type=Path)
     p.add_argument('action',nargs='?');p.add_argument('--revision',type=int)
     p.add_argument('--project');p.add_argument('--topic');p.add_argument('--mode',default='live',choices=['live','synthetic'])
-    p.add_argument('--genre',default='primary',choices=['primary','workplace-drama'])
+    p.add_argument('--genre',default='primary',choices=GENRE_OBJECTIVES)
     p.add_argument('--duration',type=int);p.add_argument('--profile',default='standard',choices=PROFILES)
     args=p.parse_args()
     try:

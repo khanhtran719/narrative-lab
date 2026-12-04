@@ -1,5 +1,9 @@
 # Foundation contracts v2 — experimental
 
+## Parallel Lives research registration
+
+Lựa chọn opt-in `--genre parallel-lives` phục vụ R&D Hai Ngã Rẽ, với objective riêng, perspective do brief chọn và không ép founder identity requirements. Đây là mở rộng danh sách genre hữu hạn, không custom-genre loader hoặc production admission. Defaults của primary/workplace-drama và toàn bộ schema2/gates/ownership/budget giữ nguyên. Task review chỉ COMPLETE khi có output và acceptance thực; đăng ký genre không tự cấp G3/G5 hoặc quyền viết pilot. Runtime cũ không hỗ trợ state genre mới; giữ state nghiên cứu riêng khi rollback, không đổi nhãn sang genre khác. Xem [scope và kiểm tra](../research/parallel-lives/phase-01/review-execution/plan.md).
+
 ## Representation và ownership
 
 `project-state.json` schema version 2, UTF-8, một coordinator ghi. Project root là trust boundary cho **artifact paths**: relative path, không `..`, absolute, symlink escape hoặc `.git`. State gồm identity/mode/profile, brief, author/designated humans, stage, artifacts, tasks, evidence, findings, assumptions, budget và checkpoint. `synthetic` chỉ cho fixtures; record `fixture` không được áp live.

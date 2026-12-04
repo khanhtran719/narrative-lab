@@ -1,0 +1,283 @@
+{
+  "risk": "MEDIUM",
+  "risk_reason": "Additive genre intake/validation may mislabel a project or bypass existing evidence gates; no persistence, permission or budget algorithm changes.",
+  "invariants": {
+    "I1": "Parallel Lives has its true genre and does not force founder identity or second person.",
+    "I2": "Read-only full frozen inputs and reservation-before-dispatch still apply.",
+    "I3": "Old genres keep defaults; unsupported genres fail closed.",
+    "I4": "No gate becomes PASS merely from registration or a partial review."
+  },
+  "scope_files": [
+    "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py",
+    "/Users/trankhanh/MyFolder/narrative-lab/tests/foundation/test_parallel_lives.py"
+  ],
+  "categories": {
+    "changed-behavior": {
+      "status": "required",
+      "reason": "New genre at CLI/persisted state boundary"
+    },
+    "boundary": {
+      "status": "required",
+      "reason": "New whitelist entry and rejected unknown input"
+    },
+    "failure": {
+      "status": "required",
+      "reason": "Duplicate start, partial finish and corrupted input"
+    },
+    "compatibility": {
+      "status": "required",
+      "reason": "Primary and workplace-drama defaults unchanged"
+    }
+  },
+  "scenarios": [
+    {
+      "id": "PL-changed-behavior",
+      "invariants": [
+        "I1",
+        "I4"
+      ],
+      "category": "changed-behavior",
+      "failure_mode": "Explicit review brief; new project remains intake with all gates PENDING",
+      "technique": "integration",
+      "oracle": "Explicit review brief; new project remains intake with all gates PENDING",
+      "check_ids": [
+        "focused"
+      ]
+    },
+    {
+      "id": "PL-boundary",
+      "invariants": [
+        "I2",
+        "I3"
+      ],
+      "category": "boundary",
+      "failure_mode": "Schema2 critic permission and accepted genre contract",
+      "technique": "integration",
+      "oracle": "Schema2 critic permission and accepted genre contract",
+      "check_ids": [
+        "focused"
+      ]
+    },
+    {
+      "id": "PL-failure",
+      "invariants": [
+        "I2",
+        "I4"
+      ],
+      "category": "failure",
+      "failure_mode": "Duplicate start cannot change persisted bytes or reserve twice; corrupted frozen inputs prevent restart",
+      "technique": "integration",
+      "oracle": "Duplicate start cannot change persisted bytes or reserve twice; corrupted frozen inputs prevent restart",
+      "check_ids": [
+        "focused"
+      ]
+    },
+    {
+      "id": "PL-compatibility",
+      "invariants": [
+        "I3"
+      ],
+      "category": "compatibility",
+      "failure_mode": "Documented old genre objectives/perspective and existing regression expectations",
+      "technique": "integration",
+      "oracle": "Documented old genre objectives/perspective and existing regression expectations",
+      "check_ids": [
+        "focused",
+        "foundation",
+        "editorial",
+        "phase03"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "focused",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/foundation",
+        "-p",
+        "test_parallel_lives.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/798dff855c354affa144008dac475333/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "safe_output_patterns": [
+        "^Ran [0-9]+ tests? in [0-9.]+s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677",
+      "attempt_id": "798dff855c354affa144008dac475333",
+      "artifact_sha256": "810bfd98f04e10a2d58750479eca864eec2b0b2c6877b98d9b9af37c8d7385c5",
+      "attempts": [
+        {
+          "attempt_id": "798dff855c354affa144008dac475333",
+          "intent": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/798dff855c354affa144008dac475333/intent.json",
+          "intent_sha256": "d4dcdf70047c4bc8d23fd06c6858e40fb3dc3dcbd1c63615905f32b5365a4416",
+          "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/798dff855c354affa144008dac475333/receipt.json",
+          "artifact_sha256": "810bfd98f04e10a2d58750479eca864eec2b0b2c6877b98d9b9af37c8d7385c5",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/foundation",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/98de8776be8b4744b8917a9e713fce97/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "safe_output_patterns": [
+        "^Ran [0-9]+ tests? in [0-9.]+s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677",
+      "attempt_id": "98de8776be8b4744b8917a9e713fce97",
+      "artifact_sha256": "9a306711380727876abc4216936efb5096978f3a63d4dc293ade6c16c1e4ac1f",
+      "attempts": [
+        {
+          "attempt_id": "98de8776be8b4744b8917a9e713fce97",
+          "intent": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/98de8776be8b4744b8917a9e713fce97/intent.json",
+          "intent_sha256": "2c20bcdb53d1c191e5b69bf46c41fbc94c70fa97c4f9ba8780b00b23ba7e7805",
+          "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/98de8776be8b4744b8917a9e713fce97/receipt.json",
+          "artifact_sha256": "9a306711380727876abc4216936efb5096978f3a63d4dc293ade6c16c1e4ac1f",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/editorial",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/8bf60a0857ee46d0a54b359f3775090c/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "safe_output_patterns": [
+        "^Ran [0-9]+ tests? in [0-9.]+s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677",
+      "attempt_id": "8bf60a0857ee46d0a54b359f3775090c",
+      "artifact_sha256": "52230bd5a65e83a28c09afe41ef44597f3afa5f4c8f4b472d6a34c08ce77fb5d",
+      "attempts": [
+        {
+          "attempt_id": "8bf60a0857ee46d0a54b359f3775090c",
+          "intent": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/8bf60a0857ee46d0a54b359f3775090c/intent.json",
+          "intent_sha256": "8cfef36100269f0366dfd3e82ee042843f70d5b7abc4d7e9de7c59b418d9891d",
+          "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/8bf60a0857ee46d0a54b359f3775090c/receipt.json",
+          "artifact_sha256": "52230bd5a65e83a28c09afe41ef44597f3afa5f4c8f4b472d6a34c08ce77fb5d",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "id": "phase03",
+      "required": true,
+      "status": "pass",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/phase03",
+        "-p",
+        "test_*.py"
+      ],
+      "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+      "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/82f16e65c9cf4e94bf496921d790ee7d/receipt.json",
+      "safe_argv_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "safe_output_patterns": [
+        "^Ran [0-9]+ tests? in [0-9.]+s$",
+        "^OK$",
+        "^FAILED.*$"
+      ],
+      "outcome": "COMPLETED",
+      "record_id": "2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677",
+      "attempt_id": "82f16e65c9cf4e94bf496921d790ee7d",
+      "artifact_sha256": "1f005588d3b84c0a2ae54547bf7c9f0ed4db6a017975d27e5c2b2b8b3914910a",
+      "attempts": [
+        {
+          "attempt_id": "82f16e65c9cf4e94bf496921d790ee7d",
+          "intent": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/82f16e65c9cf4e94bf496921d790ee7d/intent.json",
+          "intent_sha256": "f41cce1331a917f2a148179d1cb44e936b17bbee253152e982633a3989b85de8",
+          "artifact": "check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/82f16e65c9cf4e94bf496921d790ee7d/receipt.json",
+          "artifact_sha256": "1f005588d3b84c0a2ae54547bf7c9f0ed4db6a017975d27e5c2b2b8b3914910a",
+          "status": "pass",
+          "outcome": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "claim": "tested",
+  "unverified": [
+    "No production admission; narrative quality is separate from Foundation tests.",
+    "Old runtime cannot read new genre state; no state migration requested."
+  ]
+}

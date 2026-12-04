@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "record_id": "2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677",
+  "check_id": "editorial",
+  "attempt_id": "8bf60a0857ee46d0a54b359f3775090c",
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/editorial",
+    "-p",
+    "test_*.py"
+  ],
+  "command_values_redacted": false,
+  "cwd": "/Users/trankhanh/MyFolder/narrative-lab",
+  "started": "2026-12-04T04:52:16.136632+00:00",
+  "finished": "2026-12-04T04:52:16.609932+00:00",
+  "exit_code": 0,
+  "scope_hashes": {
+    "/Users/trankhanh/MyFolder/narrative-lab/studio/foundation.py": "4a58fdefd52ab42f37b542fd1e2d275c98d536e0aa574f9a42cf33af61b309f6",
+    "/Users/trankhanh/MyFolder/narrative-lab/tests/foundation/test_parallel_lives.py": "2f1a149391d44859bd9bfda9ca8b58088964abc1fed25419e949b91676aadf7a"
+  },
+  "outcome": "COMPLETED",
+  "stdout": "",
+  "stderr": "Ran 17 tests in 0.378s\nOK",
+  "timed_out": false,
+  "output_policy": "only declared safe full lines; other output omitted",
+  "stdout_omitted_lines": 0,
+  "stderr_omitted_lines": 3
+}
