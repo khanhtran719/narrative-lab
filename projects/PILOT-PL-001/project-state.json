@@ -1,0 +1,515 @@
+{
+  "schema_version": 2,
+  "project_id": "PILOT-PL-001",
+  "mode": "live",
+  "revision": 17,
+  "profile": "deep",
+  "stage": "review",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Người nhận ca khó — một thợ ô tô, hai cuộc đời",
+      "origin": "assumption"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Parallel Lives — experimental research; một pilot đã được cho tiếp tục",
+      "origin": "user"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "default"
+    },
+    "geography": {
+      "value": "TP.HCM; gara độc lập hư cấu",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "10/2016–12/2019",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "third-person limited; Type A separate lives",
+      "origin": "assumption"
+    },
+    "genre": "parallel-lives",
+    "references": [
+      "brief.md",
+      "research.md"
+    ],
+    "constraints": [
+      "one pilot; preserve baseline; no runtime/skill/global/media/push changes",
+      "one author; fresh whole-script S3; G5 pending"
+    ],
+    "identity_requirements": [],
+    "questions": [],
+    "assumptions": [
+      "A01–A08 in brief.md/research.md; no observed wages or interviews",
+      "30 minutes default, estimator 195 units/minute, sensitivity 180–210"
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "b90f488ca2d658ea16b9d3120534a615e4ed68f817e631019d5495d3f2fc3323",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "sources": {
+      "path": "retrieval-log.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "3d22832ec45d92d3d09e681d2273e49643248b20ec673c7987d097c67087fdf1",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "3d22832ec45d92d3d09e681d2273e49643248b20ec673c7987d097c67087fdf1"
+        }
+      },
+      "history": []
+    },
+    "g1": {
+      "path": "g1-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dc98b4eeff9ae151354b9a6700a94914550b277a6bc8e78fe1776096fe19cbe9",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "architecture": {
+      "path": "story-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "20e36039e5b39ecb75c03d89d6eb77f92860b6162e035222995abcfcab8cd43d",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70"
+        }
+      },
+      "history": []
+    },
+    "g2": {
+      "path": "g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dc735aabc8883159802664a28e987fa9b6401464e7b94b6236eb1fb40924ea4f",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "ea54bf7567107ff9f5106bfac4f8feccc2eefa29ee7d6fa819cf3f89daee757a",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "20e36039e5b39ecb75c03d89d6eb77f92860b6162e035222995abcfcab8cd43d"
+        }
+      },
+      "history": []
+    },
+    "review-brief": {
+      "path": "review/review-brief.md",
+      "kind": "brief",
+      "owner": "author",
+      "version": 1,
+      "sha256": "ae961ac28db0dd33eb3414acaca8fd6b717976da1b3771edb790c95e3bbb1a22",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-packet": {
+      "path": "review/packet.txt",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b6b8eef57132d5d543b757c260da9fd395e9a8e388b65aa93da0896ac7da5462",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "review-brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "ea54bf7567107ff9f5106bfac4f8feccc2eefa29ee7d6fa819cf3f89daee757a"
+        },
+        "review-brief": {
+          "version": 1,
+          "sha256": "ae961ac28db0dd33eb3414acaca8fd6b717976da1b3771edb790c95e3bbb1a22"
+        }
+      },
+      "history": []
+    }
+  },
+  "tasks": {
+    "PL22-S3-01": {
+      "id": "PL22-S3-01",
+      "project_id": "PILOT-PL-001",
+      "purpose": "Fresh independent whole-script review",
+      "role": "A2",
+      "actor": "pl22-cli-editorial",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "ea54bf7567107ff9f5106bfac4f8feccc2eefa29ee7d6fa819cf3f89daee757a"
+        },
+        "review-brief": {
+          "version": 1,
+          "sha256": "ae961ac28db0dd33eb3414acaca8fd6b717976da1b3771edb790c95e3bbb1a22"
+        },
+        "review-packet": {
+          "version": 1,
+          "sha256": "b6b8eef57132d5d543b757c260da9fd395e9a8e388b65aa93da0896ac7da5462"
+        }
+      },
+      "context": [
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "whole-script review",
+          "required": true
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "own brief provenance",
+          "required": true
+        },
+        {
+          "path": "review/review-brief.md",
+          "section": "FULL",
+          "reason": "specific review scope",
+          "required": true
+        },
+        {
+          "path": "review/packet.txt",
+          "section": "FULL",
+          "reason": "core identity, S3, EDR1–4, brief and whole frozen script inline",
+          "required": true
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "editorial-raw"
+      ],
+      "outputs": [
+        "editorial-raw"
+      ],
+      "acceptance_criteria": [
+        "whole C01–C11 read; version-bound strengths/findings/disposition; valid actual receipt"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450seconds",
+        "missing/truncated full input"
+      ],
+      "failure_behavior": "Preserve actual PARTIAL/FAILED output and consumed reservation; no fabricated full-read",
+      "escalation": "Coordinator reconciles actual result; no publication or G5",
+      "status": "RUNNING",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "3d22832ec45d92d3d09e681d2273e49643248b20ec673c7987d097c67087fdf1"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "dc98b4eeff9ae151354b9a6700a94914550b277a6bc8e78fe1776096fe19cbe9"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "20e36039e5b39ecb75c03d89d6eb77f92860b6162e035222995abcfcab8cd43d"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "dc735aabc8883159802664a28e987fa9b6401464e7b94b6236eb1fb40924ea4f"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "ea54bf7567107ff9f5106bfac4f8feccc2eefa29ee7d6fa819cf3f89daee757a"
+            },
+            "review-brief": {
+              "version": 1,
+              "sha256": "ae961ac28db0dd33eb3414acaca8fd6b717976da1b3771edb790c95e3bbb1a22"
+            },
+            "review-packet": {
+              "version": 1,
+              "sha256": "b6b8eef57132d5d543b757c260da9fd395e9a8e388b65aa93da0896ac7da5462"
+            }
+          }
+        }
+      ],
+      "output": null
+    }
+  },
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "pl22-author-s1",
+      "report": "g1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "3d22832ec45d92d3d09e681d2273e49643248b20ec673c7987d097c67087fdf1"
+        }
+      },
+      "scope": "Q1–Q5 occupational fiction; S01–S08 actual relevant text",
+      "limitations": "Author assessment; current foreign taxonomy not historical VN wages; no fieldwork or legal compliance",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "ONET",
+          "Toyota",
+          "Pico",
+          "Bosch",
+          "IMI",
+          "Delphi",
+          "HaUI",
+          "OBD-Vietnam"
+        ],
+        "coverage": [
+          {
+            "domain": "occupation",
+            "question": "Q1",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Quyền điều phối khác quyền sở hữu",
+            "gap": "Quyền cụ thể là fiction",
+            "locator": "research.md F01; S01–S08"
+          },
+          {
+            "domain": "diagnosis",
+            "question": "Q2",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Bất định cần giữ lời hứa có giới hạn",
+            "gap": "Không diagnostic procedure",
+            "locator": "research.md F02; S01–S08"
+          },
+          {
+            "domain": "career",
+            "question": "Q3",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Hai lộ trình đều có học và truyền nghề",
+            "gap": "Không wage/skill decay estimate",
+            "locator": "research.md F03; S01–S08"
+          },
+          {
+            "domain": "agency",
+            "question": "Q4",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Khách/thợ/chủ có lịch và quyền từ chối",
+            "gap": "Không fieldwork",
+            "locator": "research.md F04; S01–S08"
+          },
+          {
+            "domain": "local context",
+            "question": "Q5",
+            "central": true,
+            "status": "COVERED",
+            "implication": "Đào tạo và thiết bị có nguồn Việt Nam trong kỳ",
+            "gap": "Không đại diện gara",
+            "locator": "research.md F05; S01–S08"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "No legal claims in scoped fictional employment story; not compliance certification"
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "dc98b4eeff9ae151354b9a6700a94914550b277a6bc8e78fe1776096fe19cbe9"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "pl22-author-s2-design",
+      "report": "g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "20e36039e5b39ecb75c03d89d6eb77f92860b6162e035222995abcfcab8cd43d"
+        }
+      },
+      "scope": "Own brief, branch chronology/knowledge and 11-scene architecture",
+      "limitations": "Author design assessment; literary execution and actual pacing unvalidated",
+      "result": "PASS",
+      "details": {
+        "promise": "Hai cách tiếp tục muốn được gọi vì việc khó, cùng bản ngã ban đầu",
+        "scope": "10/2016–12/2019; 11 khối; target5600–6200 whitespace units; duration estimator locked",
+        "genre": "TypeA một người/hai khả năng; ngôi3 giới hạn theo Hưng; không branch awareness",
+        "causality": "Mỗi nhánh nhiều lựa chọn tiếp theo từ hệ quả trước; kỹ năng và quyền không tự chuyển",
+        "industry": "Nhận xe, symptom, lỗi chập chờn, bằng chứng trước thay, giao ca và truyền nghề có support; ca cụ thể simulation",
+        "world": "Khách có phương án; Tú/Quân/Hạnh/Bảy/Linh có lịch và quyền; chưa có luật/giá observed",
+        "ending": "A nhận trách nhiệm hệ thống, B mở rộng chuyên sâu; tham vọng còn; không verdict người thắng"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "dc735aabc8883159802664a28e987fa9b6401464e7b94b6236eb1fb40924ea4f"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "checkpoint": {
+    "stage": "review",
+    "reason": "Whole draft frozen before independent dispatch"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Correct generated intake provenance; disclose author choices after occupation research",
+      "invalidated": []
+    }
+  ]
+}

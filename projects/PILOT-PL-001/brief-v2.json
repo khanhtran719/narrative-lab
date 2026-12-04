@@ -1,0 +1,46 @@
+{
+  "topic": {
+    "value": "Người nhận ca khó — một thợ ô tô, hai cuộc đời",
+    "origin": "assumption"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Parallel Lives — experimental research; một pilot đã được cho tiếp tục",
+    "origin": "user"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "TP.HCM; gara độc lập hư cấu",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "10/2016–12/2019",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "third-person limited; Type A separate lives",
+    "origin": "assumption"
+  },
+  "genre": "parallel-lives",
+  "references": [
+    "brief.md",
+    "research.md"
+  ],
+  "constraints": [
+    "one pilot; preserve baseline; no runtime/skill/global/media/push changes",
+    "one author; fresh whole-script S3; G5 pending"
+  ],
+  "identity_requirements": [],
+  "questions": [],
+  "assumptions": [
+    "A01–A08 in brief.md/research.md; no observed wages or interviews",
+    "30 minutes default, estimator 195 units/minute, sensitivity 180–210"
+  ],
+  "minimum_source_origins": 8
+}

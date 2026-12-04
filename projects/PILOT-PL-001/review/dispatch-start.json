@@ -1,0 +1,38 @@
+{
+  "task_id": "PL22-S3-01",
+  "revision_after_start": 17,
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "packet_sha256": "b6b8eef57132d5d543b757c260da9fd395e9a8e388b65aa93da0896ac7da5462",
+  "packet_bytes": 55401,
+  "full_draft_verbatim_in_packet": true,
+  "required_context": [
+    {
+      "path": "draft-v1.md",
+      "section": "FULL",
+      "reason": "whole-script review",
+      "required": true
+    },
+    {
+      "path": "brief-v2.json",
+      "section": "FULL",
+      "reason": "own brief provenance",
+      "required": true
+    },
+    {
+      "path": "review/review-brief.md",
+      "section": "FULL",
+      "reason": "specific review scope",
+      "required": true
+    },
+    {
+      "path": "review/packet.txt",
+      "section": "FULL",
+      "reason": "core identity, S3, EDR1–4, brief and whole frozen script inline",
+      "required": true
+    }
+  ],
+  "neutrality": "No story-design/research synthesis/author verdict/old reviews supplied. Global instructions may load; no read ACL claim."
+}

@@ -1,0 +1,151 @@
+{
+  "access_date": "2026-12-04",
+  "log_provenance": "S01–O05 recovered from saved tool store and handoff; no missing source text reconstructed.",
+  "entries": [
+    {
+      "id": "S01",
+      "kind": "search",
+      "queries": [
+        "site.toyota.com.vn kỹ thuật viên chẩn đoán trưởng nhóm đào tạo dịch vụ",
+        "site.boschcarservice.com vn chẩn đoán ô tô kỹ thuật viên",
+        "site.onetonline.org automotive service technicians first line supervisors repairers"
+      ]
+    },
+    {
+      "id": "S02",
+      "kind": "search",
+      "queries": [
+        "site.toyota.com.vn \"2019\" \"tay nghề\"",
+        "site.boschaftermarket.com \"diagnosis\" \"training\" workshop",
+        "site.picoauto.com \"case study\" \"intermittent\""
+      ]
+    },
+    {
+      "id": "O01",
+      "kind": "open",
+      "urls": [
+        "https://www.onetonline.org/link/summary/49-1011.00",
+        "https://www.onetonline.org/link/summary/49-3023.00",
+        "https://binhduong.toyota.com.vn/tin-tuc-khuyen-mai/toyota-viet-nam-to-chuc-vong-chung-ket-hoi-thi-tay-nghe-toyota-2019-tai-hai-phong/p237",
+        "https://www.picoauto.com/library/case-studies/intermittent-non-start"
+      ]
+    },
+    {
+      "id": "S03",
+      "kind": "search",
+      "queries": [
+        "site.motor.com/magazine-summary diagnostic time shop management technician customer diagnosis",
+        "site.delphiautoparts.com diagnostic trouble code does not mean replace component",
+        "site.theimi.org.uk diagnostic technician master technician accreditation",
+        "site.ase.com advanced engine performance specialist test diagnosis"
+      ]
+    },
+    {
+      "id": "S04",
+      "kind": "search",
+      "queries": [
+        "site.delphiautoparts.com \"fault codes\" \"diagnosis\"",
+        "site.hella.com/techworld diagnostic fault codes cause workshop",
+        "site.thacoauto.vn \"2018\" \"dịch vụ\" \"đào tạo\""
+      ]
+    },
+    {
+      "id": "O02",
+      "kind": "find",
+      "refs": [
+        "turn91view2",
+        "turn91view3",
+        "turn91view0",
+        "turn91view1"
+      ]
+    },
+    {
+      "id": "O03",
+      "kind": "open",
+      "urls": [
+        "https://www.bosch-mobility.com/en/solutions/services/technical-training-academy/",
+        "https://www.theimi.org.uk/learn/accreditations/light-vehicle-accreditation",
+        "https://www.delphiautoparts.com/en-gb/diagnostics-test-equipment/hartridge/hk1400/how-to-interpret-diagnostic-fault-codes-for-ds-series",
+        "https://www.thacogroup.vn/nang-cao-chat-luong-dao-tao-va-thuc-hanh-cho-sinh-vien-nganh-o-to"
+      ]
+    },
+    {
+      "id": "O04",
+      "kind": "open",
+      "requests": [
+        {
+          "ref_id": "https://ase.com/uploads/L1Studyguide2021_210112_141625.pdf"
+        },
+        {
+          "ref_id": "https://www.picoauto.com/library/case-studies/poor-interior-temperature-control"
+        },
+        {
+          "ref_id": "turn91view2",
+          "lineno": 425
+        }
+      ]
+    },
+    {
+      "id": "O05",
+      "kind": "direct-https",
+      "url": "https://www.thacogroup.vn/nang-cao-chat-luong-dao-tao-va-thuc-hanh-cho-sinh-vien-nganh-o-to",
+      "result": "CERTIFICATE_VERIFY_FAILED; no source file created; inherited execution summary"
+    },
+    {
+      "id": "S05",
+      "kind": "search",
+      "queries": [
+        "site.thacoauto.vn \"kỹ thuật\" \"2019\" \"đào tạo\"",
+        "site.haui.edu.vn \"chẩn đoán\" \"ô tô\" \"2018\""
+      ]
+    },
+    {
+      "id": "O06",
+      "kind": "open",
+      "urls": [
+        "https://ase.com/uploads/ASE_L1_Study_Guide_2024.pdf",
+        "https://www.hella.com/techworld/uk/Technical/Car-diagnostics/"
+      ],
+      "result": "both inaccessible via connector"
+    },
+    {
+      "id": "O07",
+      "kind": "open",
+      "urls": [
+        "https://tuyensinh.haui.edu.vn/cao-dang/nganh-cong-nghe-o-to/5ac49721d5d6142abc9be04b",
+        "https://obdvietnam.vn/hoi-thao-61.html"
+      ],
+      "result": "both inaccessible via connector"
+    },
+    {
+      "id": "O08",
+      "kind": "direct-https",
+      "urls": [
+        "https://tuyensinh.haui.edu.vn/cao-dang/nganh-cong-nghe-o-to/5ac49721d5d6142abc9be04b",
+        "https://obdvietnam.vn/hoi-thao-61.html"
+      ],
+      "result": "curl exit0 both; TLS default verified; body parsed locally; OBD UTF-8 error outside article, inspected article no replacement chars",
+      "raw_storage": "temporary outside repository",
+      "raw_sha256": {
+        "haui": "72ebb6fe900c0e0d97873516638bff94c62d5e1309b36035438bf2627fe6a58c",
+        "obd": "3746225d9f0a504127e0c27cae4f6b05340072c96e9ade891590378c2155fcad"
+      }
+    }
+  ],
+  "local_processing_failures": [
+    "Two Python syntax errors before any request; corrected with direct curl",
+    "OBD full HTML strict UTF-8 decode failed; article slice decoded without replacement chars"
+  ],
+  "bound": {
+    "search_batches_max": 8,
+    "queries_max": 24,
+    "retrieval_bundles_max": 12,
+    "recorded_late": true
+  },
+  "observed": {
+    "search_batches": 5,
+    "queries": 15,
+    "retrieval_bundles": 8,
+    "distinct_useful_origins": 8
+  }
+}

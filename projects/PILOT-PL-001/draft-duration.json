@@ -1,0 +1,28 @@
+{
+  "method": "Whitespace units of narration only; exclude section titles and framing note",
+  "units": 5997,
+  "chapters": {
+    "1. Người được gọi": 639,
+    "2. Cuộc đời nhận quản lý": 517,
+    "3. Cuộc đời giữ chuyên môn": 529,
+    "4. Một ngày không ai phải chờ Hưng": 531,
+    "5. Những dòng không còn bị gạch": 587,
+    "6. Người giỏi có thể đi": 555,
+    "7. Buổi đứng trước những người thợ khác": 545,
+    "8. Khoang làm việc mới": 503,
+    "9. Tên mình trên phiếu chuyển": 595,
+    "10. Người khách chờ ở quầy": 490,
+    "11. Ca chưa có lời giải": 506
+  },
+  "central_units_per_minute": 195,
+  "sensitivity_units_per_minute": [
+    180,
+    210
+  ],
+  "minutes_central": 30.75,
+  "minutes_range": [
+    28.56,
+    33.32
+  ],
+  "measured_reading": false
+}

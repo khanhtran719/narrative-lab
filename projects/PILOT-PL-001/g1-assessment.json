@@ -1,0 +1,63 @@
+{
+  "source_origins": [
+    "ONET",
+    "Toyota",
+    "Pico",
+    "Bosch",
+    "IMI",
+    "Delphi",
+    "HaUI",
+    "OBD-Vietnam"
+  ],
+  "coverage": [
+    {
+      "domain": "occupation",
+      "question": "Q1",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Quyền điều phối khác quyền sở hữu",
+      "gap": "Quyền cụ thể là fiction",
+      "locator": "research.md F01; S01–S08"
+    },
+    {
+      "domain": "diagnosis",
+      "question": "Q2",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Bất định cần giữ lời hứa có giới hạn",
+      "gap": "Không diagnostic procedure",
+      "locator": "research.md F02; S01–S08"
+    },
+    {
+      "domain": "career",
+      "question": "Q3",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Hai lộ trình đều có học và truyền nghề",
+      "gap": "Không wage/skill decay estimate",
+      "locator": "research.md F03; S01–S08"
+    },
+    {
+      "domain": "agency",
+      "question": "Q4",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Khách/thợ/chủ có lịch và quyền từ chối",
+      "gap": "Không fieldwork",
+      "locator": "research.md F04; S01–S08"
+    },
+    {
+      "domain": "local context",
+      "question": "Q5",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Đào tạo và thiết bị có nguồn Việt Nam trong kỳ",
+      "gap": "Không đại diện gara",
+      "locator": "research.md F05; S01–S08"
+    }
+  ],
+  "legal": {
+    "applicable": false,
+    "reason": "No legal claims in scoped fictional employment story; not compliance certification"
+  }
+}
