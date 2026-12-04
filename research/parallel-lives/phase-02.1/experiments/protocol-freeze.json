@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-04T06:36:01.618181+00:00",
+  "stage": "BEFORE_SAMPLES",
+  "sample_directory_exists": false,
+  "files": {
+    "protocol.md": "ce04aa826e162b638f61f1260bba777ae5d74f80da49f4ea370192b5ba6168e0",
+    "common-facts.md": "2e9ebd639730b313c9b149b282302606d1f2f57cd0e9ded0c16b2b27fe364bc2",
+    "review-brief.md": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3",
+    "coordinator-mapping.json": "dcdecd6aa0fa2214e17dcc4cd3ae7b5c53c526da80dec12838d6df8bc2dbd6b8"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Coordinator only before reviewer locks output; neutral labels are not a double-blind design",
+  "experiments": [
+    {"id":"EXP-PL-LIT-001","A":"R14","B":"R63","write_order":["R14","R63"],"review_order":["R63","R14"]},
+    {"id":"EXP-PL-LIT-002","A":"R28","B":"R51","write_order":["R51","R28"],"review_order":["R28","R51"]},
+    {"id":"EXP-PL-LIT-003","A":"R37","B":"R82","write_order":["R37","R82"],"review_order":["R82","R37"]},
+    {"id":"EXP-PL-LIT-004","A":"R46","B":"R95","write_order":["R95","R46"],"review_order":["R46","R95"]}
+  ]
+}
