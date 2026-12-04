@@ -24,3 +24,7 @@ Mechanical: exact scene multiset001; timelines theo stated dates; numeric invari
 ## Review isolation
 
 `samples/` chỉ ID opaque; `review-brief.md` chung; `freeze.json` chỉ bytes/counts. `coordinator-mapping.json` và protocol/results không đưa reviewer. Masking có giới hạn vì prose có thể lộ kỹ thuật; không double-blind. Chưa có reviewer execution thì chỉ self-review, G3 không được cấp.
+
+## Bổ sung facts trước khi viết samples
+
+005: khóa ngày trả vật tư: An70 ngày0; Tú40 ngày0,30 ngày30. Cả hai biết trước quỹ gia đình ứng tối đa10 không lãi4 ngày. Tú ứng10 ngày30, trả ngày34 bằng10 khách trả; ngày60 khách trả An50/Tú90. Làm rõ bridge thiếu10, không cho cash âm tự biến mất. Đây không phải sửa sau review.004: cả hai có200 tiền riêng đầu kỳ; shock là khách hoãn nhu cầu, exposure khác.006: số tiền là cash riêng/dư nợ, chưa đủ net worth.
