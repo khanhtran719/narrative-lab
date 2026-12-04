@@ -1,0 +1,170 @@
+{
+  "scope": "12 full markdown files including titles/framing; literal casefold + whitespace normalization; overlapping categories not summed; Q82-r1 is derivative, not independent work",
+  "patterns": {
+    "ban_nhan_ra_rang": "\\bbạn nhận ra rằng\\b",
+    "ban_nhan_ra": "\\bbạn nhận ra\\b",
+    "lan_dau_tien": "\\blần đầu tiên\\b",
+    "khong_phai": "\\bkhông phải\\b",
+    "ban_da_biet": "\\bbạn đã biết\\b",
+    "chua_hieu": "\\bchưa hiểu\\b",
+    "lich": "\\blịch\\b"
+  },
+  "files": [
+    {
+      "path": "projects/FLAGSHIP-014/final-script.md",
+      "sha256": "7687f09c36f98f6007af5a26ba375355c2b77f8f7cd7cc5c7b077d76b6def4e5",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 1,
+        "lan_dau_tien": 1,
+        "khong_phai": 5,
+        "ban_da_biet": 0,
+        "chua_hieu": 1,
+        "lich": 30
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-015/final-script.md",
+      "sha256": "005da22f402c0e24031256aac950f97ad4d647fa1bd60a25d8af9c7b4a5eb2e8",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 1,
+        "lan_dau_tien": 2,
+        "khong_phai": 16,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 11
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-016/final-script.md",
+      "sha256": "17330bffd8353ee3ff8fb34bbab61f2e1832f2ad7a1427d985555a2e05c2853f",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 1,
+        "lan_dau_tien": 1,
+        "khong_phai": 11,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 9
+      }
+    },
+    {
+      "path": "projects/FLAGSHIP-017/final-script.md",
+      "sha256": "619c825e06b3abf20b4ec8384df58c047b55ecfea1154654e1101a87d2984957",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 4,
+        "lan_dau_tien": 0,
+        "khong_phai": 18,
+        "ban_da_biet": 1,
+        "chua_hieu": 0,
+        "lich": 13
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q08.md",
+      "sha256": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 0,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 1
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q55.md",
+      "sha256": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 0,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 3
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q21.md",
+      "sha256": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 1,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 3
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q70.md",
+      "sha256": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 1,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 2
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q89.md",
+      "sha256": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 0,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 1
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q94.md",
+      "sha256": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 0,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 2
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/experiments/samples/Q82.md",
+      "sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 0,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 3
+      }
+    },
+    {
+      "path": "research/parallel-lives/phase-01/review-execution/revisions/Q82-r1.md",
+      "sha256": "f4e07fa0eeb5e5a06658e86bad21b0e2be65816ad521b413a2cd93621fd955f1",
+      "counts": {
+        "ban_nhan_ra_rang": 0,
+        "ban_nhan_ra": 0,
+        "lan_dau_tien": 0,
+        "khong_phai": 0,
+        "ban_da_biet": 0,
+        "chua_hieu": 0,
+        "lich": 3
+      }
+    }
+  ]
+}

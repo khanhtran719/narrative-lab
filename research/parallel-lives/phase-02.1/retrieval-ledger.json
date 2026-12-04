@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "entries": [
+    {
+      "id": "S01",
+      "kind": "search",
+      "queries": [
+        "site.simonandschuster.com \"The Interestings\" \"Excerpt\"",
+        "site.panmacmillan.com \"Kane and Abel\" extract",
+        "site.harpercollins.com \"The Post-Birthday World\" excerpt",
+        "site.tor.com \"My Real Children\" excerpt"
+      ],
+      "tool": "web__run",
+      "outcome": "route_not_found; no evidence"
+    },
+    {
+      "id": "S02",
+      "kind": "search",
+      "queries": [
+        "site.simonandschuster.com \"The Interestings\" \"Excerpt\"",
+        "site.panmacmillan.com \"Kane and Abel\" extract",
+        "site.harpercollins.com \"The Post-Birthday World\" excerpt",
+        "site.reactormag.com \"My Real Children\" excerpt"
+      ],
+      "tool": "search_service"
+    },
+    {
+      "id": "S03",
+      "kind": "search",
+      "queries": [
+        "site.penguinrandomhouse.com \"The Interestings\" excerpt",
+        "site.vanvn.vn \"Đời thừa\" Nam Cao",
+        "site.vannghequandoi.com.vn \"Hai đứa trẻ\" Thạch Lam",
+        "site.orionbooks.co.uk \"The Versions of Us\" extract"
+      ]
+    },
+    {
+      "id": "S04",
+      "kind": "search",
+      "queries": [
+        "\"Đời thừa\" \"Từ ngẩng mặt\" Nam Cao văn bản",
+        "\"Hai đứa trẻ\" \"Tiếng trống\" site.edu.vn",
+        "\"Hai đứa trẻ\" site.vi.wikisource.org",
+        "Vietnam intellectual property law article 27 literary works life fifty years WIPO"
+      ]
+    },
+    {
+      "id": "O01",
+      "kind": "open",
+      "urls": [
+        "https://www.klcc.org/npr-books/2013-03-26/exclusive-first-read-meg-wolitzers-the-interestings",
+        "https://extracts.panmacmillan.com/extract?isbn=9780330461931",
+        "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1954/the-postbirthday-world",
+        "https://www.penguinrandomhouse.com/books/310196/the-interestings-by-meg-wolitzer/"
+      ]
+    },
+    {
+      "id": "H01",
+      "kind": "HTTP-fetch-bundle",
+      "urls": [
+        "https://www.klcc.org/npr-books/2013-03-26/exclusive-first-read-meg-wolitzers-the-interestings",
+        "https://extracts.panmacmillan.com/extract?isbn=9780330461931",
+        "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1954/the-postbirthday-world",
+        "https://reactormag.com/my-real-children-excerpt-jo-walton/",
+        "https://vi.wikisource.org/wiki/Đời_thừa",
+        "https://vi.wikisource.org/wiki/Hai_đứa_trẻ",
+        "https://downloads.bbc.co.uk/radio4/open-book/the_versions_of_us_extract.pdf"
+      ]
+    },
+    {
+      "id": "S05",
+      "kind": "search",
+      "queries": [
+        "site.penguinrandomhouse.com \"The Vanishing Half\" \"Books\"",
+        "site.vi.wikisource.org \"Đời thừa\"",
+        "site.vanvn.vn Nam Cao 1951 Thạch Lam 1942"
+      ]
+    },
+    {
+      "id": "O02",
+      "kind": "open",
+      "targets": [
+        {
+          "ref_id": "turn75view0",
+          "lineno": 230
+        },
+        {
+          "ref_id": "turn75view2",
+          "lineno": 118
+        },
+        {
+          "ref_id": "https://vi.wikisource.org/wiki/Đời_thừa"
+        },
+        {
+          "ref_id": "https://vi.wikisource.org/wiki/Hai_đứa_trẻ"
+        }
+      ]
+    },
+    {
+      "id": "O03",
+      "kind": "open",
+      "targets": [
+        {
+          "ref_id": "turn77view2",
+          "lineno": 150
+        },
+        {
+          "ref_id": "turn77view3",
+          "lineno": 185
+        },
+        {
+          "ref_id": "turn77view0",
+          "lineno": 280
+        }
+      ]
+    },
+    {
+      "id": "O04",
+      "kind": "open",
+      "targets": [
+        {
+          "ref_id": "turn77view2",
+          "lineno": 110
+        },
+        {
+          "ref_id": "turn77view2",
+          "lineno": 245
+        },
+        {
+          "ref_id": "turn77view0",
+          "lineno": 325
+        },
+        {
+          "ref_id": "https://www.penguinrandomhouse.com/books/576782/the-vanishing-half-by-brit-bennett/",
+          "lineno": 200
+        }
+      ]
+    },
+    {
+      "id": "O05",
+      "kind": "open",
+      "targets": [
+        {
+          "ref_id": "turn77view0",
+          "lineno": 267
+        },
+        {
+          "ref_id": "turn77view2",
+          "lineno": 235
+        },
+        {
+          "ref_id": "turn77view3",
+          "lineno": 145
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "kind": "search",
+      "queries": [
+        "site.vbpl.vn \"155/VBHN-VPQH\" \"Điều 27\"",
+        "site.vanban.chinhphu.vn \"Sở hữu trí tuệ\" \"2025\" \"155\""
+      ]
+    },
+    {
+      "id": "O06",
+      "kind": "open",
+      "targets": [
+        {
+          "ref_id": "https://reactormag.com/my-real-children-excerpt-jo-walton/"
+        },
+        {
+          "ref_id": "turn75view2",
+          "lineno": 145
+        },
+        {
+          "ref_id": "https://chinhphu.vn/?classid=2629&docid=215309&pageid=27160"
+        }
+      ]
+    },
+    {
+      "id": "O07",
+      "kind": "open-click",
+      "targets": {
+        "open": [
+          {
+            "ref_id": "https://us.macmillan.com/books/9780765332684/myrealchildren/"
+          }
+        ],
+        "click": [
+          {
+            "ref_id": "turn82view2",
+            "id": 53
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "id": "S07",
+      "kind": "search",
+      "queries": [
+        "site.vanban.chinhphu.vn \"131/2025/QH15\"",
+        "site.chinhphu.vn \"Thạch Lam\" \"1942\""
+      ]
+    },
+    {
+      "id": "O08",
+      "kind": "find",
+      "targets": [
+        {
+          "ref_id": "turn83view1",
+          "pattern": "Điều 27."
+        }
+      ]
+    },
+    {
+      "id": "O09",
+      "kind": "open",
+      "targets": [
+        {
+          "ref_id": "turn83view1",
+          "lineno": 757
+        },
+        {
+          "ref_id": "https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187492&Keyword="
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "kind": "search",
+      "queries": [
+        "site.datafiles.chinhphu.vn \"131/2025/QH15\"",
+        "site.chinhphu.vn \"Thạch Lam\" \"1942\""
+      ],
+      "outcome": "official amendment PDF and TTXVN biography located"
+    },
+    {
+      "id": "O11",
+      "kind": "open",
+      "urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat131-2025.pdf",
+        "https://nvsk.vnanet.vn/thach-lam-2712.vna"
+      ],
+      "outcome": "PDF connector inaccessible; biography read"
+    },
+    {
+      "id": "H02",
+      "kind": "HTTP-fetch-bundle",
+      "urls": [
+        "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat131-2025.pdf"
+      ],
+      "outcome": "downloaded scanned PDF; pdftotext no text; existing OCR used for discovery only"
+    }
+  ],
+  "notes": [
+    "S01 corrected from prior copied query: fourth query used tor.com. Count includes route failure.",
+    "S07 and O08 shared one connector call, two logical operations; no claim that bundles equal remote calls.",
+    "Readback of local temporary text does not count as a remote retrieval bundle.",
+    "Raw sources remain temporary and are not committed. Earlier query records recovered from live session store, not invented from memory."
+  ]
+}

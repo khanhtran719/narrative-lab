@@ -1,0 +1,27 @@
+{
+  "phase": "02.1",
+  "status": "IN_PROGRESS",
+  "baseline": "581edfaed26214dafe05d6d80cf9a5b436b8102a",
+  "human_acceptance": "PENDING",
+  "phase_02_2": "NOT_AUTHORIZED",
+  "workstreams": {
+    "A": "IN_PROGRESS",
+    "B": "IN_PROGRESS",
+    "C": "PENDING",
+    "D": "PENDING",
+    "E": "IN_PROGRESS",
+    "F": "PENDING",
+    "G": "PENDING",
+    "H": "PENDING",
+    "I": "PENDING",
+    "J": "PENDING"
+  },
+  "current": "corpus and prose audit",
+  "resource_bounds": {
+    "search_batches": 12,
+    "queries_per_batch": 4,
+    "retrieval_bundles": 30,
+    "review_tasks_planned": 2,
+    "review_seconds_per_task": 360
+  }
+}
