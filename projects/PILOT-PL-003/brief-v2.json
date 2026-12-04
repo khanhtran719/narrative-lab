@@ -1,0 +1,51 @@
+{
+  "topic": {
+    "value": "Ai giữ lịch hẹn",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Parallel Lives — experimental research",
+    "origin": "user"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "Hà Nội, Việt Nam",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "Tháng 2–6/2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "Ngôi ba giới hạn, hai tiêu điểm An/Duy trong một thế giới",
+    "origin": "assumption"
+  },
+  "genre": "parallel-lives",
+  "references": [
+    "../../research/parallel-lives/phase-01/pilot-validation-plan.md",
+    "../../research/parallel-lives/phase-02.1/pilot-literary-validation-addendum.md"
+  ],
+  "constraints": [
+    "Một author toàn bộ script/revision; hai thợ khác nhau, không hai timeline",
+    "Không winner/moral ranking; subsequent choices ở cả hai tuyến",
+    "Không lặp engine trưởng thành bằng nhận ít việc hơn",
+    "S1 trước architecture; S3 fresh whole-script; S4 final current; G5 human pending",
+    "Chỉ PILOT-PL-003; không global/runtime changes/push/media/next pilot"
+  ],
+  "identity_requirements": [],
+  "questions": [],
+  "assumptions": [
+    "Nghề piano cơ và mọi nhân vật/doanh nghiệp/giao dịch là lựa chọn hư cấu của tác giả",
+    "Khoảng30 phút là default, estimator195 whitespace units/min; sensitivity180–210, chưa đo nghe",
+    "Công ty TNHH hai thành viên An/Thu mỗi người50%; Duy độc lập; không claim miễn đăng ký/thuế hay full compliance",
+    "Giá/vốn/đơn hàng/capacity SIMULATION; nguồn chỉ hỗ trợ cơ chế có scope"
+  ],
+  "minimum_source_origins": 8
+}

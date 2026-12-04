@@ -1,0 +1,129 @@
+{
+  "company": {
+    "opening": 34,
+    "rows": [
+      {
+        "date": "2024-06-04",
+        "change": 12,
+        "cash": 46
+      },
+      {
+        "date": "2024-06-06",
+        "change": -6,
+        "cash": 40
+      },
+      {
+        "date": "2024-06-10",
+        "change": -8,
+        "cash": 32
+      },
+      {
+        "date": "2024-06-15",
+        "change": -18,
+        "cash": 14
+      },
+      {
+        "date": "2024-06-18",
+        "change": -8,
+        "cash": 6
+      },
+      {
+        "date": "2024-06-22",
+        "change": -4,
+        "cash": 2
+      },
+      {
+        "date": "2024-06-26",
+        "change": 28,
+        "cash": 30
+      },
+      {
+        "date": "2024-06-28",
+        "change": 20,
+        "cash": 50
+      }
+    ],
+    "closing": 50,
+    "minimum": 2
+  },
+  "Duy": {
+    "opening": 9,
+    "rows": [
+      {
+        "date": "2024-06-05",
+        "change": -1,
+        "cash": 8
+      },
+      {
+        "date": "2024-06-12",
+        "change": 10,
+        "cash": 18
+      },
+      {
+        "date": "2024-06-18",
+        "change": 8,
+        "cash": 26
+      },
+      {
+        "date": "2024-06-21",
+        "change": -3,
+        "cash": 23
+      },
+      {
+        "date": "2024-06-25",
+        "change": -8,
+        "cash": 15
+      }
+    ],
+    "closing": 15,
+    "minimum": 8
+  },
+  "CASH-01": {
+    "minimum": -22,
+    "first_negative": {
+      "date": "2024-06-19",
+      "cash": -18
+    },
+    "closing": 26,
+    "actual_purchase": false
+  },
+  "CASH-02": {
+    "June_closing_if_balance20_delayed": 30,
+    "minimum_June_cash": 2,
+    "scope": "No further July obligations inferred or paid"
+  },
+  "CAP-01": {
+    "An_actual_hours": 160,
+    "An_available": 160,
+    "An_stress_hours": 176,
+    "An_stress_shortfall": 16,
+    "Duy_actual_hours": 120,
+    "Duy_available": 120
+  },
+  "categories": {
+    "company_capital": 240,
+    "June_capital_contribution": 0,
+    "school_advance_before_delivery": 12,
+    "school_balance_after_acceptance": 20,
+    "school_total": 32,
+    "Duy_fee": 8,
+    "An_work_pay": 10,
+    "Thu_work_pay": 8,
+    "profit_distribution": 0,
+    "new_loan": 0
+  },
+  "status": "PASS arithmetic in declared simulation; sensitivity shows infeasible optional purchase/capacity, not actual failure",
+  "oracle": "Coordinator recalculation using dated event sum and hours addition; self-review, not a separate reviewer; no integrity.py schema conversion",
+  "limits": "Not market validation, legal/tax accounting, collectible value or economic profit; no fieldwork",
+  "targets": {
+    "final": {
+      "version": 1,
+      "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "8703678a763268c6866c8de9186c53b82599be409fc358586c5c77a946d8c5fa"
+    }
+  },
+  "recheck": "Final has no changed financial numbers/dates; C08 added observed fictional repair result before acceptance, named Duy scope; C11 shortened duplicate explanation while cash-not-profit statement retained."
+}

@@ -1,0 +1,12 @@
+# Targeted revision — final reading copy
+
+Author: `author`, same owner of both protagonists, draft and revision. Inputs: [frozen draft](draft-v1.md), [actual independent report](review/raw-review-1.md). Output: [final script](final-script.md). Original draft and raw review preserved. One review attempt,450seconds reserved,291.337seconds elapsed; no retry/exception used.
+
+|Finding|Disposition and actual change|Recheck / preserved strength|
+|---|---|---|
+|PL003-S3-01-F01 — Minor optional|ACCEPTED. C08 adds a short witnessed playing result on the instrument An repaired: the light touch that previously failed now produces the note. Duy and Hòa both test it; An's ambition obtains a sensory result inside the main contract. The next sentence explicitly names Duy's accepted scope to avoid a pronoun ambiguity after the added passage.|Author checks C03→C08→C11: initial unresponsive light touch, fictional repair result before Duy17June acceptance, package accepted20June. Testing one repaired instrument does not mean whole package was accepted early. No extra job, payment, miracle repair procedure or second focalizer inserted. C07 quiet scene with another customer's instrument remains.|
+|PL003-S3-01-F02 — Minor optional|ACCEPTED. Delete C08's aphorism after the already attributed praise; shorten C11's repeated explanation of labor pay/capital. Keep the source of praise in the message and keep the explicit statement that50million cash is not profit to distribute.|Author checks C05–06 still distinguish capital/pay/service fee; C09 retains dated obligations; C11 keeps future obligations beside the balance. No number or payment date changes. C07's useful uncertainty about motives stays intact.|
+
+Scope is local additions/deletions, not a new architecture or outcome. EDR4 permits scoped author recheck for this size of change; **no independent final rereview was run**, and the draft review is not relabeled as a final review. S4 separately binds the current final bytes. Both original findings remain in the G3 report and canonical history; resolution concerns the final, not retroactive correction of the retained draft.
+
+Strengths preserved: competing ambitions, customer's right to choose, Thu's agency, Duy losing a repeat client without blaming a villain, the lunch memory, financial timing and both unresolved plans for growth. No additional review requested merely to obtain a favorable verdict. G5 remains pending.

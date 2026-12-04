@@ -1,0 +1,145 @@
+{
+  "label": "SIMULATION",
+  "unit": "million VND",
+  "period": "2024-06",
+  "scope": "Native fictional cash calendar, not tax accounts or audited financial statements",
+  "capital_context": {
+    "formed": "2023",
+    "An": 120,
+    "Thu": 120,
+    "total": 240,
+    "not_added_again_to_June_opening": true
+  },
+  "company": {
+    "opening_cash": 34,
+    "events": [
+      {
+        "date": "2024-06-04",
+        "kind": "customer_advance",
+        "cash": 12,
+        "note": "School; unearned until accepted scope delivered"
+      },
+      {
+        "date": "2024-06-06",
+        "kind": "materials_payment",
+        "cash": -6,
+        "note": "Consumed on school work by acceptance"
+      },
+      {
+        "date": "2024-06-10",
+        "kind": "rent_payment",
+        "cash": -8,
+        "note": "June workshop"
+      },
+      {
+        "date": "2024-06-15",
+        "kind": "owner_work_remuneration",
+        "cash": -18,
+        "note": "An10 Thu8; work pay, not distribution"
+      },
+      {
+        "date": "2024-06-18",
+        "kind": "contractor_payment",
+        "cash": -8,
+        "note": "Duy separately accepted scope; payment not dependent on company receipt"
+      },
+      {
+        "date": "2024-06-22",
+        "kind": "other_operating_payments",
+        "cash": -4,
+        "note": "June travel/utilities/admin combined"
+      },
+      {
+        "date": "2024-06-26",
+        "kind": "other_work_receipts",
+        "cash": 28,
+        "note": "Other delivered June work, no advances remaining"
+      },
+      {
+        "date": "2024-06-28",
+        "kind": "school_balance",
+        "cash": 20,
+        "note": "School full32 accepted20June; balance due28June"
+      }
+    ],
+    "recognized_service_revenue": {
+      "school": 32,
+      "other": 28
+    },
+    "noncash_expense": {
+      "equipment_depreciation": 2
+    },
+    "accounting_limits": "Remuneration and operating totals are fictional incurred/paid allocations. Tax treatment/rates, economic opportunity cost and full opening balance sheet not evaluated. No net-profit, valuation or capital recovery assertion.",
+    "distributions": 0,
+    "new_loans": 0
+  },
+  "Duy": {
+    "opening_business_cash": 9,
+    "events": [
+      {
+        "date": "2024-06-05",
+        "cash": -1,
+        "note": "School consumables/travel"
+      },
+      {
+        "date": "2024-06-12",
+        "cash": 10,
+        "note": "Unrelated completed customer work"
+      },
+      {
+        "date": "2024-06-18",
+        "cash": 8,
+        "note": "Company pays accepted service"
+      },
+      {
+        "date": "2024-06-21",
+        "cash": -3,
+        "note": "Other work costs"
+      },
+      {
+        "date": "2024-06-25",
+        "cash": -8,
+        "note": "Personal withdrawal, not business expense"
+      }
+    ],
+    "school_fee": 8,
+    "school_direct_cash_cost": 1,
+    "school_owner_work_hours": 24,
+    "owner_labor_valuation": "Unknown; fee less cash cost is not profit or take-home wage",
+    "no_equity_in_company": true
+  },
+  "capacity": {
+    "unit": "hours June2024",
+    "An": {
+      "school": 64,
+      "other_direct_work": 72,
+      "coordination": 24,
+      "available": 160
+    },
+    "Duy": {
+      "school": 24,
+      "other_direct_work": 56,
+      "travel_and_quoting": 40,
+      "available": 120
+    },
+    "notes": "Fictional allocations including nonbillable work; no asserted industry productivity. Thu separate80 admin/procurement hours already paid in8. No apprentice labor booked."
+  },
+  "sensitivities": [
+    {
+      "id": "CASH-01",
+      "change": "Hypothetical demonstration-piano purchase24 on19June",
+      "oracle": "Recompute dated running cash without adding imaginary loan; expose first negative balance",
+      "actual_choice": "Not purchased inJune; only later examination discussed"
+    },
+    {
+      "id": "CASH-02",
+      "change": "Move school balance20 from28June to12July",
+      "oracle": "June cash lower by20, company still owes same obligations; no claim guaranteed collection"
+    },
+    {
+      "id": "CAP-01",
+      "change": "School work An increases25percent from64 to80",
+      "oracle": "160-72-24-80=-16 hours; requires rescheduling agreed work or scope change, not silent overtime"
+    }
+  ]
+}

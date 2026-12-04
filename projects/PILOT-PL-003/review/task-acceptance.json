@@ -1,0 +1,31 @@
+{
+  "task_id": "PL003-S3-01",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "a10fd02d2ab4c9fb8791cb2dafc73f8c06b733df5cfdf646fd55a34470a2aa5f"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "b718b46932b745e01811f22eb06213ecffcc2f11f3e577ef80f47cc2eafa0442"
+    },
+    "review-brief": {
+      "version": 1,
+      "sha256": "5e116fcf76eaecdb71eeea2cccdea3249d40f018db9074496cb6a6c6b97f08fb"
+    },
+    "review-packet": {
+      "version": 1,
+      "sha256": "63dd86fe4a27f8686d4b3620b977dd3cd61a2b6d07414bce5ce93f6ef2a8ce85"
+    }
+  },
+  "outputs": {
+    "editorial-review": {
+      "version": 1,
+      "sha256": "fa5fc1328b5dcdd3a56b50a6dbc409600002f3d08c9e24f17bb7f8daf5b086f9"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author/coordinator",
+  "method": "Read full actual report; reconciled supplied brief/draft hashes, read_scope covering framing/C01–C12, locators of strengths and both Minor findings; checked complete output, no tool calls in fresh ephemeral events and real successful execution under450s. Critique completion accepted, not an approval of final or independent fact-check."
+}

@@ -1,0 +1,21 @@
+# S1 — writer-ready evidence
+
+Scope decision: fictional acoustic-piano workshop, Hanoi, February–June2024. An and Thu have an existing two-member limited-liability company, equally funded; Duy works independently and agrees separately to defined service work. These are author decisions. Establishing formal compliance of fictional entities is outside the story; no claim that independent work is exempt from registration or tax. Source origins and actual read scope: [register](source-register.md).
+
+|Question|Bounded answer and locator|Consequences for writing / gap|
+|---|---|---|
+|Q1 central — What does the craft change?|SOURCE S01 L53–75, S02 L84–123, S04 L25–50 distinguish pitch, action response and tone; worn parts can limit adjustment.|INTERPRETATION: a request for “four pianos alike” must be translated into achievable work. SIMULATION: exact condition, diagnosis and agreed scope. No DIY repair procedure.|
+|Q2 central — How can a Vietnamese technician grow?|SOURCE S05 body198–249, S06 body22–38/41–42 report apprenticeship and relationships; S07 describes service/supply.|INTERPRETATION: competence and trusted introductions can support work, but neither proves demand or automatic loyalty. SIMULATION: each character's experience, network, capacity. No old wages copied as2024 prices.|
+|Q3 central — Ownership, authority and remuneration?|SOURCE S08 Arts46,49,54–55,63,66,69 plus amendment03/2022 Art7/10; exact page locators in register.|INTERPRETATION: half the capital is not half every receipt. SIMULATION: Thu is director/legal representative; An has agreed technical authority, and both adopted limits for promises and extras. Duy's acceptance/payment is their specific agreement, not statutory boilerplate. No universal legal claim about referrals or contracts.|
+|Q4 central — Cash timing versus earnings?|S08 Art69 prevents treating arbitrary cash as immediately distributable profit. VERIFIED only after native ledger arithmetic: opening cash plus receipts minus payments, dated balances; advances carry undelivered obligations.|SIMULATION all amounts. Track project margin separately from tax/economic profit; include owner's work and unbilled coordination. No magic bridge loan, late-payment win or final savings ranking.|
+|Q5 central — Who defines success?|SOURCE S04 L25–50 makes player preference relevant; S02 limits what servicing does.|INTERPRETATION: purchaser, payer and player may want different things. SIMULATION: teacher, administrator and student act differently; client may keep an older instrument, change scope or choose another technician. Preference is not a defect and technical limits remain.|
+
+Central coverage is adequate for this **narrow fictional mechanism**, not for opening a real piano business. Dated legal scope is first half2024; no later rule is made available to characters. Materials from undated manufacturer pages support general mechanics only. Financial model is internally checked, not a forecast. No field diagnosis, tax computation, practitioner review, market valuation or audience validation.
+
+## Information pathways
+
+An can learn the mismatch through an instrument examination, a teacher's playing and Thu's written quote. Duy learns the company's payment obligation by reading his own service agreement, not knowing its account balance. Thu learns of a promise from a forwarded message; no omniscient account access. School staff can reject a repair option without becoming antagonists. One technician may hear the other praised and still disagree about which work to do next.
+
+Counterevidence against easy plots: brand guidance does not promise identical touch on different old instruments; craft profiles praise skill but do not prove all clients value it equally; the internal cash calendar cannot establish net profit; shared ownership can supply continuity and equipment while limiting unilateral discretion. Independence can supply control while increasing coordination costs. Neither form is intrinsically honest, solvent or artistically superior.
+
+G1 judgment: ready to design within these claims and limits. No claim of legal sign-off, tested demand or complete sector research. PL-F35 long-form/audience question remains OPEN.

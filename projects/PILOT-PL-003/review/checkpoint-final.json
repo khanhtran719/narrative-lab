@@ -1,0 +1,42 @@
+{
+  "revision": 38,
+  "stage": "human_acceptance",
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PENDING"
+  },
+  "resume": {
+    "status": "PENDING",
+    "remaining_seconds": 1350,
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "checkpoint": {
+      "stage": "human_acceptance",
+      "reason": "Current-final S4 and artifact consistency passed within scope; awaiting actual user review/acceptance, no G5 inferred"
+    },
+    "partial_artifacts": [],
+    "stale_tasks": [],
+    "action": "AWAIT_DESIGNATED_HUMAN"
+  },
+  "tasks": {
+    "PL003-S3-01": "COMPLETE"
+  },
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "final": {
+    "final": {
+      "version": 1,
+      "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+    }
+  }
+}

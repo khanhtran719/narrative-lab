@@ -1,0 +1,31 @@
+{
+  "check": "Actual required contents are embedded in packet, not inferred from manifest",
+  "inputs": {
+    "draft": {
+      "version": 1,
+      "sha256": "b718b46932b745e01811f22eb06213ecffcc2f11f3e577ef80f47cc2eafa0442"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "a10fd02d2ab4c9fb8791cb2dafc73f8c06b733df5cfdf646fd55a34470a2aa5f"
+    },
+    "review-brief": {
+      "version": 1,
+      "sha256": "5e116fcf76eaecdb71eeea2cccdea3249d40f018db9074496cb6a6c6b97f08fb"
+    }
+  },
+  "all_script_chapters": 12,
+  "structured_brief_full": true,
+  "S3_full": true,
+  "EDR_full": true,
+  "excluded": [
+    "architecture",
+    "research conclusions",
+    "development notes",
+    "previous scores/reviews"
+  ],
+  "packet_sha256": "63dd86fe4a27f8686d4b3620b977dd3cd61a2b6d07414bce5ce93f6ef2a8ce85",
+  "packet_bytes": 52381,
+  "identity": "author/coordinator",
+  "limits": "Global runtime instructions may load separately; no filesystem ACL tested"
+}

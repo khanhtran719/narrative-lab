@@ -1,0 +1,67 @@
+{
+  "source_origins": [
+    "Yamaha",
+    "Piano Technicians Guild",
+    "Kawai",
+    "Steinway",
+    "Tuổi Trẻ",
+    "Dân trí",
+    "VNTuning",
+    "Vietnamese legislature official publication"
+  ],
+  "coverage": [
+    {
+      "domain": "craft",
+      "question": "Q1 pitch/touch/tone",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Different scopes of service",
+      "gap": "No fieldwork, real pricing, full legal/tax compliance or demand verification; fictional specifics disclosed",
+      "locator": "research/synthesis.md Q1;research/source-register.md S01–04"
+    },
+    {
+      "domain": "occupation",
+      "question": "Q2 skills and network",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Work and introductions do not guarantee clients",
+      "gap": "No fieldwork, real pricing, full legal/tax compliance or demand verification; fictional specifics disclosed",
+      "locator": "research/synthesis.md Q2;research/source-register.md S05–07"
+    },
+    {
+      "domain": "authority",
+      "question": "Q3 capital/governance/pay",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Internal authority stated; profit not cash",
+      "gap": "No fieldwork, real pricing, full legal/tax compliance or demand verification; fictional specifics disclosed",
+      "locator": "research/synthesis.md Q3;research/source-register.md S08"
+    },
+    {
+      "domain": "cash",
+      "question": "Q4 timing",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Dated fictional ledger required; no market-profit claim",
+      "gap": "No fieldwork, real pricing, full legal/tax compliance or demand verification; fictional specifics disclosed",
+      "locator": "research/synthesis.md Q4;research/source-register.md S08; arithmetic identity"
+    },
+    {
+      "domain": "client",
+      "question": "Q5 agency",
+      "central": true,
+      "status": "COVERED",
+      "implication": "Client preference can differ from technical ambition",
+      "gap": "No fieldwork, real pricing, full legal/tax compliance or demand verification; fictional specifics disclosed",
+      "locator": "research/synthesis.md Q5;research/source-register.md S02,S04"
+    }
+  ],
+  "legal": {
+    "applicable": true,
+    "geography": "Hà Nội, Việt Nam",
+    "period": "February–June2024",
+    "model": "Two-member LLC with defined director/technical roles; independently agreed external service work",
+    "official_locator": "S08:59/2020 Arts46,49,54–55,63,66,69;03/2022 Art7/10; source-register.md exact read scope",
+    "scope_checked": true
+  }
+}

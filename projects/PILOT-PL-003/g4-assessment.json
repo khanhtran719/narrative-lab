@@ -1,0 +1,52 @@
+{
+  "actor_id": "author",
+  "execution_id": "pl003-coordinator-final-s4",
+  "kind": "assessment",
+  "target_snapshots": {
+    "final": {
+      "version": 1,
+      "sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "a10fd02d2ab4c9fb8791cb2dafc73f8c06b733df5cfdf646fd55a34470a2aa5f"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "a06bb324284258b392be7bef66d5a58807d5fddd6d19eed8bfc998d56951a858"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "9d241782328d70bfe76e91f61163dff7ff5462aae481996a5a05cc5424b76a47"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "ec1ab6848a79aaa7bb9dffb574b884872eab9354e3fe56f96f4a45272ac17ed3"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "8703678a763268c6866c8de9186c53b82599be409fc358586c5c77a946d8c5fa"
+    },
+    "financial-checks": {
+      "version": 1,
+      "sha256": "a4550908dcf7c435df4b81908ad72d10fd38613529496092d7312adff6776ce2"
+    },
+    "revision-record": {
+      "version": 1,
+      "sha256": "3ad4dc5bdb541ca97567d9ff7bfe75b81b6198277a47045dadf655b1b4d401d2"
+    },
+    "integrity-report": {
+      "version": 1,
+      "sha256": "3ce604a271eb30680e2a1cc2005962da01c975a081f03479741b4467c97afaef"
+    }
+  },
+  "details": {
+    "rechecks": "Actual draft→final diff: new C08 witnessed repair result, named accepted Duy scope; remove two redundant explanations. Connected C03/05/06/08/09/11/12 checked; all money and dates unchanged. Both Minor final dispositions resolved; original draft/raw report preserved.",
+    "claims": "I01–I10 in integrity-audit.md: scoped craft and first-half2024 legal provisions, simulated capital/work pay/fee, dated cash minima, acceptance, capacity sensitivities, information paths, source rights and fixed duration estimator. No confirmed Critical or material HOLD found in this scope.",
+    "limits": "Author/coordinator self-review, not independent final rereview or practitioner/legal/tax sign-off. Source assumptions and prices fictional; full legal compliance, real repair performance, market demand, net/economic profit, measured listening and audience outcomes NOT RUN and not asserted."
+  },
+  "result": "PASS",
+  "scope": "Current final I01–I10,CF01–08 triage and dependency closure",
+  "final_sha256": "72c6b55f8258b715dfba486450678461d063f35d9c27148e017fad89d1892fd9",
+  "independent": false
+}
