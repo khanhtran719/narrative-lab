@@ -1,5 +1,10 @@
 # Landscape và audience — scoped discovery
 
+## Cập nhật hoàn thiện A — 04/12/2026
+
+**A COMPLETE trong phạm vi research của Master §6/§27.** [Bổ sung actual-content Việt và tám câu hỏi](completion/market-closure.md), [register](completion/source-register.json): bốn văn bản mới; tổng reception selected15 (9 Anh/6 Việt), ba ý kiến biên tập tách riêng. Không xác nhận demand/retention/market gap. Các phần bên dưới là snapshot trước completion.
+
+
 ## Bổ sung Việt và sửa provenance
 
 [VN-A01/AUD03 và CORR01](review-execution/research-addendum.md) thêm một bài blog Việt đọc toàn văn, ba selected comments có locator; tổng cùng đợt trước là 12 comment units, không mẫu đại diện. M04 canonical là Homentor SS02 EP04; VTV là AUX-VTV01, không tăng admission hoặc nâng access M01/M02. A vẫn PARTIAL.

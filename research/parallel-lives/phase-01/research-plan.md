@@ -1,5 +1,10 @@
 # Hai Ngã Rẽ — kế hoạch Phase 01
 
+## Điểm dừng hiện hành — hoàn thiện A/C/R
+
+Đợt tiếp tục được ủy quyền tại bfac1af đã hoàn thành; xem [handover](completion/handover.md), [resources](completion/resources.md) và [state](research-state.json).18 workstreams COMPLETE ở phạm vi R&D; human acceptance PENDING. Không mở Phase02. Kế hoạch và checkpoints phía dưới giữ lịch sử, không reset budgets.
+
+
 ## Checkpoint sau thực thi review
 
 [Review receipt](review-execution/live/execution-receipt.json) ghi một attempt thật 412,205 giây, reservation 450/1.800 giây giữ nguyên; không retry. [State hiện hành](research-state.json): 15 COMPLETE, 3 PARTIAL, 0 BLOCKED. Kế hoạch và counter cũ dưới đây là lịch sử; tổng token/retrieval/chi phí cũ không phục dựng từ lượt mới. Minimal runtime fix có receipt riêng; không tự mở Phase 02.

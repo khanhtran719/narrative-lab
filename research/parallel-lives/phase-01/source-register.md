@@ -1,5 +1,10 @@
 # Source register — Phase 01
 
+## Register bổ sung hiện hành — 04/12/2026
+
+[Completion source register](completion/source-register.json) là metadata/access/locator cho15 records mới hoặc được nâng access. [CORR02](completion/psychology-closure.md): tác giả đầu P13 là **Dustin J. Sleesman**, không phải Donald E. Sleesman; Donald E. Conlon là đồng tác giả. Oracle: PDF trang541. Dòng cũ giữ làm lịch sử, không dùng tên sai để cite. CORR01 vẫn có hiệu lực.
+
+
 Bản bổ sung ngày04/12/2026: [access ledger](supplement/source-access-ledger.md) ghi R05S, R13–18, P19–22 và các mức đọc được nâng. Những access notes dưới đây giữ lịch sử lần đầu; dùng ledger bổ sung khi cần trạng thái hiện hành.
 
 Access date chung: **2026-12-04 (Asia/Saigon)**. Chỉ metadata/paraphrase, không giữ raw transcript. Locator là heading/đoạn/trang thật đã đọc hoặc được ghi rõ indexed-only; không có timestamp khi chưa xem media. Publication date unknown được giữ, không thay bằng crawl date. Một nguồn nói X không xác minh X đúng.

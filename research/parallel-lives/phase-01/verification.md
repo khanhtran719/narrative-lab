@@ -1,5 +1,10 @@
 # Kiểm chứng bàn giao Phase 01
 
+## Kiểm chứng đợt hoàn thiện A/C/R
+
+[Receipt mới](completion/verification.json) kiểm intake bfac1af, bảo toàn frozen/review/historical receipts, source provenance, counters, JSON và links. Không chạy lại runtime tests vì không đổi code. Global-config drift lịch sử vẫn UNKNOWN; không sửa expected hash cũ. Mọi kết quả và số đếm bên dưới thuộc các lần kiểm trước.
+
+
 **Kiểm hiện hành sau review 04/12/2026:** [final receipt](review-execution/final-verification.json), [revision check](review-execution/revision-check.json) và [engineering evidence](review-execution/engineering-verification.json). Hai receipt đời trước được giữ nguyên, không reset expected baseline.
 
 Phạm vi mới gồm đúng hai ngoại lệ protected files: `studio/foundation.py` và append `studio/contracts.md`, cùng test mới. Hash 16 frozen samples, raw reviewer output và toàn packet giữ nguyên. Foundation state hợp lệ; review task COMPLETE, G1–G5 PENDING. Runtime test receipts có 65/17/8 tests PASS, focused run 3 nằm trong 65; validator check trên hashes hiện hành PASS. Đây là kiểm cơ học/test có oracle, không independent code review hay production admission.

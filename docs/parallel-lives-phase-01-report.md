@@ -1,5 +1,20 @@
 # Hai Ngã Rẽ — báo cáo Phase 01
 
+## Trạng thái hiện hành — hoàn thiện A/C/R ngày 04/12/2026
+
+**Master Phase01 đã hoàn thành thực thi hồ sơ nghiên cứu:18 workstreams COMPLETE,0 PARTIAL,0 BLOCKED; human acceptance PENDING.** [Bàn giao hiện hành](../research/parallel-lives/phase-01/completion/handover.md) giải thích căn cứ đổi trạng thái; [state](../research/parallel-lives/phase-01/research-state.json) là checkpoint hiện hành. Series/method chưa được xác nhận hiệu quả; không mở Phase02.
+
+[A](../research/parallel-lives/phase-01/completion/market-closure.md) thêm bốn văn bản Việt, ba reception comments và ba ý kiến do tòa soạn chọn (hai loại được tách); trả lời tám câu hỏi thị trường với giới hạn rõ. Corpus screening vẫn25/19, reception selected nay15 (9 Anh/6 Việt); không suy retention, audience overlap hoặc market gap.
+
+[C](../research/parallel-lives/phase-01/completion/psychology-closure.md) bổ sung đọc substantive về risk, escalation, cooperation, achievement, efficacy và bounded choice; ánh xạ22 cards tới evidence/giới hạn. CORR02 sửa tác giả P13 thành Dustin J. Sleesman. Chưa có causal validation cho người Việt trưởng thành; các nguồn chỉ abstract vẫn ghi đúng mức.
+
+[R](../research/parallel-lives/phase-01/completion/resources.md) ghi9 search batches/31 queries trong trần16 và giữ telemetry review trước. Đối chiếu Master §23 cho thấy tổng lịch sử không khả dụng phải công khai UNAVAILABLE, không là yêu cầu phục dựng bắt buộc. Chi phí, actual model của review và nguyên nhân config drift vẫn chưa biết.
+
+[Verification mới](../research/parallel-lives/phase-01/completion/verification.json) kiểm phạm vi tài liệu, preservation và provenance. Đợt này không đổi runtime hoặc thử lại các cảnh;16 frozen samples, raw verdict và method v0.2 giữ nguyên. Q14 vẫn là seeded flawed control; G1–G5 review project đều PENDING. Khuyến nghị nhận hồ sơ để human review; broader Option C và ba pilots vẫn là đề xuất.
+
+## Snapshot sau review, trước hoàn thiện A/C/R
+
+
 **Cập nhật sau review ngày 04/12/2026: đã hoàn tất review độc lập, đối soát và một vòng sửa có mục tiêu. Master vẫn PARTIAL: 15 COMPLETE, 3 PARTIAL (A/C/R), 0 BLOCKED; human acceptance PENDING.** [Bàn giao hiện hành](../research/parallel-lives/phase-01/review-execution/handover.md) và [state](../research/parallel-lives/phase-01/research-state.json) là nguồn trạng thái mới. Các mục 1–27 bên dưới giữ snapshot trước review; các số 0/BLOCKED hoặc “không đổi Foundation” trong snapshot không còn mô tả hiện tại.
 
 Một reviewer AI độc lập đã đọc 16 frozen samples/88 đoạn, trả hai findings: Major ở seeded control Q14 và Minor về mốc thời gian dùng chung của bốn kết. Q14 giữ nguyên như mẫu cố ý lỗi, không là final script đạt. Bốn derivatives chỉ làm rõ P01/P03; [scoped recheck](../research/parallel-lives/phase-01/review-execution/revision-check.json) xác nhận các đoạn còn lại và số liệu giữ nguyên. [Disposition](../research/parallel-lives/phase-01/review-execution/disposition.md) giữ bất đồng về Q63 phi tuyến, added value của G6 và hội tụ ở Q70. [Method v0.2](../research/parallel-lives/phase-01/review-execution/method-v0.2.md) bổ sung sáu evidence deltas; v0.1 và mọi frozen samples không thay.

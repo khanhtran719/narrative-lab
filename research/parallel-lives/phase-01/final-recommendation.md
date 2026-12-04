@@ -1,5 +1,10 @@
 # Khuyến nghị bàn giao Phase 01
 
+## Khuyến nghị hiện hành sau hoàn thiện A/C/R
+
+**Bàn giao Phase01 research đã hoàn thành thực thi,18 workstreams COMPLETE; human acceptance PENDING.** [Handover mới](completion/handover.md) giải thích completion và unknowns; [verification](completion/verification.json) ghi kiểm chứng scoped. Method vẫn experimental; Option C rộng hơn chưa triển khai. Không tự mở Phase02. Các phần bên dưới là snapshot trước đợt hoàn thiện.
+
+
 **Khuyến nghị hiện hành 04/12/2026:** bàn giao hồ sơ có review độc lập và method v0.2 để người dùng đánh giá. [Bàn giao](review-execution/handover.md) ghi 15 COMPLETE, 3 PARTIAL (A/C/R), 0 BLOCKED; Master chưa hoàn thành 100% và human acceptance vẫn PENDING. Q14 giữ như seeded flawed control, không final script đạt; bốn revisions có author recheck.
 
 Hướng Option C vẫn là đề xuất. Đã triển khai đúng phần genre-registration tối thiểu để chạy review; không triển khai broader integration hoặc active skill. Hai ngoại lệ baseline là Foundation/contracts; 1.018 file còn lại giữ nguyên. Config drift lịch sử vẫn chưa rõ nguyên nhân. [Verification](review-execution/final-verification.json) và [disposition](review-execution/disposition.md) là bằng chứng mới.

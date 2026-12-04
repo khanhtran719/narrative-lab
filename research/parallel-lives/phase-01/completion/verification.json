@@ -1,0 +1,241 @@
+{
+  "schema": "parallel-lives-completion-verification-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "actor": "coordinator self-verification; no independent review of this continuation",
+  "checked_head": "2f758d36d73512de1da0305c56aa355077156da2",
+  "mechanical_in_scope_status": "PASS",
+  "intake_preservation": {
+    "baseline": "bfac1af2bb2f30c43311e61172501b4080e9dd19",
+    "tracked_files": 1129,
+    "unchanged": 1120,
+    "authorized_current_changes": [
+      "docs/parallel-lives-phase-01-report.md",
+      "research/parallel-lives/phase-01/README.md",
+      "research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md",
+      "research/parallel-lives/phase-01/final-recommendation.md",
+      "research/parallel-lives/phase-01/market-and-audience-research.md",
+      "research/parallel-lives/phase-01/research-plan.md",
+      "research/parallel-lives/phase-01/research-state.json",
+      "research/parallel-lives/phase-01/source-register.md",
+      "research/parallel-lives/phase-01/verification.md"
+    ],
+    "historical_overlay_bodies_preserved": [
+      "docs/parallel-lives-phase-01-report.md",
+      "research/parallel-lives/phase-01/source-register.md",
+      "research/parallel-lives/phase-01/market-and-audience-research.md",
+      "research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md",
+      "research/parallel-lives/phase-01/final-recommendation.md",
+      "research/parallel-lives/phase-01/verification.md",
+      "research/parallel-lives/phase-01/research-plan.md"
+    ]
+  },
+  "original_baseline": {
+    "total": 1020,
+    "unchanged": 1018,
+    "historical_authorized_exceptions": [
+      "studio/contracts.md",
+      "studio/foundation.py"
+    ],
+    "new_runtime_changes": false
+  },
+  "frozen_samples": {
+    "count": 16,
+    "ids": [
+      "Q06",
+      "Q08",
+      "Q14",
+      "Q17",
+      "Q21",
+      "Q33",
+      "Q39",
+      "Q42",
+      "Q55",
+      "Q58",
+      "Q61",
+      "Q63",
+      "Q70",
+      "Q82",
+      "Q89",
+      "Q94"
+    ],
+    "paragraphs": 88
+  },
+  "raw_review_sha256": "cfbebf6dc2134986ed06f6a4d039cb3d8c70a45d1845d1024e5c427a129a9d9c",
+  "review_gates": {
+    "G1": "PENDING",
+    "G2": "PENDING",
+    "G3": "PENDING",
+    "G4": "PENDING",
+    "G5": "PENDING"
+  },
+  "verification_setup_correction": "Initial helper expected stored gates; actual schema computes them. Corrected helper to use existing read-only Foundation check. No project state changed.",
+  "source_provenance": {
+    "records": 15,
+    "ids": [
+      "P10",
+      "P13",
+      "P14",
+      "P28",
+      "P29",
+      "P30",
+      "P31",
+      "P32",
+      "P33",
+      "P34",
+      "VN02",
+      "VN03",
+      "VN05",
+      "VN06",
+      "DISC02"
+    ],
+    "cards": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C16",
+      "C17",
+      "C18",
+      "C19",
+      "C20",
+      "C21",
+      "C22"
+    ],
+    "new_reception_units": 3,
+    "new_editor_curated_discourse_units": 3,
+    "reception_total": 15,
+    "legacy_market_screened": 25,
+    "legacy_market_file_unchanged": true,
+    "oracle": "Source metadata/read-scope/locator audit against retrieved sections and authored synthesis; not independent empirical validation"
+  },
+  "resource_counters": {
+    "search_batches": 9,
+    "queries": 31,
+    "search_batch_limit": 16,
+    "remote_calls": 21,
+    "review_token_sum_only": 316329
+  },
+  "global_fingerprints": {
+    "global_AGENTS": {
+      "current_sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "original_sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "matches_original": true
+    },
+    "global_config": {
+      "current_sha256": "fbdacb4b8b193d82f9b27463f3a4dfaca4f94efb65a9dde09a4467133ad7816a",
+      "original_sha256": "c3bd59176d458c7848369533560a0d848d6205301086c0b33838828dbb5faf08",
+      "matches_original": false,
+      "matches_prior_continuation": true
+    }
+  },
+  "historical_exception": "Original global config equality remains false; cause unknown; no current drift relative to prior continuation hash",
+  "json": {
+    "count": 35,
+    "errors": []
+  },
+  "local_links": {
+    "checked": 269,
+    "errors": [],
+    "excluded_frozen_packet_instructions": [
+      "research/parallel-lives/phase-01/review-execution/live/packet/core-identity.md",
+      "research/parallel-lives/phase-01/review-execution/live/packet/editorial-standard.md",
+      "research/parallel-lives/phase-01/review-execution/live/packet/s3.md"
+    ]
+  },
+  "coverage": {
+    "workstreams": {
+      "COMPLETE": 18
+    },
+    "overall": "COMPLETE",
+    "human_acceptance": "PENDING",
+    "phase_02": "NOT AUTHORIZED"
+  },
+  "git_whitespace": [
+    {
+      "args": [
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "args": [
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": ""
+    }
+  ],
+  "scope": {
+    "paths": [
+      "docs/parallel-lives-phase-01-report.md",
+      "research/parallel-lives/phase-01/README.md",
+      "research/parallel-lives/phase-01/completion/handover.md",
+      "research/parallel-lives/phase-01/completion/intake.json",
+      "research/parallel-lives/phase-01/completion/market-closure.md",
+      "research/parallel-lives/phase-01/completion/psychology-closure.md",
+      "research/parallel-lives/phase-01/completion/resources.md",
+      "research/parallel-lives/phase-01/completion/retrieval-ledger.json",
+      "research/parallel-lives/phase-01/completion/scope.md",
+      "research/parallel-lives/phase-01/completion/source-register.json",
+      "research/parallel-lives/phase-01/completion/verification.json",
+      "research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md",
+      "research/parallel-lives/phase-01/final-recommendation.md",
+      "research/parallel-lives/phase-01/market-and-audience-research.md",
+      "research/parallel-lives/phase-01/research-plan.md",
+      "research/parallel-lives/phase-01/research-state.json",
+      "research/parallel-lives/phase-01/source-register.md",
+      "research/parallel-lives/phase-01/verification.md"
+    ],
+    "credential_pattern_hits": [],
+    "raw_source_files_committed": false
+  },
+  "historical_code_checks": {
+    "three_suite_tests": 90,
+    "focused_subset": 3,
+    "rerun": false,
+    "reason": "No runtime/test/receipt changes against intake; prior final verification preserved byte-for-byte"
+  },
+  "not_run": [
+    "Independent re-review of completion dossier or derivatives",
+    "Human acceptance",
+    "Full external-source factual audit or URL uptime",
+    "Long-form/cross-author or audience demand/retention validation",
+    "Reconstruction of missing historical telemetry/config drift cause"
+  ],
+  "artifact_sha256_excluding_this_receipt": {
+    "docs/parallel-lives-phase-01-report.md": "77121280f50c6b6fc4b3418ab3d2fafcef81f73c728fd11684d0b045149436ab",
+    "research/parallel-lives/phase-01/README.md": "ed488c0b1fa6ab13f046d5b0d4f29222725a0780097531b715ba4bf911798799",
+    "research/parallel-lives/phase-01/completion/handover.md": "08460ef5af13b6e6ca58314ff75aa7784d68e1ecdeb3a77ef2df0142a67ef1ac",
+    "research/parallel-lives/phase-01/completion/intake.json": "456cce74bec44c454d7b8d4f5a1c613b8a8aa60668c2aaa84970f957585c032c",
+    "research/parallel-lives/phase-01/completion/market-closure.md": "2e42e1b92040851aec2ad85d3931324b3cd6194a90146d70281e5cb3cb2d453d",
+    "research/parallel-lives/phase-01/completion/psychology-closure.md": "8a7325f0384a93d5bd30087c78e3522357e96a78b938a2aa12b487345d87f583",
+    "research/parallel-lives/phase-01/completion/resources.md": "645d8d0dbfd7ca8855808a8cc57b53e5ea7498fd8c2003238561c96bbe0a165d",
+    "research/parallel-lives/phase-01/completion/retrieval-ledger.json": "8a071aaf9d22183ee387aace6531f458e1e192b75b8cea117fc6d3ffb3fa7ab9",
+    "research/parallel-lives/phase-01/completion/scope.md": "0da1e12f31b2e5f3b994fd32c430845eed58657a4f96f27b75882e7224527553",
+    "research/parallel-lives/phase-01/completion/source-register.json": "fdc51d60f34e5c584ea403346403911f565652b594e7bdf1cd80e8164266b68f",
+    "research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md": "0cd80dee5def018941101e1e8cbfcd17bd1a50f80724dd9f7e8bbb9f0157b4cd",
+    "research/parallel-lives/phase-01/final-recommendation.md": "daaf37104f4f7da0937f7cdc6924dff5e4ff07e9b5f094a4f0e96b2da5b76e5b",
+    "research/parallel-lives/phase-01/market-and-audience-research.md": "8d0811af28e788cb83a32f3107d2e9be2d1f226b8f998e5db880cba1007a669a",
+    "research/parallel-lives/phase-01/research-plan.md": "aab7ee05dfd43889fd31d7ee418f63356c44eb8014568438730c34271c08df2c",
+    "research/parallel-lives/phase-01/research-state.json": "8c0d5995874ddb870a9ff569845280bb1363d7bc82b9cdc0eec7ec1ffb80ee52",
+    "research/parallel-lives/phase-01/source-register.md": "164aa7fde737f2d71360cfb430de99bbbeb56fdfc2554aab11fa8ba96f349217",
+    "research/parallel-lives/phase-01/verification.md": "81aa239da7811e0bf68eab596566e4168e80631caeea1c8e71059758a4f19e38"
+  },
+  "errors": []
+}

@@ -1,5 +1,10 @@
 # Quyết định, động cơ và quan hệ — ứng dụng sáng tác có giới hạn
 
+## Cập nhật hoàn thiện C — 04/12/2026
+
+**C COMPLETE ở phạm vi nghiên cứu ứng viên.** [Bằng chứng và coverage22 cards](completion/psychology-closure.md) bổ sung substantive risk, escalation, cooperation, achievement, efficacy và bounded choice. Mức abstract/lead và hạn chế Việt Nam giữ rõ; chưa validated narrative effect. Phần dưới giữ snapshot và22 cards cũ.
+
+
 ## Bổ sung nguồn có phạm vi đọc
 
 [P23–27](review-execution/research-addendum.md) bổ sung ambiguity, social comparison, self-efficacy, adult relationship strain và asymmetric information. Mỗi note ghi access/locator/counterexample; P24/P25 chưa full read. Các cơ chế và chuyển bối cảnh Việt còn gaps; C vẫn PARTIAL, không diagnosis hoặc causal rule cho nhân vật.

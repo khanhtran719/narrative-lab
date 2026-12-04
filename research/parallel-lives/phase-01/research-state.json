@@ -2,27 +2,30 @@
   "schema": "parallel-lives-research-checkpoint-v1",
   "not_foundation_state": true,
   "baseline": "d913019202fe7ad9ac887febc03453e55d531f2d",
-  "status": "PARTIAL",
+  "status": "COMPLETE",
   "human_acceptance": "PENDING",
   "phase_02": "NOT AUTHORIZED",
   "workstreams": {
     "A": {
       "name": "market",
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "artifacts": [
         "market-and-audience-research.md",
         "market-corpus.json",
         "supplement/audience-coding.md",
-        "review-execution/research-addendum.md"
+        "review-execution/research-addendum.md",
+        "completion/market-closure.md",
+        "completion/source-register.json"
       ],
       "remaining_questions": [
-        "Vietnamese actual-content/audience coverage remains limited; no overlap/retention/demand validation."
+        "No Vietnamese full-video/transcript upgrade, representative audience, demand/overlap/retention or established market gap."
       ],
-      "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "25 screened;19 admitted; M07 full transcript, M08 selected transcript;9 public comments self-coded; VN-A01 full blog and three selected comments (12 comment units total, not representative)",
+      "next_task": "Human review of completed bounded Phase01 dossier; no automatic Phase02.",
+      "completed_scope": "Four supplementary Vietnamese texts;15 reception units total (9 English/6 Vietnamese);3 editor-curated discourse units separate;8 market questions dispositioned",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below.",
+        "Completion assessment and retained limitations documented in completion/handover.md; not audience/capability validation."
       ]
     },
     "B": {
@@ -47,22 +50,25 @@
     },
     "C": {
       "name": "psychology",
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "artifacts": [
         "decision-psychology-and-behavioral-economics.md",
         "source-register.md",
         "supplement/psychology-evidence-update.md",
         "supplement/source-access-ledger.md",
-        "review-execution/research-addendum.md"
+        "review-execution/research-addendum.md",
+        "completion/psychology-closure.md",
+        "completion/source-register.json"
       ],
       "remaining_questions": [
-        "Risk perception, achievement motivation, escalation, peer cooperation and transfer to Vietnamese contexts remain incomplete; P24/P25 abstract/opening access does not close those gaps."
+        "Some sources remain abstract/opening or lead; no systematic review, adult Vietnamese causal validation, or narrative-effect validation."
       ],
-      "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "22 cards +counterfactual review, sunk-cost replication, VN adolescent study, personality meta-analysis and publisher abstract updates; P23–27 bounded primary-source additions with explicit access limits",
+      "next_task": "Human review of completed bounded Phase01 dossier; no automatic Phase02.",
+      "completed_scope": "22 cards mapped; substantive risk/escalation/cooperation/achievement/efficacy and bounded-choice source additions; corrected P13 author",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below.",
+        "Completion assessment and retained limitations documented in completion/handover.md; not audience/capability validation."
       ]
     },
     "D": {
@@ -295,7 +301,7 @@
     },
     "R": {
       "name": "resource-management",
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "artifacts": [
         "research-plan.md",
         "verification.md",
@@ -303,20 +309,24 @@
         "supplement/continuation-intake.json",
         "supplement/verification.json",
         "review-execution/live/execution-receipt.json",
-        "review-execution/final-verification.json"
+        "review-execution/final-verification.json",
+        "completion/resources.md",
+        "completion/retrieval-ledger.json",
+        "completion/verification.json"
       ],
       "remaining_questions": [
-        "Historical retrieval/token/cost total unavailable; original global config drift cause cannot be resolved from hashes alone."
+        "Historical totals/costs and config-drift cause remain UNAVAILABLE; §23 requires actual metrics when available, not reconstruction."
       ],
-      "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "Scoped final reconciliation, preserved historical receipts, actual one-review telemetry and explicit baseline exceptions; historical totals unavailable",
+      "next_task": "Human review of completed bounded Phase01 dossier; no automatic Phase02.",
+      "completed_scope": "Bounded continuation9/16 search batches,31 queries;21 remote calls; current preservation/provenance checks and honest telemetry reconciliation",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below.",
+        "Completion assessment and retained limitations documented in completion/handover.md; not audience/capability validation."
       ]
     }
   },
-  "handover": "REVIEW CONTINUATION DELIVERED;15 COMPLETE,3 PARTIAL (A/C/R),0 BLOCKED;human acceptance pending",
+  "handover": "PHASE01 RESEARCH EXECUTION COMPLETE;18 COMPLETE,0 PARTIAL,0 BLOCKED;human acceptance pending",
   "last_updated": "2026-12-04",
   "execution_limits": {
     "independent_reviewer_dispatches": 1,
@@ -335,7 +345,13 @@
       "reasoning_output_tokens": 0
     },
     "review_model_actual": "UNAVAILABLE",
-    "review_execution_id": "01a23f68-1498-7743-9aee-b3d8c1f44d8b"
+    "review_execution_id": "01a23f68-1498-7743-9aee-b3d8c1f44d8b",
+    "completion_search_batch_limit": 16,
+    "completion_search_batches": 9,
+    "completion_search_queries": 31,
+    "completion_remote_calls": 21,
+    "completion_reviewer_dispatches": 0,
+    "completion_tokens": "UNAVAILABLE"
   },
   "verification_exception": "Original global_config fingerprint drift remains unexplained; current fingerprint matches continuation intake. No global configuration write or restoration performed.",
   "continuation_baseline": "640cddb",
@@ -343,5 +359,7 @@
   "baseline_exceptions": {
     "studio/foundation.py": "Minimal explicit genre registration; commit4d2c523",
     "studio/contracts.md": "Scoped appended genre contract; commit4d2c523"
-  }
+  },
+  "completion_baseline": "bfac1af2bb2f30c43311e61172501b4080e9dd19",
+  "completion_handover": "completion/handover.md"
 }
