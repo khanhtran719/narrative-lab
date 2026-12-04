@@ -1,0 +1,12 @@
+{
+  "artifact_id": "final",
+  "snapshot": {
+    "version": 1,
+    "sha256": "1c21347fb4064422c8da411a1669b4a5c294896f9e5dab8745572b1d26803f8f"
+  },
+  "path": "final-script.md",
+  "author": "author",
+  "independent_review_scope": "draft v1 only",
+  "current_recheck": "author S4",
+  "human_acceptance": "PENDING"
+}

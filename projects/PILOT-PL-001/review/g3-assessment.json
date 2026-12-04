@@ -1,0 +1,51 @@
+{
+  "full_read": true,
+  "strengths": [
+    "Nhánh quản lý phát triển qua thay đổi lịch, quyền trả lời, giao việc và giới hạn nguồn lực. Nhân viên có quyền yêu cầu hoặc rời đi; Hưng không toàn quyền.",
+    "Nhánh chuyên môn có phát triển liên tục từ giữ bằng chứng đến chia sẻ cách nghĩ và dành quyền thực hành cho người khác; ambition cá nhân vẫn hiện diện.",
+    "Nội tâm giữ cả niềm vui, tiếc nuối và tự ái; đời riêng có chi phí nhỏ nhưng hữu hình. Hai kết không xóa ham muốn được công nhận hoặc quyết định người thắng."
+  ],
+  "findings": [
+    {
+      "id": "PL22-S3-01-F01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft v1, C06 ‘Trong một ca có triệu chứng chập chờn’ và ‘cách so hai lượt ghi’; C07 ‘Câu trả lời nằm ở một lượt thử anh đã bỏ khỏi tập’",
+      "summary": "Một số điểm ngoặt chuyên môn được kể bằng nội dung quá khái quát.",
+      "problem": "Ở C06 không rõ quan sát hoặc quan hệ nào Thuận hiểu mà Hưng chưa theo kịp; ở C07 không rõ lượt thử bị bỏ đã làm thay đổi hướng kiểm ra sao. Cách lược bỏ này lặp lại ở những chỗ cần cảm nhận sự khác biệt về năng lực.",
+      "impact": "Phần chẩn đoán khó hiện hình hơn phần điều phối; người đọc nhận ra Hưng đang học hoặc giải thích chưa đủ, nhưng ít được thấy nội dung nghề tạo ra thay đổi ấy.",
+      "change": "Bổ sung ngắn một mắt xích quan sát–đổi hướng–đổi kế hoạch trong một ca giữa truyện, rồi làm rõ đúng một điều Hưng cần học ở C06. Không cần thêm bài giảng, nhiều thuật ngữ, kết luận chắc bệnh hoặc giải ca cuối.",
+      "verification_criterion": "Đọc lại các đoạn sửa có thể chỉ ra điều quan sát được, vì sao nó ảnh hưởng hướng kiểm và quyết định tiếp theo. Chi tiết mới giữ đúng quyền biết và mức chưa chắc chắn; kiểm tính đúng nghề bằng nguồn phù hợp thuộc bước riêng.",
+      "limitations": "C03 đã có triệu chứng không khởi động gián đoạn; C05 có điều kiện nóng/nguội; chờ phụ tùng, hồ sơ, lịch và phạm vi kiểm đều có chức năng. Finding không kết luận nghề là trang trí hoặc thông tin kỹ thuật đang sai.",
+      "disposition": "Đề nghị chỉnh cục bộ; không yêu cầu đổi cấu trúc hoặc mở rộng phạm vi truyện."
+    },
+    {
+      "id": "PL22-S3-01-F02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft v1, C03 đoạn ‘Tú nhận việc sau anh.’",
+      "summary": "‘Nhận việc’ có tham chiếu mơ hồ ngay sau khi giới thiệu tuyến từ chối quản lý.",
+      "problem": "Câu có thể chỉ việc Tú gia nhập gara muộn hơn Hưng, nhưng ngữ cảnh vừa nói chức quản lý cũng cho phép hiểu Tú nhận chức sau Hưng.",
+      "impact": "Tạo một vấp cục bộ về lịch sử vai trò, nhất là khi nghe và không quay lại câu trước.",
+      "change": "Nêu rõ đây là mốc vào gara hay mốc nhận chức sau khi Hưng từ chối, theo ý định của tác giả.",
+      "verification_criterion": "C03 phân biệt rõ thâm niên làm việc với thứ tự nhận chức; vẫn nhất quán Hưng giữ chuyên môn và Tú quản lý ở các chương tiếp theo.",
+      "limitations": "Câu mở chương đã xác nhận Hưng từ chối quản lý và phần sau duy trì tuyến đó. Đây là mơ hồ câu chữ, không phải một lỗi ontology đã được xác lập.",
+      "disposition": "Đề nghị sửa một cụm từ và rà lại đoạn C03 liên quan."
+    }
+  ],
+  "disposition": "COMPLETE — hoàn tất whole-script review v1. Đề nghị một lượt chỉnh cục bộ F01–F02, giữ cấu trúc và các strengths đã nêu. Không xác lập Critical hoặc material HOLD trong phạm vi văn bản. Không cấp gate, publication approval hoặc human acceptance; kiểm nguồn và đọc/nghe thực tế NOT RUN.",
+  "execution_receipt": {
+    "editorial-execution": {
+      "version": 1,
+      "sha256": "33d14b1d2f934eb7ba5b0a95e22b57ce684924373b2857cc1174aed1542aba00"
+    }
+  }
+}

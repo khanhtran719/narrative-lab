@@ -1,0 +1,35 @@
+{
+  "details": {
+    "rechecks": "Author recheck final C03/C06/C07/C09 plus dependent branches, whole chronology, unchanged strengths; no independent final rereview",
+    "claims": "CL01–CL11, S01–S08 scoped source mechanisms, A01–A08 simulation; CF01–08 triage in final-integrity.md",
+    "limits": "No measured reading/audience/retention/practitioner/legal compliance. Financial arithmetic N/A; duration estimator only. Final handover not human acceptance."
+  },
+  "targets": {
+    "final": {
+      "version": 1,
+      "sha256": "1c21347fb4064422c8da411a1669b4a5c294896f9e5dab8745572b1d26803f8f"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "3dbc88b443f9f8314ba13e8bf1d443df3b88b738834e7fe579dea4a17c05ca70"
+    },
+    "claims": {
+      "version": 1,
+      "sha256": "8bc6704e93da6ba69f46a0ccb2d22c787a8ec7dc447985a1e2a86114936144d2"
+    },
+    "integrity": {
+      "version": 1,
+      "sha256": "22637550a96c5c12f7a008be894b0ec578720730fdf454347943f8cacd2ace15"
+    },
+    "revision-log": {
+      "version": 1,
+      "sha256": "307ba01f6f510276aa31286d56710dd244af25282f9c51688e57519db4d71c54"
+    },
+    "duration": {
+      "version": 1,
+      "sha256": "9ca3c0d94665bd36a19b358f1d3158375c1be2d399a2cb35c63dd56844d1439a"
+    }
+  },
+  "actor": "author",
+  "review_type": "self-recheck"
+}

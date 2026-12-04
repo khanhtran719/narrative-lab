@@ -1,0 +1,31 @@
+{
+  "task_id": "PL22-S3-01",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "12cc6922195ac6229ac05bdde89b625ba4c18373487c005c077110d6e52dd864"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "ea54bf7567107ff9f5106bfac4f8feccc2eefa29ee7d6fa819cf3f89daee757a"
+    },
+    "review-brief": {
+      "version": 1,
+      "sha256": "ae961ac28db0dd33eb3414acaca8fd6b717976da1b3771edb790c95e3bbb1a22"
+    },
+    "review-packet": {
+      "version": 1,
+      "sha256": "b6b8eef57132d5d543b757c260da9fd395e9a8e388b65aa93da0896ac7da5462"
+    }
+  },
+  "outputs": {
+    "editorial-raw": {
+      "version": 1,
+      "sha256": "90e7bec3303a977d6e18b798ee8617835a7323c5ada7459af2007d462f654f03"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author/coordinator",
+  "method": "Read whole raw report; supplied hash equals frozen v1; findings quote real C03/C06/C07; all11 chapters discussed or explicitly included; actual fresh CLI receipt and intact packet; complete review scope, not text approval"
+}

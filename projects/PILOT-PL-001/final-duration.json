@@ -1,0 +1,30 @@
+{
+  "artifact": "final-script.md",
+  "sha256": "1c21347fb4064422c8da411a1669b4a5c294896f9e5dab8745572b1d26803f8f",
+  "method": "Whitespace narration units excluding titles/framing; estimator fixed before drafting",
+  "units": 6188,
+  "chapters": {
+    "1. Người được gọi": 639,
+    "2. Cuộc đời nhận quản lý": 517,
+    "3. Cuộc đời giữ chuyên môn": 532,
+    "4. Một ngày không ai phải chờ Hưng": 531,
+    "5. Những dòng không còn bị gạch": 587,
+    "6. Người giỏi có thể đi": 664,
+    "7. Buổi đứng trước những người thợ khác": 637,
+    "8. Khoang làm việc mới": 503,
+    "9. Tên mình trên phiếu chuyển": 582,
+    "10. Người khách chờ ở quầy": 490,
+    "11. Ca chưa có lời giải": 506
+  },
+  "central_units_per_minute": 195,
+  "sensitivity_units_per_minute": [
+    180,
+    210
+  ],
+  "minutes_central": 31.73,
+  "minutes_range": [
+    29.47,
+    34.38
+  ],
+  "measured_reading": false
+}

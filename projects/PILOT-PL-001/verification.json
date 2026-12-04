@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-04",
+  "actor": "author/coordinator",
+  "type": "Mechanical verification plus scoped author manual audit; not independent literary or practitioner verification",
+  "baseline": "e392f5bf72644c5610e1b8137855569cd3b87a6b",
+  "head_before_handover_commit": "0a3526bcf375ff70cc25ae86fe78b6ff03716837",
+  "final_sha256": "1c21347fb4064422c8da411a1669b4a5c294896f9e5dab8745572b1d26803f8f",
+  "checks": [
+    {
+      "check": "Foundation schema/files/contracts",
+      "status": "PASS",
+      "detail": "All registered current and historical snapshots consistent"
+    },
+    {
+      "check": "G1–G4 / human boundary",
+      "status": "PASS",
+      "detail": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    {
+      "check": "Preserved protected baseline",
+      "status": "PASS",
+      "detail": {
+        "count": 1223,
+        "changed": []
+      }
+    },
+    {
+      "check": "Preserved global fingerprints",
+      "status": "PASS",
+      "detail": {
+        "count": 2,
+        "changed": []
+      }
+    },
+    {
+      "check": "Authorized write scope",
+      "status": "PASS",
+      "detail": {
+        "changed_outside": [],
+        "distinct_changed_paths": 32
+      }
+    },
+    {
+      "check": "JSON parse",
+      "status": "PASS",
+      "detail": {
+        "files": 19,
+        "errors": []
+      }
+    },
+    {
+      "check": "Relative document links",
+      "status": "PASS",
+      "detail": {
+        "links": 50,
+        "broken": [],
+        "scope": "All authored markdown and raw review; packet not independently rendered"
+      }
+    },
+    {
+      "check": "Draft and independent execution binding",
+      "status": "PASS",
+      "detail": {
+        "draft_hash": "ea54bf7567107ff9f5106bfac4f8feccc2eefa29ee7d6fa819cf3f89daee757a",
+        "execution_id": "01a23ffa-4f51-7240-8525-dbc0982b09c1",
+        "elapsed_seconds": 363.645
+      }
+    },
+    {
+      "check": "Exact revision reproduction",
+      "status": "PASS",
+      "detail": "Diff bytes represented as JSON lines; old draft unchanged"
+    },
+    {
+      "check": "Duration independent line-count oracle",
+      "status": "PASS",
+      "detail": {
+        "units": 6188,
+        "chapters": 11,
+        "range_minutes": [
+          29.47,
+          34.38
+        ],
+        "measured": false
+      }
+    },
+    {
+      "check": "Material findings and budget",
+      "status": "PASS",
+      "detail": {
+        "open_material": [],
+        "findings": [
+          [
+            "PL22-S3-01-F01",
+            "Minor",
+            "resolved"
+          ],
+          [
+            "PL22-S3-01-F02",
+            "Minor",
+            "resolved"
+          ]
+        ],
+        "reserved": 450,
+        "limit": 1800
+      }
+    },
+    {
+      "check": "Portable project files",
+      "status": "PASS",
+      "detail": {
+        "symlinks": []
+      }
+    },
+    {
+      "check": "Whitespace tracked and new prose",
+      "status": "PASS",
+      "detail": {
+        "files_with_trailing_whitespace": [],
+        "git_diff_check": "Rechecked before staging/commit separately"
+      }
+    }
+  ],
+  "manual_scope_pointer": "final-integrity.md; claim-and-chronology.md; revision-log.md",
+  "not_run": [
+    "Measured read/listening",
+    "Audience/retention",
+    "Vietnamese practitioner review",
+    "Legal compliance",
+    "Runtime regression suite: no runtime implementation change"
+  ],
+  "overall": "PASS",
+  "recheck": {
+    "initial_receipt": "verification-initial.json",
+    "observed_failure": "README linked to verification.json before first receipt write",
+    "correction": "Receipt now exists; retained original failure; reran all local links and JSON validation/scope/whitespace for new receipt files; unchanged content checks retained",
+    "final_hash_unchanged": true
+  }
+}
