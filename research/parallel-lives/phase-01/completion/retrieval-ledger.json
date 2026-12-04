@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "window": "A/C/R continuation from bfac1af; not historical total",
+  "search_batch_limit": 16,
+  "search_batches": 9,
+  "query_count": 31,
+  "calls": [
+    {
+      "sequence": 1,
+      "type": "search",
+      "queries": [
+        "site.hieu.tv \"chuyển\" \"nghề\"",
+        "site.vietcetera.com/vn \"Have A Sip\" \"lựa chọn\" \"bỏ\"",
+        "risk perception affect heuristic Slovic Finucane Peters MacGregor 2004 pdf",
+        "escalation of commitment meta analysis Sleesman Conlon McNamara Miles 2012 pdf"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 2,
+      "type": "search",
+      "queries": [
+        "site.hieu.tv chọn công việc",
+        "site.vietcetera.com/vn \"Have A Sip\" \"chuyển nghề\"",
+        "site.spiderum.com \"làm thuê\" \"làm chủ\""
+      ],
+      "status": "tool returned; orchestration omitted output; not used as evidence"
+    },
+    {
+      "sequence": 3,
+      "type": "search",
+      "queries": [
+        "site.hieu.tv \"sự nghiệp\"",
+        "site.vietcetera.com/vn \"Have A Sip\" \"Nguyễn Bá Cảnh Sơn\"",
+        "site.reddit.com/r/voz \"chuyển nghề\""
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 4,
+      "type": "search",
+      "queries": [
+        {
+          "q": "\"Những bước ngoặt\" \"công việc\"",
+          "domains": [
+            "ngochieu.com"
+          ]
+        },
+        {
+          "q": "\"chuyển ngành\" \"bài học\"",
+          "domains": [
+            "thepresentwriter.com"
+          ]
+        },
+        {
+          "q": "\"làm thuê\" \"làm chủ\" lựa chọn",
+          "domains": [
+            "spiderum.com"
+          ]
+        }
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 5,
+      "type": "open",
+      "targets": [
+        "ngochieu.com (login)",
+        "The Present Writer mini8",
+        "YouTube M03 (inaccessible)",
+        "Slovic PDF",
+        "Sleesman PDF"
+      ],
+      "status": "returned; prior log not persisted"
+    },
+    {
+      "sequence": 6,
+      "type": "search",
+      "queries": [
+        {
+          "q": "achievement goals meta analysis performance approach mastery avoidance Senko Hulleman Harackiewicz 2011 pdf"
+        },
+        {
+          "q": "Balliet 2010 communication cooperation social dilemmas meta analysis pdf"
+        },
+        {
+          "q": "Vietnam adults career self efficacy family expectations study career choice open access"
+        },
+        {
+          "q": "\"5 bài học\" \"chuyển ngành\" \"The Present Writer\""
+        }
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 7,
+      "type": "open",
+      "targets": [
+        "PMC3974764",
+        "PMC11153200 (challenge)",
+        "Springer achievement2021",
+        "Balliet author PDF",
+        "Spiderum please profile (inaccessible)",
+        "VOZ1192532 page5"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 8,
+      "type": "search",
+      "queries": [
+        {
+          "q": "\"Self-efficacy\" \"1977\" \"pdf\" Bandura Stanford"
+        },
+        {
+          "q": "\"A Theory of Social Comparison\" Gerber Wheeler Suls \"pdf\" meta analysis"
+        },
+        {
+          "q": "\"An Overview of the Schwartz Theory of Basic Values\" pdf"
+        },
+        {
+          "q": "\"Time Discounting and Time Preference\" Frederick pdf cmu"
+        }
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 9,
+      "type": "http_fetch_bundle",
+      "targets": [
+        "P28",
+        "P13v2",
+        "P29",
+        "P30",
+        "P31",
+        "P11v2",
+        "VN02",
+        "DISC01"
+      ],
+      "status": "completed: six files fetched; VN02 HTTP406 and DISC01 HTTP403; P31 challenge HTML, P11 image-only PDF"
+    },
+    {
+      "sequence": 10,
+      "type": "open",
+      "targets": [
+        "Spiderum bất định VN03",
+        "SuSanA Bandura download index",
+        "Schwartz values DOI landing"
+      ],
+      "status": "returned; restored from handoff"
+    },
+    {
+      "sequence": 11,
+      "type": "open",
+      "targets": [
+        "VN02 continuation",
+        "DISC01 continuation (error)",
+        "P31 methods/results"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 12,
+      "type": "search",
+      "queries": [
+        "site.spiderum.com/bai-dang \"Làm thuê có giàu được không\"",
+        "site.hieutv.com \"nghề\" \"bước ngoặt\"",
+        "site.thepresentwriter.com \"chuyển ngành\" \"5\""
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 13,
+      "type": "open",
+      "targets": [
+        "LinkedIn Làm thuê có giàu (inaccessible)",
+        "VN02 ending/comments",
+        "P31 discussion"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 14,
+      "type": "search",
+      "queries": [
+        {
+          "q": "\"Làm thuê có giàu được không?\" site:spiderum.com/bai-dang/"
+        },
+        {
+          "q": "Herbert Simon 1955 behavioral model rational choice pdf cmu"
+        },
+        {
+          "q": "Moore Healy 2008 trouble overconfidence pdf"
+        },
+        {
+          "q": "Vietnam career choice self efficacy family 2024 e31808"
+        }
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 15,
+      "type": "search",
+      "queries": [
+        {
+          "q": "site.vnexpress.net \"làm thuê\" \"làm chủ\" \"bạn\" \"Góc nhìn\""
+        },
+        {
+          "q": "site.spiderum.com/bai-dang \"lựa chọn\" \"sự nghiệp\" \"bạn\""
+        },
+        {
+          "q": "site.vietcetera.com/vn \"nghỉ việc\" \"Have A Sip\""
+        }
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 16,
+      "type": "open_and_click",
+      "targets": [
+        "VN04 kỹ thuật/quản lý",
+        "VN05 phần mềm",
+        "DISC02 VnExpress",
+        "P32 VN career publisher",
+        "P33 Simon1956",
+        "P10 author PDF",
+        "P14 full PDF",
+        "P34 values PDF"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 17,
+      "type": "open",
+      "targets": [
+        "P33 theory opening",
+        "P14 expectancy distinctions",
+        "VN02 missing middle",
+        "P31 limitations"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 18,
+      "type": "open",
+      "targets": [
+        "VN03 recheck inaccessible",
+        "P33 conclusion",
+        "P14 expectancy and sources"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 19,
+      "type": "open",
+      "targets": [
+        "P32 PubMed abstract",
+        "P34 values abstract"
+      ],
+      "status": "returned"
+    },
+    {
+      "sequence": 20,
+      "type": "click",
+      "targets": [
+        "P32 EuropePMC alternate"
+      ],
+      "status": "inaccessible"
+    },
+    {
+      "sequence": 21,
+      "type": "open",
+      "targets": [
+        "VN06 author-hosted Làm thuê hay làm chủ"
+      ],
+      "status": "returned"
+    }
+  ],
+  "limitations": [
+    "One search returned but its output was omitted by orchestration and was not evidence.",
+    "Calls count remote operations, not local reads or shell/tool overhead.",
+    "Historical retrieval/token/cost totals remain unavailable; no budget reset.",
+    "Source rendering sometimes truncated; only specified read sections are evidence."
+  ],
+  "remote_calls": 21,
+  "http_fetch_results": [
+    {
+      "id": "P28",
+      "url": "https://web.iitd.ac.in/~arunku/files/CEL899_Y13/Risk%20Analysis_Slovic.pdf",
+      "final_url": "https://web.iitd.ac.in/~arunku/files/CEL899_Y13/Risk%20Analysis_Slovic.pdf",
+      "status": "FETCHED_NOT_READ",
+      "bytes": 676477,
+      "sha256": "bc1a89fa88616359e25d8d8de3d450128ed821b5148ddfc46e4694ace466d495",
+      "type": "application/pdf"
+    },
+    {
+      "id": "P13v2",
+      "url": "https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/2012-sleesman.pdf",
+      "final_url": "https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/2012-sleesman.pdf",
+      "status": "FETCHED_NOT_READ",
+      "bytes": 149130,
+      "sha256": "411f0e3da2ae5f0b001ed0451edf042855f7bfeb7c44b1a5b59e8096984e8616",
+      "type": "application/pdf"
+    },
+    {
+      "id": "P29",
+      "url": "https://amsterdamcooperationlab.com/wp-content/uploads/2015/11/balliet-communication_meta_analysis.pdf",
+      "final_url": "https://amsterdamcooperationlab.com/wp-content/uploads/2015/11/balliet-communication_meta_analysis.pdf",
+      "status": "FETCHED_NOT_READ",
+      "bytes": 198442,
+      "sha256": "3e64e48d5364e18837b69ed7f3840825400697b403a864896190f20f1f72ed69",
+      "type": "application/pdf"
+    },
+    {
+      "id": "P30",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3974764/",
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3974764/",
+      "status": "FETCHED_NOT_READ",
+      "bytes": 319585,
+      "sha256": "7ace9f11ecef52323edf433e70cebfb7db0f26fb2eb33564e7ef650a9b52573f",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "id": "P31",
+      "url": "https://link.springer.com/article/10.1007/s11218-021-09606-1",
+      "final_url": "https://link.springer.com/article/10.1007/s11218-021-09606-1",
+      "status": "FETCHED_NOT_READ",
+      "bytes": 3038,
+      "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "id": "P11v2",
+      "url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/TimeDiscounting.pdf",
+      "final_url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/TimeDiscounting.pdf",
+      "status": "FETCHED_NOT_READ",
+      "bytes": 7357833,
+      "sha256": "2b8058cd56fe8d51db5eaad0c4369129b67142f717a3504169dffade09f8fa99",
+      "type": "application/pdf"
+    },
+    {
+      "id": "VN02",
+      "url": "https://thepresentwriter.com/mini-post-8-huong-noi-bat-an-bai-hoc-lon-nhat-nam-2017/",
+      "status": "ERROR",
+      "error": "HTTP Error 406: Not Acceptable"
+    },
+    {
+      "id": "DISC01",
+      "url": "https://voz.vn/t/tam-su-co-bac-nao-muon-doi-nganh-doi-viec-o-tuoi-30-khong.1192532/page-5",
+      "status": "ERROR",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "http_note": "Transport outcomes only; FETCHED_NOT_READ is the state at download. Actual subsequent reading is recorded per source in source-register.json."
+}
