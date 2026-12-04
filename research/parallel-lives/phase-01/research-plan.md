@@ -1,5 +1,11 @@
 # Hai Ngã Rẽ — kế hoạch Phase 01
 
+## Checkpoint sau thực thi review
+
+[Review receipt](review-execution/live/execution-receipt.json) ghi một attempt thật 412,205 giây, reservation 450/1.800 giây giữ nguyên; không retry. [State hiện hành](research-state.json): 15 COMPLETE, 3 PARTIAL, 0 BLOCKED. Kế hoạch và counter cũ dưới đây là lịch sử; tổng token/retrieval/chi phí cũ không phục dựng từ lượt mới. Minimal runtime fix có receipt riêng; không tự mở Phase 02.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 Ngày 04/12/2026, Asia/Saigon. Baseline thực đọc: `d913019202fe7ad9ac887febc03453e55d531f2d`, branch ban đầu `main`, clean. Branch thực hiện `codex/parallel-lives-phase-01`. Đây là Creative R&D được yêu cầu riêng, không phải Phase 05 engineering hoặc một flagship mới.
 
 ## Câu hỏi và quyết định ban đầu

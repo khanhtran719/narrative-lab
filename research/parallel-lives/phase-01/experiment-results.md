@@ -1,5 +1,11 @@
 # Kết quả probes — sáu experiment, 16 frozen samples
 
+## Review độc lập sau frozen self-evaluation
+
+M hiện COMPLETE; [raw verdict](review-execution/live/raw-review.md), [disposition](review-execution/disposition.md) và [revisions](review-execution/revision-manifest.json) lưu riêng. Self-evaluation bên dưới giữ nguyên, không chấm lại hoặc sửa frozen data. Reviewer không xác lập lỗi chronology ở Q63, thấy comparative meaning ở G6 và hội tụ có căn cứ ở Q70. F02 chỉ là mơ hồ P01/P03 của bốn G6 originals; derivatives có author recheck. Mọi “M BLOCKED/không người đọc độc lập” dưới đây là lịch sử trước dispatch.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 **L COMPLETE về actual writing + comparative self-evaluation; M BLOCKED về independent validation.** Tác giả/coordinator duy nhất tự đánh giá một lượt, đọc văn bản khi tạo và đọc lại các đoạn biến đổi; các khối lặp được kiểm byte. Không có người đọc độc lập, audience study, effect size, total score hoặc tuyên bố method thắng. Đây là controlled writing probes, không randomized experiment. Negative control004 có lỗi cố ý nên không thể nhận toàn bộ sample set là script đạt chất lượng phát hành.
 
 [Protocol](experiments/protocol.md) được lưu trước samples, có prewriting clarification về quỹ bù vốn; [freeze](experiments/freeze.json) khóa16 bản, tổng7.411 whitespace units ở body, mỗi bản376–585. Đơn vị là split() tiếng Việt, không word-count ngôn ngữ học hoặc thời lượng nghe. [Mapping](experiments/coordinator-mapping.json) chỉ cho coordinator; reviewer packet chỉ gồm samples, brief và freeze. Không sửa frozen originals để nâng kết luận.

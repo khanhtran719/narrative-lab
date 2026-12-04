@@ -44,3 +44,7 @@ M08: đọc một số cụm transcript trên PBS Wisconsin; chưa xem toàn doc
 ## Điều đã được xử lý và điều còn thiếu
 
 Đã có actual public-comment coding và một explainer đọc hết transcript, nên mệnh đề cũ “chưa có comments coding” hết hiệu lực. A vẫn PARTIAL ở bằng chứng nội dung/phản hồi tiếng Việt: sáu pointers Việt chưa cung cấp đủ full-content/audience access. Chưa đo audience overlap, nhu cầu long-form25–35phút, willingness-to-watch hoặc retention. Hai thread tiếng Anh không lấp các khoảng trống đó. Không lập kế hoạch tuyển người hoặc phát hành nội dung trong phase này.
+
+## Bổ sung ba comment units tiếng Việt
+
+[VN-A01/AUD03](../review-execution/research-addendum.md) ghi ba comments mới có locator và hạn chế. Tổng hai đợt là 9 + 3 = 12 selected units; khác nền tảng/cộng đồng, không gộp thành tỉ lệ đại diện hoặc retention.

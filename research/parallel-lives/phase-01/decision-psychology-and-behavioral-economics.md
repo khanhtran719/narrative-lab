@@ -1,5 +1,11 @@
 # Quyết định, động cơ và quan hệ — ứng dụng sáng tác có giới hạn
 
+## Bổ sung nguồn có phạm vi đọc
+
+[P23–27](review-execution/research-addendum.md) bổ sung ambiguity, social comparison, self-efficacy, adult relationship strain và asymmetric information. Mỗi note ghi access/locator/counterexample; P24/P25 chưa full read. Các cơ chế và chuyển bối cảnh Việt còn gaps; C vẫn PARTIAL, không diagnosis hoặc causal rule cho nhân vật.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 C PARTIAL về độ sâu literature; xem [cập nhật bằng chứng](supplement/psychology-evidence-update.md) cho counterfactual, sunk-cost replication, family obligations Việt Nam, personality meta-analysis và time preference. Các card dưới giữ thiết kế ban đầu; cập nhật evidence không đồng nghĩa đã thử lại scene.
 
 Ở lần đọc ban đầu, phương pháp chuyển hóa dưới đây là HYPOTHESIS. [Source register](source-register.md) là nơi giữ URL/access/locator. Chỉ P01–04/P06–09 có abstract hoặc excerpt được đọc trực tiếp đủ cho kết luận hẹp; P05/P10–18 phần lớn là lead/metadata/indexed fragment. Không gọi toàn danh mục là academic consensus. Không dùng nhãn tâm lý để chẩn đoán nhân vật hay giải thích một hành vi duy nhất.

@@ -34,3 +34,7 @@ Không nâng card chỉ vì file PDF đã tải thành công. Không dùng PMC I
 ## Thay đổi cụ thể đối với method v0.1
 
 Giữ tám bước hiện có; bổ sung ba câu hỏi ở note tác giả: “Khả năng này là nhân vật tưởng tượng hay điều người kể biết?”, “Ràng buộc nào đủ giải thích hành động mà không cần gán bias?”, “Hành vi nào còn giữ nguyên sau khi vai trò thay đổi?”. Đây là HYPOTHESIS mới, chưa có frozen writing probe cho các sửa đổi đó. Không chấm lại16 samples hoặc tuyên chúng đã kiểm method bổ sung.
+
+## Bổ sung sau review
+
+[P23–27](../review-execution/research-addendum.md) bổ sung bounded sources cho các gaps đã ghi ở đây. Coverage matrix trên là snapshot trước bổ sung; C vẫn PARTIAL vì độ sâu và khả năng chuyển bối cảnh chưa đủ.

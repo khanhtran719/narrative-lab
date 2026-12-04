@@ -1,5 +1,11 @@
 # Failure modes — xác lập trong text khác với nguy cơ dự đoán
 
+## Giới hạn findings sau review
+
+[Disposition D01–D03](review-execution/disposition.md#đối-chiếu-với-kết-luận-tác-giả) thu hẹp PL-F20: antecedent đến sau là quan sát về order, chưa xác lập lỗi chronology hoặc người nghe nhầm. Reviewer đọc Q63 nhất quán. PL-F29 chỉ mô tả baseline trước genre fix `4d2c523`. F01 fairness ở Q14 được reviewer xác lập; F02 là ambiguity ở bốn G6 originals, đã polish trên derivatives. Không hồi tố thay candidate IDs hoặc xóa bất đồng.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 [Results](experiment-results.md) giữ đầy đủ controls/counterexamples. “Confirmed” dưới đây nghĩa là feature/lỗi có locator trong artifact hoặc phép tính có oracle; không nghĩa prevalence hay audience harm đã đo.
 
 ## Candidate registry giữ nguyên nghĩa của master request

@@ -1,5 +1,11 @@
 # Parallel Lives Narrative Method v0.1 — Experimental
 
+## Bản tiếp nối sau review
+
+[Method v0.2](review-execution/method-v0.2.md) cập nhật sau một review độc lập, gồm sáu evidence deltas và counterevidence. V0.1 bên dưới giữ nguyên như lịch sử; v0.2 chưa là skill hoặc validated capability.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 **Một phương pháp ứng viên để viết và kiểm hai tuyến như một tác phẩm.** Sáu writing probes hỗ trợ việc thực hiện một số thao tác trên micro text, chưa xác nhận hiệu quả người đọc, long form hoặc admission skill. [Evidence map](evidence-to-method-map.md) giữ mức chứng cứ và phản ví dụ; [results](experiment-results.md) giữ actual comparisons. Không dùng trình tự dưới đây làm15 chương truyện.
 
 ## Khi dùng và khi không

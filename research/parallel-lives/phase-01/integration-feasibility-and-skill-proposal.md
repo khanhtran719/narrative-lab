@@ -1,5 +1,11 @@
 # Integration feasibility — ưu tiên extension bằng references, chưa tạo skill
 
+## Trạng thái tích hợp sau gỡ chặn
+
+Commit `4d2c523` đã bổ sung genre `parallel-lives` tường minh để đăng ký/start/reserve review trung thực; xem [scope và tests](review-execution/plan.md). Defaults cũ, schema/gate/lifecycle không đổi. Do đó câu “native genre unsupported” dưới đây chỉ đúng tại baseline `d913019`. Option C rộng hơn vẫn là proposal; chưa active skill, global config hoặc production admission. [Handover](review-execution/handover.md).
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 **Recommendation: Option C ở bước thử tiếp theo nếu người dùng cho phép; hiện giữ method trong R&D và dùng brief thủ công.** S2 hiện có những năng lực nền phù hợp nhưng chưa được chứng minh đủ cho một tác phẩm Parallel Lives dài. Chưa cần specialized active skill, chưa cần thay foundation để hoàn thành research này. Native routing cho genre mới là một quyết định engineering riêng nếu tương lai thực sự cần.
 
 ## Evidence kiến trúc đã đọc

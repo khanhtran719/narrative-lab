@@ -1,5 +1,19 @@
 # Hai Ngã Rẽ — báo cáo Phase 01
 
+**Cập nhật sau review ngày 04/12/2026: đã hoàn tất review độc lập, đối soát và một vòng sửa có mục tiêu. Master vẫn PARTIAL: 15 COMPLETE, 3 PARTIAL (A/C/R), 0 BLOCKED; human acceptance PENDING.** [Bàn giao hiện hành](../research/parallel-lives/phase-01/review-execution/handover.md) và [state](../research/parallel-lives/phase-01/research-state.json) là nguồn trạng thái mới. Các mục 1–27 bên dưới giữ snapshot trước review; các số 0/BLOCKED hoặc “không đổi Foundation” trong snapshot không còn mô tả hiện tại.
+
+Một reviewer AI độc lập đã đọc 16 frozen samples/88 đoạn, trả hai findings: Major ở seeded control Q14 và Minor về mốc thời gian dùng chung của bốn kết. Q14 giữ nguyên như mẫu cố ý lỗi, không là final script đạt. Bốn derivatives chỉ làm rõ P01/P03; [scoped recheck](../research/parallel-lives/phase-01/review-execution/revision-check.json) xác nhận các đoạn còn lại và số liệu giữ nguyên. [Disposition](../research/parallel-lives/phase-01/review-execution/disposition.md) giữ bất đồng về Q63 phi tuyến, added value của G6 và hội tụ ở Q70. [Method v0.2](../research/parallel-lives/phase-01/review-execution/method-v0.2.md) bổ sung sáu evidence deltas; v0.1 và mọi frozen samples không thay.
+
+Để đăng ký trung thực, scope gỡ chặn đã bổ sung genre `parallel-lives` hữu hạn ở Foundation và append contracts, commit `4d2c523`. Ba tests mới và các suite đã PASS: Foundation 65 (gồm ba tests mới), Editorial 17, Phase03 8; một run focused 3 riêng không cộng lại thành 93 tests khác nhau. Receipt validator được kiểm lại trên hashes hiện hành, PASS cơ học. Không có independent code review. Trong 1.020 protected baseline files, 1.018 giữ nguyên và đúng hai ngoại lệ trên; historical projects/standards/S1–S4 không đổi. Option C rộng hơn vẫn là đề xuất.
+
+[Review receipt](../research/parallel-lives/phase-01/review-execution/live/execution-receipt.json) ghi một attempt, 412,205 giây, exit 0, reservation 450/1.800 giây giữ nguyên. Runtime ID đã đối soát; actual model UNAVAILABLE. Reviewer dùng inline full texts, chưa independently rehash local files; coordinator kiểm packet bytes. COMPLETE task không cấp G3/G4/G5 whole script; mọi gate của project review vẫn PENDING.
+
+[Research addendum](../research/parallel-lives/phase-01/review-execution/research-addendum.md) thêm P23–27 với access levels, một bài Việt và ba comments có locator (tổng 12 comment units được chọn). CORR01 sửa gán nhầm M04/VTV, không tăng corpus admissions. A vẫn thiếu coverage khán giả đích, C thiếu độ sâu một số cơ chế, R thiếu tổng telemetry lịch sử/chi phí. Global config vẫn khác snapshot đầu, khớp continuation intake; nguyên nhân chưa biết. [Final verification](../research/parallel-lives/phase-01/review-execution/final-verification.json) ghi phạm vi kiểm và ngoại lệ.
+
+Cập nhật câu trả lời bắt buộc #15: actual support nay gồm một review độc lập của micro texts, không chỉ self-review. #19: đã cần và thực hiện sửa đăng ký tối thiểu trong scope bổ sung; không suy thành engineering tích hợp đầy đủ. Các câu trả lời còn lại giữ mức proposal/hypothesis và giới hạn ban đầu. Chưa kiểm long-form, cross-author transfer, audience preference hoặc retention; không mở Phase 02, không push/publication.
+
+## Báo cáo lịch sử trước review — snapshot được bảo toàn
+
 Ngày04/12/2026, Asia/Saigon. **Bàn giao hồ sơ R&D để người dùng review; trạng thái nghiên cứu tổng thể PARTIAL, independent review BLOCKED.** Human acceptance vẫn PENDING. Không mở Phase02, không active skill mới, không publication/push. [Index đầy đủ](../research/parallel-lives/phase-01/README.md) và [state18 workstreams](../research/parallel-lives/phase-01/research-state.json) là điểm vào hồ sơ.
 
 ## 1. Executive summary

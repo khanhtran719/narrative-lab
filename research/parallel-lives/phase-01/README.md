@@ -1,34 +1,30 @@
 # Hai Ngã Rẽ — Phase 01 research handover
 
-Ngày04/12/2026, cập nhật continuation từ640cddb. Hồ sơ bàn giao R&D đã có research,16 frozen micro narratives, self-evaluation, methodv0.1, integration proposal và ba pilot briefs. **Research còn PARTIAL; independent review BLOCKED; human acceptance PENDING; Phase02 chưa được phép.** Không có active skill hoặc runtime mới.
+Cập nhật 04/12/2026, Asia/Saigon. **Review độc lập đã COMPLETE: 16 mẫu, một lượt thực thi; tổng thể Master vẫn PARTIAL với 15 workstreams COMPLETE, 3 PARTIAL (A/C/R), 0 BLOCKED.** Human acceptance PENDING; Phase 02 chưa được phép.
 
-Đọc [báo cáo chính](../../../docs/parallel-lives-phase-01-report.md), rồi [kết quả thí nghiệm](experiment-results.md), [methodv0.1](experimental-writing-method-v0.1.md) và [kiểm tra/ngoại lệ](verification.md). Repository baseline1.020 files khớp; global config fingerprint drift được giữ nguyên và báo riêng, không tự khôi phục.
+Bắt đầu từ [bàn giao đợt review](review-execution/handover.md), [báo cáo chính](../../../docs/parallel-lives-phase-01-report.md), [disposition](review-execution/disposition.md) và [method v0.2](review-execution/method-v0.2.md). Kết quả cũ và 16 frozen samples được giữ; bốn bản sửa là derivatives riêng. Chỉ hai ngoại lệ baseline đã được cho phép để gỡ chặn đăng ký: Foundation genre hữu hạn và phần append contracts; broader integration chưa triển khai.
 
-## Coverage map — một source of truth cho mỗi nội dung
+## Coverage map
 
-|Workstream / deliverable yêu cầu|Artifact chính|Mức hoàn thành|
+|Workstream|Artifact chính|Trạng thái hiện hành|
 |---|---|---|
-|A Market/audience|[Research](market-and-audience-research.md), [25-item register](market-corpus.json)|PARTIAL:19 admissions,6 leads; thêm M07 full transcript/M08 excerpts và9 comments; thiếu VN audience|
-|B Reference/deep/patterns|[Corpus](reference-corpus.md), [7 bounded analyses](deep-narrative-analysis.md), [6 full-text analyses](supplement/narrative-close-readings.md), [patterns](transferable-patterns.md)|COMPLETE corpus analysis:18 works,6 full-text studies +1 bounded documentary; giới hạn tác giả/medium rõ|
-|C Psychology|[Mechanism cards](decision-psychology-and-behavioral-economics.md)|PARTIAL:22 cards và selected reviews/replication/VN study/meta-analysis; gaps cụ thể còn mở|
-|D Path dependency|[Life development](path-dependency-and-life-development.md)|COMPLETE proposal; không causal claim VN|
-|E/F/G/H/J Families/structure/character/world/causality/fairness/ending|[Design proposals](narrative-design-proposals.md)|COMPLETE proposal, consolidated thay7 files rời|
-|I Comparative economics|[Proposal và010 sensitivity](comparative-economics-standard-proposal.md)|COMPLETE toy arithmetic/proposal; chưa market calibration|
-|K Concepts|[24 concepts, shortlist8](concept-discovery-and-shortlist.md)|COMPLETE candidate scope|
-|L Experiments|[Protocol](experiments/protocol.md), [freeze](experiments/freeze.json), [results](experiment-results.md)|001–006 COMPLETE writing/self-evaluation;007–009 PARTIAL merged|
-|M Independent review|[Blocker](independent-editorial-review.md)|BLOCKED: Foundation genre preflight exit2;0 registration/start/dispatch|
-|N Failure modes|[Registry](parallel-lives-failure-modes.md)|COMPLETE scoped observations;18 candidates giữ nguyên nghĩa|
-|O Method/evidence|[Method](experimental-writing-method-v0.1.md), [map](evidence-to-method-map.md)|COMPLETE experimental proposal|
-|P Integration/skill|[A/B/C comparison](integration-feasibility-and-skill-proposal.md)|COMPLETE read-only proposal; khuyến nghịC|
-|Q Pilot validation|[Three briefs](pilot-validation-plan.md)|COMPLETE briefs, chưa viết pilot|
-|R Resource/checkpoint|[Plan](research-plan.md), [state](research-state.json), [verification](verification.md)|PARTIAL do telemetry thiếu và global config drift|
+|A Market/audience|[Research](market-and-audience-research.md), [register](market-corpus.json), [bổ sung Việt](review-execution/research-addendum.md)|PARTIAL: 25 screened, 19 admissions; 12 selected comment units; thiếu video Việt/khán giả đích|
+|B Corpus/deep/patterns|[Corpus](reference-corpus.md), [close readings](supplement/narrative-close-readings.md), [patterns](transferable-patterns.md)|COMPLETE trong phạm vi corpus: 18 works, 6 full-text analyses + 1 bounded documentary analysis|
+|C Psychology|[Cards](decision-psychology-and-behavioral-economics.md), [P23–27](review-execution/research-addendum.md)|PARTIAL: thêm nguồn có phạm vi đọc rõ; chưa đóng mọi mechanism gap|
+|D Path dependency|[Life development](path-dependency-and-life-development.md)|COMPLETE proposal, chưa causal validation Việt Nam|
+|E/F/G/H/J Families/structure/characters/world/fairness/ending|[Design proposals](narrative-design-proposals.md)|COMPLETE proposal; counterevidence mới ở disposition|
+|I Comparative economics|[Proposal](comparative-economics-standard-proposal.md)|COMPLETE toy arithmetic/proposal; chưa market calibration|
+|K Concepts|[24 concepts, shortlist 8](concept-discovery-and-shortlist.md)|COMPLETE candidate scope|
+|L Experiments|[Protocol](experiments/protocol.md), [freeze](experiments/freeze.json), [self-evaluation](experiment-results.md)|COMPLETE 001–006 writing; 007–009 chỉ merged/PARTIAL|
+|M Independent review|[Review](independent-editorial-review.md), [raw verdict](review-execution/live/raw-review.md)|COMPLETE phạm vi review; Q14 vẫn có Major được giữ như seeded control|
+|N Failure modes|[Registry](parallel-lives-failure-modes.md)|COMPLETE scoped observations; không biến mọi candidate thành confirmed|
+|O Method/evidence|[v0.2](review-execution/method-v0.2.md), [evidence map](evidence-to-method-map.md)|COMPLETE experimental proposal; chưa validated capability|
+|P Integration|[Comparison](integration-feasibility-and-skill-proposal.md), [scoped fix](review-execution/plan.md)|COMPLETE proposal + minimal registration fix; chưa triển khai Option C|
+|Q Pilots|[Three briefs](pilot-validation-plan.md)|COMPLETE briefs; chưa viết full pilots|
+|R Resource/checkpoint|[State](research-state.json), [final checks](review-execution/final-verification.json)|PARTIAL: có telemetry lượt mới, tổng lịch sử/chi phí và nguyên nhân config drift chưa biết|
 
-## Evidence và review packet
+## Evidence và giới hạn
 
-[Source register](source-register.md) giữ30 entries ban đầu; [access ledger bổ sung](supplement/source-access-ledger.md) ghi R05S/R13–18/P19–22 và audience sources; market sources giữ tại JSON, internal passages tại [notes](internal-reference-notes.md), không đếm reprints như độc lập. [Baseline manifest](baseline-manifest.json) giữ snapshot đầu, không đổi để làm kiểm tra xanh.
+[Source register](source-register.md), [access ledger](supplement/source-access-ledger.md) và [research addendum](review-execution/research-addendum.md) giữ provenance/access/locators. CORR01 sửa gán nhầm M04: canonical M04 là Homentor SS02 EP04; VTV là AUX-VTV01, không thêm admission. [Baseline manifest](baseline-manifest.json) không đổi. [Kiểm chứng hiện hành](verification.md) phân mechanical checks, review judgment và phần chưa chạy.
 
-Reviewer tương lai chỉ nhận16 sample files được liệt kê trong freeze, [review brief](experiments/review-brief.md) và freeze; không đọc README/results/protocol/mapping trước verdict. Đây là masked method labels, không double-blind. Q14 là seeded flawed probe, không dùng như lời khuyên hoặc final script. Không có raw transcript ngoài được lưu/commit; không xuất bản hoặc push.
-
-## Kết quả continuation
-
-Đã bổ sung [đọc tác phẩm](supplement/narrative-close-readings.md), [audience coding](supplement/audience-coding.md), [psychology evidence](supplement/psychology-evidence-update.md) và [review reconciliation](independent-editorial-review.md). Trạng thái hiện hành:14 COMPLETE,3 PARTIAL (A/C/R),1 BLOCKED (M). MASTER chưa hoàn thành trọn vẹn; không đánh đồng đã có đủ file với đã xác minh đủ nội dung. Kiểm bổ sung tại [verification receipt](supplement/verification.json).
+Reviewer đã nhận full inline texts và neutral packet, không protocol/mapping/author verdict. Hash trong raw report là manifest chép lại; coordinator kiểm bytes riêng. Che nhãn method không phải double-blind. Một AI reviewer không là human acceptance, audience research hoặc kiểm khả năng viết dài. Raw nguồn ngoài và runtime logs không đưa vào Git; không push hoặc publication.

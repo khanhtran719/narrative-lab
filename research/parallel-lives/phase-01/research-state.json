@@ -12,16 +12,17 @@
       "artifacts": [
         "market-and-audience-research.md",
         "market-corpus.json",
-        "supplement/audience-coding.md"
+        "supplement/audience-coding.md",
+        "review-execution/research-addendum.md"
       ],
       "remaining_questions": [
         "Vietnamese actual-content/audience coverage remains limited; no overlap/retention/demand validation."
       ],
       "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "25 screened;19 admitted; M07 full transcript, M08 selected transcript;9 public comments self-coded",
+      "completed_scope": "25 screened;19 admitted; M07 full transcript, M08 selected transcript;9 public comments self-coded; VN-A01 full blog and three selected comments (12 comment units total, not representative)",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Continuation adds evidence; frozen samples and protected baseline unchanged."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
       ]
     },
     "B": {
@@ -41,7 +42,7 @@
       "completed_scope": "18 works screened;6 full-text15-dimension analyses +1 selected-transcript analysis; original7 bounded analyses retained",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Continuation adds evidence; frozen samples and protected baseline unchanged."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
       ]
     },
     "C": {
@@ -51,16 +52,17 @@
         "decision-psychology-and-behavioral-economics.md",
         "source-register.md",
         "supplement/psychology-evidence-update.md",
-        "supplement/source-access-ledger.md"
+        "supplement/source-access-ledger.md",
+        "review-execution/research-addendum.md"
       ],
       "remaining_questions": [
-        "C02–03 risk/ambiguity/asymmetry, social comparison, self-efficacy and adult relationship mechanisms still lack sufficiently deep direct sources; see coverage matrix."
+        "Risk perception, achievement motivation, escalation, peer cooperation and transfer to Vietnamese contexts remain incomplete; P24/P25 abstract/opening access does not close those gaps."
       ],
       "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "22 cards +counterfactual review, sunk-cost replication, VN adolescent study, personality meta-analysis and publisher abstract updates",
+      "completed_scope": "22 cards +counterfactual review, sunk-cost replication, VN adolescent study, personality meta-analysis and publisher abstract updates; P23–27 bounded primary-source additions with explicit access limits",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Continuation adds evidence; frozen samples and protected baseline unchanged."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
       ]
     },
     "D": {
@@ -206,20 +208,24 @@
     },
     "M": {
       "name": "independent-review",
-      "status": "BLOCKED",
+      "status": "COMPLETE",
       "artifacts": [
         "independent-editorial-review.md",
-        "experiments/review-brief.md",
-        "supplement/review-preflight.json"
+        "review-execution/live/raw-review.md",
+        "review-execution/live/normalized-review.json",
+        "review-execution/live/execution-receipt.json",
+        "review-execution/live/task-acceptance.json",
+        "review-execution/disposition.md",
+        "review-execution/revision-check.json"
       ],
       "remaining_questions": [
-        "Successful honest Foundation registration/start is unavailable for this genre without changing protected runtime; no independent verdict."
+        "One AI reviewer; derivative revisions have author recheck only; no whole-script G3/G4/G5 or audience evidence."
       ],
-      "next_task": "Maintainer/user decision on a supported registration route or accepted human review procedure; preserve frozen packet.",
-      "completed_scope": "CLI help checked; actual init preflight exit2; no supported genre extension found by static inspection;0 dispatches",
+      "next_task": "Human review of the bounded Phase01 handover; do not redispatch for a favorable verdict.",
+      "completed_scope": "One registered/started/reserved fresh CLI review, 16 samples / 88 paragraphs / six groups; findings reconciled; four targeted derivative revisions rechecked",
       "important_decisions": [
-        "Research proposal scope; no production admission or automatic Phase02.",
-        "Continuation adds evidence; frozen samples and protected baseline unchanged."
+        "Preserve all frozen originals, raw verdict and disagreements; COMPLETE review is not text PASS.",
+        "One 450-second reservation retained; actual run 412.205 seconds, exit0; no retry."
       ]
     },
     "N": {
@@ -242,13 +248,15 @@
       "status": "COMPLETE",
       "artifacts": [
         "experimental-writing-method-v0.1.md",
-        "evidence-to-method-map.md"
+        "evidence-to-method-map.md",
+        "review-execution/method-v0.2.md",
+        "review-execution/disposition.md"
       ],
       "remaining_questions": [
         "Không validated capability."
       ],
       "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "Methodv0.1 và11 evidence links",
+      "completed_scope": "Method v0.1 retained; v0.2 with six evidence deltas and reviewer counterevidence",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02."
       ]
@@ -257,13 +265,15 @@
       "name": "integration",
       "status": "COMPLETE",
       "artifacts": [
-        "integration-feasibility-and-skill-proposal.md"
+        "integration-feasibility-and-skill-proposal.md",
+        "review-execution/plan.md",
+        "review-execution/engineering-verification.json"
       ],
       "remaining_questions": [
-        "Native genre unsupported; future implementation chưa authorized."
+        "Option C broader integration, long-form validation and production admission remain unimplemented/unvalidated."
       ],
       "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "Actual architecture inspection;ABC comparison;recommendC",
+      "completed_scope": "ABC comparison/recommendC retained; minimal explicit parallel-lives genre registration implemented and tested; broader integration unimplemented",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02."
       ]
@@ -291,28 +301,47 @@
         "verification.md",
         "verification-data.json",
         "supplement/continuation-intake.json",
-        "supplement/verification.json"
+        "supplement/verification.json",
+        "review-execution/live/execution-receipt.json",
+        "review-execution/final-verification.json"
       ],
       "remaining_questions": [
         "Historical retrieval/token/cost total unavailable; original global config drift cause cannot be resolved from hashes alone."
       ],
       "next_task": "Human review of this bounded Phase01 handover; no automatic Phase02.",
-      "completed_scope": "Continuation checkpoints, access/error reconciliation and scoped verification; no telemetry reset",
+      "completed_scope": "Scoped final reconciliation, preserved historical receipts, actual one-review telemetry and explicit baseline exceptions; historical totals unavailable",
       "important_decisions": [
         "Research proposal scope; no production admission or automatic Phase02.",
-        "Continuation adds evidence; frozen samples and protected baseline unchanged."
+        "Frozen samples and historical artifacts preserved; current review has only the two explicit baseline exceptions recorded below."
       ]
     }
   },
-  "handover": "CONTINUATION DELIVERED;14 COMPLETE,3 PARTIAL,1 BLOCKED;human review pending",
+  "handover": "REVIEW CONTINUATION DELIVERED;15 COMPLETE,3 PARTIAL (A/C/R),0 BLOCKED;human acceptance pending",
   "last_updated": "2026-12-04",
   "execution_limits": {
-    "independent_reviewer_dispatches": 0,
-    "independent_reviews_completed": 0,
+    "independent_reviewer_dispatches": 1,
+    "independent_reviews_completed": 1,
     "total_tokens": "UNAVAILABLE",
     "monetary_cost": "UNAVAILABLE",
-    "retrieval_total": "UNAVAILABLE; not reset"
+    "retrieval_total": "UNAVAILABLE; not reset",
+    "review_attempts": 1,
+    "review_reserved_seconds": 450,
+    "review_elapsed_seconds": 412.205,
+    "review_usage": {
+      "input_tokens": 281808,
+      "output_tokens": 34521,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "review_model_actual": "UNAVAILABLE",
+    "review_execution_id": "01a23f68-1498-7743-9aee-b3d8c1f44d8b"
   },
-  "verification_exception": "global_config fingerprint differs from baseline; cause unknown; unchanged by this task intentionally; no restoration performed",
-  "continuation_baseline": "640cddb"
+  "verification_exception": "Original global_config fingerprint drift remains unexplained; current fingerprint matches continuation intake. No global configuration write or restoration performed.",
+  "continuation_baseline": "640cddb",
+  "review_continuation_baseline": "4d2c523",
+  "baseline_exceptions": {
+    "studio/foundation.py": "Minimal explicit genre registration; commit4d2c523",
+    "studio/contracts.md": "Scoped appended genre contract; commit4d2c523"
+  }
 }

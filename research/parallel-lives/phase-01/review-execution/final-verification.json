@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "actor": "coordinator/author; mechanical verification and scoped readback, not independent re-review",
+  "checked_head_before_final_handover_commit": "01295888944d68210db20fbedb07b72c9f42685d",
+  "baseline": "d913019202fe7ad9ac887febc03453e55d531f2d",
+  "mechanical_in_scope_status": "PASS",
+  "protected_repository": {
+    "total": 1020,
+    "unchanged": 1018,
+    "authorized_exceptions": [
+      "studio/contracts.md",
+      "studio/foundation.py"
+    ],
+    "original_contract_body_preserved": true
+  },
+  "frozen_samples": {
+    "count": 16,
+    "total_paragraphs": 88,
+    "body_whitespace_units": 7411,
+    "samples": [
+      {
+        "id": "Q06",
+        "sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+        "bytes": 3114,
+        "paragraphs": 6,
+        "body_whitespace_units": 482
+      },
+      {
+        "id": "Q08",
+        "sha256": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+        "bytes": 2752,
+        "paragraphs": 5,
+        "body_whitespace_units": 448
+      },
+      {
+        "id": "Q14",
+        "sha256": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe",
+        "bytes": 2371,
+        "paragraphs": 4,
+        "body_whitespace_units": 376
+      },
+      {
+        "id": "Q17",
+        "sha256": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54",
+        "bytes": 3696,
+        "paragraphs": 7,
+        "body_whitespace_units": 585
+      },
+      {
+        "id": "Q21",
+        "sha256": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+        "bytes": 2379,
+        "paragraphs": 5,
+        "body_whitespace_units": 380
+      },
+      {
+        "id": "Q33",
+        "sha256": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5",
+        "bytes": 2689,
+        "paragraphs": 5,
+        "body_whitespace_units": 422
+      },
+      {
+        "id": "Q39",
+        "sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+        "bytes": 3074,
+        "paragraphs": 6,
+        "body_whitespace_units": 485
+      },
+      {
+        "id": "Q42",
+        "sha256": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7",
+        "bytes": 3696,
+        "paragraphs": 7,
+        "body_whitespace_units": 585
+      },
+      {
+        "id": "Q55",
+        "sha256": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+        "bytes": 2709,
+        "paragraphs": 5,
+        "body_whitespace_units": 435
+      },
+      {
+        "id": "Q58",
+        "sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+        "bytes": 3023,
+        "paragraphs": 6,
+        "body_whitespace_units": 472
+      },
+      {
+        "id": "Q61",
+        "sha256": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad",
+        "bytes": 2690,
+        "paragraphs": 5,
+        "body_whitespace_units": 430
+      },
+      {
+        "id": "Q63",
+        "sha256": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb",
+        "bytes": 3696,
+        "paragraphs": 7,
+        "body_whitespace_units": 585
+      },
+      {
+        "id": "Q70",
+        "sha256": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+        "bytes": 2713,
+        "paragraphs": 5,
+        "body_whitespace_units": 440
+      },
+      {
+        "id": "Q82",
+        "sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+        "bytes": 3042,
+        "paragraphs": 6,
+        "body_whitespace_units": 476
+      },
+      {
+        "id": "Q89",
+        "sha256": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+        "bytes": 2433,
+        "paragraphs": 4,
+        "body_whitespace_units": 386
+      },
+      {
+        "id": "Q94",
+        "sha256": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3",
+        "bytes": 2649,
+        "paragraphs": 5,
+        "body_whitespace_units": 424
+      }
+    ],
+    "controls": {
+      "EXP001_exact_multiset": true,
+      "EXP006_common_P01_P04": true
+    }
+  },
+  "packet": {
+    "files_checked": 22,
+    "errors": [],
+    "exact_sample_bytes_in_prompt": true,
+    "reviewer_rehash": "NOT_COMPLETED; manifest copied; coordinator checked bytes"
+  },
+  "raw_review_sha256": "cfbebf6dc2134986ed06f6a4d039cb3d8c70a45d1845d1024e5c427a129a9d9c",
+  "review_task": {
+    "status": "COMPLETE",
+    "attempts": 1,
+    "budget": {
+      "limit_seconds": 1800,
+      "reserved_seconds": 450
+    },
+    "execution_id": "01a23f68-1498-7743-9aee-b3d8c1f44d8b",
+    "gates": {
+      "G1": "PENDING",
+      "G2": "PENDING",
+      "G3": "PENDING",
+      "G4": "PENDING",
+      "G5": "PENDING"
+    },
+    "registered_started_reserved_before_dispatch": true,
+    "acceptance_bindings": "PASS"
+  },
+  "revisions": [
+    {
+      "id": "Q06-r1",
+      "status": "PASS",
+      "sha256": "c57d3766e39c4c0e964185171883c9af52ddaf5dd893951647eeec250543e869",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "Q39-r1",
+      "status": "PASS",
+      "sha256": "fb3f0d613d5efef97964967c3d687a4650cf0ab7189e8e3580b8dd3446c23d3e",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "Q58-r1",
+      "status": "PASS",
+      "sha256": "a596ff9d8b910bc91a6d8254cc4a1225aa501d8c218473460e42aa8d196c28e9",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ]
+    },
+    {
+      "id": "Q82-r1",
+      "status": "PASS",
+      "sha256": "f4e07fa0eeb5e5a06658e86bad21b0e2be65816ad521b413a2cd93621fd955f1",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ]
+    }
+  ],
+  "revision_check_receipt_sha256": "770507f0740b4a53c4fbbfe5a835275b84f3ed578ce5a1feb3859bb912e0dfc3",
+  "foundation_check": {
+    "command": [
+      "python3",
+      "studio/foundation.py",
+      "check",
+      "research/parallel-lives/phase-01/review-execution/live"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"errors\": [],\n  \"gates\": {\n    \"G1\": \"PENDING\",\n    \"G2\": \"PENDING\",\n    \"G3\": \"PENDING\",\n    \"G4\": \"PENDING\",\n    \"G5\": \"PENDING\"\n  },\n  \"stage\": \"intake\"\n}",
+    "stderr": ""
+  },
+  "engineering_evidence_validator": {
+    "command": [
+      "python3",
+      "<existing expert-orchestration skill>/scripts/verify-evidence.py",
+      "check",
+      "research/parallel-lives/phase-01/review-execution/engineering-verification.json"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"status\": \"pass\",\n  \"errors\": [],\n  \"scope\": \"mechanical evidence contract; not semantic correctness or release approval\"\n}",
+    "stderr": ""
+  },
+  "existing_test_receipts": {
+    "counts": {
+      "foundation": 65,
+      "focused": 3,
+      "phase03": 8,
+      "editorial": 17
+    },
+    "three_suite_test_total": 90,
+    "focused_is_subset": true,
+    "rerun_tests_this_finish_pass": false,
+    "reason": "No code changes after receipts; validator binds current implementation and test hashes"
+  },
+  "global_fingerprints": {
+    "global_AGENTS": {
+      "original_sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "current_sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "matches_original": true
+    },
+    "global_config": {
+      "original_sha256": "c3bd59176d458c7848369533560a0d848d6205301086c0b33838828dbb5faf08",
+      "current_sha256": "fbdacb4b8b193d82f9b27463f3a4dfaca4f94efb65a9dde09a4467133ad7816a",
+      "matches_original": false,
+      "matches_continuation_intake": true
+    }
+  },
+  "global_exception": "Original config equality fails; cause unknown; current equals continuation intake; no restoration/reset",
+  "scope": {
+    "paths_checked": 111,
+    "allowed_roots": [
+      "research/parallel-lives/phase-01/",
+      "docs/parallel-lives-phase-01-report.md"
+    ],
+    "authorized_extra_paths": [
+      "studio/foundation.py",
+      "studio/contracts.md",
+      "tests/foundation/test_parallel_lives.py"
+    ],
+    "absolute_path_exception": "Earlier immutable engineering receipts retain actual cwd/scope paths; research navigation and live artifact paths are relative",
+    "credential_pattern_hits": [],
+    "raw_external_sources_or_runtime_logs_in_scope": false
+  },
+  "json": {
+    "files_checked": 31,
+    "errors": []
+  },
+  "local_links": {
+    "links_checked": 225,
+    "documents_checked": 72,
+    "errors": [],
+    "excluded_immutable_packet_instructions": [
+      "research/parallel-lives/phase-01/review-execution/live/packet/core-identity.md",
+      "research/parallel-lives/phase-01/review-execution/live/packet/editorial-standard.md",
+      "research/parallel-lives/phase-01/review-execution/live/packet/s3.md"
+    ],
+    "exclusion_reason": "Source-location relative links retained byte-identical in review packet; no navigation or external-URL-uptime claim for these links"
+  },
+  "historical_bodies_preserved": [
+    "docs/parallel-lives-phase-01-report.md",
+    "research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md",
+    "research/parallel-lives/phase-01/evidence-to-method-map.md",
+    "research/parallel-lives/phase-01/experiment-results.md",
+    "research/parallel-lives/phase-01/experimental-writing-method-v0.1.md",
+    "research/parallel-lives/phase-01/final-recommendation.md",
+    "research/parallel-lives/phase-01/independent-editorial-review.md",
+    "research/parallel-lives/phase-01/integration-feasibility-and-skill-proposal.md",
+    "research/parallel-lives/phase-01/market-and-audience-research.md",
+    "research/parallel-lives/phase-01/parallel-lives-failure-modes.md",
+    "research/parallel-lives/phase-01/research-plan.md",
+    "research/parallel-lives/phase-01/verification.md",
+    "research/parallel-lives/phase-01/supplement/audience-coding.md",
+    "research/parallel-lives/phase-01/supplement/psychology-evidence-update.md",
+    "research/parallel-lives/phase-01/supplement/source-access-ledger.md"
+  ],
+  "coverage": {
+    "workstreams": {
+      "PARTIAL": 3,
+      "COMPLETE": 15
+    },
+    "BLOCKED": 0,
+    "overall": "PARTIAL",
+    "human_acceptance": "PENDING",
+    "phase_02": "NOT_AUTHORIZED"
+  },
+  "git_diff_check": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "git_staged_diff_check": {
+    "command": [
+      "git",
+      "diff",
+      "--cached",
+      "--check"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "not_run": [
+    "Independent code review",
+    "Independent re-review of four derivatives",
+    "Human acceptance",
+    "Long-form/cross-author validation",
+    "Audience preference/demand/retention measurement",
+    "Re-reading every external research source or URL uptime",
+    "Recovery of historical aggregate telemetry or config drift cause"
+  ],
+  "artifact_sha256_excluding_this_receipt": {
+    "research/parallel-lives/phase-01/README.md": "d9898e4c439d31f53827cdbeb365822f0946a2f2085e0eaa2819eb03340411aa",
+    "research/parallel-lives/phase-01/baseline-manifest.json": "fb96e4a0d4ce0af2f52654f59bb6b9fbe1ca25465933018105a258473bb935fa",
+    "research/parallel-lives/phase-01/comparative-economics-standard-proposal.md": "d6122a60a8fcd75f2c21bc4198351d05a34556d073ef0d83c2431e830f2d6777",
+    "research/parallel-lives/phase-01/concept-discovery-and-shortlist.md": "b80b89c961cc78a512e9fda9b657c261c4561890ecfa8f186e57a4f1685d3448",
+    "research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md": "60e3e4b0e6d4b94bd35f196005818715f7e6f6ef6fbeba51465ad0c872fa4b92",
+    "research/parallel-lives/phase-01/deep-narrative-analysis.md": "8bea22c3db50b14668a2ac99f423ab94e351dc2599ad765f798266ac16ef6cd9",
+    "research/parallel-lives/phase-01/evidence-to-method-map.md": "3e1746bf5844124a087027cceb94f3b20a0c85089c6199e801e8213775bc2ba9",
+    "research/parallel-lives/phase-01/experiment-results.md": "aa4fa97e2a81990b07f95ca4bb8a31a878257f53f15210af6eb3631e338931ba",
+    "research/parallel-lives/phase-01/experimental-writing-method-v0.1.md": "510851a28a761a5a3eeec33ca7dc73ebbff6e975aa4ca314d940609da75cddd8",
+    "research/parallel-lives/phase-01/experiments/coordinator-mapping.json": "f4bc5f1804b40a340b8e1614bff699941ca3363d835071b78ca933aa2c992bfb",
+    "research/parallel-lives/phase-01/experiments/freeze.json": "1b980ad99f24b35e7b721d14e9091050e764334e4c8b9060fa67e104e61c1443",
+    "research/parallel-lives/phase-01/experiments/protocol.md": "005f31650c26d688ab0b9709787d411d973e04179204ab5f905a755da0ce9e57",
+    "research/parallel-lives/phase-01/experiments/review-brief.md": "6aebe71b7a13d12ce65abb7ffd11777d6bd7a317eb9d40d96c841d5de1f79d87",
+    "research/parallel-lives/phase-01/experiments/samples/Q06.md": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+    "research/parallel-lives/phase-01/experiments/samples/Q08.md": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+    "research/parallel-lives/phase-01/experiments/samples/Q14.md": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe",
+    "research/parallel-lives/phase-01/experiments/samples/Q17.md": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54",
+    "research/parallel-lives/phase-01/experiments/samples/Q21.md": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+    "research/parallel-lives/phase-01/experiments/samples/Q33.md": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5",
+    "research/parallel-lives/phase-01/experiments/samples/Q39.md": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+    "research/parallel-lives/phase-01/experiments/samples/Q42.md": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7",
+    "research/parallel-lives/phase-01/experiments/samples/Q55.md": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+    "research/parallel-lives/phase-01/experiments/samples/Q58.md": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+    "research/parallel-lives/phase-01/experiments/samples/Q61.md": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad",
+    "research/parallel-lives/phase-01/experiments/samples/Q63.md": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb",
+    "research/parallel-lives/phase-01/experiments/samples/Q70.md": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+    "research/parallel-lives/phase-01/experiments/samples/Q82.md": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+    "research/parallel-lives/phase-01/experiments/samples/Q89.md": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+    "research/parallel-lives/phase-01/experiments/samples/Q94.md": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3",
+    "research/parallel-lives/phase-01/final-recommendation.md": "e939c93f6bdccca2d39e32f567d29516b03d5b0b9bce684002e333e3c4af3074",
+    "research/parallel-lives/phase-01/independent-editorial-review.md": "1f6763aefe4cb45f3562bcc2d82f2ab7ed2334921496842d1e4cd5fd95b7891a",
+    "research/parallel-lives/phase-01/integration-feasibility-and-skill-proposal.md": "286c94e44fef836c0ebc5958ec5e2a1aad9b027ddbc087376186903ba1c0544e",
+    "research/parallel-lives/phase-01/internal-reference-notes.md": "f34fc4ae9e9c8299e4ddb3667d0e0bcaaae6d37e1a8084ce8c00eafdc2856c63",
+    "research/parallel-lives/phase-01/market-and-audience-research.md": "02411eed3324d092d2c8f89c891024651c683bb66b7878426f85bf460dbac8f8",
+    "research/parallel-lives/phase-01/market-corpus.json": "53ebb292072e881c39565a89f88ff6af5396cf60a8bbc413f9e4bf46a48e1073",
+    "research/parallel-lives/phase-01/narrative-design-proposals.md": "ec0172b755c83f7f6a838627a3adac4cd0bdc907d150e59e27b634821fdbd29b",
+    "research/parallel-lives/phase-01/parallel-lives-failure-modes.md": "c1d0030477a298c9498d643f4948bb50e63fac03e559f0087eec12b2e55edaee",
+    "research/parallel-lives/phase-01/path-dependency-and-life-development.md": "a0507e70f0ee39c6e483bf06c1795067e732b8441cb2ff34083e5c776aa71afb",
+    "research/parallel-lives/phase-01/pilot-validation-plan.md": "4b0965ca2ca0b9271cc292862629353a0c2beab7538ca04147700443c66320f1",
+    "research/parallel-lives/phase-01/reference-corpus.md": "530ec7e8de91f0c402e7f2bb7d900637e3365e558d595a6411d1533c6655abfa",
+    "research/parallel-lives/phase-01/research-plan.md": "e35bf4021e71edb6d58274f8396105373b510b365d87231dcf63df8d8baa8501",
+    "research/parallel-lives/phase-01/research-state.json": "2c3c12ad6d54cad09d46c0bd7aef5c2253b39d964a1b2dd9c14282dde615a495",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/798dff855c354affa144008dac475333/intent.json": "d4dcdf70047c4bc8d23fd06c6858e40fb3dc3dcbd1c63615905f32b5365a4416",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/798dff855c354affa144008dac475333/receipt.json": "810bfd98f04e10a2d58750479eca864eec2b0b2c6877b98d9b9af37c8d7385c5",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/82f16e65c9cf4e94bf496921d790ee7d/intent.json": "f41cce1331a917f2a148179d1cb44e936b17bbee253152e982633a3989b85de8",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/82f16e65c9cf4e94bf496921d790ee7d/receipt.json": "1f005588d3b84c0a2ae54547bf7c9f0ed4db6a017975d27e5c2b2b8b3914910a",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/8bf60a0857ee46d0a54b359f3775090c/intent.json": "8cfef36100269f0366dfd3e82ee042843f70d5b7abc4d7e9de7c59b418d9891d",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/8bf60a0857ee46d0a54b359f3775090c/receipt.json": "52230bd5a65e83a28c09afe41ef44597f3afa5f4c8f4b472d6a34c08ce77fb5d",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/98de8776be8b4744b8917a9e713fce97/intent.json": "2c20bcdb53d1c191e5b69bf46c41fbc94c70fa97c4f9ba8780b00b23ba7e7805",
+    "research/parallel-lives/phase-01/review-execution/check-evidence/2b261915ec968f9187c5ac12d57886bcfe8d045f68acd9f3cf647eacce0ae677/98de8776be8b4744b8917a9e713fce97/receipt.json": "9a306711380727876abc4216936efb5096978f3a63d4dc293ade6c16c1e4ac1f",
+    "research/parallel-lives/phase-01/review-execution/dispatch-start.json": "871735f41aebdf0cbead1af6e972cfa8da1fc9e8ccd89318221ec2ae1f2d8e61",
+    "research/parallel-lives/phase-01/review-execution/disposition.md": "a2f7eb8c2b19ff599b81807d26e7cac824e25c9b93d630c5ab9ff504ae51902b",
+    "research/parallel-lives/phase-01/review-execution/engineering-verification.json": "5ebaf2c4c38315d224f835fba408f890bd4a6fa2484cfb73b291f5edd6980b28",
+    "research/parallel-lives/phase-01/review-execution/handover.md": "76e896ac6f96fd52707e6da143f66828969ba8c684f39fe8bb26b94237dac455",
+    "research/parallel-lives/phase-01/review-execution/import-reconciliation.json": "54dde118f62b531a1f9947d8b461482cef65e4f5268cdc51068fd89dd2fd9712",
+    "research/parallel-lives/phase-01/review-execution/live/brief.json": "7e17c475b409c16147acad794557c536e05a1300abee2fb00a196871f1c1c153",
+    "research/parallel-lives/phase-01/review-execution/live/execution-receipt.json": "4afce1b286846cc83526c6dc4de91f3f143a43188d90bc8c89dfe093ac7f8fd6",
+    "research/parallel-lives/phase-01/review-execution/live/normalized-review.json": "a2643ba96c409dbd57a207b2973c17958722295506dba3f7b6344cfd6228292b",
+    "research/parallel-lives/phase-01/review-execution/live/packet/core-identity.md": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+    "research/parallel-lives/phase-01/review-execution/live/packet/editorial-standard.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "research/parallel-lives/phase-01/review-execution/live/packet/freeze.json": "1b980ad99f24b35e7b721d14e9091050e764334e4c8b9060fa67e104e61c1443",
+    "research/parallel-lives/phase-01/review-execution/live/packet/prompt.txt": "6d8e5ea783907f2390320bc5c8ad982cf0e2f18666f18fd58bb62afb1caa5dca",
+    "research/parallel-lives/phase-01/review-execution/live/packet/review-brief.md": "6aebe71b7a13d12ce65abb7ffd11777d6bd7a317eb9d40d96c841d5de1f79d87",
+    "research/parallel-lives/phase-01/review-execution/live/packet/s3.md": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q06.md": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q08.md": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q14.md": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q17.md": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q21.md": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q33.md": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q39.md": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q42.md": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q55.md": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q58.md": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q61.md": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q63.md": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q70.md": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q82.md": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q89.md": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+    "research/parallel-lives/phase-01/review-execution/live/packet/samples/Q94.md": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3",
+    "research/parallel-lives/phase-01/review-execution/live/project-state.json": "e5929a548221b3581c43d1189298849aa473791c01e30186f0517a2a1fc0fa0f",
+    "research/parallel-lives/phase-01/review-execution/live/raw-review.md": "cfbebf6dc2134986ed06f6a4d039cb3d8c70a45d1845d1024e5c427a129a9d9c",
+    "research/parallel-lives/phase-01/review-execution/live/task-acceptance.json": "9786ad15680320f2591354273fc6985bf34baf6d4ca06801198be551eeebd52b",
+    "research/parallel-lives/phase-01/review-execution/method-v0.2.md": "5f06941368445739c79882c256013a58f070367311189f56eb587cdfbe6b38ee",
+    "research/parallel-lives/phase-01/review-execution/packet-verification.json": "4ef3b26b2eb66bbf967d696ffb997172126b19d420077fc63eed8046b9f0bb5f",
+    "research/parallel-lives/phase-01/review-execution/plan.md": "56afdb12bea6ae3cfbef1db62409352eba14eb720e3c2de0c81d41c1f7b1cd89",
+    "research/parallel-lives/phase-01/review-execution/red.txt": "c39944cc4b43a743faafebd342c35b2f01954f7c9ea842305ed7df4f07348255",
+    "research/parallel-lives/phase-01/review-execution/research-addendum.md": "76f8ed6f4a95c9b8a10f7d68d2a4d46c175541b837b0595f418d1187c476505b",
+    "research/parallel-lives/phase-01/review-execution/revision-check.json": "770507f0740b4a53c4fbbfe5a835275b84f3ed578ce5a1feb3859bb912e0dfc3",
+    "research/parallel-lives/phase-01/review-execution/revision-manifest.json": "c3e0e54f4617be98d8ea74a96b261a5b33ccf0fc4a495247e1bf50a03d9aa08d",
+    "research/parallel-lives/phase-01/review-execution/revisions/Q06-r1.md": "c57d3766e39c4c0e964185171883c9af52ddaf5dd893951647eeec250543e869",
+    "research/parallel-lives/phase-01/review-execution/revisions/Q39-r1.md": "fb3f0d613d5efef97964967c3d687a4650cf0ab7189e8e3580b8dd3446c23d3e",
+    "research/parallel-lives/phase-01/review-execution/revisions/Q58-r1.md": "a596ff9d8b910bc91a6d8254cc4a1225aa501d8c218473460e42aa8d196c28e9",
+    "research/parallel-lives/phase-01/review-execution/revisions/Q82-r1.md": "f4e07fa0eeb5e5a06658e86bad21b0e2be65816ad521b413a2cd93621fd955f1",
+    "research/parallel-lives/phase-01/review-execution/start-state.json": "77de7ecffff8fcf4fbd2b60c9e6a47d60aeeeee60d0089428e4f4f50f7f76e72",
+    "research/parallel-lives/phase-01/source-register.md": "34b7f6204eede60294125ec20b482c2c2aa24c8cfdfe39946bf5b427b8e449c7",
+    "research/parallel-lives/phase-01/supplement/audience-coding.md": "4e3fb3ac1483f81903ac790f84f23f2f324cb3855dbed5d62f6d2f5a105b6214",
+    "research/parallel-lives/phase-01/supplement/continuation-intake.json": "ce126062719c1738eaa63fbe3053eec8acee9d6b7eaebc58f4e8370bb34ada55",
+    "research/parallel-lives/phase-01/supplement/narrative-close-readings.md": "b24ef4207cb4825b833a715931559a2f48c2909441a1f8de49ea6f876449f16e",
+    "research/parallel-lives/phase-01/supplement/psychology-evidence-update.md": "8f1b5dde4066308cfd1af5b6a951d1ddbf97e3993c836ae56e8ad8e731f142d1",
+    "research/parallel-lives/phase-01/supplement/review-preflight.json": "2f76e01283ea8f9e267f3da6a79f8364a8e19b979a00d9da550ba046c37aaf48",
+    "research/parallel-lives/phase-01/supplement/source-access-ledger.md": "984846f4bb622ea7859edafd3b704c7d8522123894d4845bbfa12331c96de9b6",
+    "research/parallel-lives/phase-01/supplement/verification.json": "75b0016b8a3563c8cb35da41ab2c8bddb83873d8adc01d7f5e150e70503f6ee5",
+    "research/parallel-lives/phase-01/transferable-patterns.md": "3de51f1327ac5d06c021026bfe1bae7783aa98a0f59f5cd0a25e826ce085d7a1",
+    "research/parallel-lives/phase-01/verification-data.json": "7663ccad53f5b7333c34b98839a9412f590196e4fb339cd8436713c052fd7f51",
+    "research/parallel-lives/phase-01/verification.md": "7c6d691f379fcf637ba7a8fa48ff5fa710ca1698a8e573059ec6267d472d8527",
+    "docs/parallel-lives-phase-01-report.md": "ca28bafc87d0aa498d3824ed5c0310bdad92e02d41e872e3360366c48e5a4972"
+  },
+  "errors": []
+}

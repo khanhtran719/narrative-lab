@@ -1,5 +1,11 @@
 # Landscape và audience — scoped discovery
 
+## Bổ sung Việt và sửa provenance
+
+[VN-A01/AUD03 và CORR01](review-execution/research-addendum.md) thêm một bài blog Việt đọc toàn văn, ba selected comments có locator; tổng cùng đợt trước là 12 comment units, không mẫu đại diện. M04 canonical là Homentor SS02 EP04; VTV là AUX-VTV01, không tăng admission hoặc nâng access M01/M02. A vẫn PARTIAL.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 **25 items được sàng lọc; 19 admitted ở cấp format/promise, 6 chỉ là leads.** Đây không phải25 video đã xem hoặc25 examples trực tiếp hai đời. Metadata đầy đủ từng item ở [market-corpus.json](market-corpus.json), là source of truth choM01–M25. Publication khác release/edition; unknown vẫn unknown. Bổ sung [9 comments đã self-code](supplement/audience-coding.md), toàn transcript M07 và các đoạn M08; không có inference retention hoặc live-view comparison. Tiếng Việt được ưu tiên sáu itemsM01–M06; phần fiction trực tiếp chủ yếu quốc tế, đây là hạn chế sampling chứ không bằng chứng Việt Nam chưa có.
 
 ## Findings có giới hạn

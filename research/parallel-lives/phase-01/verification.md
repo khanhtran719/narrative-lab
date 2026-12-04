@@ -1,5 +1,15 @@
 # Kiểm chứng bàn giao Phase 01
 
+**Kiểm hiện hành sau review 04/12/2026:** [final receipt](review-execution/final-verification.json), [revision check](review-execution/revision-check.json) và [engineering evidence](review-execution/engineering-verification.json). Hai receipt đời trước được giữ nguyên, không reset expected baseline.
+
+Phạm vi mới gồm đúng hai ngoại lệ protected files: `studio/foundation.py` và append `studio/contracts.md`, cùng test mới. Hash 16 frozen samples, raw reviewer output và toàn packet giữ nguyên. Foundation state hợp lệ; review task COMPLETE, G1–G5 PENDING. Runtime test receipts có 65/17/8 tests PASS, focused run 3 nằm trong 65; validator check trên hashes hiện hành PASS. Đây là kiểm cơ học/test có oracle, không independent code review hay production admission.
+
+Bốn derivatives được đọc lại và đối chiếu toàn văn: chỉ tiêu đề/P01/P03 đổi, common P01–P04 vẫn giống nhau, tiền/nợ và endings giữ nguyên. Reviewer gốc chưa re-review derivatives. Local-link check loại các bản instruction bất biến trong packet (relative links ở đó thuộc vị trí gốc); không sửa chúng để làm link check xanh. JSON parse và local paths không kiểm external URL uptime hoặc semantic truth.
+
+Global AGENTS khớp; config khác original manifest nhưng khớp continuation intake, nguyên nhân chưa biết. Master PARTIAL ở A/C/R; human acceptance PENDING. Các kết luận “không runtime change”, “editorial BLOCKED” bên dưới chỉ thuộc lịch sử trước gỡ chặn.
+
+## Các lần kiểm lịch sử — giữ nguyên nội dung
+
 Bản kiểm ban đầu bên dưới được giữ như lịch sử. Continuation dùng [receipt mới](supplement/verification.json): đọc lại hash baseline, frozen packet, global fingerprints, JSON và local links sau cập nhật A/B/C/M/R. Receipt mới không thay `verification-data.json` hoặc baseline manifest cũ. Kiểm mới là self-verification cơ học/provenance, không independent editorial review.
 
 Ngày04/12/2026. Kiểm tra prose/artifacts theo phạm vi, không software runtime testing. Actor: coordinator/tác giả; không independent QA/editorial reviewer. [Dữ liệu thực](verification-data.json) ghi hashes/counts/check outputs. Snapshot nội dung và status được kiểm trước commit đóng gói; commit cuối nhận biết từ Git log, không tự nhúng hash tương lai.

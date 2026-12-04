@@ -1,5 +1,11 @@
 # Evidence → method map
 
+## Evidence cập nhật sau review
+
+[Disposition](review-execution/disposition.md) và [v0.2 delta table](review-execution/method-v0.2.md#evidence-delta-từ-v01) bổ sung bằng chứng cho M06/M09/M10: Q63 phi tuyến không được reviewer coi là lỗi; G6 có comparative meaning dù plot tách được; task review đã COMPLETE. Dòng M10/BLOCKED trong snapshot dưới là lịch sử. [P23–27](review-execution/research-addendum.md) chỉ bổ sung bounded evidence, không đóng C.
+
+## Nội dung trước cập nhật — bảo toàn để đối chiếu
+
 SOURCE = nguồn nói; INTERPRETATION = cách đọc; HYPOTHESIS = đề xuất; VERIFIED = kiểm với oracle ghi rõ; SIMULATION = nhân vật/số hư cấu. “Experiment-supported” chỉ có thao tác hiện trong mẫu và self-review, không tương đương Validated-in-scope. Không mechanism nào đã đạt mức validated capability ở phase này.
 
 |Method|Research/reference support và locator|Experiment actual|Counterexample/limitation|Mức và scope|

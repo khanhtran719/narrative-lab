@@ -1,4 +1,16 @@
-# Independent editorial review — BLOCKED trước dispatch
+# Independent editorial review — COMPLETE trong phạm vi micro samples
+
+**Cập nhật 04/12/2026: COMPLETE phạm vi review 16 micro samples, không đồng nghĩa tất cả văn bản PASS.** Blocker lịch sử bên dưới đã được gỡ bằng [sửa đăng ký genre tối thiểu](review-execution/plan.md), commit `4d2c523`. Một task thật đã đăng ký/start/reserve trước dispatch; [state](review-execution/live/project-state.json) hiện COMPLETE, G1–G5 vẫn PENDING.
+
+[Raw report](review-execution/live/raw-review.md) ghi đủ 16 mẫu/88 đoạn, sáu nhóm, 12 dimensions và năm câu hỏi đối chiếu mỗi nhóm. [Execution receipt](review-execution/live/execution-receipt.json) xác nhận một lượt CLI context mới, ephemeral, exit 0 sau 412,205 giây trong reservation 450 giây; không retry. Actual model không được runtime báo. Native collaboration không có trong inventory của lượt thực thi; không tạo sidebar chat.
+
+Hai findings: F01 Major ở Q14 (seeded bias, giữ nguyên và không chấp nhận như final script); F02 Minor về mốc quy chiếu thời gian ở Q06/Q39/Q58/Q82 (không phải chronology error được xác lập). [Disposition](review-execution/disposition.md) giữ mọi bất đồng; [bốn revisions](review-execution/revision-manifest.json) có [author recheck](review-execution/revision-check.json), chưa independent re-review. Không xác lập Critical/material HOLD trong scope.
+
+Reviewer không tìm được file trong shell của mình, nên đọc toàn bộ inline texts và chép hashes từ manifest. Coordinator kiểm exact packet trước/sau; không claim reviewer independently rehashed hoặc OS read isolation. [Normalized review](review-execution/live/normalized-review.json) và [acceptance](review-execution/live/task-acceptance.json) giữ binding; không biến micro review thành G3 whole script. Lần import finding bị từ chối được lưu ở [reconciliation](review-execution/import-reconciliation.json), không sửa gate để vượt.
+
+Mọi phát biểu “0 dispatch/BLOCKED” từ đây xuống là snapshot trước gỡ chặn, không phải trạng thái hiện hành.
+
+## Lịch sử trước gỡ chặn — giữ nguyên nội dung
 
 Ngày04/12/2026. Không có independent reviewer execution trong phase này. Tool inventory của phiên không expose giao diện collaboration/spawn_agent có thể gọi; kiểm tra inventory ở lần tiếp tục cũng không thấy. Không gọi sidebar create_thread làm reviewer thay thế, không dùng tác giả đổi tên vai làm người độc lập. Đây là thiếu capability của phiên, không phải automatic approval rejection hoặc yêu cầu user cấp quyền mới.
 
