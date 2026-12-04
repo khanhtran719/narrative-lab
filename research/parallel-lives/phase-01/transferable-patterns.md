@@ -13,3 +13,7 @@
 |TP07 Kết quả không chấm phẩm chất|P07 pp569–570; P08 abstract|Khôi phục thông tin có tại thời điểm quyết định khi review|Không dùng “may rủi” để xóa hậu quả của quyết định bất cẩn|
 
 Các tác phẩm tham chiếu thiết lập khả năng nghệ thuật, không bảo đảm thành công của series tiếng Việt. Phần đã được viết thật và giới hạn thử nghiệm nằm ở [results](experiment-results.md); mapping từng đề xuất nằm ở [evidence map](evidence-to-method-map.md).
+
+## Đối chiếu với tác phẩm đọc toàn văn
+
+[Supplement](supplement/narrative-close-readings.md) bổ sung counterexamples: R15 hội tụ mạnh nhưng lược quá trình; R16 dùng thẩm quyền đạo đức theo genre; R13 hội tụ có thể lấn agency; R14 không là alternate-life ontology. Giữ pattern ở mức cơ chế, không dùng các sequence/ending đặc trưng. Past Lives và The Bet gợi việc quan hệ/nghĩa vụ chung tạo added value; chưa xác nhận bằng người đọc của series.

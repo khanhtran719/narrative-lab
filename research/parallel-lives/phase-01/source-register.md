@@ -1,5 +1,7 @@
 # Source register — Phase 01
 
+Bản bổ sung ngày04/12/2026: [access ledger](supplement/source-access-ledger.md) ghi R05S, R13–18, P19–22 và các mức đọc được nâng. Những access notes dưới đây giữ lịch sử lần đầu; dùng ledger bổ sung khi cần trạng thái hiện hành.
+
 Access date chung: **2026-12-04 (Asia/Saigon)**. Chỉ metadata/paraphrase, không giữ raw transcript. Locator là heading/đoạn/trang thật đã đọc hoặc được ghi rõ indexed-only; không có timestamp khi chưa xem media. Publication date unknown được giữ, không thay bằng crawl date. Một nguồn nói X không xác minh X đúng.
 
 ## Narrative và behavioral research

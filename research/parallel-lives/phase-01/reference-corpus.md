@@ -1,6 +1,6 @@
 # Reference corpus — cơ chế và phạm vi tiếp cận
 
-12 tác phẩm được sàng lọc; 10 có mô tả đủ cho một cơ chế ứng viên, R10–R11 còn là leads. Chưa xem toàn bộ phim, đọc toàn bộ tiểu thuyết hoặc series nào trong đợt này. Đây là corpus để nghiên cứu cấu trúc, không phải 12 case được audit toàn tác phẩm. Metadata, ngày truy cập, URL và locator có tại [source register](source-register.md#narrative-và-behavioral-research).
+Corpus hiện có18 tác phẩm:12 mục ban đầu ở bảng dưới và R13–18 tại [access ledger](supplement/source-access-ledger.md). Đã có6 full-text readings (R05S và R13–17) cùng1 bounded documentary reading; không có full film playback/modern novel/series viewing. R10–R11 vẫn là leads. Đây là corpus để nghiên cứu cấu trúc, không phải 12 case được audit toàn tác phẩm. Metadata, ngày truy cập, URL và locator có tại [source register](source-register.md#narrative-và-behavioral-research).
 
 |Case|Cơ chế có bằng chứng SOURCE|Phân loại sử dụng|Không được suy từ evidence hiện tại|
 |---|---|---|---|
@@ -20,3 +20,9 @@
 Có ít nhất ba nhóm ở cấp thiết kế được mô tả: alternate/repeated lives, relational lives not lived, generational saga. Chưa có reference trực tiếp đủ sâu cho family C chiến lược doanh nghiệp: internal I004/I010/I012 hỗ trợ nghề/quan hệ kinh tế, không thay corpus hai chiến lược dài hạn. Không tăng số case bằng review/reprint của cùng tác phẩm.
 
 [Deep analysis](deep-narrative-analysis.md) dùng bảy case có ích cho quyết định thiết kế. Tên “deep” chỉ coverage 15 câu hỏi; độ sâu evidence còn PARTIAL. Các ô chưa biết được giữ nguyên, không sáng tác cảnh rồi gọi là phân tích phim. [Transferable patterns](transferable-patterns.md) tách cơ chế khỏi biểu đạt có bản quyền.
+
+## Bổ sung sau lệnh tiếp tục
+
+[Phân tích toàn văn](supplement/narrative-close-readings.md) bổ sung15chiều cho Past Lives, Roads of Destiny, The Roads We Take, After Twenty Years, The Two Brothers and the Gold, The Bet; Two American Families được tách là selected-transcript analysis. Corpus không thêm một work khi có screenplay thứ hai của R05 hoặc thêm nguồn của M08.
+
+B COMPLETE ở phạm vi nghiên cứu corpus và phân tích đã giao, không validated method. Sáu text gồm nhiều boundary/negative cases; không coi đều là mẫu tích cực của series. Ba truyện O. Henry cùng tác giả; bốn tác giả văn bản không là cross-author writing trial. FamilyC kinh doanh dài hạn và full contemporary Vietnamese works còn thiếu trong độ bao phủ.

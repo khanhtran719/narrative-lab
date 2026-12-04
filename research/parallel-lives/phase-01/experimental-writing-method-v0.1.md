@@ -35,3 +35,7 @@ Một brief, world/branch note, causal turning points, ledger nếu material, sc
 Đã thực hiện trong micro text: reorder cùng scene set; A/B ontology; motive qua hành động; repair narrator fairness với outcome giữ; cash timing trong ba modes; bốn ending giữ common facts. Chưa validated: structure nào tốt nhất, sự hấp dẫn của từng tuyến, naturalness đối với người nghe Việt, retention, familyD long form, isolation của rhythm/path dependency, hay hiệu quả phương pháp qua nhiều author.
 
 Không lặp một motif chỉ vì probe thuận lợi. Bộ mẫu hiện thích lịch/hỏi lại/giữ giới hạn; pilotC16 phải kiểm engine quan hệ khác việc “thu hẹp để làm tốt”. Nếu ba pilot vẫn cần một pattern duy nhất mới đạt, cần sửa giả thuyết differentiation trước admission. Nếu quy tắc làm mất một cảnh có agency và nghĩa mà không tăng integrity, bỏ hoặc thu hẹp quy tắc.
+
+## Ghi chú evidence sau continuation
+
+Phần [psychology update](supplement/psychology-evidence-update.md) bổ sung ba câu hỏi tác giả ở bước3–4: khả năng nào chỉ là tưởng tượng; ràng buộc nào đủ giải thích hành động; điều gì còn giữ nguyên sau thay đổi. Đây là research-informed HYPOTHESIS, chưa được16 frozen samples kiểm riêng. [Close readings](supplement/narrative-close-readings.md) thêm counterexamples cho ontology, convergence và ending. Không thay phiên bản experimental thành validated.

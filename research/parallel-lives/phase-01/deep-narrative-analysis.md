@@ -1,6 +1,6 @@
 # Bảy phân tích có giới hạn theo 15 chiều
 
-**B PARTIAL.** Mỗi bảng phân biệt S = SOURCE tại locator được ghi, I = INTERPRETATION trên nguồn đó, H = HYPOTHESIS để viết mới, U = chưa đủ evidence. Không có full-work screening; không có audience reception study. “Câu hỏi trung tâm” dưới đây là câu hỏi làm việc của researcher, không trích nguyên ý tác giả. Các nguồn tại [register](source-register.md). Những dimension U là đầu việc cho nghiên cứu tiếp theo, không phải điểm yếu đã xác lập của tác phẩm.
+**Hồ sơ đọc ban đầu, evidence vẫn PARTIAL ở từng bảng dưới.** Bổ sung [sáu phân tích toàn văn và một documentary chọn đoạn](supplement/narrative-close-readings.md) hoàn tất phạm vi corpus B; không nâng các ô U dưới đây bằng suy đoán. Mỗi bảng phân biệt S = SOURCE tại locator được ghi, I = INTERPRETATION trên nguồn đó, H = HYPOTHESIS để viết mới, U = chưa đủ evidence. Trong bảy bảng ban đầu này không có full-work screening; không có audience reception study. “Câu hỏi trung tâm” dưới đây là câu hỏi làm việc của researcher, không trích nguyên ý tác giả. Các nguồn tại [register](source-register.md). Những dimension U là đầu việc cho nghiên cứu tiếp theo, không phải điểm yếu đã xác lập của tác phẩm.
 
 ## DA01 — Sliding Doors, R01 Synopsis ¶1–5
 

@@ -17,3 +17,16 @@ SOURCE = nguồn nói; INTERPRETATION = cách đọc; HYPOTHESIS = đề xuất;
 |M11 Context chọn theo nhiệm vụ|Current intake/skill contracts, locators integration|Prose R&D chưa runtime profile|Không telemetry benchmark|Architecture proposal, không efficiency claim|
 
 Tài liệu nguồn [register](source-register.md), [internal passages](internal-reference-notes.md); locators samples ở [results](experiment-results.md); kiểm cơ học ở [verification](verification.md). Nguồn phê bình và official synopsis không được đếm như nhiều tác phẩm độc lập. Không có claim về audience từ số lượt xem/AI review.
+
+## Support bổ sung, không thay kết quả experiment
+
+|Method|Evidence mới|Điều được sửa trong phạm vi kết luận|
+|---|---|---|
+|M01|R05S/R13–17,15 dimensions tại supplement|Có bằng chứng text-level để phân alternate/shared-world/dream/unlived; không nâng synopsis chưa đọc.|
+|M02/M03|P19–22 và PC01–05|Tách tưởng tượng khỏi điều biết, ràng buộc khỏi bias, continuity khỏi change; chưa viết probe bổ sung.|
+|M04|R18 selected transcript|World/exposure khác nhau; không documentary causal proof.|
+|M05/M08|R16/R17 full text|Genre authority là boundary; hành động cuối có thể thử lại nghĩa vụ, không universal ending recipe.|
+|M09|Deletion tests của6 text readings|Added value ở cấu trúc/quan hệ; không là audience effect hoặc independent verdict.|
+|M10|Foundation preflight +static contract inspection|Reviewer vẫn BLOCKED; CLI tồn tại không bằng review execution.|
+
+Locators và counterevidence ở [close readings](supplement/narrative-close-readings.md), [psychology update](supplement/psychology-evidence-update.md) và [review reconciliation](independent-editorial-review.md).

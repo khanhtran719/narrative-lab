@@ -262,12 +262,12 @@
       "main_promise": "thuê có thể hợp lý không",
       "story_engine": "khái niệm → ví dụ lựa chọn",
       "hook": {
-        "access": "title/description only",
-        "description": "Is It Okay to Rent?"
+        "access": "full transcript",
+        "description": "Câu hỏi mua/thuê và áp lực coi thuê là lãng phí; paraphrase"
       },
-      "character_usage": "Hosts và Sarah giả định; nhân vật minh họa phép tính",
+      "character_usage": "Hosts và Kira giả định; sửa tên Sarah trong intake ban đầu",
       "knowledge_delivery": "Giải thích ratio rồi chọn renting trong ví dụ; không kiểm số liệu video như dữ liệu hiện hành",
-      "ending": "NOT OBSERVED",
+      "ending": "Transcript kết quay về cân nhắc hoàn cảnh và sign-off; không hai ending đời sống",
       "public_engagement_signals": {
         "status": "NOT ADMITTED",
         "reason": "Không có capture live có thể dùng để so; không suy retention từ cached metadata"
@@ -277,8 +277,8 @@
       "relevance_to_hai_nga_re": "Câu hỏi phổ thông và causal fork đơn giản",
       "access_date": "2026-12-04",
       "source_type": "creator/platform listing hoặc editorial synopsis theo URL",
-      "evidence_access_level": "metadata và transcript excerpt PBS L176–239",
-      "locator": "Transcript: mở đầu renting; vignette Sarah/price-to-rent; chưa đọc hết kết",
+      "evidence_access_level": "Full official transcript read; no video playback",
+      "locator": "Transcript from opening to final sign-off; Kira example; supplement/audience-coding.md",
       "independence_group": "PBS Two Cents",
       "status": "ADMITTED"
     },
@@ -288,8 +288,8 @@
       "creator": "FRONTLINE; Bill Moyers; Tom Casciato; Kathleen Hughes",
       "url": "https://www.pbs.org/wgbh/frontline/documentary/two-american-families/",
       "platform": "PBS/YouTube",
-      "publication_date": "2024 (version); exact date UNKNOWN",
-      "duration": "2 hours theo press synopsis, chưa đo",
+      "publication_date": "2024-07-23 per PBS Wisconsin",
+      "duration": "1h53m51s per PBS Wisconsin; Reddit title1:53:18 differs; not measured",
       "language": "en",
       "target_audience": {
         "label": "HYPOTHESIS",
@@ -309,18 +309,22 @@
       "knowledge_delivery": "longitudinal documentary",
       "ending": "NOT OBSERVED",
       "public_engagement_signals": {
-        "status": "NOT ADMITTED",
-        "reason": "Không có capture live có thể dùng để so; không suy retention từ cached metadata"
+        "status": "BOUNDED COMMENT OBSERVATIONS",
+        "source": "supplement/audience-coding.md",
+        "count": 9,
+        "unit": "selected visible comments from two threads; not unique viewers",
+        "retention": "NOT OBSERVED"
       },
       "strengths": "Direct shared-world two-path comparator",
       "limitations": "Không equal baseline, không causal experiment; chưa xem full",
       "relevance_to_hai_nga_re": "Direct shared-world two-path comparator",
       "access_date": "2026-12-04",
       "source_type": "creator/platform listing hoặc editorial synopsis theo URL",
-      "evidence_access_level": "official indexed synopsis; open failed",
-      "locator": "title và description/overview",
+      "evidence_access_level": "Selected official transcript passages; no full playback",
+      "locator": "PBS Wisconsin opening/mortgage, Stanley work/commission, late-life reflections",
       "independence_group": "FRONTLINE; Bill Moyers; Tom Casciato; Kathleen Hughes",
-      "status": "ADMITTED"
+      "status": "ADMITTED",
+      "supplemental_source": "https://pbswisconsin.org/watch/frontline/two-american-families-1991-2024-yoapwh/"
     },
     {
       "id": "M09",
