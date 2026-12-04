@@ -28,5 +28,6 @@
     "retrieval_bundles": 30,
     "review_tasks_planned": 2,
     "review_seconds_per_task": 360
-  }
+  },
+  "postcommit_verification": "verification-postcommit.json"
 }

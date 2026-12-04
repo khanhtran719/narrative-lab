@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-04T07:05:59.375277+00:00",
+  "baseline": "581edfaed26214dafe05d6d80cf9a5b436b8102a",
+  "checked_head": "b5e2acaa9bf38fa96e0f3c7e84e8c97864275f58",
+  "scope": "Whole-phase Git whitespace check after initial handover commit; original frozen evidence preserved",
+  "unfiltered_git_diff_check": {
+    "exit_code": 2,
+    "status": "FAIL_EXPECTED_UNIFIED_DIFF_CONTEXT_FORMAT",
+    "stdout": "research/parallel-lives/phase-02.1/experiments/revision.diff:6: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:8: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:10: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:13: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:15: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:18: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:20: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:22: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:24: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:27: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:29: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:35: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:37: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:39: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:42: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:44: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:47: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:49: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:55: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:57: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:59: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:62: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:64: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:70: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:72: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:74: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:76: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:79: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:81: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:87: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:89: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:91: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:93: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:96: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:98: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:104: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:106: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:108: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:110: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:113: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:115: trailing whitespace.\n+ \nresearch/parallel-lives/phase-02.1/experiments/revision.diff:115: new blank line at EOF.\n",
+    "stderr": ""
+  },
+  "frozen_diff_reproduction": {
+    "status": "PASS",
+    "path": "experiments/revision.diff",
+    "sha256": "68088d2a1748af757df601dd5481a8535dce6b57c534dae7065b98e6e6219c32",
+    "oracle": "Exact concatenated difflib.unified_diff from six manifest source/revision pairs, in manifest order",
+    "unchanged_from_commit": "ebb3d69",
+    "reason_preserved": "Space-only context lines and final context blank line belong to the stored unified diff; stripping them would alter frozen review evidence"
+  },
+  "all_other_changed_files_git_diff_check": {
+    "status": "PASS",
+    "exit_code": 0,
+    "exclusion": "research/parallel-lives/phase-02.1/experiments/revision.diff",
+    "stdout": "",
+    "stderr": ""
+  },
+  "result": "PASS_WITH_DOCUMENTED_EVIDENCE_FORMAT_EXCEPTION",
+  "human_acceptance": "PENDING",
+  "phase_02_2": "NOT_AUTHORIZED"
+}

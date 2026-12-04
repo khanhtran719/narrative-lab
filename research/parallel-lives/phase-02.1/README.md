@@ -9,7 +9,7 @@ Literary Corpus, Narrative Voice & Prose Calibration. Đã hoàn thành thực t
 - Văn bản và kết quả: [bốn thí nghiệm](experiments/results.md), [hash tám bản gốc](experiments/freeze.json), [review độc lập](review/independent-literary-review.md), [đối soát findings](review/disposition.md), [manifest sáu bản sửa](experiments/revision-manifest.json).
 - Nguồn: [corpus](literary-corpus.md), [quyền truy cập và locator](literary-source-register.md), [close reading](literary-close-reading.md), [hậu kiểm truy cập](source-access-check.md), [retrieval ledger](retrieval-ledger.json).
 - Nghiên cứu diễn đạt: [giọng kể](parallel-lives-narrative-voice.md), [nội tâm](character-interiority-and-emotional-depth.md), [audit tiếng Việt](vietnamese-prose-audit.md), [hướng dẫn hiệu chỉnh](prose-calibration-guide.md), [thời gian và ký ức](time-memory-and-literary-juxtaposition.md).
-- Phạm vi và kiểm tra: [kế hoạch](research-plan.md), [trạng thái](research-state.json), [finding updates](failure-mode-updates.md), [verification cuối](verification.json), [lần kiểm tra đầu có lỗi](verification-initial-failure.json), [manifest nền](baseline-manifest.json).
+- Phạm vi và kiểm tra: [kế hoạch](research-plan.md), [trạng thái](research-state.json), [finding updates](failure-mode-updates.md), [verification cuối](verification.json), [hậu kiểm định dạng diff](verification-postcommit.json), [lần kiểm tra đầu có lỗi](verification-initial-failure.json), [manifest nền](baseline-manifest.json).
 
 ## Tám bản gốc để đối chiếu
 

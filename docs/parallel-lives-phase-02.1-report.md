@@ -97,7 +97,9 @@ So với review Phase 01, khoảng đệm thời gian mỗi task tốt hơn và 
 
 [Verification](../research/parallel-lives/phase-02.1/verification.json) ghi kết quả kiểm cơ học cùng oracle: hash baseline/cấu hình, JSON, thứ tự khóa protocol và samples, bản gốc, giao đủ cặp, bản chụp standards, liên kết, ngân sách nghiên cứu, số học, trạng thái Foundation và phạm vi Git. [Helper](../research/parallel-lives/phase-02.1/verification-reproduce.py) cho phép tái lập.
 
-Lần đầu có 14 kiểm tra PASS và một FAIL: hai liên kết tới verification.json được kiểm trước khi tệp biên bản đó được tạo. [Kết quả lỗi ban đầu](../research/parallel-lives/phase-02.1/verification-initial-failure.json) được giữ nguyên. Khi tệp đã tồn tại, chạy lại đủ 15 kiểm tra đã PASS, không giảm tiêu chí. Biên bản cuối được làm mới sau chỉnh báo cáo và trạng thái; trường checked_head là HEAD trước commit bàn giao, không phải hash của commit chứa chính biên bản.
+Lần đầu có 14 kiểm tra PASS và một FAIL: hai liên kết tới verification.json được kiểm trước khi tệp biên bản đó được tạo. [Kết quả lỗi ban đầu](../research/parallel-lives/phase-02.1/verification-initial-failure.json) được giữ nguyên. Khi tệp đã tồn tại, chạy lại đủ 15 kiểm tra đã PASS, không giảm tiêu chí. Biên bản cuối được làm mới sau chỉnh báo cáo và trạng thái; trường checked_head ghi HEAD tại thời điểm chạy, trước commit lưu lần kiểm tra tương ứng; không phải hash của commit chứa chính biên bản.
+
+Kiểm tra Git trên toàn chênh lệch từ baseline sau commit bàn giao trả exit 2 vì các dòng ngữ cảnh chỉ chứa dấu cách trong tệp bằng chứng revision.diff. [Biên bản hậu kiểm](../research/parallel-lives/phase-02.1/verification-postcommit.json) giữ nguyên output lỗi; tái tạo diff từ sáu cặp nguồn/bản sửa khớp từng byte và xác nhận tệp không đổi từ ebb3d69. Kiểm tra toàn bộ tệp còn lại PASS. Đây là ngoại lệ định dạng bằng chứng đã đối chiếu, không sửa hoặc xóa dấu cách trong tệp đã khóa.
 
 Helper đếm 12 tệp đã được chạy lại và khớp byte với kết quả lưu. Kiểm cơ học không chấm chất lượng văn học. Không chạy lại 90 regression tests của runtime vì không thay hành vi runtime hoặc active skills; các receipts lịch sử được bảo toàn. Human listening, audience/retention study và pilot dài chưa được thực hiện.
 
@@ -109,6 +111,7 @@ Helper đếm 12 tệp đã được chạy lại và khớp byte với kết qu
 | 4d24f89 | Hậu kiểm nguồn, điều kiện thí nghiệm và tự đánh giá. |
 | ebb3d69 | Review độc lập, disposition và sửa bản có mục tiêu. |
 | d14fd16 | Phương pháp thử nghiệm và bản đồ bằng chứng. |
-| Commit bàn giao chứa báo cáo này | Báo cáo, điều hướng, khuyến nghị, trạng thái và verification; xem Git HEAD khi bàn giao. |
+| b5e2aca | Bàn giao báo cáo, điều hướng, khuyến nghị, trạng thái và verification. |
+| Commit hậu kiểm chứa phiên bản báo cáo này | Ghi nhận ngoại lệ định dạng của bằng chứng diff được bảo toàn; xem Git HEAD khi bàn giao. |
 
 [Khuyến nghị cuối](../research/parallel-lives/phase-02.1/final-recommendation.md): bàn giao Phase 02.1 để người dùng review, giữ PL-F35 OPEN và human acceptance PENDING. Dừng tại đây; chỉ triển khai Phase 02.2 sau quyết định mới của người dùng.
