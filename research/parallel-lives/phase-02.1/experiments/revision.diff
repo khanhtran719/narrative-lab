@@ -1,0 +1,115 @@
+--- samples/R14.md
++++ revisions/R14-r1.md
+@@ -1,14 +1,14 @@
+-# R14 — v1
++# R14-r1 — v2
+ 
+ SIMULATION. Nhân vật và tình huống hư cấu.
+ 
+ ## P01
+ 
+-Thu đến tiệm ảnh trước Đức. Trên màn hình, lớp học cũ đang chờ được phóng lớn để tặng cô giáo trong buổi nghỉ hưu. Thu rà danh sách từng người. Cô nhận ra Đức trong hàng cuối trước khi nhận ra mình: hồi ấy cậu luôn đứng thẳng, còn cô thường nghiêng đầu về người bên cạnh. Ngoài cửa, Đức dựng xe rồi bước vào, vẫn gọi “Thu ơi” bằng cái giọng khiến cô quay lại ngay giữa tiếng máy in.
++Năm 2024, Thu đến tiệm ảnh trước Đức. Trên màn hình, lớp học cũ đang chờ được phóng lớn để tặng cô giáo trong buổi nghỉ hưu. Thu rà danh sách từng người. Cô nhận ra Đức trong hàng cuối trước khi nhận ra mình: hồi ấy cậu luôn đứng thẳng, còn cô thường nghiêng đầu về người bên cạnh. Ngoài cửa, Đức dựng xe rồi bước vào, vẫn gọi “Thu ơi” bằng cái giọng khiến cô quay lại ngay giữa tiếng máy in.
+ 
+ ## P02
+ 
+-Năm 2016, hai người cùng bắt đầu làm biên tập, ngồi cạnh nhau sửa bản in. Thu từng nghĩ mình sẽ phụ trách một tủ sách. Cô ứng tuyển một vị trí như vậy năm 2020 nhưng không được chọn; sau đó tiếp tục biên tập và tự dịch thử. Đức đi qua những dự án khác, đến năm 2023 làm trưởng ban sách thiếu nhi. Thu đã đọc một cuốn của ban cậu và thực lòng thích nó. Nhưng khi thấy tên Đức trong trang đầu, cô cũng nghĩ đến cái tên mình từng hình dung ở chỗ ấy. Hai cảm giác vẫn ở cùng cô lúc Đức kéo ghế ngồi xuống.
++Năm 2016, hai người cùng bắt đầu làm biên tập ở cùng một bậc, ngồi cạnh nhau sửa bản in. Thu từng nghĩ mình sẽ phụ trách một tủ sách. Cô ứng tuyển một vị trí như vậy năm 2020 nhưng không được chọn; sau đó tiếp tục biên tập và tự dịch thử. Đức đi qua những dự án khác, đến năm 2023 làm trưởng ban sách thiếu nhi. Thu đã đọc một cuốn của ban cậu và thực lòng thích nó. Nhưng khi thấy tên Đức trong trang đầu, cô cũng nghĩ đến cái tên mình từng hình dung ở chỗ ấy. Hai cảm giác vẫn ở cùng cô lúc Đức kéo ghế ngồi xuống.
+ 
+ ## P03
+ 
+@@ -22,7 +22,7 @@
+ 
+ Đức chỉ Thu. “Bạn ấy giữ danh sách.”
+ 
+-Thu hơi bất ngờ, rồi nhận ra câu hỏi chỉ dành cho tấm ảnh. Cô kéo ghế sát bàn. Nếu cắt cho khung cân, một bạn đứng tận mép sẽ chỉ còn nửa vai. Đức chưa nhớ được tên người ấy. Thu đọc tên từ danh sách rồi chỉ vào một khuôn mặt sau hàng kính. Giữ đủ người quan trọng hơn làm hai bên ảnh đều nhau. Đức đồng ý, nhờ chủ tiệm đổi cách đặt khung.
++Thu hơi bất ngờ, rồi nhận ra câu hỏi chỉ dành cho tấm ảnh. Cô kéo ghế sát bàn. Nếu cắt cho khung cân, một bạn đứng tận mép sẽ chỉ còn nửa vai. Đức chưa nhớ được tên người ấy. Thu đọc tên từ danh sách rồi chỉ vào khuôn mặt của người ấy trong hàng cuối. Giữ đủ người quan trọng hơn làm hai bên ảnh đều nhau. Đức đồng ý, nhờ chủ tiệm đổi cách đặt khung.
+ 
+ ## P05
+ 
+--- samples/R63.md
++++ revisions/R63-r1.md
+@@ -1,14 +1,14 @@
+-# R63 — v1
++# R63-r1 — v2
+ 
+ SIMULATION. Nhân vật và tình huống hư cấu.
+ 
+ ## P01
+ 
+-Thu phóng tấm ảnh lớp lên đến khi những khuôn mặt vỡ thành ô nhỏ. Ai cũng trẻ quá. Đức ở hàng cuối, lưng thẳng, áo còn một nếp gấp ngang bụng. Cô kéo ảnh trở lại vừa màn hình. Chiều nay phải chọn bản phóng tặng cô giáo nghỉ hưu; danh sách lớp nằm dưới tay cô. Ngoài cửa có tiếng dựng chân chống, rồi “Thu ơi”. Cô nhận ra giọng ấy trước khi nhìn lên.
++Năm 2024, Thu phóng tấm ảnh lớp lên đến khi những khuôn mặt vỡ thành ô nhỏ. Ai cũng trẻ quá. Đức ở hàng cuối, lưng thẳng, áo còn một nếp gấp ngang bụng. Cô kéo ảnh trở lại vừa màn hình. Chiều nay phải chọn bản phóng tặng cô giáo nghỉ hưu; danh sách lớp nằm dưới tay cô. Ngoài cửa có tiếng dựng chân chống, rồi “Thu ơi”. Cô nhận ra giọng ấy trước khi nhìn lên.
+ 
+ ## P02
+ 
+-Đức ngồi xuống chiếc ghế còn lại. Năm 2016, ghế cậu ở ngay cạnh Thu, giữa hai chồng bản in chờ sửa. Khi ấy cô đã chọn trong đầu tên cho một tủ sách mình muốn phụ trách. Năm 2020 cô ứng tuyển rồi không được chọn. Cô vẫn làm biên tập, gần đây tự dịch thêm. Đức làm qua những dự án khác; năm ngoái cậu thành trưởng ban sách thiếu nhi. Thu có cuốn sách ban cậu vừa làm ở nhà. Trang ghi tên người phụ trách, cô đã đọc kỹ hơn mức cần thiết.
++Đức ngồi xuống chiếc ghế còn lại. Năm 2016, hai người cùng bắt đầu làm biên tập ở cùng một bậc. Ghế cậu ở ngay cạnh Thu, giữa hai chồng bản in chờ sửa. Khi ấy cô đã chọn trong đầu tên cho một tủ sách mình muốn phụ trách. Năm 2020 cô ứng tuyển rồi không được chọn. Cô vẫn làm biên tập, gần đây tự dịch thêm. Đức làm qua những dự án khác; năm ngoái cậu thành trưởng ban sách thiếu nhi. Thu có cuốn sách ban cậu vừa làm ở nhà. Trang ghi tên người phụ trách, cô đã đọc kỹ hơn mức cần thiết.
+ 
+ ## P03
+ 
+--- samples/R51.md
++++ revisions/R51-r1.md
+@@ -1,10 +1,10 @@
+-# R51 — v1
++# R51-r1 — v2
+ 
+ SIMULATION. Nhân vật và tình huống hư cấu.
+ 
+ ## P01
+ 
+-Uyên đặt chiếc ghế mô hình xuống sân trường, xoay mặt có mối nối về phía cô Vân. Bề mặt nhỏ này cô đã chà đi chà lại. Trong việc phục chế đồ gỗ, có những chỗ sửa xong người ta càng ít nhận thấy càng tốt; buổi sáng thứ bảy cô xin tổ chức lại cần người khác nhìn rõ tay mình làm. Sáu học sinh, một lần ráp ghế bằng tay, không dùng máy. Cô muốn bọn trẻ biết việc ấy đáng học. Phúc đứng cạnh, vẫn như hồi cả lớp nhờ Uyên chữa cái ghế lung lay, chỉ khác bây giờ anh không mặc đồng phục.
++Năm 2024, Uyên đặt chiếc ghế mô hình xuống sân trường, xoay mặt có mối nối về phía cô Vân. Bề mặt nhỏ này cô đã chà đi chà lại. Trong việc phục chế đồ gỗ, có những chỗ sửa xong người ta càng ít nhận thấy càng tốt; buổi sáng thứ bảy cô xin tổ chức lại cần người khác nhìn rõ tay mình làm. Sáu học sinh, một lần ráp ghế bằng tay, không dùng máy. Cô muốn bọn trẻ biết việc ấy đáng học. Phúc đứng cạnh, vẫn như hồi cả lớp nhờ Uyên chữa cái ghế lung lay, chỉ khác bây giờ anh không mặc đồng phục.
+ 
+ ## P02
+ 
+--- samples/R28.md
++++ revisions/R28-r1.md
+@@ -1,4 +1,4 @@
+-# R28 — v1
++# R28-r1 — v2
+ 
+ SIMULATION. Nhân vật và tình huống hư cấu.
+ 
+@@ -8,7 +8,7 @@
+ 
+ ## P02
+ 
+-Phúc nhận giúp vì muốn có một việc hữu ích ở nơi mình vừa trở về. Một vài người bạn cũ nghĩ anh về vì công việc xa nhà đã quá sức. Anh không muốn giải thích mãi, nhưng cũng không muốn mọi người chỉ nhớ mình khi cần người khuân đồ. Buổi thử của Uyên cho anh một lý do đến trường. Anh còn muốn tự ráp thử chiếc ghế, dù chưa tìm được lúc nói điều ấy khi cả hai đang trình bày với cô Vân.
++Phúc nhận giúp vì muốn có một việc hữu ích ở nơi mình vừa trở về. Anh có cảm giác một vài người bạn cũ nghĩ mình về vì công việc xa nhà đã quá sức. Anh không muốn giải thích mãi, nhưng cũng không muốn mọi người chỉ nhớ mình khi cần người khuân đồ. Buổi thử của Uyên cho anh một lý do đến trường. Anh còn muốn tự ráp thử chiếc ghế, dù chưa tìm được lúc nói điều ấy khi cả hai đang trình bày với cô Vân.
+ 
+ ## P03
+ 
+--- samples/R37.md
++++ revisions/R37-r1.md
+@@ -1,4 +1,4 @@
+-# R37 — v1
++# R37-r1 — v2
+ 
+ SIMULATION. Nhân vật và tình huống hư cấu.
+ 
+@@ -12,7 +12,7 @@
+ 
+ ## P03
+ 
+-Năm 2020, khách hủy chiến dịch, Hảo mất việc. Hai tháng sau cô vào công ty khác, phải học cách làm cùng những người mới. Cũng trong năm ấy, My đóng lớp trực tiếp một thời gian và gửi bài vẽ cho học sinh. Họ có một cuộc gọi, lần đầu không cố kể chuyện mình như thể mọi thứ vẫn ổn. Hảo nói đang tìm việc; My nói không biết bao nhiêu em sẽ quay lại. Cuộc gọi không đem tiền hay công việc đến cho ai. Nhưng về sau, họ bớt phải vòng qua quãng khó ấy khi hỏi thăm nhau.
++Năm 2020, khách hủy chiến dịch, Hảo mất việc. Hai tháng sau cô vào công ty khác, phải học cách làm cùng những người mới. Cũng trong năm ấy, My đóng lớp trực tiếp một thời gian và gửi bài vẽ cho học sinh. Trong hai tháng Hảo còn tìm việc, họ có một cuộc gọi, lần đầu không cố kể chuyện mình như thể mọi thứ vẫn ổn. Hảo nói đang tìm việc; My nói không biết bao nhiêu em sẽ quay lại. Cuộc gọi không đem tiền hay công việc đến cho ai. Nhưng về sau, họ bớt phải vòng qua quãng khó ấy khi hỏi thăm nhau.
+ 
+ ## P04
+ 
+--- samples/R95.md
++++ revisions/R95-r1.md
+@@ -1,4 +1,4 @@
+-# R95 — v1
++# R95-r1 — v2
+ 
+ SIMULATION. Hai cơ sở đóng sách hư cấu, năm2024. Mô hình một đơn chỉ theo dõi tiền thu và vật tư; chưa trừ công, điện, thuê chỗ, thuế, hao mòn. Các số tiền dưới đây tính bằng triệu đồng.
+ 
+@@ -32,7 +32,7 @@
+ 
+ ## P05
+ 
+-Hai phần sách được làm và giao đúng hạn. Ngày ba mươi, Hà nhận sáu triệu còn lại; bốn triệu giữ từ đầu thành mười. Vinh nhận đủ mười hai triệu rồi trả chị hai; anh cũng còn mười. Mỗi người hơn sáu triệu vốn đầu đúng bốn triệu sau vật tư. Công và những chi phí khác chưa tính vào đây, nên bốn triệu ấy chưa phải lợi nhuận ròng hay tiền có thể coi hết là thu nhập mang về. Hai con số cuối bằng nhau; những ngày ở giữa đã không giống nhau.
++Hai phần sách được làm và giao đúng hạn. Ngày ba mươi, Hà nhận sáu triệu còn lại; bốn triệu giữ từ đầu thành mười. Vinh nhận đủ mười hai triệu rồi trả chị hai; anh cũng còn mười. Sau vật tư, tiền mặt mỗi người tăng bốn triệu so với sáu triệu vốn đầu. Công và những chi phí khác chưa tính vào đây, nên bốn triệu ấy chưa phải lợi nhuận ròng hay tiền có thể coi hết là thu nhập mang về. Hai con số cuối bằng nhau; những ngày ở giữa đã không giống nhau.
+ 
+ ## P06
+ 

@@ -1,0 +1,73 @@
+{
+  "group": "A",
+  "pairs": [
+    [
+      "R63",
+      "R14"
+    ],
+    [
+      "R28",
+      "R51"
+    ]
+  ],
+  "samples": {
+    "R63": {
+      "path": "samples/R63.md",
+      "version": 1,
+      "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232",
+      "whitespace_units_body": 577,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R14": {
+      "path": "samples/R14.md",
+      "version": 1,
+      "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf",
+      "whitespace_units_body": 595,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R28": {
+      "path": "samples/R28.md",
+      "version": 1,
+      "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567",
+      "whitespace_units_body": 584,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R51": {
+      "path": "samples/R51.md",
+      "version": 1,
+      "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a",
+      "whitespace_units_body": 594,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  },
+  "author": "pl21-author",
+  "scope": "Four complete micro-texts; supplied hashes are not independent verification"
+}

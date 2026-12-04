@@ -1,0 +1,73 @@
+{
+  "group": "B",
+  "pairs": [
+    [
+      "R82",
+      "R37"
+    ],
+    [
+      "R46",
+      "R95"
+    ]
+  ],
+  "samples": {
+    "R82": {
+      "path": "samples/R82.md",
+      "version": 1,
+      "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294",
+      "whitespace_units_body": 572,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R37": {
+      "path": "samples/R37.md",
+      "version": 1,
+      "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074",
+      "whitespace_units_body": 577,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R46": {
+      "path": "samples/R46.md",
+      "version": 1,
+      "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165",
+      "whitespace_units_body": 590,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R95": {
+      "path": "samples/R95.md",
+      "version": 1,
+      "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83",
+      "whitespace_units_body": 583,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  },
+  "author": "pl21-author",
+  "scope": "Four complete micro-texts; supplied hashes are not independent verification"
+}

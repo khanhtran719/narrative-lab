@@ -1,0 +1,93 @@
+{
+  "created_utc": "2026-12-04T06:51:16.363992+00:00",
+  "owner": "pl21-author",
+  "scope": "one targeted revision round; four Minor findings and two optional local clarity suggestions",
+  "independent_re_review": false,
+  "not_experiment_replacement": true,
+  "revisions": [
+    {
+      "source": "samples/R14.md",
+      "source_sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf",
+      "revision": "revisions/R14-r1.md",
+      "revision_sha256": "d6c2be30c564d4d3d54d7aa9641929694e0b5ee0315c285f4b8f9ce44c797792",
+      "changes": [
+        {
+          "old": "Thu đến tiệm ảnh trước Đức.",
+          "new": "Năm 2024, Thu đến tiệm ảnh trước Đức."
+        },
+        {
+          "old": "hai người cùng bắt đầu làm biên tập, ngồi cạnh nhau sửa bản in.",
+          "new": "hai người cùng bắt đầu làm biên tập ở cùng một bậc, ngồi cạnh nhau sửa bản in."
+        },
+        {
+          "old": "một khuôn mặt sau hàng kính.",
+          "new": "khuôn mặt của người ấy trong hàng cuối."
+        }
+      ]
+    },
+    {
+      "source": "samples/R63.md",
+      "source_sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232",
+      "revision": "revisions/R63-r1.md",
+      "revision_sha256": "b7886897bd63290babf95996575ab7280509f37152660d83497ffc4d8e938720",
+      "changes": [
+        {
+          "old": "Thu phóng tấm ảnh lớp lên",
+          "new": "Năm 2024, Thu phóng tấm ảnh lớp lên"
+        },
+        {
+          "old": "Năm 2016, ghế cậu ở ngay cạnh Thu, giữa hai chồng bản in chờ sửa.",
+          "new": "Năm 2016, hai người cùng bắt đầu làm biên tập ở cùng một bậc. Ghế cậu ở ngay cạnh Thu, giữa hai chồng bản in chờ sửa."
+        }
+      ]
+    },
+    {
+      "source": "samples/R51.md",
+      "source_sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a",
+      "revision": "revisions/R51-r1.md",
+      "revision_sha256": "3649c36b9f4b344088a2436cf5e6de8b76a475a3b4a659366b2fc97c64180f51",
+      "changes": [
+        {
+          "old": "Uyên đặt chiếc ghế mô hình xuống sân trường,",
+          "new": "Năm 2024, Uyên đặt chiếc ghế mô hình xuống sân trường,"
+        }
+      ]
+    },
+    {
+      "source": "samples/R28.md",
+      "source_sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567",
+      "revision": "revisions/R28-r1.md",
+      "revision_sha256": "1207625d3fd1be3bea89b335826f421aa6df0db9f9db75f7dec4798486bb10fb",
+      "changes": [
+        {
+          "old": "Một vài người bạn cũ nghĩ anh về vì công việc xa nhà đã quá sức.",
+          "new": "Anh có cảm giác một vài người bạn cũ nghĩ mình về vì công việc xa nhà đã quá sức."
+        }
+      ]
+    },
+    {
+      "source": "samples/R37.md",
+      "source_sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074",
+      "revision": "revisions/R37-r1.md",
+      "revision_sha256": "f43085aa2847b0c8278d3417c22865189bfbcdda8654e5b392ae6b3edcd20ec4",
+      "changes": [
+        {
+          "old": "Họ có một cuộc gọi, lần đầu không cố kể chuyện mình như thể mọi thứ vẫn ổn.",
+          "new": "Trong hai tháng Hảo còn tìm việc, họ có một cuộc gọi, lần đầu không cố kể chuyện mình như thể mọi thứ vẫn ổn."
+        }
+      ]
+    },
+    {
+      "source": "samples/R95.md",
+      "source_sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83",
+      "revision": "revisions/R95-r1.md",
+      "revision_sha256": "937ddabcb7d6d658fd7bd5f7ceeeaa966ddab6c724071deb06a587c1feccc115",
+      "changes": [
+        {
+          "old": "Mỗi người hơn sáu triệu vốn đầu đúng bốn triệu sau vật tư.",
+          "new": "Sau vật tư, tiền mặt mỗi người tăng bốn triệu so với sáu triệu vốn đầu."
+        }
+      ]
+    }
+  ]
+}

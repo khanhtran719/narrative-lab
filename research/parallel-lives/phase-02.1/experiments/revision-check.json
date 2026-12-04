@@ -1,0 +1,57 @@
+{
+  "mode": "AUTHOR_SELF_RECHECK",
+  "method": "Exact replacement/diff replay plus author read of changed paragraphs and dependencies; original facts oracle; no independent re-review",
+  "mechanical_result": "PASS",
+  "checks": [
+    {
+      "revision": "revisions/R14-r1.md",
+      "source_hash_matches": true,
+      "revision_hash_matches": true,
+      "only_declared_edits": true,
+      "P06_unchanged": true
+    },
+    {
+      "revision": "revisions/R63-r1.md",
+      "source_hash_matches": true,
+      "revision_hash_matches": true,
+      "only_declared_edits": true,
+      "P06_unchanged": true
+    },
+    {
+      "revision": "revisions/R51-r1.md",
+      "source_hash_matches": true,
+      "revision_hash_matches": true,
+      "only_declared_edits": true,
+      "P06_unchanged": true
+    },
+    {
+      "revision": "revisions/R28-r1.md",
+      "source_hash_matches": true,
+      "revision_hash_matches": true,
+      "only_declared_edits": true,
+      "P06_unchanged": true
+    },
+    {
+      "revision": "revisions/R37-r1.md",
+      "source_hash_matches": true,
+      "revision_hash_matches": true,
+      "only_declared_edits": true,
+      "P06_unchanged": true
+    },
+    {
+      "revision": "revisions/R95-r1.md",
+      "source_hash_matches": true,
+      "revision_hash_matches": true,
+      "only_declared_edits": true,
+      "P06_unchanged": true
+    }
+  ],
+  "semantic_rechecks": {
+    "A-F01": "Same entry grade/begin2016 now explicit; no new shared household assumption",
+    "A-F02": "2024 anchor explicit; relative last year maps2023",
+    "A-F03": "Belief attributed to Phuc, not fact about friends",
+    "B-F01": "Call explicitly within two months before new job",
+    "optional": "Image antecedent and cash-increase subject clarified; math/outcomes unchanged"
+  },
+  "independent_re_review": "NOT_RUN; Minor local edits, no material plot/cash change"
+}

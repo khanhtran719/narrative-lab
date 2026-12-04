@@ -1,0 +1,366 @@
+Bạn là reviewer A2 sử dụng S3 hiện có, execution actor pl21-cli-review-B, task PL21-REVIEW-B. Đây là context review độc lập, không có parent conversation. Không phải tác giả. Đọc toàn bộ packet inline bên dưới: bốn actual frozen micro-texts và hai complete pairs, tiêu chí trung tính. Tất cả nội dung cần đã có inline; không cần tools, tìm file, duyệt web hoặc nghiên cứu lại. Không tạo agent, không sửa file. Giới hạn360giây; trả một report tiếng Việt ưu tiên dưới2.500 whitespace units. Đừng suy expected winner. Nếu thiếu phạm vi, ghi PARTIAL. Report là judgment, không acceptance của người dùng. Chỉ đọc brief/facts/S3/EDR/manifest/text dưới đây. Hashes supplied; không tự nhận đã tính nếu không làm. Hai lượt này không dùng toàn historical corpus.
+
+===== s3.md =====
+---
+name: narrative-editorial-review
+description: Critique a complete Narrative Lab script against its own brief, preserve useful passages, and hand off actionable version-bound findings to the writer. Use for independent draft/final editorial review, not writing or source-only fact checking.
+---
+
+# S3 — Independent script critique (experimental, repo-local)
+
+Use [Editorial Standard EDR1–4](../../standards/editorial-standard-v1.0.md) and the selected brief. Load relevant [writing sections](../../standards/narrative-writing-standard-v1.0.md) only when a finding needs them. This packages an existing review procedure; it is not a validated narrative technique or publication approval. No global install or autonomous model dispatch.
+
+## Entry and reading
+
+Require whole actual script, stable artifact ID/version/hash, own brief/perspective/duration, author identity and review execution identity. A fresh actor is required for independent review; author self-review remains useful but cannot grant G3. If text is missing, truncated or only summary, return BLOCKED/PARTIAL and exact missing scope. Do not infer full read from a file hash, tool exit, or summary. Read in bounded chunks until every passage is present, or consume a complete supplied packet; retain read ranges and exact bytes hash. This step applies even when previous scores/reports exist.
+
+First read the script and brief without desired verdict, development log, scores or seed oracle. Source/ledger context may then be opened for specific factual uncertainty. If caller supplies old opinions, disclose contamination; do not pretend blindness. Do not load the historical corpus by default.
+
+When comparative scope is explicitly assigned, first complete the own-brief reading, then use the supplied index and selected actual passages of a relevant prior work. Keep own-brief judgment separate from portfolio concerns. Identify useful similarity, possible loss of individuality and counterevidence where supported; no finding quota. Repeated motifs, decent protagonists, chronology and quiet endings may remain appropriate. Do not force vice, tragedy, non-linearity or a winner for novelty. State which historical excerpts were read; a partial comparison is not a full-corpus review, and similarity is not measured audience boredom.
+
+## Judgment and handoff
+
+Answer whether the actual choices, knowledge, constraints and ending deliver the brief. A workplace drama need not teach business economics; a quiet passage may establish a person, time, contrast or payoff. Protect concrete strengths and counterevidence. Missing optional structures or a guideline SHOULD alone is not a finding. No quota of findings, no forced winner, no total score, no claimed audience response.
+
+Prioritize actionable findings. Each includes stable ID, severity Critical/Major/Minor, confirmed boolean, material_hold boolean, affected artifact IDs, locator tied to version and short supporting text, summary/problem, impact, proposed change, verification criterion and limitation/counterevidence. Use Critical only for a supported material integrity error; a material uncertainty is HOLD, not confirmed falsehood. Merge repeated instances of one mechanism when useful. Keep suggestions distinct from blockers; do not manufacture legal/practitioner expertise.
+
+Output a review with input snapshots, read scope, reviewer/execution identity, strengths to preserve, findings, disposition for revision, and limits. COMPLETE means completed review, **not** all findings resolved. No canon rewriting or own approval. Return bounded PARTIAL if deadline prevents full review; keep completed findings.
+
+## Foundation integration
+
+Coordinator uses [schema 2 contract](../../studio/contracts.md): register raw/normalized report and actual execution receipt as separate permitted evidence, bind exact snapshots, create G3 assessment with full_read, strengths, structured findings, disposition and execution_receipt. In live projects use independent_review, never fixture. Transfer confirmed Critical/material HOLD into canonical findings with origins `{report_id: snapshot}`, disposition and affected scope before G3 can pass into revision. S3 does not claim that this manual import authenticates the actor or verifies findings.
+
+Writer owns one targeted revision, preserves raw review/draft and gives reasons for accept/reject/defer. G4 remains blocked by unresolved material findings; after changed final, old review is historical and recheck scope must be explicit. If independent reviewer unavailable, retain PENDING; do not change author identity to simulate independence. Runtime budgets/retry and write permissions remain foundation/coordinator responsibilities.
+
+===== editorial-standard.md =====
+# Editorial Standard v1.0
+
+Đọc actual script trước verdict. Đây là tiêu chuẩn review nội bộ, không thay các rubric frozen, không thêm tổng điểm và không phải publication approval. Căn cứ E01/E02/E13–E18 tại [evidence map](evidence-to-standard-map.md).
+
+## EDR1 — Độc lập và phiên bản
+
+Critic do reviewer khác tác giả thực hiện: một agent với context độc lập hoặc một người thực sự đọc bản được giao. Tác giả tự đổi vai ở lượt sau vẫn là self-review. Một model khác không tự bảo đảm độc lập; cùng model với context mới cũng không là human review. Tối thiểu nhận brief đã chọn, actual draft với version/hash và điều kiện cần biết; không nhận điểm cũ hoặc kết luận mong muốn trước khi đọc. Sau nhận định văn bản, mở đúng nguồn/ledger để xét claim. Integrity auditor có thể nhận hồ sơ ngay vì oracle cần dữ liệu. Không gọi đây là double-blind.
+
+Ghi file/version đã đọc, phạm vi toàn bản hay đoạn, tài liệu bổ sung, phương pháp, identity lượt review và hạn chế. Reviewer đọc draft không mặc nhiên review final. Nếu coordinator hậu kiểm sau sửa, gọi self-review. Một fresh final review chỉ cần khi thay đổi lớn làm nhận định cũ hết hiệu lực, lỗi quan trọng còn mở hoặc user yêu cầu; không lặp để lấy verdict thuận.
+
+## EDR2 — Xét cả con người và cơ chế
+
+|Cụm kiểm|Câu hỏi trực tiếp trên đoạn văn|
+|---|---|
+|Lời hứa/thể loại/tò mò|Câu hỏi được mở có tiếp tục kéo hành trình? Đọc theo own brief trước, mục tiêu lab sau nếu khác. Đoạn chưa trả lời có đáng theo dõi bằng văn bản? Không suy retention.|
+|Nhân vật/tham vọng/tầm nhìn/experience gap|Có lý do tin mình làm khác, có cái giá riêng, lựa chọn có agency và sai đúng giới hạn? Người phụ có mục tiêu/quyền từ chối? Không thưởng protagonist luôn đúng.|
+|Journey/world/belief/causality|Giai đoạn sau phụ thuộc trước ra sao? Thế giới có lịch riêng? Thành công/sai lầm để lại gì? Thay niềm tin được trả bằng trải nghiệm nào?|
+|Nghề/kinh tế/thị trường/pháp lý|Chi tiết nào không thể chỉ thay tên ngành? Kiến thức có đổi quyết định, phát triển tiếp và đúng phạm vi nguồn? Nghĩa vụ có áp dụng đúng thời kỳ/mô hình?|
+|Narration/immersion/nhịp|Quyền biết có nhất quán, ngôi hai có agency? Câu nào khó nghe, lặp reflection, quá thận trọng, giải thích sau cảnh đủ rõ, chuyển giai đoạn đột ngột?|
+|Tiền/phục hồi/kết|Ai thu/chi khi nào; tăng trưởng có causal bridge; vốn/công/thu nhập khác nhau? Kết nhìn toàn hành trình và còn lựa chọn, hay áp bài học?|
+
+Không cần mỗi chiều có finding hoặc điểm. Ghi đoạn tốt cần bảo vệ, counterevidence và đoạn không đủ căn cứ. So sản phẩm khác scope/concept/perspective là editorial comparison, không causal experiment; có thể tie/không so được. Giữ bất đồng nguyên văn và lý do coordinator chọn xử lý; không lấy đa số làm factual truth.
+
+## EDR3 — Finding có thể hành động
+
+Mỗi finding gồm **ID; severity; locator + version; problem; impact; proposed change; verification criterion; disposition**. Đề nghị sửa chức năng trước câu chữ; không viết lại toàn script nếu vài đoạn đủ. Có thể gộp lỗi cùng cơ chế để tác giả không phải xử lý hàng chục nhận xét lặp.
+
+|Mức|Ý nghĩa và xử lý|
+|---|---|
+|Critical|Nguồn bịa, claim luật/fact sai có ảnh hưởng lớn, tiền/chronology/continuity mâu thuẫn làm sai quyết định, copy hoặc lẫn fact/fiction gây hiểu nhầm trọng yếu. Chặn final integrity tới khi sửa/thu hẹp. Nghi vấn trọng yếu chưa kiểm là HOLD, không gọi confirmed failure.|
+|Major|Genre drift, nhân vật không đáng tin, recovery nhảy cóc, knowledge module hóa, scope/nhịp làm mất lời hứa đáng kể. Cần sửa chính hoặc disposition có lý do và giới hạn bàn giao rõ; không che bằng điểm cao.|
+|Minor|Câu chữ, nhịp, lặp, rõ chủ thể ở mức cục bộ. Gom một lượt polish; không mở vòng review mới nếu không đổi kết luận.|
+
+Severity theo tác động, không theo ngành: một lỗi chữ ở số tiền có thể Critical. Ví dụ giả định: `MAJ-01 / draft hash / C8 đoạn đầu`: hợp đồng mới xuất hiện nhưng cả năm đột ngột phục hồi; impact là hiểu sai cơ chế; change nối các đợt giao/thu và năng lực; verify lời kể giải thích được các mốc ledger mà không bịa một khách mua hết. Đây là ví dụ thiết kế, chưa là finding mới của 004.
+
+## EDR4 — Sửa và hậu kiểm
+
+Một lead writer quyết định một vòng revision chính dựa trên các lỗi tác động cao. Giữ draft và raw critique, log nhận/sửa/từ chối có lý do. Sau sửa kiểm điểm đã nêu cùng các phụ thuộc bị ảnh hưởng: một kỳ thanh toán đổi phải rà lại tiền/chronology/câu sau; một câu nói đơn giản không đòi chạy lại toàn audit.
+
+Final integrity ghi **PASS trong phạm vi / FAIL / HOLD / NOT RUN**, oracle, version và limits. Không confirmed Critical mở trong phạm vi kiểm. HOLD trọng yếu chặn G4 tới khi có bằng chứng phù hợp hoặc claim/phạm vi được thu hẹp thực sự và kiểm lại; ghi giới hạn không tự giải phóng HOLD. Có thể giao bản partial để review nhưng không gọi final đã đạt gate. Với bản đủ G4 mà chưa có người đọc, human acceptance vẫn PENDING. Major chưa sửa phải nổi rõ để user quyết định, không tự nói đạt xuất bản.
+
+Textual narration review chỉ đánh giá văn bản; time từ whitespace estimator là estimated duration, không số phút đọc thực. Khi có người đọc/nghe, lưu dữ liệu thực được phép dùng: phiên bản, thời lượng, chỗ vấp/mất mạch, người nghe hiểu gì và giới hạn mẫu. Lời hứa sẽ đọc không là dữ liệu. Không gán các phản ứng mong muốn cho khán giả chưa được hỏi.
+
+===== review-brief.md =====
+# Brief review trung tính — tám micro-text Hai Ngã Rẽ
+
+Reviewer A2 sử dụng existing S3/EDR. Tác giả `pl21-author`; execution identity được coordinator ghi trong task. Đây là văn bản hư cấu ngắn, không full script30phút, không publication acceptance. Mỗi nhóm có hai **complete pairs**, mỗi bản có P01…Pn. Đọc toàn bộ từng bản trước so sánh. Đọc facts chung đúng nhóm. Không mở protocol/mapping/author notes/corpus/results. Không có expected winner; cho phép hòa, trade-off hoặc không đủ evidence.
+
+Mục tiêu: câu chuyện hai cuộc đời/đường nghề có con người, quan hệ và hiểu biết rõ; lời kể tiếng Việt có thể đọc thành lời. Không ép ngôi hai, kết thận trọng, đủ số ẩn dụ hoặc bi kịch. Phân biệt lỗi material với sở thích. Không tổng điểm, không audience effect. Số tiền là triệu đồng trong mô phỏng; facts chung là oracle nội tại, không market evidence.
+
+## Coverage
+
+Xét15chiều, gom khi hợp lý và ghi N/A có lý do: tiếng Việt tự nhiên; narrative voice; giọng riêng từng người; chiều sâu tâm lý; độ tin cậy cảm xúc; subtext; thoại; nhịp câu/đoạn; thời gian; comparative added value; rõ nghĩa/kiến thức; causal integrity; originality trong phạm vi đọc; read-aloud ở cấp text; tránh trau chuốt thừa. Không tuyên plagiarism clearance chỉ từ tám mẫu.
+
+Mỗi cặp trả lời10câu bằng đoạn cụ thể, có thể gộp nhưng phải trace được:
+
+1. Nhân vật phức tạp hơn hay chỉ nhiều mô tả?
+2. Giọng tự nhiên hơn hay chỉ dài hơn?
+3. Cảm xúc từ trải nghiệm hay giải thích; khi nào direct telling hữu ích?
+4. Hai giọng nhìn khác thực sự ở đâu, có rõ ai đang nghĩ?
+5. Có managerial growth convergence không? Cùng hành động không tự thành cùng moral arc.
+6. Có quá trau chuốt/khó đọc thành lời ở cấp text?
+7. Economic/professional facts có mờ, bị sửa hoặc bị moralize?
+8. Bỏ đời/người thứ nhất thì mất ý nghĩa gì? Không nhầm “đời thứ nhất” với variant.
+9. Bỏ đời/người thứ hai thì mất ý nghĩa gì?
+10. Bản nào ưu thế ở chiều nào, counterexample và giới hạn?
+
+Read-aloud check: độ dài/mệnh đề, chỗ ngắt, tên/đại từ, antecedent, chuyển thời gian/đầu người, số liệu dồn. Không giả đã nghe người thật. Hai bản cùng premise nhưng không một câu nào buộc phải thắng.
+
+## Output và deadline
+
+Trả báo cáo tiếng Việt gọn mà đủ, mỗi cặp khoảng700–1.000 whitespace units; tổng ưu tiên dưới2.500. Ghi read-scope từng ID/P01–cuối và snapshot hashes từ manifest; nếu không tự tính bytes thì nói hashes supplied, không nhận là independent hash verification. Giữ ít nhất một strength có locator mỗi bản. Findings chỉ khi thực có: ID riêng theo task; severity Critical/Major/Minor; confirmed/material_hold; affected ID; version/hash; locator; problem/impact/change/verification/counterevidence. Suggestions tách findings; không quota.
+
+Có thể nói COMPLETE review khi đã đọc đủ và trả phạm vi được giao, dù còn finding. Nếu thiếu văn bản hoặc deadline, trả PARTIAL và exact gap, không tự bổ sung từ trí nhớ. Trả report qua stdout/final; không sửa samples, không tạo skill/agent, không research ngoài, không delegate thêm. Independent context không là double-blind, không phải human review. Đừng tốn budget dò file nếu packet đã cung cấp toàn text inline; file hashes vẫn chỉ supplied nếu chưa tính độc lập.
+
+===== facts-B.md =====
+# Facts chung khóa trước viết
+
+Toàn bộ SIMULATION. Ngoại trừ ngày/năm và điều kiện được nêu, không suy thu nhập, quyền pháp lý, độ đúng nghiệp vụ ngoài thế giới hư cấu. Tất cả mối quan hệ/cách xưng hô do tác giả chọn; không khảo sát khẩu ngữ địa phương. Các variant phải đưa đủ facts liên quan vào prose, không bắt người nghe đọc bảng này mới hiểu.
+
+## 003 — tám năm và sáu trang đầu
+
+- T1: Hảo và My là hai bạn cùng tuổi, năm2016 cùng muốn làm một cuốn tranh về thị trấn nơi lớn lên; góp bản vẽ vào một bìa kẹp, chưa có hợp đồng.
+- T2: Năm2018 Hảo nhận việc bố cục ở công ty quảng cáo xa nhà để kiếm sống và học nghề; My ở lại dạy lớp vẽ cuối tuần, nhận minh họa nhỏ. Cả hai có lý do tích cực; không gán đi/ở là hơn/kém.
+- T3: Khoảng cách làm trao đổi bản vẽ thưa dần; không cãi nhau/cắt liên lạc. Kỷ niệm2016 cùng ngồi sửa một mái nhà trong tranh là fact chung.
+- T4: Năm2020 khách hủy chiến dịch; Hảo mất việc hai tháng rồi vào công ty khác, phải học cách làm với người mới. My đóng lớp trực tiếp một thời gian, gửi bài vẽ; năm2021 ba trong tám học sinh cũ trở lại. Không suy còn lại bỏ vẽ vì My.
+- T5: Họ gọi nhau năm2020; cả hai đều nhận đã khó, không ai cứu tiền/việc cho ai. Chưa hồi phục ngay nhờ một cuộc gọi.
+- T6: Năm2022 Hảo tự vẽ lại và gửi My một bức; My góp ý; từ đó trao đổi tranh thỉnh thoảng. Không dự án sách đã hoàn tất bị giấu.
+- T7: Năm2024 Hảo phụ trách nhóm bố cục tại công ty; My vẫn dạy/nhận minh họa độc lập. Chưa ai xuất bản cuốn sách từng muốn; không tổng kết thu nhập hoặc đo ai thành công hơn.
+- T8: Gặp tại phòng học của My, xem lại bản cũ; Hảo nhớ2016 chủ yếu như sự liều, My nhớ được tin nhau. Đây là hai diễn giải, không đổi fact ai vẽ phần nào.
+- T9: Cùng chọn làm thử sáu trang mới để gửi xem xét; không hứa được nhận. My đề nghị giữ một chỗ chưa vẽ xong để lần sau Hảo tự làm, Hảo đồng ý. Quan hệ nối lại một việc chung, không quay hẳn về mức gần gũi2016.
+
+## 004 — cùng một đơn, hai lịch thu
+
+- E1: Hà và Vinh từng học đóng sách cùng nhau, nay mỗi người một cơ sở rất nhỏ, giao độc lập hai nửa đơn cho cùng khách; không góp vốn hoặc bảo lãnh chéo. Bối cảnh2024 hư cấu.
+- E2: Mỗi người nhận doanh thu hợp đồng12triệu đồng; vật tư trả ngay ngày1 là8triệu; vốn tiền mặt tự có đầu ngày1 là6triệu/người. Không có giao dịch khác trong mô hình đơn này.
+- E3: Hà thỏa thuận nhận cọc6triệu ngày1, phần còn6triệu ngày30. Vinh giữ điều kiện khách chấp nhận: nhận đủ12triệu ngày30 để có cơ hội làm việc với người đặt hàng mới; không đồng nhất điều này là chiến lược khôn/dại.
+- E4: Trước khi ký, Vinh đã được chị đồng ý cho vay không lãi tối đa2triệu từ ngày1 tới ngày30. Vinh vay đủ2triệu ngày1; không cứu trợ xuất hiện sau phát sinh thiếu tiền.
+- E5: Sau trả vật tư ngày1, Hà còn4triệu; Vinh còn0. Cả hai làm được đơn đúng hạn. Không thêm lỗi máy, người bệnh hoặc khoản thu bất ngờ.
+- E6: Ngày15 cùng tới lấy bìa đã mua. Hà rủ Vinh uống nước; Vinh từ chối lần đầu vì ngại nhắc chuyện vay. Hà không biết khoản vay cho tới khi Vinh tự nói.
+- E7: Vinh tự kể khoản vay2triệu và điều kiện đã có; Hà không cho vay/khuyên nghề, nói mình cũng từng phải tập cách hỏi cọc. Không thêm số/nợ quá khứ.
+- E8: Ngày30 khách trả đúng hai lịch: Hà thu6triệu, Vinh thu12triệu rồi trả chị2triệu; mỗi người còn10triệu tiền mặt. Không khoản nợ mô hình còn lại.
+- E9: Chênh10−6=4triệu chỉ là phần hơn sau vật tư của mô hình; chưa trừ công, điện, thuê chỗ, thuế và hao mòn; **không gọi lợi nhuận ròng hoặc thu nhập mang về**. Không tính giá trị tồn kho/thiết bị/net worth.
+- E10: Vinh vẫn muốn thử khách lớn hơn nhưng sẽ đem điều kiện thu tiền ra thương lượng; chưa nhận đơn mới. Hà muốn tiếp tục kiểu làm hiện tại, không bị buộc tăng trưởng. Ngày30 Vinh chủ động rủ Hà uống nước và Hà nhận; không thanh toán hộ/kết bằng bài học chung.
+
+===== freeze-B.json =====
+{
+  "group": "B",
+  "pairs": [
+    [
+      "R82",
+      "R37"
+    ],
+    [
+      "R46",
+      "R95"
+    ]
+  ],
+  "samples": {
+    "R82": {
+      "path": "samples/R82.md",
+      "version": 1,
+      "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294",
+      "whitespace_units_body": 572,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R37": {
+      "path": "samples/R37.md",
+      "version": 1,
+      "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074",
+      "whitespace_units_body": 577,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R46": {
+      "path": "samples/R46.md",
+      "version": 1,
+      "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165",
+      "whitespace_units_body": 590,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R95": {
+      "path": "samples/R95.md",
+      "version": 1,
+      "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83",
+      "whitespace_units_body": 583,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  },
+  "author": "pl21-author",
+  "scope": "Four complete micro-texts; supplied hashes are not independent verification"
+}
+
+===== FULL FROZEN R82 =====
+# R82 — v1
+
+SIMULATION. Nhân vật và tình huống hư cấu.
+
+## P01
+
+Năm 2016, My giữ đầu tờ giấy để Hảo sửa mái nhà. Bút cứ dừng ở một chỗ.
+
+“Thấp hơn,” My nói.
+
+“Tớ nhớ nó dốc thế này.”
+
+Hai người cùng tuổi, cùng lớn lên ở thị trấn ấy, vậy mà không thống nhất nổi một mái nhà. Tối đó họ ra nhìn lại. Trở về, họ bỏ bản vẽ vào bìa kẹp chung, giữa những trang sẽ thành cuốn sách về thị trấn—cuốn sách chưa ai đặt làm. Hảo viết một cái tên dự định lên bìa. My bảo cứ để đó, làm được rồi tính tên sau.
+
+## P02
+
+Năm 2018, Hảo đi làm bố cục cho một công ty quảng cáo xa nhà. Có tiền sống, có người chỉ cách đưa một sản phẩm tới lúc giao; cô muốn thử. My ở lại dạy vẽ cuối tuần, nhận minh họa nhỏ. Những bản gửi cho nhau thưa dần. Đôi khi Hảo mở được tranh thì My đang đứng lớp, tới lúc My trả lời Hảo lại bận. Không có một buổi nào họ ngồi xuống nói sẽ bỏ cuốn sách. Bìa kẹp vẫn ở chỗ My.
+
+## P03
+
+Năm 2020, trong điện thoại, Hảo hỏi lớp còn mở không.
+
+“Tạm đóng. Tớ gửi bài cho các em.” My hỏi lại: “Cậu thì sao?”
+
+Hảo nói khách đã hủy chiến dịch, cô mất việc. Rồi cả hai im một lúc, không vội tìm chuyện nào nhẹ hơn. My bảo chưa biết học sinh có quay lại không. Hảo nghe hết, không đưa ra cách giữ lớp. My cũng chẳng có một chỗ làm để giới thiệu. Khi cuộc gọi hết, mỗi người vẫn phải tự lo những việc ấy.
+
+## P04
+
+Hảo mất hai tháng tìm được việc ở công ty khác, rồi học cách làm với một nhóm mới. Năm 2021, ba trong tám học sinh cũ về lớp My; năm em còn lại, cô không biết hết lý do. Đến năm 2022, Hảo gửi một bức tự vẽ. My nhìn khá lâu mới góp ý. Hảo sửa chỗ ấy, gửi lại. Không trở về những tối ngồi cạnh nhau, nhưng thỉnh thoảng điện thoại My lại có một bức tranh, và có một điều để trả lời ngoài “dạo này vẫn vậy”.
+
+## P05
+
+Năm 2024, Hảo đến phòng học của My. Cô đã phụ trách nhóm bố cục; My vẫn dạy và nhận minh họa độc lập. Chưa ai có cuốn sách ấy trên giá. My mở bìa kẹp. Hảo cười khi gặp mái nhà.
+
+“Liều thật. Hồi đó biết gì mà đòi làm cả cuốn.”
+
+My vuốt góc giấy cho thẳng. “Tớ nhớ hôm ra xem lại. Cậu chịu đi chỉ vì một nét này.”
+
+Hảo nhìn chỗ nét bút đã sửa. Cô nhớ chuyến đi như phần việc thừa của hai người chưa biết làm. My vẫn nhớ nó bằng giọng vui ấy.
+
+## P06
+
+Họ lấy giấy mới, chọn làm thử sáu trang rồi gửi xem xét. Hảo không định bỏ công ty; My cũng còn lớp cuối tuần. Khi Hảo đưa tay vẽ kín một khoảng trống, My giữ tờ giấy lại.
+
+“Chỗ này để lần sau cậu tự vẽ tiếp nhé.”
+
+Hảo nói được. Cô đặt bìa kẹp cũ sang một bên. My hỏi trang đầu nên bắt ở đâu. Hảo nhắc một chỗ trong thị trấn; My lắc đầu, bảo từ đó đi vào thì vòng quá. Hai người cúi xuống tờ giấy, bắt đầu chỉ cho nhau đường mình nhớ.
+
+===== FULL FROZEN R37 =====
+# R37 — v1
+
+SIMULATION. Nhân vật và tình huống hư cấu.
+
+## P01
+
+Năm 2016, Hảo và My muốn làm một cuốn tranh về thị trấn nơi họ lớn lên. Hai người cùng tuổi, chưa có hợp đồng, chỉ có những bản vẽ bỏ chung vào một bìa kẹp. Một tối, họ ngồi sửa mái nhà trong tranh mãi vì mỗi người nhớ độ dốc một khác. Cuối cùng cả hai ra nhìn lại ngôi nhà thật. Việc ấy làm họ tin mình có thể cùng làm được một cuốn sách, dù chưa biết sẽ mất bao lâu.
+
+## P02
+
+Năm 2018, Hảo nhận việc bố cục tại một công ty quảng cáo xa nhà. Công việc vừa giúp kiếm sống vừa cho cô học cách làm một sản phẩm đến lúc giao được. My ở lại, dạy vẽ cuối tuần và nhận những phần minh họa nhỏ. Ban đầu họ vẫn gửi tranh đều. Sau đó một người thường rảnh lúc người kia vào việc; những lời hẹn xem bản vẽ bị lùi. Họ không cãi nhau, cũng không quyết định bỏ cuốn sách. Chỉ dần có nhiều chuyện trong ngày không còn được kể cho nhau.
+
+## P03
+
+Năm 2020, khách hủy chiến dịch, Hảo mất việc. Hai tháng sau cô vào công ty khác, phải học cách làm cùng những người mới. Cũng trong năm ấy, My đóng lớp trực tiếp một thời gian và gửi bài vẽ cho học sinh. Họ có một cuộc gọi, lần đầu không cố kể chuyện mình như thể mọi thứ vẫn ổn. Hảo nói đang tìm việc; My nói không biết bao nhiêu em sẽ quay lại. Cuộc gọi không đem tiền hay công việc đến cho ai. Nhưng về sau, họ bớt phải vòng qua quãng khó ấy khi hỏi thăm nhau.
+
+## P04
+
+Năm 2021, ba trong tám học sinh cũ trở lại lớp My. Cô tiếp tục dạy và nhận minh họa; không biết hết lý do năm em còn lại không đến. Hảo dần quen công ty mới. Đến năm 2022, cô tự vẽ lại một bức về thị trấn và gửi My, không phải để xin lỗi vì đã đi xa. My góp ý một chỗ, Hảo sửa rồi gửi lại. Từ đó, thỉnh thoảng họ có một bản vẽ để nói với nhau, ngoài những câu hỏi về công việc.
+
+## P05
+
+Năm 2024, Hảo đã phụ trách một nhóm bố cục. My vẫn dạy và làm minh họa độc lập. Cả hai chưa xuất bản cuốn sách từng muốn. Khi Hảo về chơi, My lấy bìa kẹp cũ ra ở phòng học. Hảo nhìn mái nhà trong tranh và bảo hồi ấy họ liều thật, chưa biết làm sách mà đã tính cả cuốn. My lại nhớ buổi tối hai người đi nhìn lại mái nhà: cô chưa từng có ai sẵn lòng cùng mình kiểm một nét vẽ lâu đến thế. Cùng một chuyện, mỗi người giữ một phần khác.
+
+## P06
+
+Họ chọn làm thử sáu trang mới để gửi xem xét. Hảo muốn làm tiếp công việc đang có, My cũng chưa định bỏ lớp; sáu trang không phải lời hứa trở lại năm 2016. Khi chia phần cần vẽ, My chỉ một khoảng còn trống, đề nghị để lần sau Hảo tự làm. Hảo đồng ý. Cô đặt bìa kẹp sang bên cho vừa tờ giấy mới. Những câu hỏi về tám năm qua chưa hết, nhưng hai người đã có thể hỏi nhau một việc cụ thể: trang đầu nên bắt đầu ở đâu trong thị trấn ấy.
+
+===== FULL FROZEN R46 =====
+# R46 — v1
+
+SIMULATION. Hai cơ sở đóng sách hư cấu, năm2024. Mô hình một đơn chỉ theo dõi tiền thu và vật tư; chưa trừ công, điện, thuê chỗ, thuế, hao mòn. Các số tiền dưới đây tính bằng triệu đồng.
+
+## P01
+
+Hà và Vinh từng học đóng sách cùng nhau, nay mỗi người có một cơ sở nhỏ. Một khách giao độc lập cho họ hai nửa đơn, mỗi phần mười hai triệu. Cả hai đều có sáu triệu tiền mặt ban đầu và cần trả tám triệu vật tư ngay ngày mồng một. Họ không góp vốn hoặc bảo lãnh cho nhau. Điều khác nhau nằm ở lúc nhận tiền: Hà thỏa thuận lấy sáu triệu cọc trước, sáu triệu còn lại nhận ngày ba mươi; Vinh nhận đủ mười hai triệu vào ngày ba mươi.
+
+## P02
+
+Vinh chấp nhận trả sau vì muốn thử làm với người đặt hàng mới. Trước khi ký, anh đã hỏi chị và được đồng ý cho vay không lãi tối đa hai triệu, từ mồng một đến ngày ba mươi. Anh vay đủ khoản đó. Sau khi trả vật tư, tài khoản của anh về không. Hà cộng tiền cọc vào vốn sẵn có, trả cùng tám triệu, còn bốn. Cả hai có vật tư để làm; Vinh phải giữ lời hẹn trả chị, còn Hà có tiền mặt ở lại trong những ngày chờ giao.
+
+## P03
+
+Ngày mười lăm, hai người cùng đến lấy bìa đã mua. Hà rủ Vinh uống nước, anh nói còn việc. Anh chưa muốn nhắc khoản vay: mình vẫn làm được đơn, nhưng kể thiếu hai triệu dễ khiến bạn nghĩ đang cần cứu. Hà không biết chuyện ấy, chỉ đứng chờ anh buộc chồng bìa rồi chuẩn bị đi. Vinh nhìn cô quay xe, chợt thấy nếu cứ né, lần gặp sau anh cũng sẽ phải tìm một việc để vội.
+
+“Tớ phải mượn chị hai triệu,” anh nói. “Hẹn từ trước rồi. Ba mươi trả, không lãi.”
+
+## P04
+
+Hà nghe xong, nói mình cũng từng phải tập cách hỏi tiền cọc. Cô không đưa tiền hoặc khuyên anh bỏ khách mới. Vinh nhớ hồi học nghề Hà thường đợi người khác hỏi mới đưa phần mình làm ra. Đến đơn này, cô đã chủ động nói điều cần để nhận việc. Anh hỏi cô có nói ngay từ đầu không. Hà kể mình nói khi bàn vật tư. Lúc ấy Vinh mới hỏi được điều muốn hỏi mà không phải chứng minh trước rằng mình không cần giúp. Hai người mang bìa về, hẹn giao xong sẽ ngồi uống nước.
+
+## P05
+
+Họ làm và giao hai phần sách đúng hạn. Ngày ba mươi, Hà thu sáu triệu còn lại, cộng bốn triệu đang giữ thành mười. Vinh thu đủ mười hai rồi trả chị hai, cũng còn mười, không còn nợ trong mô hình đơn này. Mỗi người tăng bốn triệu so với sáu triệu đầu, sau khi trừ vật tư. Chưa trừ công, điện, thuê chỗ, thuế và hao mòn nên đó chưa là lợi nhuận ròng hay thu nhập mang về. Kết quả tiền mặt bằng nhau không xóa khác biệt giữa có bốn triệu chờ và chờ với số dư không.
+
+## P06
+
+Hôm ấy Vinh chủ động gọi Hà đi uống nước. Anh vẫn muốn làm với khách lớn hơn và sẽ thương lượng cả lịch thu tiền lần tới, dù chưa nhận một đơn mới nào. Hà muốn giữ cách làm hiện tại. Ngồi đối diện bạn, Vinh kể chuyện bìa trước rồi hỏi lại câu Hà đã dùng để nói về cọc. Cô nhớ và kể cho anh nghe. Một câu nói của người từng học cạnh mình có ích theo cách khác hẳn khi anh chỉ nhìn thấy tiền cô còn trong tài khoản.
+
+===== FULL FROZEN R95 =====
+# R95 — v1
+
+SIMULATION. Hai cơ sở đóng sách hư cấu, năm2024. Mô hình một đơn chỉ theo dõi tiền thu và vật tư; chưa trừ công, điện, thuê chỗ, thuế, hao mòn. Các số tiền dưới đây tính bằng triệu đồng.
+
+## P01
+
+Ngày mồng một, Hà vừa nhận sáu triệu tiền cọc thì trả tám triệu vật tư. Cộng với sáu triệu vốn sẵn có, cô còn bốn. Vinh trả tám triệu ở quầy bên cạnh rồi nhìn số dư về không. Anh cũng có sáu triệu ban đầu, còn hai triệu vừa mượn chị. Chị đã đồng ý từ trước lúc anh ký: cho vay không lãi đến ngày ba mươi. Anh đã nhận đủ khoản vay ấy, không còn phần dự phòng nào trong thỏa thuận.
+
+## P02
+
+Hà và Vinh học đóng sách cùng nhau, nay mỗi người một cơ sở nhỏ. Khách giao độc lập cho mỗi người một nửa đơn, giá mười hai triệu mỗi phần. Hà lấy nửa tiền trước; Vinh nhận đủ vào ngày ba mươi. Anh muốn thử làm với người đặt hàng mới, chấp nhận điều kiện trả sau và đã tính chỗ vay bù hai triệu. Không ai góp vốn hay bảo lãnh cho ai. Ngày ký, Hà hỏi cọc; Vinh hỏi yêu cầu bìa. Cả hai đều còn điều muốn làm tốt hơn ở đơn này.
+
+## P03
+
+Ngày mười lăm, gặp ở chỗ lấy bìa đã mua, Hà rủ uống nước. Vinh bảo còn việc. Anh cúi buộc lại chồng bìa đã buộc xong. Nếu ngồi, cô sẽ hỏi đơn hàng thế nào; anh chưa muốn kể đến hai triệu của chị. Hà đứng chờ anh nhấc chồng bìa lên rồi mới quay xe. Cô không hỏi thêm.
+
+“Tớ phải mượn chị hai triệu,” Vinh nói.
+
+Hà quay lại.
+
+“Có hẹn từ trước rồi. Ba mươi trả, không lãi.” Anh nói thêm khá nhanh, như sợ cô đã kịp nghĩ ra một việc cần giúp.
+
+## P04
+
+“Ừ,” Hà nói. “Tớ cũng phải tập mãi mới hỏi tiền cọc được.”
+
+Vinh nhìn cô. Hồi học nghề, Hà hay đưa phần mình làm cho người khác xem trước. Anh vẫn nhớ cô như người đợi được hỏi. Nhưng hợp đồng lần này chính cô đã hỏi cọc. Anh muốn biết cô nói thế nào, rồi lại nghĩ hỏi lúc này nghe giống xin một câu để chép.
+
+“Cậu nói ngay từ đầu à?”
+
+Hà kể lúc bàn vật tư. Cô không đề nghị cho anh vay. Chồng bìa của mỗi người vẫn nằm trên xe mình. Vinh nhấc thử, lần này đi luôn, hẹn khi giao xong sẽ ngồi uống nước.
+
+## P05
+
+Hai phần sách được làm và giao đúng hạn. Ngày ba mươi, Hà nhận sáu triệu còn lại; bốn triệu giữ từ đầu thành mười. Vinh nhận đủ mười hai triệu rồi trả chị hai; anh cũng còn mười. Mỗi người hơn sáu triệu vốn đầu đúng bốn triệu sau vật tư. Công và những chi phí khác chưa tính vào đây, nên bốn triệu ấy chưa phải lợi nhuận ròng hay tiền có thể coi hết là thu nhập mang về. Hai con số cuối bằng nhau; những ngày ở giữa đã không giống nhau.
+
+## P06
+
+Vinh gọi Hà trước. “Hôm nay uống nước được chưa?”
+
+Cô nói được. Anh vẫn muốn thử khách lớn hơn, chưa có đơn mới, nhưng lần tới sẽ mang cả điều kiện thu tiền ra bàn. Hà muốn tiếp tục cách làm hiện tại của mình. Ngồi xuống, Vinh kể một chỗ bìa đã làm anh loay hoay. Hà vừa nghe vừa lấy tay ước lượng độ dày. Khi anh hỏi lại chuyện tiền cọc, cô bảo để cô kể đúng câu hôm ấy đã nói. Vinh không vội chuyển sang chuyện khác.

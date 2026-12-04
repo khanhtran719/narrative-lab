@@ -1,0 +1,32 @@
+{
+  "task_id": "PL21-REVIEW-A",
+  "actor_id": "pl21-cli-review-A",
+  "execution_id": "01a23fcb-4999-7383-b1c2-2c23c9ed8798",
+  "started": "2026-12-04T06:43:36.586580+00:00",
+  "finished": "2026-12-04T06:48:14.119490+00:00",
+  "elapsed_seconds": 277.531,
+  "returncode": 0,
+  "timed_out": false,
+  "limit_seconds": 360,
+  "reserved_seconds": 360,
+  "packet_bytes": 36399,
+  "raw_events_sha256": "97163c24d6e2dac466a2ef550b21d24f75865a6b580fd2f99331a6ab69dab051",
+  "raw_stderr_sha256": "8cd8a7dbcf680afbaefe475135f0421156700377aa512fe1b2ea765052a2564b",
+  "raw_report_exists": true,
+  "raw_report_sha256": "e18daa5885f686a10868eff19bc87dc85a5f31cb5d889c266aeb127a0356204b",
+  "model_configured": "gpt-6-astra",
+  "reasoning_configured": "ultra",
+  "model_actual": "UNAVAILABLE",
+  "usage": {
+    "input_tokens": 34676,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23163,
+    "reasoning_output_tokens": 0
+  },
+  "monetary_cost": "UNAVAILABLE",
+  "raw_storage": "Temporary local execution logs; only report and selected telemetry retained in repository",
+  "independence_scope": "Fresh ephemeral CLI context; inline full paired texts; no mapping/protocol/author conclusions; not human review or double-blind",
+  "permission_scope": "read-only CLI requested; no tested read ACL or denial claim",
+  "model_configuration": "Existing user config unchanged; no model override"
+}

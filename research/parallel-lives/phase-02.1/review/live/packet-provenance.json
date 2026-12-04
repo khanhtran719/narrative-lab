@@ -1,0 +1,9 @@
+{
+  "snapshot_links": "S3/EDR copied byte-exact for reviewer. Resolve their embedded links against original canonical paths; these are source snapshots, not live navigation.",
+  "sources": {
+    "packet/s3.md": "../../../../../skills/narrative-editorial-review/SKILL.md",
+    "packet/editorial-standard.md": "../../../../../standards/editorial-standard-v1.0.md"
+  },
+  "other_files": "Generated packet files contain only task-scope relative paths; samples exact copies of originals.",
+  "inline_delivery": "Each assigned sample exact UTF-8 text occurs once in group prompt. Reviewer is asked to report actual read ranges separately."
+}

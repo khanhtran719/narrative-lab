@@ -1,0 +1,106 @@
+{
+  "normalized_by": "coordinator",
+  "authoritative_reports": [
+    "live/raw-review-A.md",
+    "live/raw-review-B.md"
+  ],
+  "findings": [
+    {
+      "id": "PL21-REVIEW-A-F01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": {
+        "R14": {
+          "version": 1,
+          "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf"
+        },
+        "R63": {
+          "version": 1,
+          "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232"
+        }
+      },
+      "locator": "P02",
+      "summary": "Same entry grade missing",
+      "origin": {
+        "path": "live/raw-review-A.md",
+        "sha256": "e18daa5885f686a10868eff19bc87dc85a5f31cb5d889c266aeb127a0356204b"
+      },
+      "original_disposition": "ACKNOWLEDGED_RETAIN_FROZEN",
+      "derivative_disposition": "ADDRESSED_AUTHOR_RECHECK_ONLY",
+      "recheck": "../experiments/revision-check.json"
+    },
+    {
+      "id": "PL21-REVIEW-A-F02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": {
+        "R14": {
+          "version": 1,
+          "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf"
+        },
+        "R63": {
+          "version": 1,
+          "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232"
+        },
+        "R51": {
+          "version": 1,
+          "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a"
+        }
+      },
+      "locator": "P01-P02",
+      "summary": "Missing current year anchor",
+      "origin": {
+        "path": "live/raw-review-A.md",
+        "sha256": "e18daa5885f686a10868eff19bc87dc85a5f31cb5d889c266aeb127a0356204b"
+      },
+      "original_disposition": "ACKNOWLEDGED_RETAIN_FROZEN",
+      "derivative_disposition": "ADDRESSED_AUTHOR_RECHECK_ONLY",
+      "recheck": "../experiments/revision-check.json"
+    },
+    {
+      "id": "PL21-REVIEW-A-F03",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": {
+        "R28": {
+          "version": 1,
+          "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567"
+        }
+      },
+      "locator": "P02",
+      "summary": "Perceived belief presented as narrator fact",
+      "origin": {
+        "path": "live/raw-review-A.md",
+        "sha256": "e18daa5885f686a10868eff19bc87dc85a5f31cb5d889c266aeb127a0356204b"
+      },
+      "original_disposition": "ACKNOWLEDGED_RETAIN_FROZEN",
+      "derivative_disposition": "ADDRESSED_AUTHOR_RECHECK_ONLY",
+      "recheck": "../experiments/revision-check.json"
+    },
+    {
+      "id": "PL21-REVIEW-B-F01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": {
+        "R37": {
+          "version": 1,
+          "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074"
+        }
+      },
+      "locator": "P03",
+      "summary": "Call in job-search interval lacks explicit temporal anchor",
+      "origin": {
+        "path": "live/raw-review-B.md",
+        "sha256": "61eb46c3c9e52a7593bdb1ae6edd6da2fca61909ef01c4d5a536299fd9953229"
+      },
+      "original_disposition": "ACKNOWLEDGED_RETAIN_FROZEN",
+      "derivative_disposition": "ADDRESSED_AUTHOR_RECHECK_ONLY",
+      "recheck": "../experiments/revision-check.json"
+    }
+  ],
+  "no_G3_import": "Micro-text dossier is not whole-script project; no gate fabricated"
+}

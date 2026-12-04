@@ -1,0 +1,373 @@
+Bạn là reviewer A2 sử dụng S3 hiện có, execution actor pl21-cli-review-A, task PL21-REVIEW-A. Đây là context review độc lập, không có parent conversation. Không phải tác giả. Đọc toàn bộ packet inline bên dưới: bốn actual frozen micro-texts và hai complete pairs, tiêu chí trung tính. Tất cả nội dung cần đã có inline; không cần tools, tìm file, duyệt web hoặc nghiên cứu lại. Không tạo agent, không sửa file. Giới hạn360giây; trả một report tiếng Việt ưu tiên dưới2.500 whitespace units. Đừng suy expected winner. Nếu thiếu phạm vi, ghi PARTIAL. Report là judgment, không acceptance của người dùng. Chỉ đọc brief/facts/S3/EDR/manifest/text dưới đây. Hashes supplied; không tự nhận đã tính nếu không làm. Hai lượt này không dùng toàn historical corpus.
+
+===== s3.md =====
+---
+name: narrative-editorial-review
+description: Critique a complete Narrative Lab script against its own brief, preserve useful passages, and hand off actionable version-bound findings to the writer. Use for independent draft/final editorial review, not writing or source-only fact checking.
+---
+
+# S3 — Independent script critique (experimental, repo-local)
+
+Use [Editorial Standard EDR1–4](../../standards/editorial-standard-v1.0.md) and the selected brief. Load relevant [writing sections](../../standards/narrative-writing-standard-v1.0.md) only when a finding needs them. This packages an existing review procedure; it is not a validated narrative technique or publication approval. No global install or autonomous model dispatch.
+
+## Entry and reading
+
+Require whole actual script, stable artifact ID/version/hash, own brief/perspective/duration, author identity and review execution identity. A fresh actor is required for independent review; author self-review remains useful but cannot grant G3. If text is missing, truncated or only summary, return BLOCKED/PARTIAL and exact missing scope. Do not infer full read from a file hash, tool exit, or summary. Read in bounded chunks until every passage is present, or consume a complete supplied packet; retain read ranges and exact bytes hash. This step applies even when previous scores/reports exist.
+
+First read the script and brief without desired verdict, development log, scores or seed oracle. Source/ledger context may then be opened for specific factual uncertainty. If caller supplies old opinions, disclose contamination; do not pretend blindness. Do not load the historical corpus by default.
+
+When comparative scope is explicitly assigned, first complete the own-brief reading, then use the supplied index and selected actual passages of a relevant prior work. Keep own-brief judgment separate from portfolio concerns. Identify useful similarity, possible loss of individuality and counterevidence where supported; no finding quota. Repeated motifs, decent protagonists, chronology and quiet endings may remain appropriate. Do not force vice, tragedy, non-linearity or a winner for novelty. State which historical excerpts were read; a partial comparison is not a full-corpus review, and similarity is not measured audience boredom.
+
+## Judgment and handoff
+
+Answer whether the actual choices, knowledge, constraints and ending deliver the brief. A workplace drama need not teach business economics; a quiet passage may establish a person, time, contrast or payoff. Protect concrete strengths and counterevidence. Missing optional structures or a guideline SHOULD alone is not a finding. No quota of findings, no forced winner, no total score, no claimed audience response.
+
+Prioritize actionable findings. Each includes stable ID, severity Critical/Major/Minor, confirmed boolean, material_hold boolean, affected artifact IDs, locator tied to version and short supporting text, summary/problem, impact, proposed change, verification criterion and limitation/counterevidence. Use Critical only for a supported material integrity error; a material uncertainty is HOLD, not confirmed falsehood. Merge repeated instances of one mechanism when useful. Keep suggestions distinct from blockers; do not manufacture legal/practitioner expertise.
+
+Output a review with input snapshots, read scope, reviewer/execution identity, strengths to preserve, findings, disposition for revision, and limits. COMPLETE means completed review, **not** all findings resolved. No canon rewriting or own approval. Return bounded PARTIAL if deadline prevents full review; keep completed findings.
+
+## Foundation integration
+
+Coordinator uses [schema 2 contract](../../studio/contracts.md): register raw/normalized report and actual execution receipt as separate permitted evidence, bind exact snapshots, create G3 assessment with full_read, strengths, structured findings, disposition and execution_receipt. In live projects use independent_review, never fixture. Transfer confirmed Critical/material HOLD into canonical findings with origins `{report_id: snapshot}`, disposition and affected scope before G3 can pass into revision. S3 does not claim that this manual import authenticates the actor or verifies findings.
+
+Writer owns one targeted revision, preserves raw review/draft and gives reasons for accept/reject/defer. G4 remains blocked by unresolved material findings; after changed final, old review is historical and recheck scope must be explicit. If independent reviewer unavailable, retain PENDING; do not change author identity to simulate independence. Runtime budgets/retry and write permissions remain foundation/coordinator responsibilities.
+
+===== editorial-standard.md =====
+# Editorial Standard v1.0
+
+Đọc actual script trước verdict. Đây là tiêu chuẩn review nội bộ, không thay các rubric frozen, không thêm tổng điểm và không phải publication approval. Căn cứ E01/E02/E13–E18 tại [evidence map](evidence-to-standard-map.md).
+
+## EDR1 — Độc lập và phiên bản
+
+Critic do reviewer khác tác giả thực hiện: một agent với context độc lập hoặc một người thực sự đọc bản được giao. Tác giả tự đổi vai ở lượt sau vẫn là self-review. Một model khác không tự bảo đảm độc lập; cùng model với context mới cũng không là human review. Tối thiểu nhận brief đã chọn, actual draft với version/hash và điều kiện cần biết; không nhận điểm cũ hoặc kết luận mong muốn trước khi đọc. Sau nhận định văn bản, mở đúng nguồn/ledger để xét claim. Integrity auditor có thể nhận hồ sơ ngay vì oracle cần dữ liệu. Không gọi đây là double-blind.
+
+Ghi file/version đã đọc, phạm vi toàn bản hay đoạn, tài liệu bổ sung, phương pháp, identity lượt review và hạn chế. Reviewer đọc draft không mặc nhiên review final. Nếu coordinator hậu kiểm sau sửa, gọi self-review. Một fresh final review chỉ cần khi thay đổi lớn làm nhận định cũ hết hiệu lực, lỗi quan trọng còn mở hoặc user yêu cầu; không lặp để lấy verdict thuận.
+
+## EDR2 — Xét cả con người và cơ chế
+
+|Cụm kiểm|Câu hỏi trực tiếp trên đoạn văn|
+|---|---|
+|Lời hứa/thể loại/tò mò|Câu hỏi được mở có tiếp tục kéo hành trình? Đọc theo own brief trước, mục tiêu lab sau nếu khác. Đoạn chưa trả lời có đáng theo dõi bằng văn bản? Không suy retention.|
+|Nhân vật/tham vọng/tầm nhìn/experience gap|Có lý do tin mình làm khác, có cái giá riêng, lựa chọn có agency và sai đúng giới hạn? Người phụ có mục tiêu/quyền từ chối? Không thưởng protagonist luôn đúng.|
+|Journey/world/belief/causality|Giai đoạn sau phụ thuộc trước ra sao? Thế giới có lịch riêng? Thành công/sai lầm để lại gì? Thay niềm tin được trả bằng trải nghiệm nào?|
+|Nghề/kinh tế/thị trường/pháp lý|Chi tiết nào không thể chỉ thay tên ngành? Kiến thức có đổi quyết định, phát triển tiếp và đúng phạm vi nguồn? Nghĩa vụ có áp dụng đúng thời kỳ/mô hình?|
+|Narration/immersion/nhịp|Quyền biết có nhất quán, ngôi hai có agency? Câu nào khó nghe, lặp reflection, quá thận trọng, giải thích sau cảnh đủ rõ, chuyển giai đoạn đột ngột?|
+|Tiền/phục hồi/kết|Ai thu/chi khi nào; tăng trưởng có causal bridge; vốn/công/thu nhập khác nhau? Kết nhìn toàn hành trình và còn lựa chọn, hay áp bài học?|
+
+Không cần mỗi chiều có finding hoặc điểm. Ghi đoạn tốt cần bảo vệ, counterevidence và đoạn không đủ căn cứ. So sản phẩm khác scope/concept/perspective là editorial comparison, không causal experiment; có thể tie/không so được. Giữ bất đồng nguyên văn và lý do coordinator chọn xử lý; không lấy đa số làm factual truth.
+
+## EDR3 — Finding có thể hành động
+
+Mỗi finding gồm **ID; severity; locator + version; problem; impact; proposed change; verification criterion; disposition**. Đề nghị sửa chức năng trước câu chữ; không viết lại toàn script nếu vài đoạn đủ. Có thể gộp lỗi cùng cơ chế để tác giả không phải xử lý hàng chục nhận xét lặp.
+
+|Mức|Ý nghĩa và xử lý|
+|---|---|
+|Critical|Nguồn bịa, claim luật/fact sai có ảnh hưởng lớn, tiền/chronology/continuity mâu thuẫn làm sai quyết định, copy hoặc lẫn fact/fiction gây hiểu nhầm trọng yếu. Chặn final integrity tới khi sửa/thu hẹp. Nghi vấn trọng yếu chưa kiểm là HOLD, không gọi confirmed failure.|
+|Major|Genre drift, nhân vật không đáng tin, recovery nhảy cóc, knowledge module hóa, scope/nhịp làm mất lời hứa đáng kể. Cần sửa chính hoặc disposition có lý do và giới hạn bàn giao rõ; không che bằng điểm cao.|
+|Minor|Câu chữ, nhịp, lặp, rõ chủ thể ở mức cục bộ. Gom một lượt polish; không mở vòng review mới nếu không đổi kết luận.|
+
+Severity theo tác động, không theo ngành: một lỗi chữ ở số tiền có thể Critical. Ví dụ giả định: `MAJ-01 / draft hash / C8 đoạn đầu`: hợp đồng mới xuất hiện nhưng cả năm đột ngột phục hồi; impact là hiểu sai cơ chế; change nối các đợt giao/thu và năng lực; verify lời kể giải thích được các mốc ledger mà không bịa một khách mua hết. Đây là ví dụ thiết kế, chưa là finding mới của 004.
+
+## EDR4 — Sửa và hậu kiểm
+
+Một lead writer quyết định một vòng revision chính dựa trên các lỗi tác động cao. Giữ draft và raw critique, log nhận/sửa/từ chối có lý do. Sau sửa kiểm điểm đã nêu cùng các phụ thuộc bị ảnh hưởng: một kỳ thanh toán đổi phải rà lại tiền/chronology/câu sau; một câu nói đơn giản không đòi chạy lại toàn audit.
+
+Final integrity ghi **PASS trong phạm vi / FAIL / HOLD / NOT RUN**, oracle, version và limits. Không confirmed Critical mở trong phạm vi kiểm. HOLD trọng yếu chặn G4 tới khi có bằng chứng phù hợp hoặc claim/phạm vi được thu hẹp thực sự và kiểm lại; ghi giới hạn không tự giải phóng HOLD. Có thể giao bản partial để review nhưng không gọi final đã đạt gate. Với bản đủ G4 mà chưa có người đọc, human acceptance vẫn PENDING. Major chưa sửa phải nổi rõ để user quyết định, không tự nói đạt xuất bản.
+
+Textual narration review chỉ đánh giá văn bản; time từ whitespace estimator là estimated duration, không số phút đọc thực. Khi có người đọc/nghe, lưu dữ liệu thực được phép dùng: phiên bản, thời lượng, chỗ vấp/mất mạch, người nghe hiểu gì và giới hạn mẫu. Lời hứa sẽ đọc không là dữ liệu. Không gán các phản ứng mong muốn cho khán giả chưa được hỏi.
+
+===== review-brief.md =====
+# Brief review trung tính — tám micro-text Hai Ngã Rẽ
+
+Reviewer A2 sử dụng existing S3/EDR. Tác giả `pl21-author`; execution identity được coordinator ghi trong task. Đây là văn bản hư cấu ngắn, không full script30phút, không publication acceptance. Mỗi nhóm có hai **complete pairs**, mỗi bản có P01…Pn. Đọc toàn bộ từng bản trước so sánh. Đọc facts chung đúng nhóm. Không mở protocol/mapping/author notes/corpus/results. Không có expected winner; cho phép hòa, trade-off hoặc không đủ evidence.
+
+Mục tiêu: câu chuyện hai cuộc đời/đường nghề có con người, quan hệ và hiểu biết rõ; lời kể tiếng Việt có thể đọc thành lời. Không ép ngôi hai, kết thận trọng, đủ số ẩn dụ hoặc bi kịch. Phân biệt lỗi material với sở thích. Không tổng điểm, không audience effect. Số tiền là triệu đồng trong mô phỏng; facts chung là oracle nội tại, không market evidence.
+
+## Coverage
+
+Xét15chiều, gom khi hợp lý và ghi N/A có lý do: tiếng Việt tự nhiên; narrative voice; giọng riêng từng người; chiều sâu tâm lý; độ tin cậy cảm xúc; subtext; thoại; nhịp câu/đoạn; thời gian; comparative added value; rõ nghĩa/kiến thức; causal integrity; originality trong phạm vi đọc; read-aloud ở cấp text; tránh trau chuốt thừa. Không tuyên plagiarism clearance chỉ từ tám mẫu.
+
+Mỗi cặp trả lời10câu bằng đoạn cụ thể, có thể gộp nhưng phải trace được:
+
+1. Nhân vật phức tạp hơn hay chỉ nhiều mô tả?
+2. Giọng tự nhiên hơn hay chỉ dài hơn?
+3. Cảm xúc từ trải nghiệm hay giải thích; khi nào direct telling hữu ích?
+4. Hai giọng nhìn khác thực sự ở đâu, có rõ ai đang nghĩ?
+5. Có managerial growth convergence không? Cùng hành động không tự thành cùng moral arc.
+6. Có quá trau chuốt/khó đọc thành lời ở cấp text?
+7. Economic/professional facts có mờ, bị sửa hoặc bị moralize?
+8. Bỏ đời/người thứ nhất thì mất ý nghĩa gì? Không nhầm “đời thứ nhất” với variant.
+9. Bỏ đời/người thứ hai thì mất ý nghĩa gì?
+10. Bản nào ưu thế ở chiều nào, counterexample và giới hạn?
+
+Read-aloud check: độ dài/mệnh đề, chỗ ngắt, tên/đại từ, antecedent, chuyển thời gian/đầu người, số liệu dồn. Không giả đã nghe người thật. Hai bản cùng premise nhưng không một câu nào buộc phải thắng.
+
+## Output và deadline
+
+Trả báo cáo tiếng Việt gọn mà đủ, mỗi cặp khoảng700–1.000 whitespace units; tổng ưu tiên dưới2.500. Ghi read-scope từng ID/P01–cuối và snapshot hashes từ manifest; nếu không tự tính bytes thì nói hashes supplied, không nhận là independent hash verification. Giữ ít nhất một strength có locator mỗi bản. Findings chỉ khi thực có: ID riêng theo task; severity Critical/Major/Minor; confirmed/material_hold; affected ID; version/hash; locator; problem/impact/change/verification/counterevidence. Suggestions tách findings; không quota.
+
+Có thể nói COMPLETE review khi đã đọc đủ và trả phạm vi được giao, dù còn finding. Nếu thiếu văn bản hoặc deadline, trả PARTIAL và exact gap, không tự bổ sung từ trí nhớ. Trả report qua stdout/final; không sửa samples, không tạo skill/agent, không research ngoài, không delegate thêm. Independent context không là double-blind, không phải human review. Đừng tốn budget dò file nếu packet đã cung cấp toàn text inline; file hashes vẫn chỉ supplied nếu chưa tính độc lập.
+
+===== facts-A.md =====
+# Facts chung khóa trước viết
+
+Toàn bộ SIMULATION. Ngoại trừ ngày/năm và điều kiện được nêu, không suy thu nhập, quyền pháp lý, độ đúng nghiệp vụ ngoài thế giới hư cấu. Tất cả mối quan hệ/cách xưng hô do tác giả chọn; không khảo sát khẩu ngữ địa phương. Các variant phải đưa đủ facts liên quan vào prose, không bắt người nghe đọc bảng này mới hiểu.
+
+## 001 — tấm ảnh cho buổi gặp cô giáo
+
+- C1: Thu và Đức cùng bắt đầu làm biên tập sách năm2016, cùng bậc đầu vào, từng sửa bản in cạnh nhau; hoàn cảnh gia đình không được giả bằng nhau.
+- C2: Thu từng muốn đứng tên phụ trách một tủ sách; ứng tuyển vị trí phụ trách năm2020 không được chọn. Đức trở thành trưởng ban sách thiếu nhi năm2023 sau các dự án đã làm, không có claim hai người cạnh tranh cùng lượt2020.
+- C3: Năm2024 Thu vẫn biên tập, đang tự dịch thử, chưa có hợp đồng dịch. Thu có năng lực nghề và muốn tác phẩm của mình được nhìn nhận, không chỉ muốn tránh thất bại.
+- C4: Gặp nhau ở tiệm ảnh để chọn bản phóng ảnh lớp tặng cô giáo nghỉ hưu. Cùng xưng cậu/tớ từ thời học; không tại cuộc phỏng vấn việc làm.
+- C5: Thu vui thật cho Đức và ngưỡng mộ một cuốn sách ban Đức đã làm, đồng thời ghen vị trí ấy. Thu ngại bị xem là người cần cứu giúp. Không narrator khẳng định nội tâm Đức ngoài điều Thu có thể thấy/nghe.
+- C6: Chủ tiệm hỏi ai là trưởng nhóm; Đức chỉ Thu vì Thu giữ danh sách lớp. Thu nhớ một bạn ngoài mép ảnh và yêu cầu giữ mép đó. Đức đồng ý.
+- C7: Thu chủ động xin Đức đọc hai trang dịch; Đức đồng ý góp ý với tư cách bạn, không hứa việc/hợp đồng/xuất bản. Thu nhận rõ phạm vi ấy.
+- C8: Họ chọn ảnh chưa cắt mép và Thu sẽ gửi hai trang tối đó. Chưa ai đổi vị trí nghề, chưa chữa hết ghen, không có tiền thưởng hoặc tai họa cân bằng.
+
+## 002 — một buổi thử ở sân trường
+
+- D1: Uyên và Phúc là bạn học cũ, cùng trở lại trường vào2024. Uyên làm nghề phục chế đồ gỗ, Phúc làm điều phối kho; không gán tính cách bằng giới/nghề.
+- D2: Uyên đề xuất buổi cho sáu học sinh thử ráp một ghế mô hình. Muốn tay nghề được nhìn như việc đáng học, đã từng giúp cả lớp sửa ghế khi còn đi học.
+- D3: Phúc gần đây chuyển về làm gần mẹ, tự thấy bạn cũ tưởng mình chỉ trở về vì hụt hơi. Muốn có việc hữu ích ở đây và muốn tự thử tay nghề, không muốn chỉ làm người khuân ghế.
+- D4: Cô Vân tiếp hai người tại sân. Chỉ sáng thứ bảy này sân trống đến10h; không khoan sàn, không thu tiền. Có thể thử90phút, chưa đồng ý chương trình định kỳ. Không có vấn đề an toàn bị cố ý bỏ qua; đây là mô hình ráp tay, không dùng máy.
+- D5: Uyên mang ghế mô hình và chi tiết nối; Phúc có thể mượn hai bàn với tấm lót để không xước sân. Cả hai thống nhất thử, không ai hứa năng lực của người kia khi chưa hỏi.
+- D6: Ngoài điều kiện của cô Vân, các lượt thoại quyết định giữ cùng nghĩa: Uyên hỏi Phúc có muốn ráp thử trước; Phúc nhận và hỏi có được tháo ra làm lại nếu sai; Uyên nói được.
+- D7: Phúc ráp thử tại chỗ; Uyên chờ thay vì làm hộ. Chưa thành chuyên gia; cô Vân đồng ý một buổi thử đúng điều kiện.
+- D8: Kết là hai người cùng mang mẫu về chuẩn bị; không việc mới, không “ai cũng nên về quê”, không nêu ngày sau thành công.
+
+===== freeze-A.json =====
+{
+  "group": "A",
+  "pairs": [
+    [
+      "R63",
+      "R14"
+    ],
+    [
+      "R28",
+      "R51"
+    ]
+  ],
+  "samples": {
+    "R63": {
+      "path": "samples/R63.md",
+      "version": 1,
+      "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232",
+      "whitespace_units_body": 577,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R14": {
+      "path": "samples/R14.md",
+      "version": 1,
+      "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf",
+      "whitespace_units_body": 595,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R28": {
+      "path": "samples/R28.md",
+      "version": 1,
+      "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567",
+      "whitespace_units_body": 584,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R51": {
+      "path": "samples/R51.md",
+      "version": 1,
+      "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a",
+      "whitespace_units_body": 594,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  },
+  "author": "pl21-author",
+  "scope": "Four complete micro-texts; supplied hashes are not independent verification"
+}
+
+===== FULL FROZEN R63 =====
+# R63 — v1
+
+SIMULATION. Nhân vật và tình huống hư cấu.
+
+## P01
+
+Thu phóng tấm ảnh lớp lên đến khi những khuôn mặt vỡ thành ô nhỏ. Ai cũng trẻ quá. Đức ở hàng cuối, lưng thẳng, áo còn một nếp gấp ngang bụng. Cô kéo ảnh trở lại vừa màn hình. Chiều nay phải chọn bản phóng tặng cô giáo nghỉ hưu; danh sách lớp nằm dưới tay cô. Ngoài cửa có tiếng dựng chân chống, rồi “Thu ơi”. Cô nhận ra giọng ấy trước khi nhìn lên.
+
+## P02
+
+Đức ngồi xuống chiếc ghế còn lại. Năm 2016, ghế cậu ở ngay cạnh Thu, giữa hai chồng bản in chờ sửa. Khi ấy cô đã chọn trong đầu tên cho một tủ sách mình muốn phụ trách. Năm 2020 cô ứng tuyển rồi không được chọn. Cô vẫn làm biên tập, gần đây tự dịch thêm. Đức làm qua những dự án khác; năm ngoái cậu thành trưởng ban sách thiếu nhi. Thu có cuốn sách ban cậu vừa làm ở nhà. Trang ghi tên người phụ trách, cô đã đọc kỹ hơn mức cần thiết.
+
+## P03
+
+“Cuốn về con cá hay đấy,” cô nói. “Đoạn cuối cho nó quay về một mình.”
+
+Đức hỏi cô đọc hết chưa. Thu kể đoạn con cá đi qua một chỗ cũ mà không dừng. Đức bật cười, kể cậu đã giữ đoạn ấy qua mấy lần sửa. Thu cũng cười. Cô có điều muốn hỏi thêm, về một câu ngắn gần cuối, nhưng Đức vừa hỏi dạo này cô làm gì. Cô nói tên bản thảo đang sửa. Hai trang dịch ở trong điện thoại, cách ngón tay cô một lần mở. Kể thêm bây giờ dễ giống như cô khen sách để nhờ việc. Ít nhất cô tự nói với mình như thế.
+
+## P04
+
+“Ai là trưởng nhóm để chốt ảnh?” Chủ tiệm xoay màn hình.
+
+Thu nhấc mắt về phía Đức.
+
+“Bạn ấy,” Đức nói, chỉ cô. “Thu giữ danh sách.”
+
+Cô kéo ghế lại. Mép ảnh đang được cắt vào vai một người. Cái khung vuông vức đẹp thật, nhưng người kia sẽ mất nửa người. Thu xin giữ lại. Đức ghé nhìn: “Ai đây nhỉ?” Cô đọc tên. Cậu nhắc lại tên ấy, chậm một chút, rồi bảo chủ tiệm làm theo Thu. Cô đặt ngón tay xuống danh sách, ngay dòng vừa đọc, dù chẳng có ai giục.
+
+## P05
+
+Trong lúc đợi, Thu mở bản dịch. Câu đầu tiên hôm qua cô thấy được, bây giờ lại thấy dài. Cô xóa một chữ, gõ lại. Đức đang nhìn bản ảnh thử trên màn hình, không nhìn điện thoại cô.
+
+“Tớ có hai trang dịch,” Thu nói. “Cậu đọc giúp được không?”
+
+“Được. Tớ đọc như bạn đọc cho nhau nhé. Chưa hứa gì về việc nhận bản thảo đâu.”
+
+Cô thấy nóng ở tai. Chính cô cũng chưa nói đến chuyện nhận bài.
+
+“Ừ. Tớ muốn biết đoạn nào còn cứng.”
+
+“Tối gửi tớ nhé.”
+
+Thu nói sẽ gửi. Cô không xóa chữ vừa gõ lại nữa.
+
+## P06
+
+Bản ảnh thử trượt ra khỏi máy, còn hơi cong. Đức giữ một đầu cho Thu xem. Ở hàng cuối, người bạn sát mép đã có lại cả vai. Cô đọc tên người ấy cho Đức, rồi đọc những tên tiếp theo. Có một cái tên khiến cả hai bật cười vì cùng nhớ ra biệt danh cũ. Thu cười lâu hơn Đức một chút. Điện thoại vẫn mở hai trang dịch bên cạnh tờ danh sách; cô chưa úp nó xuống.
+
+===== FULL FROZEN R14 =====
+# R14 — v1
+
+SIMULATION. Nhân vật và tình huống hư cấu.
+
+## P01
+
+Thu đến tiệm ảnh trước Đức. Trên màn hình, lớp học cũ đang chờ được phóng lớn để tặng cô giáo trong buổi nghỉ hưu. Thu rà danh sách từng người. Cô nhận ra Đức trong hàng cuối trước khi nhận ra mình: hồi ấy cậu luôn đứng thẳng, còn cô thường nghiêng đầu về người bên cạnh. Ngoài cửa, Đức dựng xe rồi bước vào, vẫn gọi “Thu ơi” bằng cái giọng khiến cô quay lại ngay giữa tiếng máy in.
+
+## P02
+
+Năm 2016, hai người cùng bắt đầu làm biên tập, ngồi cạnh nhau sửa bản in. Thu từng nghĩ mình sẽ phụ trách một tủ sách. Cô ứng tuyển một vị trí như vậy năm 2020 nhưng không được chọn; sau đó tiếp tục biên tập và tự dịch thử. Đức đi qua những dự án khác, đến năm 2023 làm trưởng ban sách thiếu nhi. Thu đã đọc một cuốn của ban cậu và thực lòng thích nó. Nhưng khi thấy tên Đức trong trang đầu, cô cũng nghĩ đến cái tên mình từng hình dung ở chỗ ấy. Hai cảm giác vẫn ở cùng cô lúc Đức kéo ghế ngồi xuống.
+
+## P03
+
+“Cuốn về con cá lần trước hay đấy,” Thu nói. “Đoạn cuối để nó quay về một mình, tớ thích.”
+
+Đức hỏi cô đã đọc hết chưa. Thu kể lại một chi tiết nhỏ, đủ để cậu thôi hỏi và bắt đầu nói về lần sửa đoạn ấy. Cô nghe chăm chú. Công việc của Đức có phần cô muốn học, và nói chuyện sách với cậu vẫn vui như trước. Chỉ khi cậu hỏi đang làm gì, Thu trả lời tên bản thảo đang biên tập, bỏ qua hai trang dịch nằm trong điện thoại. Cô chưa muốn lời khen của mình bị hiểu là lời mở đầu cho một chuyện nhờ vả.
+
+## P04
+
+Chủ tiệm quay màn hình lại: “Ai là trưởng nhóm để chốt ảnh?”
+
+Đức chỉ Thu. “Bạn ấy giữ danh sách.”
+
+Thu hơi bất ngờ, rồi nhận ra câu hỏi chỉ dành cho tấm ảnh. Cô kéo ghế sát bàn. Nếu cắt cho khung cân, một bạn đứng tận mép sẽ chỉ còn nửa vai. Đức chưa nhớ được tên người ấy. Thu đọc tên từ danh sách rồi chỉ vào một khuôn mặt sau hàng kính. Giữ đủ người quan trọng hơn làm hai bên ảnh đều nhau. Đức đồng ý, nhờ chủ tiệm đổi cách đặt khung.
+
+## P05
+
+Trong lúc chờ, Thu lấy điện thoại ra. Cô đã có thể hỏi Đức gửi bài tới đâu, hoặc nhờ cậu giới thiệu một chỗ. Nhưng điều cô muốn biết trước là hai trang mình dịch có đứng được hay không. Cô quay màn hình về phía mình, đọc lại câu mở đầu rồi nói:
+
+“Tớ có hai trang dịch. Cậu đọc giúp được không?”
+
+“Được. Tớ đọc như bạn đọc cho nhau nhé. Chưa hứa gì về việc nhận bản thảo đâu.”
+
+“Ừ. Tớ đang muốn biết đoạn nào còn cứng.”
+
+## P06
+
+Đức nhắc cô gửi tối nay. Thu đồng ý. Câu trả lời không đem lại một hợp đồng, cũng chưa làm cô hết chạnh lòng về vị trí của bạn. Nhưng bản dịch đã có một người cụ thể để gửi đến, sau những tối cô chỉ tự sửa lấy. Chủ tiệm in bản xem thử. Thu và Đức cúi xuống kiểm lại hàng cuối; lần này người đứng sát mép còn nguyên cả vai. Thu đọc tên bạn ấy cho Đức nghe, rồi đọc tiếp, để chắc rằng họ không bỏ sót ai nữa.
+
+===== FULL FROZEN R28 =====
+# R28 — v1
+
+SIMULATION. Nhân vật và tình huống hư cấu.
+
+## P01
+
+Uyên và Phúc trở lại trường vào một buổi sáng năm 2024. Uyên mang chiếc ghế mô hình, Phúc cầm giúp hộp chi tiết. Hai người từng học cùng lớp; hồi ấy, ghế lung lay thường được đẩy tới chỗ Uyên. Giờ cô làm phục chế đồ gỗ, còn Phúc vừa chuyển về làm điều phối kho gần mẹ. Họ đến xin cô Vân một buổi cho sáu học sinh thử ráp ghế bằng tay. Uyên muốn nghề của mình được nhìn như một việc đáng học, có thể bắt đầu từ một mối nối nhỏ.
+
+## P02
+
+Phúc nhận giúp vì muốn có một việc hữu ích ở nơi mình vừa trở về. Một vài người bạn cũ nghĩ anh về vì công việc xa nhà đã quá sức. Anh không muốn giải thích mãi, nhưng cũng không muốn mọi người chỉ nhớ mình khi cần người khuân đồ. Buổi thử của Uyên cho anh một lý do đến trường. Anh còn muốn tự ráp thử chiếc ghế, dù chưa tìm được lúc nói điều ấy khi cả hai đang trình bày với cô Vân.
+
+## P03
+
+Cô Vân nghe xong, đưa ra điều kiện: sân chỉ trống đến mười giờ sáng thứ bảy này; không khoan sàn, không thu tiền. Hai người có thể thử chín mươi phút. Chương trình định kỳ thì cô chưa đồng ý. Uyên giải thích chỉ dùng mô hình ráp tay, không dùng máy. Cô đã chuẩn bị các chi tiết, còn chỗ ngồi cho học sinh cần tính tiếp. Phúc đề nghị mượn hai bàn và mang tấm lót. Anh hỏi Uyên muốn đặt mẫu ở giữa hay ở đầu, rồi cùng cô nhìn lại khoảng sân dành cho sáu người.
+
+## P04
+
+Khi Uyên tháo một thanh để giới thiệu mối nối, Phúc đỡ nó. Cô suýt đưa cả hộp cho anh giữ, như hồi cả lớp đứng quanh nhìn mình sửa ghế. Những việc Phúc biết làm đang giúp buổi thử thành hình, nhưng anh vẫn chưa được chạm vào phần muốn thử. Uyên dừng lại trước khi cất chiếc ghế.
+
+“Phúc, cậu muốn ráp trước không?”
+
+“Sai thì có được tháo ra làm lại không?”
+
+“Được chứ.”
+
+Anh kéo ghế ngồi xuống. Câu hỏi đã cho Uyên biết bạn cần gì mà lời nhận giúp lúc đầu chưa nói hết.
+
+## P05
+
+Phúc thử đặt thanh nối, thấy chưa vừa thì xoay mô hình lại. Uyên chờ, chỉ vào rãnh khi anh hỏi, không lấy làm hộ. Cô Vân cũng đứng nhìn. Có một quãng lặng hơi dài trước khi thanh vào được. Phúc kéo nhẹ rồi tháo ra lần nữa để xem mình vừa làm thế nào. Với Uyên, cách anh thử là một cơ hội nhìn thao tác quen thuộc bằng mắt người mới. Với Phúc, anh đã có việc để hỏi ngoài đường đi và cách chở bàn. Cả hai vẫn phải chuẩn bị nhiều thứ cho sáng thứ bảy.
+
+## P06
+
+Cô Vân đồng ý đúng một buổi và nhắc giờ trả sân. Phúc nhận lo hai bàn có lót; Uyên chuẩn bị mô hình cho sáu học sinh. Không ai hứa thay phần người kia. Ra cổng, Uyên cầm chiếc ghế Phúc vừa ráp, anh cầm hộp chi tiết. Phúc bảo nếu có chỗ chưa khít thì để anh xem lại trước. Cô gật đầu. Anh bắt đầu hỏi cách tháo từ đâu, trong khi họ cùng mang mẫu về. Buổi thử chưa diễn ra, nhưng anh đã muốn quay lại chỗ mình vừa làm chưa chắc tay.
+
+===== FULL FROZEN R51 =====
+# R51 — v1
+
+SIMULATION. Nhân vật và tình huống hư cấu.
+
+## P01
+
+Uyên đặt chiếc ghế mô hình xuống sân trường, xoay mặt có mối nối về phía cô Vân. Bề mặt nhỏ này cô đã chà đi chà lại. Trong việc phục chế đồ gỗ, có những chỗ sửa xong người ta càng ít nhận thấy càng tốt; buổi sáng thứ bảy cô xin tổ chức lại cần người khác nhìn rõ tay mình làm. Sáu học sinh, một lần ráp ghế bằng tay, không dùng máy. Cô muốn bọn trẻ biết việc ấy đáng học. Phúc đứng cạnh, vẫn như hồi cả lớp nhờ Uyên chữa cái ghế lung lay, chỉ khác bây giờ anh không mặc đồng phục.
+
+## P02
+
+Cô Vân nói sân chỉ trống đến mười giờ sáng thứ bảy này. Không khoan xuống sàn, không thu tiền; có thể thử chín mươi phút, còn làm định kỳ phải tính sau. Uyên nhìn xuống những viên gạch dưới chân ghế. Cô mang đủ chi tiết để ráp, nhưng chưa có bàn cho học sinh ngồi. Phúc nói anh có thể mượn hai bàn, kèm tấm lót. Cô hỏi bàn có kê vừa khoảng sân này không. Phúc bước sang đo bằng mắt rồi hỏi cô muốn đặt mẫu ở giữa hay ở đầu. Được, như vậy sáu đứa có thể cùng thấy.
+
+## P03
+
+Uyên tháo một thanh nhỏ để chỉ cho cô Vân. Phúc đưa tay đỡ, và cô suýt đặt luôn cả hộp chi tiết vào tay anh. Hồi đi học, cô thường làm, còn bạn đứng cạnh chuyền đồ. Anh đã chuyển về làm điều phối kho gần mẹ, có lẽ việc chuẩn bị những thứ này không khó. Nhưng cô chưa hỏi anh đến đây muốn thử gì.
+
+“Phúc, cậu muốn ráp trước không?”
+
+Anh nhìn cô rồi nhìn chiếc ghế. “Sai thì có được tháo ra làm lại không?”
+
+“Được chứ.”
+
+## P04
+
+Phúc ngồi xuống. Từ lúc về làm gần mẹ, anh đã nghe vài bạn cũ hỏi công việc trên kia có khó quá không. Anh thường bảo về cho gần nhà, rồi thôi. Hôm nay anh muốn có một việc hữu ích ở đây, và cũng muốn thử làm thứ Uyên làm. Nhưng tới sân, điều đầu tiên anh nghĩ ra vẫn là bàn ở đâu, mang bằng cách nào, có làm xước nền không. Những việc anh biết làm khá dễ biến thành những việc mọi người chỉ nhớ nhờ anh.
+
+## P05
+
+Thanh nối nằm giữa hai ngón tay Phúc. Anh đưa nó vào rồi dừng lại. Uyên không giành lấy, cũng chưa nói anh làm đúng. Cô Vân vẫn đang đứng bên bàn mẫu. Phúc xoay chiếc ghế để nhìn từ phía kia. Hồi còn học, cả lớp chờ Uyên chữa cho xong để ngồi; anh chưa bao giờ nghĩ mình có thể ngồi cạnh mà làm chậm thế này. Anh hỏi lại chiều đặt thanh. Uyên chỉ vào rãnh, để phần còn lại cho anh thử. Lần này thanh vào được. Phúc kéo nhẹ, rồi tự tháo ra xem lại.
+
+## P06
+
+Cô Vân đồng ý cho thử một buổi, nhắc lại giờ trả sân và chuyện không thu tiền. Phúc nhận lo hai bàn có lót; Uyên nhận chuẩn bị mô hình cho sáu học sinh. Khi mang mẫu về, Phúc giữ hộp chi tiết, còn Uyên cầm chiếc ghế anh vừa ráp. Anh bảo cô đừng sửa ngay nếu có chỗ chưa khít, để anh xem lại một lần nữa. Uyên gật đầu. Qua cổng trường, anh hỏi từ chỗ nào nên bắt đầu tháo. Lần này câu hỏi không phải về việc chở những chiếc bàn.

@@ -1,0 +1,683 @@
+{
+  "created_utc": "2026-12-04T06:43:36.318736+00:00",
+  "state_sha256": "760a28bf6ac04beaf1986cb0c5d705a2c218dfa96b933c2f9a64f450e8e3b471",
+  "state": {
+    "schema_version": 2,
+    "project_id": "PL21-REVIEW",
+    "mode": "live",
+    "revision": 21,
+    "profile": "deep",
+    "stage": "intake",
+    "author_id": "author",
+    "designated_humans": [
+      "user"
+    ],
+    "brief": {
+      "topic": {
+        "value": "Independent literary review of eight frozen Parallel Lives micro-texts",
+        "origin": "user"
+      },
+      "audience": {
+        "value": "Người nghe phổ thông",
+        "origin": "default"
+      },
+      "objective": {
+        "value": "Parallel Lives — experimental research",
+        "origin": "user"
+      },
+      "duration_minutes": {
+        "value": 30,
+        "origin": "default"
+      },
+      "geography": {
+        "value": null,
+        "origin": "decision-needed"
+      },
+      "period": {
+        "value": null,
+        "origin": "decision-needed"
+      },
+      "perspective": {
+        "value": "brief-defined",
+        "origin": "default"
+      },
+      "genre": "parallel-lives",
+      "references": [],
+      "constraints": [],
+      "identity_requirements": [],
+      "questions": [
+        "Chốt địa phương/thời kỳ trước factual legal claims"
+      ],
+      "assumptions": [
+        "Defaults có thể đổi; chưa research hoặc viết script"
+      ],
+      "minimum_source_origins": 8
+    },
+    "artifacts": {
+      "brief": {
+        "path": "brief.json",
+        "kind": "brief",
+        "owner": "author",
+        "version": 1,
+        "sha256": "836d11ecdfbefc0f8cc1620c5be7a848e134bd5c04c26c74ca79de2559a0d2bf",
+        "status": "READY",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "s3": {
+        "path": "packet/s3.md",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "editorial-standard": {
+        "path": "packet/editorial-standard.md",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "review-brief": {
+        "path": "packet/review-brief.md",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R14": {
+        "path": "packet/samples/R14.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R28": {
+        "path": "packet/samples/R28.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R37": {
+        "path": "packet/samples/R37.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R46": {
+        "path": "packet/samples/R46.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R51": {
+        "path": "packet/samples/R51.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R63": {
+        "path": "packet/samples/R63.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R82": {
+        "path": "packet/samples/R82.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "R95": {
+        "path": "packet/samples/R95.md",
+        "kind": "script",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "facts-A": {
+        "path": "packet/facts-A.md",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "35bb829ced44dcc8173d471c2e974d057e8e70b637b4c20d39710193d90e6231",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "freeze-A": {
+        "path": "packet/freeze-A.json",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "6f7bbd0f60cb159d533a71f9c12798835665b358965ccb016ab2bf70819c2a1a",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "prompt-A": {
+        "path": "packet/prompt-A.txt",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "2fc8869236406375e3eb4ba2562175b0288c68731097adfb719e42c7aa2b6853",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "facts-B": {
+        "path": "packet/facts-B.md",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "af315b5bc4dc09ad6c1e5650fbc9cb72ef1c828a547e6a867a094fc64246a7d3",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "freeze-B": {
+        "path": "packet/freeze-B.json",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "74425ea78de48c3a3be30bfc2a9c6f4ba8c39092e93da9c964eafce8afc5a77d",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      },
+      "prompt-B": {
+        "path": "packet/prompt-B.txt",
+        "kind": "other",
+        "owner": "pl21-author",
+        "version": 1,
+        "sha256": "6ff2c3a82d636f9f105e155487e7478d12583ebbe0e7dfd87eb5de9ca9bbd6bb",
+        "status": "FROZEN",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": []
+      }
+    },
+    "tasks": {
+      "PL21-REVIEW-A": {
+        "id": "PL21-REVIEW-A",
+        "project_id": "PL21-REVIEW",
+        "purpose": "Independent complete-pair literary review; not whole-script G3",
+        "role": "A2",
+        "actor": "pl21-cli-review-A",
+        "inputs": {
+          "s3": {
+            "version": 1,
+            "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+          },
+          "editorial-standard": {
+            "version": 1,
+            "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+          },
+          "review-brief": {
+            "version": 1,
+            "sha256": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3"
+          },
+          "facts-A": {
+            "version": 1,
+            "sha256": "35bb829ced44dcc8173d471c2e974d057e8e70b637b4c20d39710193d90e6231"
+          },
+          "freeze-A": {
+            "version": 1,
+            "sha256": "6f7bbd0f60cb159d533a71f9c12798835665b358965ccb016ab2bf70819c2a1a"
+          },
+          "prompt-A": {
+            "version": 1,
+            "sha256": "2fc8869236406375e3eb4ba2562175b0288c68731097adfb719e42c7aa2b6853"
+          },
+          "R63": {
+            "version": 1,
+            "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232"
+          },
+          "R14": {
+            "version": 1,
+            "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf"
+          },
+          "R28": {
+            "version": 1,
+            "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567"
+          },
+          "R51": {
+            "version": 1,
+            "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a"
+          }
+        },
+        "context": [
+          {
+            "path": "packet/s3.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/editorial-standard.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/review-brief.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/facts-A.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/freeze-A.json",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/prompt-A.txt",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R63.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R14.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R28.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R51.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          }
+        ],
+        "permissions": "read-only",
+        "writes": [
+          "raw-review-A"
+        ],
+        "outputs": [
+          "raw-review-A"
+        ],
+        "acceptance_criteria": [
+          "Read all four whole frozen texts; compare two complete pairs with15dimensions/10questions; locator-bound strengths/findings/tradeoffs; no audience claims"
+        ],
+        "limit_seconds": 360,
+        "stop_conditions": [
+          "360 seconds wall deadline",
+          "Missing or truncated full text"
+        ],
+        "failure_behavior": "Keep raw partial and reservation; reconcile; no automatic retry",
+        "escalation": "Missing scope or runtime blocker",
+        "status": "RUNNING",
+        "attempts": [
+          {
+            "attempt": 1,
+            "reserved_seconds": 360,
+            "artifacts_at_start": {
+              "brief": {
+                "version": 1,
+                "sha256": "836d11ecdfbefc0f8cc1620c5be7a848e134bd5c04c26c74ca79de2559a0d2bf"
+              },
+              "s3": {
+                "version": 1,
+                "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+              },
+              "editorial-standard": {
+                "version": 1,
+                "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+              },
+              "review-brief": {
+                "version": 1,
+                "sha256": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3"
+              },
+              "R14": {
+                "version": 1,
+                "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf"
+              },
+              "R28": {
+                "version": 1,
+                "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567"
+              },
+              "R37": {
+                "version": 1,
+                "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074"
+              },
+              "R46": {
+                "version": 1,
+                "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165"
+              },
+              "R51": {
+                "version": 1,
+                "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a"
+              },
+              "R63": {
+                "version": 1,
+                "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232"
+              },
+              "R82": {
+                "version": 1,
+                "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294"
+              },
+              "R95": {
+                "version": 1,
+                "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83"
+              },
+              "facts-A": {
+                "version": 1,
+                "sha256": "35bb829ced44dcc8173d471c2e974d057e8e70b637b4c20d39710193d90e6231"
+              },
+              "freeze-A": {
+                "version": 1,
+                "sha256": "6f7bbd0f60cb159d533a71f9c12798835665b358965ccb016ab2bf70819c2a1a"
+              },
+              "prompt-A": {
+                "version": 1,
+                "sha256": "2fc8869236406375e3eb4ba2562175b0288c68731097adfb719e42c7aa2b6853"
+              }
+            }
+          }
+        ],
+        "output": null
+      },
+      "PL21-REVIEW-B": {
+        "id": "PL21-REVIEW-B",
+        "project_id": "PL21-REVIEW",
+        "purpose": "Independent complete-pair literary review; not whole-script G3",
+        "role": "A2",
+        "actor": "pl21-cli-review-B",
+        "inputs": {
+          "s3": {
+            "version": 1,
+            "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+          },
+          "editorial-standard": {
+            "version": 1,
+            "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+          },
+          "review-brief": {
+            "version": 1,
+            "sha256": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3"
+          },
+          "facts-B": {
+            "version": 1,
+            "sha256": "af315b5bc4dc09ad6c1e5650fbc9cb72ef1c828a547e6a867a094fc64246a7d3"
+          },
+          "freeze-B": {
+            "version": 1,
+            "sha256": "74425ea78de48c3a3be30bfc2a9c6f4ba8c39092e93da9c964eafce8afc5a77d"
+          },
+          "prompt-B": {
+            "version": 1,
+            "sha256": "6ff2c3a82d636f9f105e155487e7478d12583ebbe0e7dfd87eb5de9ca9bbd6bb"
+          },
+          "R82": {
+            "version": 1,
+            "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294"
+          },
+          "R37": {
+            "version": 1,
+            "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074"
+          },
+          "R46": {
+            "version": 1,
+            "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165"
+          },
+          "R95": {
+            "version": 1,
+            "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83"
+          }
+        },
+        "context": [
+          {
+            "path": "packet/s3.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/editorial-standard.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/review-brief.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/facts-B.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/freeze-B.json",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/prompt-B.txt",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R82.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R37.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R46.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          },
+          {
+            "path": "packet/samples/R95.md",
+            "section": "FULL",
+            "required": true,
+            "reason": "Complete assigned variant or neutral review instruction"
+          }
+        ],
+        "permissions": "read-only",
+        "writes": [
+          "raw-review-B"
+        ],
+        "outputs": [
+          "raw-review-B"
+        ],
+        "acceptance_criteria": [
+          "Read all four whole frozen texts; compare two complete pairs with15dimensions/10questions; locator-bound strengths/findings/tradeoffs; no audience claims"
+        ],
+        "limit_seconds": 360,
+        "stop_conditions": [
+          "360 seconds wall deadline",
+          "Missing or truncated full text"
+        ],
+        "failure_behavior": "Keep raw partial and reservation; reconcile; no automatic retry",
+        "escalation": "Missing scope or runtime blocker",
+        "status": "RUNNING",
+        "attempts": [
+          {
+            "attempt": 1,
+            "reserved_seconds": 360,
+            "artifacts_at_start": {
+              "brief": {
+                "version": 1,
+                "sha256": "836d11ecdfbefc0f8cc1620c5be7a848e134bd5c04c26c74ca79de2559a0d2bf"
+              },
+              "s3": {
+                "version": 1,
+                "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+              },
+              "editorial-standard": {
+                "version": 1,
+                "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+              },
+              "review-brief": {
+                "version": 1,
+                "sha256": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3"
+              },
+              "R14": {
+                "version": 1,
+                "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf"
+              },
+              "R28": {
+                "version": 1,
+                "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567"
+              },
+              "R37": {
+                "version": 1,
+                "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074"
+              },
+              "R46": {
+                "version": 1,
+                "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165"
+              },
+              "R51": {
+                "version": 1,
+                "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a"
+              },
+              "R63": {
+                "version": 1,
+                "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232"
+              },
+              "R82": {
+                "version": 1,
+                "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294"
+              },
+              "R95": {
+                "version": 1,
+                "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83"
+              },
+              "facts-A": {
+                "version": 1,
+                "sha256": "35bb829ced44dcc8173d471c2e974d057e8e70b637b4c20d39710193d90e6231"
+              },
+              "freeze-A": {
+                "version": 1,
+                "sha256": "6f7bbd0f60cb159d533a71f9c12798835665b358965ccb016ab2bf70819c2a1a"
+              },
+              "prompt-A": {
+                "version": 1,
+                "sha256": "2fc8869236406375e3eb4ba2562175b0288c68731097adfb719e42c7aa2b6853"
+              },
+              "facts-B": {
+                "version": 1,
+                "sha256": "af315b5bc4dc09ad6c1e5650fbc9cb72ef1c828a547e6a867a094fc64246a7d3"
+              },
+              "freeze-B": {
+                "version": 1,
+                "sha256": "74425ea78de48c3a3be30bfc2a9c6f4ba8c39092e93da9c964eafce8afc5a77d"
+              },
+              "prompt-B": {
+                "version": 1,
+                "sha256": "6ff2c3a82d636f9f105e155487e7478d12583ebbe0e7dfd87eb5de9ca9bbd6bb"
+              }
+            }
+          }
+        ],
+        "output": null
+      }
+    },
+    "evidence": [],
+    "findings": [],
+    "assumptions": [
+      "Defaults có thể đổi; chưa research hoặc viết script"
+    ],
+    "budget": {
+      "limit_seconds": 1800,
+      "reserved_seconds": 720
+    },
+    "checkpoint": {
+      "stage": "intake",
+      "reason": "initialized; no writing capability claimed"
+    },
+    "changes": []
+  },
+  "native_collaboration_available": false,
+  "dispatch": "fresh ephemeral CLI; no model/config overrides; read-only requested"
+}

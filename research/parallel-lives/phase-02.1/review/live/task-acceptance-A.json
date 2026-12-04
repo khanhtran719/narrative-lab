@@ -1,0 +1,55 @@
+{
+  "task_id": "PL21-REVIEW-A",
+  "attempt": 1,
+  "inputs": {
+    "s3": {
+      "version": 1,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    "editorial-standard": {
+      "version": 1,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    "review-brief": {
+      "version": 1,
+      "sha256": "2db01e63c61e22a107ae57ed9399268f6350957941cc930b828e542e678d06f3"
+    },
+    "facts-A": {
+      "version": 1,
+      "sha256": "35bb829ced44dcc8173d471c2e974d057e8e70b637b4c20d39710193d90e6231"
+    },
+    "freeze-A": {
+      "version": 1,
+      "sha256": "6f7bbd0f60cb159d533a71f9c12798835665b358965ccb016ab2bf70819c2a1a"
+    },
+    "prompt-A": {
+      "version": 1,
+      "sha256": "2fc8869236406375e3eb4ba2562175b0288c68731097adfb719e42c7aa2b6853"
+    },
+    "R63": {
+      "version": 1,
+      "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232"
+    },
+    "R14": {
+      "version": 1,
+      "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf"
+    },
+    "R28": {
+      "version": 1,
+      "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567"
+    },
+    "R51": {
+      "version": 1,
+      "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a"
+    }
+  },
+  "outputs": {
+    "raw-review-A": {
+      "version": 1,
+      "sha256": "e18daa5885f686a10868eff19bc87dc85a5f31cb5d889c266aeb127a0356204b"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Read complete raw report: four IDs/full P01-P06, supplied hashes, two complete pairs,15dimensions and10questions with grouped answers, strengths/counterexamples/locators and findings/limits. Exact byte delivery checked against frozen packet. Read claim supported by explicit report and passage-specific judgments, not independently instrumented comprehension. Completion of review scope, not approval of prose or human acceptance."
+}
