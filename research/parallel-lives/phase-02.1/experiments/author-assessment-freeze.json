@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-04T06:48:44.308675+00:00",
+  "path": "author-assessment.md",
+  "sha256": "2128eab71783b8017c77c5777b86a191fbbff0b5cfe4fedd9bab3d2d9da3f7f5",
+  "raw_reports_exist_at_freeze": [
+    "raw-review-A.md",
+    "raw-review-B.md"
+  ],
+  "reports_read_at_freeze": false,
+  "not_in_reviewer_packet": true
+}

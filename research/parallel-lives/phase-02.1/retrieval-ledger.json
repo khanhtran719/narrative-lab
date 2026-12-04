@@ -229,6 +229,17 @@
       ]
     },
     {
+      "id": "O10",
+      "kind": "open",
+      "urls": [
+        "https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=187492&Keyword=",
+        "https://www.klcc.org/npr-books/2013-03-26/exclusive-first-read-meg-wolitzers-the-interestings",
+        "https://www.bookbrowse.com/excerpts/index.cfm/book_number/1954/the-postbirthday-world"
+      ],
+      "outcome": "amendment page inaccessible; L05 paragraphs311–312 displayed; L01 first14paragraphs re-read",
+      "recovery": "Entry restored from actual current-turn tool call after discovering function store mutation was not persistent."
+    },
+    {
       "id": "S08",
       "kind": "search",
       "queries": [
@@ -259,6 +270,15 @@
     "S01 corrected from prior copied query: fourth query used tor.com. Count includes route failure.",
     "S07 and O08 shared one connector call, two logical operations; no claim that bundles equal remote calls.",
     "Readback of local temporary text does not count as a remote retrieval bundle.",
-    "Raw sources remain temporary and are not committed. Earlier query records recovered from live session store, not invented from memory."
-  ]
+    "Raw sources remain temporary and are not committed. Earlier query records recovered from live session store, not invented from memory.",
+    "H02 PDF had no text layer. Existing tesseract failed/returned empty; inspected rendered pages1–5,23–25 directly. No added retrieval or package installation."
+  ],
+  "totals": {
+    "search_batches": 8,
+    "submitted_queries": 25,
+    "retrieval_bundles": 13,
+    "bounds_search": 12,
+    "bounds_queries_per_batch": 4,
+    "bounds_retrieval_bundles": 30
+  }
 }
