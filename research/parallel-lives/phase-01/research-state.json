@@ -1,0 +1,136 @@
+{
+  "schema": "parallel-lives-research-checkpoint-v1",
+  "not_foundation_state": true,
+  "baseline": "d913019202fe7ad9ac887febc03453e55d531f2d",
+  "status": "IN PROGRESS",
+  "human_acceptance": "PENDING",
+  "phase_02": "NOT AUTHORIZED",
+  "workstreams": {
+    "A": {
+      "name": "market",
+      "status": "IN PROGRESS",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "B": {
+      "name": "corpus",
+      "status": "IN PROGRESS",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "C": {
+      "name": "psychology",
+      "status": "IN PROGRESS",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "D": {
+      "name": "path-dependency",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "E": {
+      "name": "families",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "F": {
+      "name": "structure",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "G": {
+      "name": "characters",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "H": {
+      "name": "shared-world",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "I": {
+      "name": "economics",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "J": {
+      "name": "fairness-ending",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "K": {
+      "name": "concepts",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "L": {
+      "name": "experiments",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "M": {
+      "name": "independent-review",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "N": {
+      "name": "failure-modes",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "O": {
+      "name": "method",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "P": {
+      "name": "integration",
+      "status": "IN PROGRESS",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "Q": {
+      "name": "pilots",
+      "status": "PENDING",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    },
+    "R": {
+      "name": "resource-management",
+      "status": "IN PROGRESS",
+      "artifacts": [],
+      "remaining_questions": [],
+      "next_task": "See research-plan.md"
+    }
+  }
+}
