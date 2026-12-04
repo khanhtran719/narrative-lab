@@ -1,0 +1,121 @@
+{
+  "created_utc": "2026-12-04T06:41:19.331819+00:00",
+  "protocol_commit": "e3aae86",
+  "protocol_sha256": "ce04aa826e162b638f61f1260bba777ae5d74f80da49f4ea370192b5ba6168e0",
+  "author": "pl21-author",
+  "unit": "body split(); excludes title/framing/P labels; not speech duration",
+  "samples": {
+    "R14": {
+      "path": "samples/R14.md",
+      "version": 1,
+      "sha256": "440bff9fe38be56d9201c6b48b9c88f9a6793c99f0865837e7beeffeb62897bf",
+      "whitespace_units_body": 595,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R28": {
+      "path": "samples/R28.md",
+      "version": 1,
+      "sha256": "5ff918a4ae5e04d05cfcc3e397eb225b43ea1ca90984f37e64499a5b35362567",
+      "whitespace_units_body": 584,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R37": {
+      "path": "samples/R37.md",
+      "version": 1,
+      "sha256": "7d3ff5d961ebf17d14a1345d8d90b0d9d93b1a97ff464d86b3cb4df3ec4f1074",
+      "whitespace_units_body": 577,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R46": {
+      "path": "samples/R46.md",
+      "version": 1,
+      "sha256": "265cd432eb300f3912a05bb37d61b057cc5199136ff421adfb2728658c17a165",
+      "whitespace_units_body": 590,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R51": {
+      "path": "samples/R51.md",
+      "version": 1,
+      "sha256": "52497b01c660a211178e1d1ed948747d8435213922b0464cb7d03641b616657a",
+      "whitespace_units_body": 594,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R63": {
+      "path": "samples/R63.md",
+      "version": 1,
+      "sha256": "384540d8bf7b246563571e5d2e932f8e31aa207a200ba3a85af65edce808c232",
+      "whitespace_units_body": 577,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R82": {
+      "path": "samples/R82.md",
+      "version": 1,
+      "sha256": "475d0753e50562a6b3dfaba3f678ee2d255c540a81ba19d629cfd91b03130294",
+      "whitespace_units_body": 572,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    },
+    "R95": {
+      "path": "samples/R95.md",
+      "version": 1,
+      "sha256": "ac348eb5ada7eb284f2669d0f807d0e2800d178881edfb859ebe9eda0937ac83",
+      "whitespace_units_body": 583,
+      "paragraphs": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06"
+      ]
+    }
+  }
+}
