@@ -1,0 +1,21 @@
+{
+  "status": "AUTHORIZED_ONE_SUPPLEMENTAL_ATTEMPT",
+  "authorization": {
+    "source": "Actual user reply to pending question in this chat",
+    "question_id": "request_user_input_async/call_ed352a15b2e944f793847a1abe5be29f/0",
+    "exact_reply": "Cho thêm 1 lượt, tối đa 450 giây",
+    "scope": "One additional whole-script independent review;retain 900seconds previously reserved;no runtime/global changes"
+  },
+  "historical_task": "PL23-S3-01",
+  "historical_attempts": 2,
+  "historical_reserved_seconds": 900,
+  "additional_attempts_allowed": 1,
+  "additional_limit_seconds": 450,
+  "combined_reservation_ceiling_seconds": 1350,
+  "project_limit_seconds": 1800,
+  "new_task": "PL23-S3-EXCEPTION-01",
+  "new_output": "editorial-review-supplement",
+  "policy_deviation": "This is the same review work after two exhausted attempts,not a new unrelated scope. User explicitly approved an exception. Foundation schema2 cannot append a third attempt to original lineage; a separately identified supplemental task carries the approved reservation and output without modifying runtime or historical records. Do not claim original two-attempt rule was satisfied; do not permit the otherwise schema-available second attempt of this supplemental task.",
+  "whole_draft_sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f",
+  "no_further_retry": true
+}

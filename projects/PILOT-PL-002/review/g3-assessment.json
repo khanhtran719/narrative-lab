@@ -1,0 +1,71 @@
+{
+  "details": {
+    "full_read": true,
+    "strengths": [
+      "v1/C05 — từ 'Sao cứ phần em là để đợt khác?' đến chuyện bỏ lớp bảng tính — Xung đột có lịch sử và counterevidence; đóng góp tiền của Lan được thừa nhận mà không mua được cam kết thời gian của Hạnh.",
+      "v1/C06, C08 — hai tấm ảnh; khay thiếu mã — Hạnh có agency và tiến bộ nhưng vẫn còn thiếu kinh nghiệm; kiến thức nghề trực tiếp thay đổi quyết định.",
+      "v1/C07, C09, C11 — bàn giao; báo cáo của Quỳnh; hướng dẫn người mới — Cái giá nghề nghiệp của Lan không bị xóa; hướng phát triển tiếp có giới hạn và vấn đề riêng.",
+      "v1/C03, C05, C07, C11 — lời bố và các quyết định của ông — Cha có mục tiêu, quan hệ, quyền đồng ý và từ chối; kết giữ lựa chọn mở cho cả gia đình."
+    ],
+    "findings": [
+      {
+        "id": "PL23-S3-EXCEPTION-01-F01",
+        "severity": "Minor",
+        "confirmed": true,
+        "material_hold": false,
+        "affected": [
+          "draft"
+        ],
+        "locator": "v1/C02 — đoạn bắt đầu 'Đến tối, Lan gọi bố'; chi tiết 'có cuốn phải đưa sát mặt mới đọc được tên'",
+        "summary": "Thiếu neo nguồn biết cho một chi tiết thị giác trong cuộc gọi.",
+        "problem": "Đoạn theo Lan kể trực tiếp động tác nhìn sách của bố, nhưng chưa cho biết cuộc gọi có hình hoặc bố đã kể động tác này. Điều được xác nhận là thiếu neo trong văn bản, không phải sự kiện bất khả thi.",
+        "impact": "Tạo một điểm mơ hồ cục bộ về quyền biết trong brief ngôi ba giới hạn.",
+        "change": "Chọn nguồn biết phù hợp: dấu hiệu cuộc gọi có hình, lời bố thuật lại, hoặc thu hẹp chi tiết về điều Lan thực sự tiếp cận được.",
+        "verification_criterion": "Đọc riêng đoạn C02 từ góc Lan xác định được nguồn của chi tiết thị giác mà không phải tự bổ sung phương thức cuộc gọi.",
+        "limitations": "Từ 'gọi' có thể bao gồm video. Không khẳng định tác giả đã tạo một sự kiện sai hoặc rằng toàn bộ focalization bị lỗi.",
+        "disposition": "Đề nghị polish cục bộ; không phải blocker. Writer quyết định cách xử lý và ghi lý do nếu giữ nguyên."
+      }
+    ],
+    "disposition": "COMPLETE về review toàn văn. Một Minor cần writer cân nhắc; không xác lập Critical, Major hoặc material HOLD từ packet. Giữ nguyên các strengths, kiểm lại cục bộ nếu sửa. Không cấp G3/G4, không xác nhận fact-check hoặc thời lượng; receipt/identity do supervisor đối chiếu riêng. Human acceptance PENDING.",
+    "execution_receipt": {
+      "editorial-execution-supplement": {
+        "version": 1,
+        "sha256": "545058b424842de8389dab8e577b21adc12aacddb6000d8d09088f632b42fdb7"
+      }
+    }
+  },
+  "read_scope": "Đã đọc lời dẫn và toàn bộ C01–C11 của draft frozen v1 trong packet, từ câu mở C01 đến câu cuối C11. SHA256 SUPPLIED, không tự tính: de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f. Không đọc tài liệu ngoài packet.",
+  "input_snapshots": {
+    "draft": {
+      "version": 1,
+      "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "af872dd9563fb72f145319d124c015e89ea34e081c5ac3002786d96302a4dbf2"
+    },
+    "review-brief-supplement": {
+      "version": 1,
+      "sha256": "df1238e347b1a14b46b4a48f4eb745c0e7bd29e71e4910b20db06bfe52f50c92"
+    },
+    "review-packet-supplement": {
+      "version": 1,
+      "sha256": "2e89b64c663e6cca9848b135849d9e90934b6013c55aaea428488f5c402cd541"
+    }
+  },
+  "raw_review": {
+    "editorial-review-supplement": {
+      "version": 1,
+      "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+    }
+  },
+  "normalized_by": "author/coordinator",
+  "normalization": "Extracted fenced JSON; joined strength locator and summary for schema string list. Findings and disposition preserved verbatim. No additional reviewer judgment. Architecture binding is coordinator scope context; architecture was not supplied to reviewer.",
+  "actor_id": "pl23-cli-editorial",
+  "execution_id": "01a24023-6740-7fc0-801c-cc1cd79c2937",
+  "limits": "AI fresh-context draft review; not human, double-blind, clinical/source verification, measured listening or independent final re-review."
+}

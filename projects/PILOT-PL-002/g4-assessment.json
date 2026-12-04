@@ -1,0 +1,43 @@
+{
+  "details": {
+    "rechecks": "Author self-recheck of final C01–C11, explicit C02 source-of-knowledge repair and downstream call/chronology; exact one-line diff and unchanged strengths; no independent final re-review.",
+    "claims": "CL01–CL07 in final-integrity.md; S01–S08 dossier with targeted primary S04/S08 reopen, S05 reopen failed and remains prior-read evidence; A01–A05 simulation; named-transfer arithmetic and Gregorian illustrative chronology.",
+    "limits": "PASS only in declared textual/source-scope/simulation remit. No practitioner/clinical/legal certification, measured reading/listening, audience/retention or production admission. Human acceptance pending."
+  },
+  "targets": {
+    "final": {
+      "version": 1,
+      "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "adc03295c2e3649aec04a501ac3528e4829d8ed95cdac125dc3afcfe6b468318"
+    },
+    "sources": {
+      "version": 1,
+      "sha256": "5c04c65b37e2f98ab75b972ffa9c77b796583e5559be0cea56adc4c548fb705b"
+    },
+    "simulation-ledger": {
+      "version": 1,
+      "sha256": "3d8cb43dc277d7754cebf0b52ccb6313e00e36bb404763fd968fc87a64204115"
+    },
+    "revision-log": {
+      "version": 1,
+      "sha256": "2e794bdcdbad100f56ad0b8ff33af5919dbb76759543ba162d71d8bbfc26926e"
+    },
+    "duration": {
+      "version": 1,
+      "sha256": "182d0bd57b4a94e3a3553003e6ece006a4bf159f7993d5789954cd872c14cac8"
+    },
+    "integrity": {
+      "version": 1,
+      "sha256": "c8cacaeee7cc063f3dd82ee4c913fff358f30ede4a91c79899e87d41689184c6"
+    },
+    "source-recheck": {
+      "version": 1,
+      "sha256": "e8c44b52422439c0f3e554b7dce3d0f685e31282513d94b18ad68ef463fa4eb4"
+    }
+  },
+  "actor": "author",
+  "review_type": "self-recheck"
+}

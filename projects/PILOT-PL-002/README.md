@@ -1,10 +1,10 @@
 # PILOT-PL-002 — Ngày em đổi ca
 
-**Bàn giao tạm ngày 04/12/2026: đã có toàn bản thảo, chưa hoàn tất pilot.** Hai lượt review độc lập đều gặp lỗi HTTP 429 và không trả báo cáo. Vì vậy, chưa có lượt sửa theo review hay bản cuối đạt G4. G1–G2 PASS theo đánh giá của tác giả; G3–G5 PENDING.
+**Bàn giao bản cuối ngày 04/12/2026: đã hoàn tất phần việc nội bộ của pilot.** Lượt review bổ sung được người dùng cho phép đã thành công; tác giả sửa một Minor ở C02 và tự kiểm bản cuối theo S4. **G1–G4 PASS trong phạm vi hồ sơ; G5 PENDING** chờ người dùng đọc và quyết định trên đúng phiên bản. [Bàn giao tạm trước đó](draft-handover.md) được giữ nguyên để truy vết hai lần thất bại.
 
 ## Đọc tác phẩm
 
-[Toàn bản thảo v1 — Ngày em đổi ca](draft-v1.md) có 11 phần, 5.727 đơn vị phân cách bằng khoảng trắng trong lời kể. Thời lượng ước tính **29,37 phút** ở tốc độ đã khóa trước khi viết là 195 đơn vị/phút; khoảng nhạy cảm 27,27–31,82 phút ở 210–180 đơn vị/phút. Chưa có lượt đọc/nghe đo thời gian.
+[Bản cuối — Ngày em đổi ca](final-script.md) có 11 phần, **5.729 đơn vị phân cách bằng khoảng trắng** trong lời kể. Thời lượng ước tính **29,38 phút** ở tốc độ đã khóa trước khi viết là 195 đơn vị/phút; khoảng nhạy cảm **27,28–31,83 phút** ở 210–180 đơn vị/phút. Chưa có lượt đọc/nghe đo thời gian. SHA256: `292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1`.
 
 Lan làm lễ tân ở Hạ Long, Hạnh làm tại nhà máy gần cha ở Bắc Ninh. Hai chị em có tham vọng nghề riêng; người cha tự quyết việc điều trị cùng bác sĩ và có những quan hệ, công việc ông muốn tiếp tục. Địa điểm cụ thể, cơ sở, nhân vật, thời kỳ, lịch và tiền là lựa chọn hư cấu của tác giả.
 
@@ -12,9 +12,11 @@ Hồ sơ hỗ trợ:
 
 - [Brief đã chọn](brief-v2.json), [intake và ủy quyền](intake.md), [thiết kế câu chuyện](story-design.md).
 - [Nghiên cứu dùng để viết](research/research-packet.md), [tám xuất xứ và phạm vi thực đọc](research/sources.json), [lịch sử tìm nguồn và lỗi truy cập](research/retrieval-ledger.md).
-- [Tác giả tự kiểm claim và lịch](claim-and-chronology.md), [ledger mô phỏng](simulation-ledger.json), [số lượng và hash bản thảo](draft-metrics.json).
+- [Review độc lập toàn draft](review/raw-review-supplement.md), [quyết định sửa](revision-log.md), [diff](revision.diff).
+- [S4 bản cuối](final-integrity.md), [ledger mô phỏng](simulation-ledger.json), [thời lượng và hash cuối](final-metrics.json).
+- Lịch sử: [draft đóng băng](draft-v1.md), [tự kiểm draft](claim-and-chronology.md), [metrics draft](draft-metrics.json).
 
-## Review bị chặn ở đâu
+## Review và ngoại lệ đã thực hiện
 
 [Brief review](review/review-brief.md) và [packet toàn bản](review/packet.txt) đã được gửi vào hai phiên CLI mới, không kèm thiết kế, tổng hợp nguồn, kết luận của tác giả hay review cũ. Không gọi đây là double-blind hoặc review của người thật. Đây là nhiệm vụ S3 thông thường, không tạo custom role mới. CLI giữ cấu hình hiện có `gpt-6-astra` / `ultra`; danh tính model thực thi không có bằng chứng xác nhận.
 
@@ -22,13 +24,16 @@ Hồ sơ hỗ trợ:
 |---|---|---|
 | 1 | Exit 1, HTTP 429, không có báo cáo | 51,522 giây |
 | 2 | Exit 1, HTTP 429, không có báo cáo | 11,264 giây |
+| Bổ sung được cho phép | Exit 0, đọc toàn C01–C11; 1 Minor, không xác lập Critical/Major/material HOLD từ packet | 239,991 giây |
 
-Xem receipt [lượt 1](review/execution-1.json), [lượt 2](review/execution-2.json) và lỗi [lượt 1](review/failure-1.json), [lượt 2](review/failure-2.json). Mỗi lượt được đăng ký và dành trước 450 giây; tổng reservation là 900/1.800 giây, không hoàn lại hay đặt lại. Task `PL23-S3-01` đã được kết thúc điều phối sau hai thất bại; không còn process đang chạy.
+Xem receipt [lượt 1](review/execution-1.json), [lượt 2](review/execution-2.json), [lượt bổ sung](review/execution-supplement.json), cùng lỗi [lượt 1](review/failure-1.json), [lượt 2](review/failure-2.json). Người dùng trả lời “Cho thêm 1 lượt, tối đa 450 giây” cho [ngoại lệ cụ thể](review/retry-exception-authorization.json). Đây là cùng công việc sau lineage đã hết hai lượt, không phải đổi tên để tự đặt lại giới hạn. Task cũ vẫn CANCELLED với hai FAILED attempts; supplemental task COMPLETE với đúng một attempt. Không còn task RUNNING và không được retry supplemental task.
 
-[Operations log](review/operations-log.md) giữ cả lỗi kiểm đường dẫn ban đầu và ngoại lệ dòng trắng cuối packet đóng băng. [Checkpoint](review/checkpoint.json) ghi phần còn thiếu và giới hạn retry. Tự kiểm của tác giả không thay thế review độc lập.
+Mỗi lượt dành trước 450 giây; tổng reservation **1.350/1.800 giây**, gồm nguyên 900 giây cũ. Tổng process thực đo 302,777 giây không được dùng để hoàn reservation. [Acceptance](review/task-acceptance-supplement.json) bind đúng input/output/attempt sau kiểm nội dung; [G3](review/g3-assessment.json) giữ findings và provenance. Cấu hình yêu cầu không thay đổi; serving model vẫn UNAVAILABLE.
 
-## Kiểm tra và phần còn lại
+[Operations log cũ](review/operations-log.md), [đối soát bổ sung](review/operations-supplement.md) và [checkpoint cũ](review/checkpoint.json) được giữ. [Checkpoint hiện hành](review/checkpoint-final.json) dừng tại human acceptance. Tác giả sửa nguồn biết của một chi tiết ở C02; [G4](g4-assessment.json) là self-recheck hiện hành, không independent final re-review.
 
-[Verification](verification.json) ghi kết quả kiểm file, hash, schema, liên kết, lịch và số học mô phỏng. Phạm vi này không chứng minh chất lượng thẩm mỹ, khả năng nghe hoặc kết quả lâm sàng. Toàn bộ 1.255 file baseline và hai fingerprint cấu hình global được đối soát; không sửa runtime, skill hay artifact cũ. Hồ sơ nguồn chỉ lưu pointer và diễn giải, không tái phân phối toàn văn.
+## Kiểm tra và quyết định còn lại
 
-Phần còn lại là review toàn bản bằng một đường thực thi khả dụng và kế hoạch hợp lệ sau khi đã dùng hết hai lượt của nhiệm vụ này; sau đó tác giả sửa theo findings thật, S4 kiểm bản cuối hiện hành rồi bàn giao cho người thật. Không tạo task hoặc đổi tên output để đặt lại giới hạn retry. Chưa mở pilot 003, chưa push, xuất bản hoặc nhận G5 thay người dùng.
+[Verification bản cuối](verification-final.json) ghi kết quả kiểm file, hash, schema, liên kết, lịch và số học mô phỏng; [verification cũ](verification.json) giữ nguyên trạng thái lúc bàn giao draft. Toàn bộ 1.255 file baseline, các artifact pilot đã đóng băng và hai fingerprint global được đối soát. Không sửa runtime hoặc skill. Hồ sơ nguồn chỉ lưu pointer và diễn giải. S4 mở lại hai nguồn đọc được và một URL Marriott lỗi; không đếm lần lỗi là xác minh mới.
+
+Phần còn lại là **người dùng đọc đúng bản cuối và chấp nhận hoặc yêu cầu sửa**. Các phép kiểm trên không chứng minh hiệu quả thẩm mỹ, khả năng nghe, retention hay kết quả lâm sàng; chưa có review người làm nghề/bác sĩ. Quyền tiếp tục và ngoại lệ retry không là G5. Phương pháp Parallel Lives vẫn experimental, PL-F35 chưa được khép bằng pilot này. Dừng tại đây; không mở pilot 003, push, xuất bản hoặc production admission.

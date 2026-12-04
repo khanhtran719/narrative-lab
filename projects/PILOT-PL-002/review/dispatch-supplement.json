@@ -1,0 +1,22 @@
+{
+  "task_id": "PL23-S3-EXCEPTION-01",
+  "attempt": 1,
+  "overall_review_execution": 3,
+  "revision_after_start": 32,
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 1350
+  },
+  "authorization": {
+    "retry-exception": {
+      "version": 1,
+      "sha256": "89d8978aea62096ce5669b1103eeed663f6cfa758cd3c1cd07f1122c199b571b"
+    }
+  },
+  "packet_sha256": "2e89b64c663e6cca9848b135849d9e90934b6013c55aaea428488f5c402cd541",
+  "packet_bytes": 52455,
+  "draft_sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f",
+  "full_script_verbatim": true,
+  "neutrality": "Only assignment/findings-prefix identity changed from originalpacket;no authorconclusions,source synthesis,architecture,previousfailedexecution details or expectedverdict provided toreviewer",
+  "no_further_retry": true
+}

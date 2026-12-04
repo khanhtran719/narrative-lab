@@ -1,0 +1,50 @@
+{
+  "status": "INTERNAL_HANDOVER_READY_HUMAN_PENDING",
+  "project": "PILOT-PL-002",
+  "date": "2026-12-04",
+  "stage": "human_acceptance",
+  "final": {
+    "path": "final-script.md",
+    "version": 1,
+    "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+  },
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PENDING"
+  },
+  "completed": [
+    "Whole-script fresh-context independent draft review on exactly one user-authorized supplemental attempt",
+    "One same-author targeted revision resolving one Minor at C02",
+    "Current final self S4 with scoped source, chronology and money checks"
+  ],
+  "review_history": {
+    "original_task": "PL23-S3-01",
+    "original_attempts": 2,
+    "original_status": "CANCELLED after two actual HTTP429 failures",
+    "supplemental_task": "PL23-S3-EXCEPTION-01",
+    "supplemental_attempts": 1,
+    "supplemental_status": "COMPLETE",
+    "no_further_retry": true
+  },
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 1350,
+    "measured_process_seconds_all_three": 302.777
+  },
+  "next_owner": "user",
+  "next_action": "Read the exact final version and decide acceptance or request edits; no automatic next pilot",
+  "preserved": [
+    "Frozen draft and original review packets",
+    "Original failed receipts and provisional handover",
+    "Prior projects and pending human acceptances"
+  ],
+  "limits": [
+    "Final S4 is author self-recheck, not independent final re-review",
+    "Duration estimated, no measured listening or audience evidence",
+    "No practitioner/clinical/legal sign-off or production admission"
+  ],
+  "no_automatic_pilot003": true
+}

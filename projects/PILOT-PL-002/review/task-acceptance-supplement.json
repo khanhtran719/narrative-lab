@@ -1,0 +1,31 @@
+{
+  "task_id": "PL23-S3-EXCEPTION-01",
+  "attempt": 1,
+  "inputs": {
+    "draft": {
+      "version": 1,
+      "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+    },
+    "review-brief-supplement": {
+      "version": 1,
+      "sha256": "df1238e347b1a14b46b4a48f4eb745c0e7bd29e71e4910b20db06bfe52f50c92"
+    },
+    "review-packet-supplement": {
+      "version": 1,
+      "sha256": "2e89b64c663e6cca9848b135849d9e90934b6013c55aaea428488f5c402cd541"
+    }
+  },
+  "outputs": {
+    "editorial-review-supplement": {
+      "version": 1,
+      "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author/coordinator",
+  "method": "Read the entire raw review and draft C01–C11; confirmed actual C02 locator, full-read scope, 12 dimensions, strengths, next choices for both sisters and father agency. Checked packet/draft/report hashes against dispatch and execution receipt; matching local event log has thread.started and turn.completed, no command/tool items. Fresh ephemeral reviewer context differs from author; serving model unavailable. Semantic acceptance of review completeness, not approval of script or final."
+}

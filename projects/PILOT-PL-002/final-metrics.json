@@ -1,0 +1,14 @@
+{
+  "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1",
+  "sections": 11,
+  "whitespace_units": 5729,
+  "estimator": 195,
+  "estimated_minutes": 29.379487179487178,
+  "sensitivity_minutes": [
+    27.28095238095238,
+    31.82777777777778
+  ],
+  "scope": "Narration body excluding title/framing/headings; same pre-draft estimator as draft-metrics.json",
+  "measured_reading": false,
+  "delta_from_frozen_draft_units": 2
+}

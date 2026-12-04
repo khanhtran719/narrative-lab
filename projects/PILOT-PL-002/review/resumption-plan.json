@@ -1,0 +1,23 @@
+{
+  "status": "PROPOSED_AWAITING_RETRY_EXCEPTION",
+  "purpose": "One supplemental independent whole-script review of the unchanged frozen draft",
+  "original_task": "PL23-S3-01",
+  "historical_attempts": 2,
+  "historical_reserved_seconds": 900,
+  "proposed_additional_attempts": 1,
+  "proposed_limit_seconds": 450,
+  "combined_reservation_ceiling_seconds": 1350,
+  "existing_project_limit_seconds": 1800,
+  "draft_sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f",
+  "packet_sha256": "fd0dbadd066d9ccf014de333f92b10c64a0e8a748ca8a3e468f0b20ff283dcfd",
+  "scope": [
+    "Fresh independent S3 context receives existing neutral whole-script packet",
+    "Preserve prior cancelled task, both execution receipts and all budget consumed",
+    "Record any approved exception explicitly; never represent it as within the original two-attempt lineage limit",
+    "No runtime, skill or global configuration changes",
+    "No further automatic retry if supplemental attempt fails",
+    "If review succeeds, author makes one targeted revision and current-version integrity recheck; human acceptance remains pending"
+  ],
+  "fallback_without_exception": "Retain draft and G3 pending; existing neutral packet is ready for an independently supplied review",
+  "no_dispatch_performed": true
+}

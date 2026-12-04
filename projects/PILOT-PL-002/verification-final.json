@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-04",
+  "type": "Mechanical verification of files/state/history plus explicitly separate author S4 judgment; independent editorial evidence in review/raw-review-supplement.md",
+  "baseline": "5f03daab539220b94d4e65d9cd70e671ce981fd5",
+  "previous_handover_commit": "93c0a4d",
+  "final_sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1",
+  "checks": [
+    {
+      "check": "Protected historical baseline",
+      "status": "PASS",
+      "detail": {
+        "count": 1255,
+        "changed": []
+      }
+    },
+    {
+      "check": "Global configuration fingerprints",
+      "status": "PASS",
+      "detail": {
+        "count": 2,
+        "changed": []
+      }
+    },
+    {
+      "check": "Prior pilot artifacts and provisional handover preserved",
+      "status": "PASS",
+      "detail": {
+        "unchanged_committed_artifacts": 25,
+        "changed": [],
+        "handover_copy_exact": true
+      }
+    },
+    {
+      "check": "Foundation schema and exact artifact snapshots",
+      "status": "PASS",
+      "detail": {
+        "errors": [],
+        "revision": 51
+      }
+    },
+    {
+      "check": "Gates and actual handover boundary",
+      "status": "PASS",
+      "detail": {
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PENDING"
+        },
+        "stage": "human_acceptance",
+        "next_action": "AWAIT_DESIGNATED_HUMAN",
+        "stale_tasks": []
+      }
+    },
+    {
+      "check": "One explicit exception; exhausted lineage and budget preserved",
+      "status": "PASS",
+      "detail": {
+        "original_status": "CANCELLED",
+        "original_attempts": 2,
+        "supplemental_status": "COMPLETE",
+        "supplemental_attempts": 1,
+        "budget": {
+          "limit_seconds": 1800,
+          "reserved_seconds": 1350
+        },
+        "no_further_retry": true
+      }
+    },
+    {
+      "check": "Whole draft packet and completed independent execution bindings",
+      "status": "PASS",
+      "detail": {
+        "neutral_packet_exact": true,
+        "execution_id": "01a24023-6740-7fc0-801c-cc1cd79c2937",
+        "elapsed_seconds": 239.991,
+        "full_read_scope": "Đã đọc lời dẫn và toàn bộ C01–C11 của draft frozen v1 trong packet, từ câu mở C01 đến câu cuối C11. SHA256 SUPPLIED, không tự tính: de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f. Không đọc tài liệu ngoài packet.",
+        "model_actual": "UNAVAILABLE",
+        "log_storage": "outside repository; local hashes and final message matched",
+        "limits": "Execution evidence plus reviewed content; not human or clinical/source review"
+      }
+    },
+    {
+      "check": "Exactly one targeted author revision",
+      "status": "PASS",
+      "detail": {
+        "locator": "C02: Đến tối, Lan gọi bố",
+        "change": "Father explicitly tells Lan the visual detail; all other text identical",
+        "strength_sections_unchanged": [
+          "C03",
+          "C05",
+          "C06",
+          "C07",
+          "C08",
+          "C09",
+          "C11"
+        ]
+      }
+    },
+    {
+      "check": "No dropped reviewer findings",
+      "status": "PASS",
+      "detail": {
+        "findings": [
+          [
+            "PL23-S3-EXCEPTION-01-F01",
+            "Minor",
+            "resolved"
+          ]
+        ],
+        "resolution_scope": "Current final; historical draft unchanged",
+        "self_recheck_pointer": "final-integrity.md"
+      }
+    },
+    {
+      "check": "Duration recount with unchanged estimator",
+      "status": "PASS",
+      "detail": {
+        "whitespace_units": 5729,
+        "estimated_minutes": 29.379487179487178,
+        "range_minutes": [
+          27.28095238095238,
+          31.82777777777778
+        ],
+        "measured": false
+      }
+    },
+    {
+      "check": "Named-transfer arithmetic and illustrative chronology",
+      "status": "PASS",
+      "detail": {
+        "currency": "VND",
+        "reserve_through_C07": 3000000,
+        "calendar_weekday_monday_zero": {
+          "2026-10-05": 0,
+          "2026-10-06": 1,
+          "2026-10-07": 2,
+          "2026-10-08": 3,
+          "2026-10-09": 4,
+          "2026-10-14": 2,
+          "2026-10-15": 3,
+          "2026-10-16": 4
+        },
+        "limits": "Simulation only; no final household balance, market price or observed historical events"
+      }
+    },
+    {
+      "check": "Authorized edit scope",
+      "status": "PASS",
+      "detail": {
+        "paths": 21,
+        "outside": []
+      }
+    },
+    {
+      "check": "Project JSON parse",
+      "status": "PASS",
+      "detail": {
+        "files": 28,
+        "errors": []
+      }
+    },
+    {
+      "check": "Relative Markdown file links",
+      "status": "PASS",
+      "detail": {
+        "count": 83,
+        "broken": [],
+        "absolute": [],
+        "limits": "Local path existence, not remote availability or heading anchors"
+      }
+    },
+    {
+      "check": "Portability, trailing whitespace and bounded sensitive-text scan",
+      "status": "PASS",
+      "detail": {
+        "trailing_space_files": [],
+        "symlinks": [],
+        "sensitive_pattern_matches": [],
+        "limits": "Pattern scan plus manual review of added receipts; not general secret-detection proof. Full runtime logs/source text absent by construction and file inspection.",
+        "unified_diff_context_marker_exception": {
+          "path": "revision.diff",
+          "lines": [
+            4,
+            6,
+            9,
+            11
+          ],
+          "reason": "Single space is the required unchanged-context prefix on empty lines; not prose trailing whitespace. Registered diff preserved exactly."
+        }
+      }
+    }
+  ],
+  "overall": "PASS_IN_CHECKED_SCOPE",
+  "delivery_status": "INTERNAL_COMPLETE_HUMAN_PENDING",
+  "not_run": [
+    "Independent final re-review: only local Minor change; author S4 performed",
+    "Human acceptance",
+    "Measured reading/listening and audience/retention study",
+    "Practitioner, clinical and legal compliance review",
+    "Runtime regression tests: no runtime/skill/config changes"
+  ],
+  "source_reopen_limit": "S04/S08 successfully reread; S05 reopen inaccessible, prior research locators retained; no source origin added",
+  "manual_scope_pointer": "final-integrity.md",
+  "known_format_exception": "Frozen supplemental packet retains inherited extra EOF blank line. Unified diff has mandatory one-space blank-context prefixes. Default Git check fails; scoped check plus exact diff regeneration passes. No generic claim that all default formatting checks passed.",
+  "prior_check_failure": {
+    "report": "verification-final-first-check.json",
+    "cause": "Generic prose trailing-whitespace scan treated unified diff blank context markers as errors",
+    "resolution": "Inspected every flagged line; allowed only a single-space context marker in revision.diff; rerun found no text trailing-whitespace offenders",
+    "no_script_or_registered_artifact_change": true
+  },
+  "git_whitespace": {
+    "default": {
+      "command": "git diff --cached --check",
+      "exit_code": 2,
+      "output": "projects/PILOT-PL-002/review/packet-supplement.txt:516: new blank line at EOF.\nprojects/PILOT-PL-002/revision.diff:4: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:6: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:9: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:11: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:11: new blank line at EOF.\n"
+    },
+    "first_scoped_attempt": {
+      "command": "git -c core.whitespace=-blank-at-eof diff --cached --check",
+      "exit_code": 2,
+      "output": "projects/PILOT-PL-002/revision.diff:4: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:6: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:9: trailing whitespace.\n+ \nprojects/PILOT-PL-002/revision.diff:11: trailing whitespace.\n+ \n"
+    },
+    "final_scoped": {
+      "command": "git -c core.whitespace=-blank-at-eof diff --cached --check -- projects/PILOT-PL-002 :(exclude)projects/PILOT-PL-002/revision.diff",
+      "exit_code": 0,
+      "output": ""
+    },
+    "diff_syntax_check": "Exact match to independently regenerated Python difflib unified diff, including four required blank-context markers.",
+    "disposition": "Default check has known formatting failures in exactly the frozen supplemental packet and unified diff. Final scoped check disables blank-at-eof and excludes only revision.diff, whose content/syntax is checked separately. Registered bytes preserved."
+  }
+}

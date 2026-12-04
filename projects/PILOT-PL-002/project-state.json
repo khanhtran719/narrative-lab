@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "PILOT-PL-002",
   "mode": "live",
-  "revision": 27,
+  "revision": 51,
   "profile": "deep",
-  "stage": "review",
+  "stage": "human_acceptance",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -318,6 +318,421 @@
         }
       },
       "history": []
+    },
+    "retry-exception": {
+      "path": "review/retry-exception-authorization.json",
+      "kind": "evidence",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "89d8978aea62096ce5669b1103eeed663f6cfa758cd3c1cd07f1122c199b571b",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-brief-supplement": {
+      "path": "review/review-brief-supplement.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "df1238e347b1a14b46b4a48f4eb745c0e7bd29e71e4910b20db06bfe52f50c92",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-packet-supplement": {
+      "path": "review/packet-supplement.txt",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2e89b64c663e6cca9848b135849d9e90934b6013c55aaea428488f5c402cd541",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-review-supplement": {
+      "path": "review/raw-review-supplement.md",
+      "kind": "evidence",
+      "owner": "pl23-cli-editorial",
+      "version": 1,
+      "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-execution-supplement": {
+      "path": "review/execution-supplement.json",
+      "kind": "evidence",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "545058b424842de8389dab8e577b21adc12aacddb6000d8d09088f632b42fdb7",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "editorial-acceptance-supplement": {
+      "path": "review/task-acceptance-supplement.json",
+      "kind": "evidence",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "b9adc6db121f0ed6ce5770da124a062d23e8d2d04d727521be3508ec114a485e",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "g3": {
+      "path": "review/g3-assessment.json",
+      "kind": "evidence",
+      "owner": "coordinator",
+      "version": 1,
+      "sha256": "563186f03f2f835ff81b2c12f3d65ca3389d93a314af42c9b7f2fa751cfef81b",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "editorial-review-supplement": [
+          "all"
+        ],
+        "editorial-execution-supplement": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "af872dd9563fb72f145319d124c015e89ea34e081c5ac3002786d96302a4dbf2"
+        },
+        "editorial-review-supplement": {
+          "version": 1,
+          "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+        },
+        "editorial-execution-supplement": {
+          "version": 1,
+          "sha256": "545058b424842de8389dab8e577b21adc12aacddb6000d8d09088f632b42fdb7"
+        }
+      },
+      "history": []
+    },
+    "source-recheck": {
+      "path": "research/final-source-recheck.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e8c44b52422439c0f3e554b7dce3d0f685e31282513d94b18ad68ef463fa4eb4",
+      "status": "READY",
+      "dependencies": {
+        "sources": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "sources": {
+          "version": 1,
+          "sha256": "5c04c65b37e2f98ab75b972ffa9c77b796583e5559be0cea56adc4c548fb705b"
+        }
+      },
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "simulation-ledger": [
+          "all"
+        ],
+        "g3": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "adc03295c2e3649aec04a501ac3528e4829d8ed95cdac125dc3afcfe6b468318"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "af872dd9563fb72f145319d124c015e89ea34e081c5ac3002786d96302a4dbf2"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+        },
+        "simulation-ledger": {
+          "version": 1,
+          "sha256": "3d8cb43dc277d7754cebf0b52ccb6313e00e36bb404763fd968fc87a64204115"
+        },
+        "g3": {
+          "version": 1,
+          "sha256": "563186f03f2f835ff81b2c12f3d65ca3389d93a314af42c9b7f2fa751cfef81b"
+        }
+      },
+      "history": []
+    },
+    "revision-diff": {
+      "path": "revision.diff",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a0bde691236259af248befe549ac7f36c3c5d8bba11b6b5c5f1239dc387e79cf",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+        }
+      },
+      "history": []
+    },
+    "duration": {
+      "path": "final-metrics.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "182d0bd57b4a94e3a3553003e6ece006a4bf159f7993d5789954cd872c14cac8",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+        }
+      },
+      "history": []
+    },
+    "revision-log": {
+      "path": "revision-log.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2e794bdcdbad100f56ad0b8ff33af5919dbb76759543ba162d71d8bbfc26926e",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "final": [
+          "all"
+        ],
+        "g3": [
+          "all"
+        ],
+        "revision-diff": [
+          "all"
+        ],
+        "duration": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+        },
+        "g3": {
+          "version": 1,
+          "sha256": "563186f03f2f835ff81b2c12f3d65ca3389d93a314af42c9b7f2fa751cfef81b"
+        },
+        "revision-diff": {
+          "version": 1,
+          "sha256": "a0bde691236259af248befe549ac7f36c3c5d8bba11b6b5c5f1239dc387e79cf"
+        },
+        "duration": {
+          "version": 1,
+          "sha256": "182d0bd57b4a94e3a3553003e6ece006a4bf159f7993d5789954cd872c14cac8"
+        }
+      },
+      "history": []
+    },
+    "integrity": {
+      "path": "final-integrity.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c8cacaeee7cc063f3dd82ee4c913fff358f30ede4a91c79899e87d41689184c6",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ],
+        "simulation-ledger": [
+          "all"
+        ],
+        "source-recheck": [
+          "all"
+        ],
+        "revision-log": [
+          "all"
+        ],
+        "duration": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "adc03295c2e3649aec04a501ac3528e4829d8ed95cdac125dc3afcfe6b468318"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "5c04c65b37e2f98ab75b972ffa9c77b796583e5559be0cea56adc4c548fb705b"
+        },
+        "simulation-ledger": {
+          "version": 1,
+          "sha256": "3d8cb43dc277d7754cebf0b52ccb6313e00e36bb404763fd968fc87a64204115"
+        },
+        "source-recheck": {
+          "version": 1,
+          "sha256": "e8c44b52422439c0f3e554b7dce3d0f685e31282513d94b18ad68ef463fa4eb4"
+        },
+        "revision-log": {
+          "version": 1,
+          "sha256": "2e794bdcdbad100f56ad0b8ff33af5919dbb76759543ba162d71d8bbfc26926e"
+        },
+        "duration": {
+          "version": 1,
+          "sha256": "182d0bd57b4a94e3a3553003e6ece006a4bf159f7993d5789954cd872c14cac8"
+        }
+      },
+      "history": []
+    },
+    "g4": {
+      "path": "g4-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2e289a302f4c449b4aed74a28b904f8633ef51bb96b80de783c903e2e8d2f448",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "sources": [
+          "all"
+        ],
+        "simulation-ledger": [
+          "all"
+        ],
+        "revision-log": [
+          "all"
+        ],
+        "duration": [
+          "all"
+        ],
+        "integrity": [
+          "all"
+        ],
+        "source-recheck": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "adc03295c2e3649aec04a501ac3528e4829d8ed95cdac125dc3afcfe6b468318"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "5c04c65b37e2f98ab75b972ffa9c77b796583e5559be0cea56adc4c548fb705b"
+        },
+        "simulation-ledger": {
+          "version": 1,
+          "sha256": "3d8cb43dc277d7754cebf0b52ccb6313e00e36bb404763fd968fc87a64204115"
+        },
+        "revision-log": {
+          "version": 1,
+          "sha256": "2e794bdcdbad100f56ad0b8ff33af5919dbb76759543ba162d71d8bbfc26926e"
+        },
+        "duration": {
+          "version": 1,
+          "sha256": "182d0bd57b4a94e3a3553003e6ece006a4bf159f7993d5789954cd872c14cac8"
+        },
+        "integrity": {
+          "version": 1,
+          "sha256": "c8cacaeee7cc063f3dd82ee4c913fff358f30ede4a91c79899e87d41689184c6"
+        },
+        "source-recheck": {
+          "version": 1,
+          "sha256": "e8c44b52422439c0f3e554b7dce3d0f685e31282513d94b18ad68ef463fa4eb4"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {
@@ -563,6 +978,251 @@
       "retirement": {
         "reason": "Two failed service429 attempts,no review produced;release write reservation without budget refund;do not create replacement to reset attempts"
       }
+    },
+    "PL23-S3-EXCEPTION-01": {
+      "id": "PL23-S3-EXCEPTION-01",
+      "project_id": "PILOT-PL-002",
+      "purpose": "Explicit user-authorized one-attempt supplemental whole-script review after exhausted original lineage",
+      "role": "A2",
+      "actor": "pl23-cli-editorial",
+      "inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+        },
+        "review-brief-supplement": {
+          "version": 1,
+          "sha256": "df1238e347b1a14b46b4a48f4eb745c0e7bd29e71e4910b20db06bfe52f50c92"
+        },
+        "review-packet-supplement": {
+          "version": 1,
+          "sha256": "2e89b64c663e6cca9848b135849d9e90934b6013c55aaea428488f5c402cd541"
+        }
+      },
+      "context": [
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "actual whole frozen draft",
+          "required": true
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "own brief",
+          "required": true
+        },
+        {
+          "path": "review/review-brief-supplement.md",
+          "section": "FULL",
+          "reason": "neutral review remit",
+          "required": true
+        },
+        {
+          "path": "review/packet-supplement.txt",
+          "section": "FULL",
+          "reason": "core,S3,EDR,own brief and full script",
+          "required": true
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "editorial-review-supplement"
+      ],
+      "outputs": [
+        "editorial-review-supplement"
+      ],
+      "acceptance_criteria": "ActualfullreadC01–11,12dimensions,strengths/structuredfindings/limits,no authorconclusions;review complete does not mean no findings",
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450secondstimeout",
+        "any execution failure: no retry under this exception",
+        "missing/truncated full draft"
+      ],
+      "failure_behavior": "Preserve actual failure/report;finish andretire if failed;no more dispatch without newuserdecision",
+      "escalation": "One attempt only under actual user authorization;900historical+450supplemental=1350reserved;original lineage preserved",
+      "authorized_exception": {
+        "retry-exception": {
+          "version": 1,
+          "sha256": "89d8978aea62096ce5669b1103eeed663f6cfa758cd3c1cd07f1122c199b571b"
+        }
+      },
+      "historical_exhausted_task": "PL23-S3-01",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+            },
+            "sources": {
+              "version": 1,
+              "sha256": "5c04c65b37e2f98ab75b972ffa9c77b796583e5559be0cea56adc4c548fb705b"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "adc03295c2e3649aec04a501ac3528e4829d8ed95cdac125dc3afcfe6b468318"
+            },
+            "g1": {
+              "version": 1,
+              "sha256": "2e1af6a38470d6c4d32e316610f13397b8f54dc407d5b9101a0964be9074a037"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "af872dd9563fb72f145319d124c015e89ea34e081c5ac3002786d96302a4dbf2"
+            },
+            "g2": {
+              "version": 1,
+              "sha256": "6fe5dcd8aa98106e89fc70e9dda483c7b06bf631e8e4b3408f2109e468774e75"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+            },
+            "review-brief": {
+              "version": 1,
+              "sha256": "d09eb7b831fa7760f9f8f5c6b1c6b3ddeb47d4702015293052acea764f201bc5"
+            },
+            "review-packet": {
+              "version": 1,
+              "sha256": "fd0dbadd066d9ccf014de333f92b10c64a0e8a748ca8a3e468f0b20ff283dcfd"
+            },
+            "editorial-execution-1": {
+              "version": 1,
+              "sha256": "31cc5d7984c6913be620713c739e05fa510bb09cb43d92f09a769bf4e2403daf"
+            },
+            "editorial-failure-1": {
+              "version": 1,
+              "sha256": "630436dd29b5d51f32811448089fbb51ec500de5ecdd555c36611d3c470639c3"
+            },
+            "editorial-execution-2": {
+              "version": 1,
+              "sha256": "6cb20713fb685ab8d26b91e63ad52dbf0b67d95342e0f01d5f16f8a9ab1eefef"
+            },
+            "editorial-failure-2": {
+              "version": 1,
+              "sha256": "e1731c2e4a733139ace2bc0aba3cab41c835363b968852ee6137513ca671a8a6"
+            },
+            "simulation-ledger": {
+              "version": 1,
+              "sha256": "3d8cb43dc277d7754cebf0b52ccb6313e00e36bb404763fd968fc87a64204115"
+            },
+            "draft-author-check": {
+              "version": 1,
+              "sha256": "085eaa5fe7d9b711590bd71dbc3ccc04c78300108038d68fbc13d98105523327"
+            },
+            "retry-exception": {
+              "version": 1,
+              "sha256": "89d8978aea62096ce5669b1103eeed663f6cfa758cd3c1cd07f1122c199b571b"
+            },
+            "review-brief-supplement": {
+              "version": 1,
+              "sha256": "df1238e347b1a14b46b4a48f4eb745c0e7bd29e71e4910b20db06bfe52f50c92"
+            },
+            "review-packet-supplement": {
+              "version": 1,
+              "sha256": "2e89b64c663e6cca9848b135849d9e90934b6013c55aaea428488f5c402cd541"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Independent whole frozen draft review C01–C11; one Minor, no confirmed Critical/Major/material HOLD in supplied packet",
+            "evidence": [
+              "editorial-review-supplement",
+              "editorial-execution-supplement",
+              "editorial-acceptance-supplement",
+              "retry-exception"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Same author performs targeted C02 revision and current-final self S4 check; no further review dispatch under this exception",
+            "acceptance": {
+              "evidence": {
+                "editorial-acceptance-supplement": {
+                  "version": 1,
+                  "sha256": "b9adc6db121f0ed6ce5770da124a062d23e8d2d04d727521be3508ec114a485e"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "editorial-review-supplement": {
+                "version": 1,
+                "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+              },
+              "editorial-execution-supplement": {
+                "version": 1,
+                "sha256": "545058b424842de8389dab8e577b21adc12aacddb6000d8d09088f632b42fdb7"
+              },
+              "editorial-acceptance-supplement": {
+                "version": 1,
+                "sha256": "b9adc6db121f0ed6ce5770da124a062d23e8d2d04d727521be3508ec114a485e"
+              },
+              "retry-exception": {
+                "version": 1,
+                "sha256": "89d8978aea62096ce5669b1103eeed663f6cfa758cd3c1cd07f1122c199b571b"
+              }
+            },
+            "actual_outputs": {
+              "editorial-review-supplement": {
+                "version": 1,
+                "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Independent whole frozen draft review C01–C11; one Minor, no confirmed Critical/Major/material HOLD in supplied packet",
+        "evidence": [
+          "editorial-review-supplement",
+          "editorial-execution-supplement",
+          "editorial-acceptance-supplement",
+          "retry-exception"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Same author performs targeted C02 revision and current-final self S4 check; no further review dispatch under this exception",
+        "acceptance": {
+          "evidence": {
+            "editorial-acceptance-supplement": {
+              "version": 1,
+              "sha256": "b9adc6db121f0ed6ce5770da124a062d23e8d2d04d727521be3508ec114a485e"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "editorial-review-supplement": {
+            "version": 1,
+            "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+          },
+          "editorial-execution-supplement": {
+            "version": 1,
+            "sha256": "545058b424842de8389dab8e577b21adc12aacddb6000d8d09088f632b42fdb7"
+          },
+          "editorial-acceptance-supplement": {
+            "version": 1,
+            "sha256": "b9adc6db121f0ed6ce5770da124a062d23e8d2d04d727521be3508ec114a485e"
+          },
+          "retry-exception": {
+            "version": 1,
+            "sha256": "89d8978aea62096ce5669b1103eeed663f6cfa758cd3c1cd07f1122c199b571b"
+          }
+        },
+        "actual_outputs": {
+          "editorial-review-supplement": {
+            "version": 1,
+            "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+          }
+        }
+      }
     }
   },
   "evidence": [
@@ -684,19 +1344,219 @@
         "version": 1,
         "sha256": "6fe5dcd8aa98106e89fc70e9dda483c7b06bf631e8e4b3408f2109e468774e75"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "pl23-cli-editorial",
+      "execution_id": "01a24023-6740-7fc0-801c-cc1cd79c2937",
+      "report": "g3",
+      "targets": {
+        "draft": {
+          "version": 1,
+          "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "fd2a6a9d25eff6f32709aa475f28b432833c3ebfacb230ad1de775449d44582a"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "af872dd9563fb72f145319d124c015e89ea34e081c5ac3002786d96302a4dbf2"
+        },
+        "editorial-review-supplement": {
+          "version": 1,
+          "sha256": "9b1521d2f95eed2d525e16b5aac24cb500547a470cabca056a15d900b04d0f18"
+        }
+      },
+      "scope": "Đã đọc lời dẫn và toàn bộ C01–C11 của draft frozen v1 trong packet, từ câu mở C01 đến câu cuối C11. SHA256 SUPPLIED, không tự tính: de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f. Không đọc tài liệu ngoài packet.",
+      "limitations": "AI fresh-context draft review; not human, double-blind, clinical/source verification, measured listening or independent final re-review.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "v1/C05 — từ 'Sao cứ phần em là để đợt khác?' đến chuyện bỏ lớp bảng tính — Xung đột có lịch sử và counterevidence; đóng góp tiền của Lan được thừa nhận mà không mua được cam kết thời gian của Hạnh.",
+          "v1/C06, C08 — hai tấm ảnh; khay thiếu mã — Hạnh có agency và tiến bộ nhưng vẫn còn thiếu kinh nghiệm; kiến thức nghề trực tiếp thay đổi quyết định.",
+          "v1/C07, C09, C11 — bàn giao; báo cáo của Quỳnh; hướng dẫn người mới — Cái giá nghề nghiệp của Lan không bị xóa; hướng phát triển tiếp có giới hạn và vấn đề riêng.",
+          "v1/C03, C05, C07, C11 — lời bố và các quyết định của ông — Cha có mục tiêu, quan hệ, quyền đồng ý và từ chối; kết giữ lựa chọn mở cho cả gia đình."
+        ],
+        "findings": [
+          {
+            "id": "PL23-S3-EXCEPTION-01-F01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "v1/C02 — đoạn bắt đầu 'Đến tối, Lan gọi bố'; chi tiết 'có cuốn phải đưa sát mặt mới đọc được tên'",
+            "summary": "Thiếu neo nguồn biết cho một chi tiết thị giác trong cuộc gọi.",
+            "problem": "Đoạn theo Lan kể trực tiếp động tác nhìn sách của bố, nhưng chưa cho biết cuộc gọi có hình hoặc bố đã kể động tác này. Điều được xác nhận là thiếu neo trong văn bản, không phải sự kiện bất khả thi.",
+            "impact": "Tạo một điểm mơ hồ cục bộ về quyền biết trong brief ngôi ba giới hạn.",
+            "change": "Chọn nguồn biết phù hợp: dấu hiệu cuộc gọi có hình, lời bố thuật lại, hoặc thu hẹp chi tiết về điều Lan thực sự tiếp cận được.",
+            "verification_criterion": "Đọc riêng đoạn C02 từ góc Lan xác định được nguồn của chi tiết thị giác mà không phải tự bổ sung phương thức cuộc gọi.",
+            "limitations": "Từ 'gọi' có thể bao gồm video. Không khẳng định tác giả đã tạo một sự kiện sai hoặc rằng toàn bộ focalization bị lỗi.",
+            "disposition": "Đề nghị polish cục bộ; không phải blocker. Writer quyết định cách xử lý và ghi lý do nếu giữ nguyên."
+          }
+        ],
+        "disposition": "COMPLETE về review toàn văn. Một Minor cần writer cân nhắc; không xác lập Critical, Major hoặc material HOLD từ packet. Giữ nguyên các strengths, kiểm lại cục bộ nếu sửa. Không cấp G3/G4, không xác nhận fact-check hoặc thời lượng; receipt/identity do supervisor đối chiếu riêng. Human acceptance PENDING.",
+        "execution_receipt": {
+          "editorial-execution-supplement": {
+            "version": 1,
+            "sha256": "545058b424842de8389dab8e577b21adc12aacddb6000d8d09088f632b42fdb7"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "563186f03f2f835ff81b2c12f3d65ca3389d93a314af42c9b7f2fa751cfef81b"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "pl23-author-s4-final",
+      "report": "g4",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "adc03295c2e3649aec04a501ac3528e4829d8ed95cdac125dc3afcfe6b468318"
+        },
+        "sources": {
+          "version": 1,
+          "sha256": "5c04c65b37e2f98ab75b972ffa9c77b796583e5559be0cea56adc4c548fb705b"
+        },
+        "simulation-ledger": {
+          "version": 1,
+          "sha256": "3d8cb43dc277d7754cebf0b52ccb6313e00e36bb404763fd968fc87a64204115"
+        },
+        "revision-log": {
+          "version": 1,
+          "sha256": "2e794bdcdbad100f56ad0b8ff33af5919dbb76759543ba162d71d8bbfc26926e"
+        },
+        "duration": {
+          "version": 1,
+          "sha256": "182d0bd57b4a94e3a3553003e6ece006a4bf159f7993d5789954cd872c14cac8"
+        },
+        "integrity": {
+          "version": 1,
+          "sha256": "c8cacaeee7cc063f3dd82ee4c913fff358f30ede4a91c79899e87d41689184c6"
+        },
+        "source-recheck": {
+          "version": 1,
+          "sha256": "e8c44b52422439c0f3e554b7dce3d0f685e31282513d94b18ad68ef463fa4eb4"
+        }
+      },
+      "scope": "Current final C01–C11, local Minor resolution and affected dependencies; claims/chronology/roles/medical limits and named-transfer arithmetic",
+      "limitations": "PASS only in declared textual/source-scope/simulation remit. No practitioner/clinical/legal certification, measured reading/listening, audience/retention or production admission. Human acceptance pending.",
+      "result": "PASS",
+      "details": {
+        "rechecks": "Author self-recheck of final C01–C11, explicit C02 source-of-knowledge repair and downstream call/chronology; exact one-line diff and unchanged strengths; no independent final re-review.",
+        "claims": "CL01–CL07 in final-integrity.md; S01–S08 dossier with targeted primary S04/S08 reopen, S05 reopen failed and remains prior-read evidence; A01–A05 simulation; named-transfer arithmetic and Gregorian illustrative chronology.",
+        "limits": "PASS only in declared textual/source-scope/simulation remit. No practitioner/clinical/legal certification, measured reading/listening, audience/retention or production admission. Human acceptance pending."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "2e289a302f4c449b4aed74a28b904f8633ef51bb96b80de783c903e2e8d2f448"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "PL23-S3-EXCEPTION-01-F01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "v1/C02 — đoạn bắt đầu 'Đến tối, Lan gọi bố'; chi tiết 'có cuốn phải đưa sát mặt mới đọc được tên'",
+      "summary": "Thiếu neo nguồn biết cho một chi tiết thị giác trong cuộc gọi.",
+      "problem": "Đoạn theo Lan kể trực tiếp động tác nhìn sách của bố, nhưng chưa cho biết cuộc gọi có hình hoặc bố đã kể động tác này. Điều được xác nhận là thiếu neo trong văn bản, không phải sự kiện bất khả thi.",
+      "impact": "Tạo một điểm mơ hồ cục bộ về quyền biết trong brief ngôi ba giới hạn.",
+      "change": "Chọn nguồn biết phù hợp: dấu hiệu cuộc gọi có hình, lời bố thuật lại, hoặc thu hẹp chi tiết về điều Lan thực sự tiếp cận được.",
+      "verification_criterion": "Đọc riêng đoạn C02 từ góc Lan xác định được nguồn của chi tiết thị giác mà không phải tự bổ sung phương thức cuộc gọi.",
+      "limitations": "Từ 'gọi' có thể bao gồm video. Không khẳng định tác giả đã tạo một sự kiện sai hoặc rằng toàn bộ focalization bị lỗi.",
+      "disposition": "resolved",
+      "origins": [
+        {
+          "g3": {
+            "version": 1,
+            "sha256": "563186f03f2f835ff81b2c12f3d65ca3389d93a314af42c9b7f2fa751cfef81b"
+          }
+        }
+      ],
+      "resolution": {
+        "changed_or_removed_claim": "Final C02 explicitly makes father the source of the reported visual detail (Ông kể mình…). Frozen draft remains unchanged and retains the historical ambiguity; resolved means repaired in current final, not retroactive correction of draft.",
+        "evidence": {
+          "revision-log": {
+            "version": 1,
+            "sha256": "2e794bdcdbad100f56ad0b8ff33af5919dbb76759543ba162d71d8bbfc26926e"
+          },
+          "integrity": {
+            "version": 1,
+            "sha256": "c8cacaeee7cc063f3dd82ee4c913fff358f30ede4a91c79899e87d41689184c6"
+          },
+          "revision-diff": {
+            "version": 1,
+            "sha256": "a0bde691236259af248befe549ac7f36c3c5d8bba11b6b5c5f1239dc387e79cf"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "de803c0dbdd61d06c35c38ec4ee8e91ed461daa9988f6944961445bdd321775f"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "292293b87c0ca7b82f3ead507f1c5277a80b441f77fe7ca4130cbf00b699f0c1"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "PL23-S3-EXCEPTION-01-F01",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "locator": "v1/C02 — đoạn bắt đầu 'Đến tối, Lan gọi bố'; chi tiết 'có cuốn phải đưa sát mặt mới đọc được tên'",
+          "summary": "Thiếu neo nguồn biết cho một chi tiết thị giác trong cuộc gọi.",
+          "problem": "Đoạn theo Lan kể trực tiếp động tác nhìn sách của bố, nhưng chưa cho biết cuộc gọi có hình hoặc bố đã kể động tác này. Điều được xác nhận là thiếu neo trong văn bản, không phải sự kiện bất khả thi.",
+          "impact": "Tạo một điểm mơ hồ cục bộ về quyền biết trong brief ngôi ba giới hạn.",
+          "change": "Chọn nguồn biết phù hợp: dấu hiệu cuộc gọi có hình, lời bố thuật lại, hoặc thu hẹp chi tiết về điều Lan thực sự tiếp cận được.",
+          "verification_criterion": "Đọc riêng đoạn C02 từ góc Lan xác định được nguồn của chi tiết thị giác mà không phải tự bổ sung phương thức cuộc gọi.",
+          "limitations": "Từ 'gọi' có thể bao gồm video. Không khẳng định tác giả đã tạo một sự kiện sai hoặc rằng toàn bộ focalization bị lỗi.",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "g3": {
+                "version": 1,
+                "sha256": "563186f03f2f835ff81b2c12f3d65ca3389d93a314af42c9b7f2fa751cfef81b"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
   "budget": {
     "limit_seconds": 1800,
-    "reserved_seconds": 900
+    "reserved_seconds": 1350
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "Whole draft completed and frozen for fresh S3 before author conclusions"
+    "stage": "human_acceptance",
+    "reason": "G1–G4 current and scoped PASS after actual independent draft review, one author revision and final self S4. Stop for actual human reading of exact final; do not open pilot003."
   },
   "changes": [
     {

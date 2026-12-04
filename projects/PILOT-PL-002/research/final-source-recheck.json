@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-04",
+  "actor": "author",
+  "scope": "Targeted primary-source reopen for current final; no new origin or search query",
+  "retrieval_bundles_added": 1,
+  "url_opens": 3,
+  "results": [
+    {
+      "source_id": "S04",
+      "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataract-surgery",
+      "status": "READ",
+      "actual_read_scope": "Who needs L19–23; Day L35–37; After L49–62; Risks L70–79; page last updated Dec 5 2024",
+      "claim_scope": "General discussion with doctor, accompaniment home, individualized instructions and follow-up; no clinical case validation or Vietnam procedure certification"
+    },
+    {
+      "source_id": "S08",
+      "url": "https://cvn.canon/vn/recruitment/tl_nvkt_assy.html",
+      "status": "READ",
+      "actual_read_scope": "Yeu cau chung L6–9; Nhiem vu L12–29",
+      "claim_scope": "Quality documentation, recording, coordination and training; degree requirement limits inference about fictional Hanh"
+    },
+    {
+      "source_id": "S05",
+      "url": "https://careers.marriott.com/guest-experience-expert/job/P1-7482344-0",
+      "status": "FAILED",
+      "actual_read_scope": "None in this reopen; tool returned not accessible",
+      "claim_scope": "No fresh confirmation; prior actual read locators remain historical evidence; no retry"
+    }
+  ],
+  "cumulative_conservative_usage": {
+    "search_batches": 5,
+    "search_batch_limit": 8,
+    "queries": 16,
+    "query_limit": 24,
+    "retrieval_bundles": 6,
+    "retrieval_bundle_limit": 14
+  },
+  "storage": "URLs, locators and paraphrase only; no full source text in repository",
+  "origins_added": 0
+}
