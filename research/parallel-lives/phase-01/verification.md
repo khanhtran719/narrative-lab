@@ -1,5 +1,7 @@
 # Kiểm chứng bàn giao Phase 01
 
+Bản kiểm ban đầu bên dưới được giữ như lịch sử. Continuation dùng [receipt mới](supplement/verification.json): đọc lại hash baseline, frozen packet, global fingerprints, JSON và local links sau cập nhật A/B/C/M/R. Receipt mới không thay `verification-data.json` hoặc baseline manifest cũ. Kiểm mới là self-verification cơ học/provenance, không independent editorial review.
+
 Ngày04/12/2026. Kiểm tra prose/artifacts theo phạm vi, không software runtime testing. Actor: coordinator/tác giả; không independent QA/editorial reviewer. [Dữ liệu thực](verification-data.json) ghi hashes/counts/check outputs. Snapshot nội dung và status được kiểm trước commit đóng gói; commit cuối nhận biết từ Git log, không tự nhúng hash tương lai.
 
 ## Baseline repository và ngoại lệ cấu hình toàn cục

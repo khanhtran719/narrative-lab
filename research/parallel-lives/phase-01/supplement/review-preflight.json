@@ -1,0 +1,36 @@
+{
+  "kind": "ACTUAL_PREFLIGHT_NOT_REVIEW",
+  "command": [
+    "python3",
+    "studio/foundation.py",
+    "init",
+    "<temporary research preflight root>",
+    "--project",
+    "PL01-REVIEW",
+    "--topic",
+    "Frozen Parallel Lives research samples",
+    "--genre",
+    "parallel-lives",
+    "--profile",
+    "deep"
+  ],
+  "exit_code": 2,
+  "stderr": "usage: foundation.py [-h] [--revision REVISION] [--project PROJECT]\n                     [--topic TOPIC] [--mode {live,synthetic}]\n                     [--genre {primary,workplace-drama}] [--duration DURATION]\n                     [--profile {lite,standard,deep}]\n                     {init,check,resume,apply} root [action]\nfoundation.py: error: argument --genre: invalid choice: 'parallel-lives' (choose from 'primary', 'workplace-drama')\n",
+  "stdout": "",
+  "state_created": false,
+  "registration": false,
+  "start": false,
+  "reservation_seconds": 0,
+  "reviewer_dispatches": 0,
+  "independent_verdict": null,
+  "foundation_sha256": "776b0439a0f6b4bf7d47576ca8f846f9864af29ae592c847ecb45bfb8788dc98",
+  "reason": "Unsupported native genre. No alternate genre, synthetic state or custom protocol used to bypass registration.",
+  "followup_static_inspection": {
+    "initialize": "studio/foundation.py:155",
+    "validate": "studio/foundation.py:557",
+    "apply_operations": "studio/foundation.py:744",
+    "cli_choices": "studio/foundation.py:767",
+    "finding": "No supported genre-extension operation found; both initialization and ongoing validation constrain genre to primary/workplace-drama. Static reading, not exhaustive runtime execution.",
+    "cli_reviewer_launched": false
+  }
+}

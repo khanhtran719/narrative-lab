@@ -4,7 +4,7 @@ Ngày04/12/2026, Asia/Saigon. **Bàn giao hồ sơ R&D để người dùng revi
 
 ## 1. Executive summary
 
-Đã viết và freeze16 micro narratives cho EXP-PL-001–006, tự đánh giá đối chiếu với locator và counterexamples; có24 concepts, shortlist8, methodv0.1, so sánh tích hợpA/B/C và3 candidate pilot briefs. Bằng chứng hiện đủ để đề xuất cách thử tiếp, chưa đủ xác nhận series hoặc phương pháp sáng tác đã validated. Khuyến nghị hướngC: S2 giữ ownership, dùng references chọn lọc, S1/S3/S4 dùng chung. Không tạo specialized skill ở phase này.
+Continuation bổ sung18-work corpus với6 full-text analyses và9 comments self-coded; các giới hạn chưa giải quyết được giữ rõ. Đã viết và freeze16 micro narratives cho EXP-PL-001–006, tự đánh giá đối chiếu với locator và counterexamples; có24 concepts, shortlist8, methodv0.1, so sánh tích hợpA/B/C và3 candidate pilot briefs. Bằng chứng hiện đủ để đề xuất cách thử tiếp, chưa đủ xác nhận series hoặc phương pháp sáng tác đã validated. Khuyến nghị hướngC: S2 giữ ownership, dùng references chọn lọc, S1/S3/S4 dùng chung. Không tạo specialized skill ở phase này.
 
 ## 2. Research objectives
 
@@ -16,23 +16,23 @@ Baseline đọc thực: `d913019202fe7ad9ac887febc03453e55d531f2d`, khởi đầ
 
 ## 4. Market findings
 
-[Market research](../research/parallel-lives/phase-01/market-and-audience-research.md) có25 items screened:19 admitted ở cấp format/promise,6 leads; sáu mục tiếng Việt. MA01–04 phân biệt tự thuật nghề, giải thích một lựa chọn và trải nghiệm những khả năng sống khác. Không phải25 videos đã xem. Chưa đủ để gọi thị trường bão hòa hoặc có khoảng trống thương mại được xác minh.
+[Market research](../research/parallel-lives/phase-01/market-and-audience-research.md) giữ25 items screened:19 admitted,6 leads; sáu pointers tiếng Việt. Đã đọc hết transcript M07 và các đoạn M08, cập nhật access/ending/duration. M07 sửa tên nhân vật ví dụ từ Sarah thành Kira. Không phải25 videos đã xem; chưa xác minh market gap hay nhu cầu Việt Nam.
 
 ## 5. Audience hypotheses
 
-AH1–4 đề xuất khả năng giao với người nghe Đời Nghề, nhu cầu hiểu hai motive, chủ đề nhà ở dễ tranh luận một chiều và cơ hội từ expert/manager. Chưa có audience overlap, comments coding, preference hay retention data. [Pilot plan](../research/parallel-lives/phase-01/pilot-validation-plan.md) mô tả cách bác bỏ các giả thuyết sau khi được phép.
+[Mã hóa bổ sung](../research/parallel-lives/phase-01/supplement/audience-coding.md) ghi9 comments được chọn có chủ đích từ hai Reddit threads về cùng documentary. Có nhận xét cách kể, chất vấn quyết định, tuổi tác, hy sinh, tự liên hệ và hạn chế truy cập. Một coordinator tự mã hóa, không representative sample hoặc independent audience study. Chưa có overlap Đời Nghề, demand hoặc retention; A vẫn PARTIAL ở actual-content/audience tiếng Việt.
 
 ## 6. Reference corpus
 
-[Corpus](../research/parallel-lives/phase-01/reference-corpus.md) sàng lọc12 tác phẩm,10 có mechanism-level synopsis/essay evidence,2 leads. Ít nhất ba nhóm: alternate/repeated lives, relational lives not lived, generational saga. [Bảy analyses](../research/parallel-lives/phase-01/deep-narrative-analysis.md) đi qua15 chiều nhưng ghi U khi thiếu evidence; không thay bảy full-work studies. Không có claim đã xem toàn phim/đọc toàn sách.
+[Corpus](../research/parallel-lives/phase-01/reference-corpus.md) hiện18 works. [Close readings](../research/parallel-lives/phase-01/supplement/narrative-close-readings.md) bổ sung6 phân tích15chiều từ full texts: Past Lives screenplay tiếng Anh, Roads of Destiny, The Roads We Take, After Twenty Years, The Two Brothers and the Gold, The Bet; thêm1 bounded documentary analysis. B COMPLETE trong phạm vi nghiên cứu/phân tích đã giao. Bảy bảng synopsis/excerpt cũ giữ nguyên giới hạn, không được đổi nhãn thành full-work read. Ba truyện O. Henry cùng tác giả; thiếu deep Vietnamese works và business-strategyC dài hạn vẫn giới hạn khái quát.
 
 ## 7. Narrative mechanisms
 
-[Transferable patterns](../research/parallel-lives/phase-01/transferable-patterns.md) giữ mechanism, không sao chép plot/sequence/ending. Đặc biệt: cùng identity đầu khác feedback; thứ tự đổi information release; intermediate choices chống endpoint-only; quan hệ cho phép đối chiếu có giá. Độ hiệu quả nghệ thuật còn là interpretation/hypothesis.
+[Patterns](../research/parallel-lives/phase-01/transferable-patterns.md) và close readings phân biệt alternate paths, shared-world relations, dream/reality, lives not lived. Added value có thể từ nghĩa vụ chung, phân bố thông tin hoặc sự lặp làm đổi cách hiểu. Negative cases cho thấy reunion không thay accumulation, thẩm quyền đạo đức của dụ ngôn không mặc định phù hợp series hiện thực. Đây là diễn giải cơ chế, không audience effect hoặc công thức sao chép ending.
 
 ## 8. Decision psychology findings
 
-[22 mechanism cards](../research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md) nối loss/reference point, động cơ/identity, regret, outcome/hindsight và nghĩa vụ với cảnh cụ thể. P02pp68–70, P04pp1–3, P06pp7–9, P07pp569–570 là excerpts; P01/P03/P08/P09 chủ yếu abstract. Nhiều cơ chế còn indexed leads/metadata. Không chẩn đoán người từ hành vi, không áp hệ số loss aversion hoặc wage effect nước ngoài cho nhân vật Việt.
+[22 cards](../research/parallel-lives/phase-01/decision-psychology-and-behavioral-economics.md) được đối chiếu với [evidence update](../research/parallel-lives/phase-01/supplement/psychology-evidence-update.md): counterfactual review, sunk-cost registered replication, nghiên cứu học sinh Việt Nam, personality meta-analysis và time-preference abstract. Đã ghi bất nhất giữa Study1 Results và câu kết của P20, không tự giải quyết bằng chọn câu thuận ý. Download không bằng full read. C vẫn PARTIAL, với gaps cơ chế cụ thể ở bảng coverage; không giả phải có causal validation Việt Nam mới được viết fiction, cũng không gán source conclusions cho từng nhân vật.
 
 ## 9. Path dependency findings
 
@@ -68,7 +68,7 @@ Bảy cấu trúc ở [designF](../research/parallel-lives/phase-01/narrative-de
 
 ## 17. Independent review
 
-**BLOCKED trước dispatch:** inventory không expose callable collaboration/spawn interface; không có task registration/start/reservation/actor output để báo. [Blocker](../research/parallel-lives/phase-01/independent-editorial-review.md) giữ sự thật này và neutral packet đã sẵn. Tác giả tự review không thay G3; không tạo sidebar chat hoặc reviewer giả. Master task cho phép bàn giao với documented blocker.
+**BLOCKED trước dispatch.** CLI Codex tồn tại nhưng Foundation preflight thật exit2 với genre parallel-lives; registration/start false, reservation0. Static inspection initialize/validate/apply/CLI không tìm thấy supported extension route mà giữ genre trung thực. [Reconciliation](../research/parallel-lives/phase-01/independent-editorial-review.md) và [receipt](../research/parallel-lives/phase-01/supplement/review-preflight.json) ghi bằng chứng. Master yêu cầu registration/start trước review và cấm sửa protected Foundation; không dùng nhãn khác/synthetic state để vượt gate.0 reviewer executions,0 verdicts; self-review không thay G3.
 
 ## 18. Confirmed failure modes
 
@@ -92,11 +92,11 @@ SoA Series Profile, B Specialized Skill, C Modular Extension theo11 criteria. Kh
 
 ## 23. Resource usage
 
-Một coordinator/author;0 independent reviewer dispatches,0 completed independent reviews.16 samples,6 main experiments,1 arithmetic sensitivity; no media/services. Retrieval dùng search-service fallback sau web route_not_found ở giai đoạn đầu. Tổng tool/retrieval/token/wall-time/monetary cost không có telemetry đủ để báo; không reset budget hoặc suy tiền từ token. Một số lệnh soạn/kiểm tra gặp lỗi cú pháp và đã sửa trước khi thực thi, và một kiểm tra global hash thất bại được giữ là exception; không retry reviewer tới PASS.
+Một coordinator/author;0 reviewer dispatches,0 reviews hoàn thành.16 frozen samples và kết quả thí nghiệm cũ giữ nguyên. Continuation thêm đọc nguồn/coding/dossier; không media/services/push. Shell download cũ không còn khi poll, nhưng fetch-results-3.json và artifact tải được đã kiểm; không bịa exit code đã mất. Bộ đếm retrieval=1 trong intake đã được đánh dấu stale; tổng lịch sử/token/tiền vẫn UNAVAILABLE, không reset hoặc suy đoán. [Access ledger](../research/parallel-lives/phase-01/supplement/source-access-ledger.md) ghi các lỗi truy cập, title mismatch và độ đọc thực tế.
 
 ## 24. Remaining limitations
 
-A/B/C còn PARTIAL: market chỉ format-level, full-work mechanisms chưa đủ, psychology access không đồng đều. M BLOCKED, R PARTIAL do telemetry thiếu và global config drift.13 workstreams COMPLETE ở mức deliverable đã định,4 PARTIAL,1 BLOCKED; COMPLETE proposal không nghĩa validated content. Mẫu thường dùng lịch/hỏi lại/giữ giới hạn; nguy cơ lặp engine đã ghi PL-F27. FamilyD, long-form, cross-author và audience còn chưa kiểm.
+Hiện có **14 workstreams COMPLETE,3 PARTIAL (A/C/R),1 BLOCKED (M)**. B tăng từ PARTIAL nhờ phân tích thêm actual full texts, không chỉ đổi tên gap. A còn thiếu actual-content/audience tiếng Việt; C còn cơ chế chưa có direct-source depth tương xứng; R thiếu telemetry lịch sử và nguyên nhân global config drift. Master task chưa hoàn thành trọn vẹn và chưa có independent editorial validation. Các COMPLETE proposal không nghĩa validated capability. Long-form, cross-author execution và audience vẫn chưa kiểm;007–009 chỉ merged/PARTIAL theo candidate scope master.
 
 ## 25. Acceptance recommendation
 
@@ -104,18 +104,18 @@ A/B/C còn PARTIAL: market chỉ format-level, full-work mechanisms chưa đủ,
 
 ## 26. Git commits
 
-Các local commits trước commit đóng gói báo cáo:
+Các local commits ban đầu trước commit đóng gói báo cáo:
 
 - `2ac0185` — initialize research/source corpus.
 - `54b17d5` — narrative, causal và economics proposals.
 - `ede1bee` — freeze/evaluate16 writing probes.
 - `e9b0e12` — method, evidence map, integration và pilot plan.
 
-Commit bàn giao chứa báo cáo/README/state/verification được xác định bằng `git log` trên branch; hash của chính commit chứa văn bản không được tự nhúng vào nó. Không rewrite history, không push. [Verification data](../research/parallel-lives/phase-01/verification-data.json) ghi snapshot thực được kiểm, không giả bao gồm commit tương lai.
+Commit bàn giao ban đầu là `640cddb`. Các commit continuation được xác định bằng `git log` trên branch; hash của chính commit chứa văn bản không được tự nhúng vào nó. Không rewrite history, không push. [Verification data](../research/parallel-lives/phase-01/verification-data.json) ghi snapshot thực được kiểm, không giả bao gồm commit tương lai.
 
 ## 27. Next-phase readiness
 
-Sẵn hồ sơ để quyết định bước sau, chưa đủ để tuyên Phase02 đã được phép. Nếu user mở tiếp, ưu tiên reviewer thật trên frozen packet rồi pilot scope đã chọn; nghiên cứu thêm đúng gaps material, không restart toàn corpus. Dừng ở bàn giao này.
+Bản continuation đã sẵn để human review, không tự mở Phase02. Việc tiếp tục nghiên cứu routine đã được người dùng cho phép và đã thực hiện; điểm chặn M cần đường đăng ký hợp lệ ngoài baseline hiện được phép sửa. A/C có bảng gaps để tiếp tục đúng câu hỏi, R không thể khôi phục telemetry hoặc original config contents từ hash. Không dùng bàn giao này đóng human acceptance hoặc tuyên MASTER100%.
 
 ## Trả lời trực tiếp20 câu hỏi bắt buộc
 

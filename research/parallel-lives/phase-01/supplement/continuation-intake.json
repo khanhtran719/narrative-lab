@@ -1,0 +1,13 @@
+{
+  "authorization": "User: Triển khai luôn các phần còn lại đi",
+  "baseline": "640cddb",
+  "original_baseline": "d913019202fe7ad9ac887febc03453e55d531f2d",
+  "scope": "Remaining Phase01 only; no Phase02/production changes",
+  "global_config_sha256_at_continuation": "fbdacb4b8b193d82f9b27463f3a4dfaca4f94efb65a9dde09a4467133ad7816a",
+  "matches_previous_observation": true,
+  "historic_telemetry": "Unavailable; no reset/fabrication",
+  "new_retrieval_query_groups_so_far": 1,
+  "stale_counter_note": "new_retrieval_query_groups_so_far=1 is a stale historical checkpoint, not the current total; previous handoff reports at least seven query groups using a different reporting window.",
+  "retrieval_total": "UNAVAILABLE; do not sum incompatible counters",
+  "resumed_shell_21567": "UNKNOWN_PROCESS_ID; fetch-results-3.json and downloaded artifacts inspected; original exit code unavailable"
+}

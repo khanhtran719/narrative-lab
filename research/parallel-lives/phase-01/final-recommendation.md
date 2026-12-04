@@ -1,6 +1,6 @@
 # Khuyến nghị bàn giao Phase 01
 
-**Nhận hồ sơ này như một kết quả R&D có giới hạn để human review; chưa nhận series hoặc method là validated capability.** Sáu thí nghiệm đã có16 actual texts và self-evaluation, không chỉ lý thuyết. Research thị trường/full works/psychology còn PARTIAL và reviewer độc lập chưa chạy. [Báo cáo](../../../docs/parallel-lives-phase-01-report.md) trả lời20 câu hỏi bắt buộc; [verification](verification.md) tách PASS cơ học với unknowns.
+**Nhận hồ sơ này như một kết quả R&D có giới hạn để human review; chưa nhận series hoặc method là validated capability.** Sáu thí nghiệm đã có16 actual texts và self-evaluation, không chỉ lý thuyết. Corpus đã bổ sung6 full-text analyses; thị trường tiếng Việt và một số psychology mechanisms còn PARTIAL, reviewer độc lập chưa chạy vì Foundation không có đường đăng ký genre hợp lệ trong baseline được bảo vệ. [Báo cáo](../../../docs/parallel-lives-phase-01-report.md) trả lời20 câu hỏi bắt buộc; [verification](verification.md) tách PASS cơ học với unknowns.
 
 Chọn Option C làm hướng thử sau nếu được duyệt: giữ một owner S2 và dùng references chọn lọc, S1/S3/S4 dùng chung. Chưa tạo skill/profile native hoặc sửa foundation. Runtime hiện không nhận genre parallel-lives; không gắn nhãn sai để né validation. Ba pilots ứng viên C01/C16/C12 khác nhau về ontology, quan hệ và chiến lược; chưa có plot winner hoặc ending khóa sẵn.
 

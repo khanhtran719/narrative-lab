@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "actor": "coordinator/author; self-verification, not independent reviewer",
+  "checked_head": "640cddbdad13115d92877e3f46b6be3834895b1b",
+  "baseline": "d913019202fe7ad9ac887febc03453e55d531f2d",
+  "mechanical_in_scope_status": "PASS",
+  "protected_repository": {
+    "count": 1020,
+    "mismatches": []
+  },
+  "frozen_samples": {
+    "count": 16,
+    "failures": [],
+    "body_whitespace_units": 7411,
+    "minimum": 376,
+    "maximum": 585,
+    "001_same_scene_multiset": true,
+    "006_four_common_prefixes": true
+  },
+  "global_fingerprints": {
+    "global_AGENTS": {
+      "expected_sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "observed_sha256": "fd7a934c251f005b4b2747f7b60f6aadca24751794f63ac23196d5ac4f0e79d1",
+      "status": "PASS"
+    },
+    "global_config": {
+      "expected_sha256": "c3bd59176d458c7848369533560a0d848d6205301086c0b33838828dbb5faf08",
+      "observed_sha256": "fbdacb4b8b193d82f9b27463f3a4dfaca4f94efb65a9dde09a4467133ad7816a",
+      "status": "FAIL_HASH_DRIFT_CAUSE_UNKNOWN",
+      "matches_continuation_intake": true
+    }
+  },
+  "scope": {
+    "outside_allowlist": [],
+    "untracked_file_types": [
+      ".json",
+      ".md"
+    ]
+  },
+  "json": {
+    "files": 9,
+    "errors": []
+  },
+  "local_links": {
+    "count": 161,
+    "errors": [],
+    "external_url_uptime_checked": false
+  },
+  "counts": {
+    "workstream_statuses": {
+      "PARTIAL": 3,
+      "COMPLETE": 14,
+      "BLOCKED": 1
+    },
+    "market_records": 25,
+    "coded_comment_units": 9,
+    "full_text_narrative_analyses": 6,
+    "selected_transcript_analysis": 1
+  },
+  "new_arithmetic": "7+2=9 selected comments;10 code assignments; no changes to previous financial simulation",
+  "git_diff_check": {
+    "exit_code": 0
+  },
+  "independent_review": "BLOCKED; no registration/start/dispatch; preflight and static inspection only",
+  "human_acceptance": "PENDING",
+  "phase_02": "NOT_AUTHORIZED",
+  "not_run": [
+    "Independent editorial verdict",
+    "Full external-source revalidation",
+    "Audience/retention study",
+    "Full runtime tests: no runtime change",
+    "Historical telemetry reconstruction"
+  ],
+  "errors": []
+}

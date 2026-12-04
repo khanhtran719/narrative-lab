@@ -29,3 +29,9 @@ Review budget dự kiến: một reviewer, một lượt bounded ≤450s; chỉ 
 ## Internal intake đã đọc
 
 Global/repo AGENTS; studio README/core/intake/skill contracts; standards Writing N1–N6, Research R1–R5, Editorial EDR1–4; S1–S4; charter/scope/methodology; Final System Acceptance và Known Limitations; Skill Admission Policy; portfolio04.1 comparative audit và independent blocker, diversity audit. Đọc đoạn actual 004/007/009/010/012/014/015/017, read-scope chi tiết tại internal-reference-notes.md. Đây không phải full portfolio reread.
+
+## Continuation được ủy quyền
+
+Lệnh “Triển khai luôn các phần còn lại đi” cho phép tiếp tục Phase01 từ640cddb. Đã bổ sung actual text readings/comment coding/psychology và thực hiện preflight review, không chờ người dùng cho phép lại routine research. Dừng broad retrieval sau khi đã có nguồn trọng yếu và gaps cụ thể; telemetry tổng không đủ nên không tuyên mức20nhóm được xác nhận PASS, cũng không reset bộ đếm.
+
+Các file supplement ghi evidence và trạng thái từng phần; không mở Phase02/full pilot. EXP007–009 là candidate/merged theo master §17, không biến thành bắt buộc10 independent experiments. Independent review có blocker thực của registration; không bypass. R giữ PARTIAL vì thiếu telemetry lịch sử và original config snapshot, không thể khôi phục bằng số suy đoán.

@@ -10,3 +10,15 @@ Ngày04/12/2026. Không có independent reviewer execution trong phase này. Too
 Khi có runtime hoặc người review thực trong một phase được user cho phép, owner là coordinator tiếp theo: giao đúng frozen packet, reviewer ghi actual identity/read scope/hashes/locators, giữ raw report rồi mới so với author findings. Budget đề xuất vẫn một lượt bounded≤450s cho agent nếu có telemetry phù hợp; không giả rằng lượt đó đã chạy. Nếu người thật cần lâu hơn, lập scope phù hợp thay vì ép thời gian agent. Không retry tự động tới PASS.
 
 Master request cho phép documented blocker. Vì vậy hồ sơ Phase01 có thể bàn giao cho human review, nhưng workstream M vẫn BLOCKED và series chưa validated.
+
+## Reconciliation sau lệnh tiếp tục ngày04/12/2026
+
+Đã tìm thấy CLI Codex sẵn có và kiểm `codex exec --help`; điều này chỉ xác nhận có một execution route tiềm năng, không xác nhận reviewer đã chạy. Không có native collaboration/spawn trong tool inventory hiện hành. Không tạo sidebar chat thay thế.
+
+Một preflight Foundation thật đã thất bại trước tạo state: `init --genre parallel-lives --profile deep`, exit2 vì CLI chỉ nhận `primary`/`workplace-drama`. Giữ nguyên [receipt preflight](supplement/review-preflight.json); task registration/start đều false, reservation0, reviewer dispatches0, verdict null. Không phát sinh reviewer output để reconcile thành COMPLETE/PASS.
+
+Đọc tiếp implementation giải quyết câu hỏi về thông báo “use explicit brief extension”: [initialize](../../../studio/foundation.py) (dòng155) chặn genre khác; [validate](../../../studio/foundation.py) (dòng557) kiểm lại cùng hai giá trị và brief phải bằng artifact đã đăng ký; [apply](../../../studio/foundation.py) (dòng744) chỉ hỗ trợ tập operations hữu hạn, không có operation mở rộng genre; [CLI](../../../studio/foundation.py) (dòng767) cũng giới hạn hai giá trị. Đây là static contract inspection, không giả chạy mọi đường thực thi. Không tìm thấy đường **được implementation hiện hành hỗ trợ** để đăng ký trung thực project Parallel Lives mà giữ baseline nguyên vẹn. Câu thông báo lỗi không tự tạo API mở rộng.
+
+Master §18 yêu cầu successful registration và start/reservation trước bounded review; protected baseline cấm sửa Foundation. Vì vậy không launch CLI reviewer dưới nhãn genre khác hoặc synthetic state để vượt gate. Đây là blocker do giao nhau giữa contract và scope, không automatic approval rejection, không thiếu sự cho phép tiếp tục của người dùng.
+
+Đầu việc tiếp theo có chủ sở hữu rõ: maintainer/coordinator cần một thay đổi scope được người dùng cho phép để thiết lập đường đăng ký hợp lệ, hoặc một quy trình human review được chấp nhận rõ. Sau đó vẫn phải dùng packet đã khóa, không author conclusions trước verdict. Chưa đề xuất sửa runtime cụ thể hay xin người dùng duyệt giải pháp chưa thiết kế. Các workstream không phụ thuộc review tiếp tục được hoàn tất trong đợt bổ sung này.
