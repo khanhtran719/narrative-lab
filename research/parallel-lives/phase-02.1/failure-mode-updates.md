@@ -12,3 +12,14 @@ Không sửa [registry lịch sử](../phase-01/parallel-lives-failure-modes.md)
 |PL-F36 Review Resource Pressure|VERIFIED telemetry ở [receipt Phase01](../phase-01/review-execution/live/execution-receipt.json):412.205s/450s, một task; counters có scope runtime riêng.|Wall time gần limit là evidence; counters không có monetary cost và không suy khả năng tiết kiệm chắc chắn.|CONTROL PLANNED:2 complete-pair tasks ×360s,720/1800 reservation; đối chiếu actual sau chạy.|
 
 Kết quả và trạng thái sau review sẽ được append riêng, giữ checkpoint này để thấy điều đã biết trước thử. Không lấy bốn micro experiments đóng PL-F35 hoặc production admission.
+
+## Disposition sau bốn experiments và hai review
+
+- **PL-F31:** đã bổ sung corpus8/actual-text7, close readings có locator và phản chứng. Gap excerpt-level được xử lý; full-length và tiếng Việt đương đại chưa có, không ghi RESOLVED toàn literary capability.
+- **PL-F32:** LE01/EXP002 có distinct attention và chuyển tiêu điểm đủ rõ theo rawA; hai idiolect và TypeA/TypeD chưa validated. MICRO-SUPPORTED, LONG-FORM OPEN.
+- **PL-F33:** LE02/03/EXP001/004 có mâu thuẫn hiện qua action/subtext; A vẫn có nội tâm tốt. MICRO-SUPPORTED, không quality gain định lượng.
+- **PL-F34→PL-F27:** reviewer không thấy managerial convergence trong từng cặp; coordinator ghi toàn bộ còn nhẹ/hợp tác/vừa sức. KEEP OPEN RISK, không duplicate.
+- **PL-F35:** OPEN/NOT TESTED. Không pilot hoặc human listening trong02.1.
+- **PL-F36:**2/2tasks hoàn tất, longest283,073/360s; aggregate560,604s/720reservation. Input counter thấp hơn đợt cũ nhưng output/tổng thời gian/reservation tăng, scope khác. CONTROL WORKED IN THESE RUNS; không claim tiết kiệm cost hay solved mãi mãi.
+
+Bốn findings mới của reviewer có namespace PL21-REVIEW-A/B, tách khỏi proposals F31–36; [findings](review/findings.json) giữ origins và [disposition](review/disposition.md) xử lý4Minor trên derivatives. Không đổi historical registry hoặc gates.
