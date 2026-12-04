@@ -6,12 +6,12 @@
 
 Baseline thực `d913019202fe7ad9ac887febc03453e55d531f2d`; inspection read-only, không runtime invocation hoặc full-system test.
 
-- [Core Identity](../../../../studio/core-identity.md), đoạn mở đầu: user được override genre/perspective/scope; primary vẫn yêu cầu ambition/vision/experience gap. [Intake](../../../../studio/intake-and-context.md), đoạn mở đầu: user/default/assumption/decision-needed tách rõ. Text linh hoạt không có nghĩa runtime đã nhận mọi label.
-- [S2](../../../../skills/narrative-journey-writing/SKILL.md), các đoạn “Respect the actual brief”, “Before architecture”, “Choose what the ending resolves”, “Freeze actual draft”: một owner, genre-aware scope, causal progress, kiến thức trong hành động, ending function và independent review. Không cần viết lại các nguyên tắc này.
-- [Skill contracts](../../../../studio/skill-contracts.md), bảng S1–S4 và S2 load boundaries: research, author, critic và integrity đã tách trách nhiệm; dùng canonical references theo nhu cầu.
-- [Foundation contracts](../../../../studio/contracts.md), Representation/ownership và Gates: kinds có brief/research/architecture/script/ledger/evidence/other, snapshot/version/dependencies đủ chứa hai tuyến trong cùng script. Không có nhu cầu đã chứng minh cho artifact kind “branch”.
-- [foundation.py](../../../../studio/foundation.py), L155/L557/L767: initialization, validation và CLI chỉ nhận `primary` hoặc `workplace-drama`. L171/L524/L559: primary requirements vẫn có nghĩa. L510–520: G1 cho duration25–35 đòi ít nhất8 source origins, cùng central coverage và legal scope khi applicable. Đây là implementation evidence, không suy từ prose.
-- [Admission policy](../../../../docs/skill-admission-policy.md), Pattern→skill: nhiều case/tác giả, briefs khác, counterexample và reviewer ngoài tác giả là điều kiện đề xuất để xem xét; micro experiments này chưa đáp ứng independent replication. Không quy 16 variants thành16 authors/cases độc lập.
+- [Core Identity](../../../studio/core-identity.md), đoạn mở đầu: user được override genre/perspective/scope; primary vẫn yêu cầu ambition/vision/experience gap. [Intake](../../../studio/intake-and-context.md), đoạn mở đầu: user/default/assumption/decision-needed tách rõ. Text linh hoạt không có nghĩa runtime đã nhận mọi label.
+- [S2](../../../skills/narrative-journey-writing/SKILL.md), các đoạn “Respect the actual brief”, “Before architecture”, “Choose what the ending resolves”, “Freeze actual draft”: một owner, genre-aware scope, causal progress, kiến thức trong hành động, ending function và independent review. Không cần viết lại các nguyên tắc này.
+- [Skill contracts](../../../studio/skill-contracts.md), bảng S1–S4 và S2 load boundaries: research, author, critic và integrity đã tách trách nhiệm; dùng canonical references theo nhu cầu.
+- [Foundation contracts](../../../studio/contracts.md), Representation/ownership và Gates: kinds có brief/research/architecture/script/ledger/evidence/other, snapshot/version/dependencies đủ chứa hai tuyến trong cùng script. Không có nhu cầu đã chứng minh cho artifact kind “branch”.
+- [foundation.py](../../../studio/foundation.py), L155/L557/L767: initialization, validation và CLI chỉ nhận `primary` hoặc `workplace-drama`. L171/L524/L559: primary requirements vẫn có nghĩa. L510–520: G1 cho duration25–35 đòi ít nhất8 source origins, cùng central coverage và legal scope khi applicable. Đây là implementation evidence, không suy từ prose.
+- [Admission policy](../../../docs/skill-admission-policy.md), Pattern→skill: nhiều case/tác giả, briefs khác, counterexample và reviewer ngoài tác giả là điều kiện đề xuất để xem xét; micro experiments này chưa đáp ứng independent replication. Không quy 16 variants thành16 authors/cases độc lập.
 
 ## So sánh A/B/C
 

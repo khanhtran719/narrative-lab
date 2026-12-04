@@ -184,6 +184,20 @@ Locator: indexed section childhood exposure effects. SOURCE: Thời gian tiếp 
 
 Locator: abstract fragment about action/inaction. SOURCE: Lead về time horizon của regret. Limitation: Open browser challenge; không suy mọi người hối hận vì không hành động.
 
+## Research questions được ánh xạ tới sources
+
+|Source IDs|Research question dùng trong phase này|
+|---|---|
+|R01/R04|Cùng một identity và hai lịch sống có thể được phân biệt ở cấp premise thế nào?|
+|R02/R03/R06/R08|Sequential futures, replay và hồi cố bất định khác gì parallel lives dài hạn?|
+|R05/R07/R09|Đời không sống/đời thử nghiệm đặt câu hỏi về identity và giá trị mà không cần rank thu nhập ra sao?|
+|R10/R11|Candidate có thật sự cho hai đời độc lập không? Chưa đủ access để trả lời đầy đủ.|
+|R12|Một saga nhiều thế hệ buộc tách điều kiện thời đại khỏi phẩm chất cá nhân thế nào?|
+|P01/P08/P18|Counterfactual/regret/hindsight khác nhau thế nào; điều gì chưa thể suy cho người nghe?|
+|P02/P09/P14/P15|Động cơ, identity, efficacy và so sánh xã hội có thể dùng làm lens nào mà không chẩn đoán?|
+|P03/P06/P07/P10/P11/P12/P13/P16|Đánh giá lựa chọn phải giữ reference point, information set, time và prior commitment như thế nào?|
+|P04/P05/P17|Điều kiện ban đầu và tiếp xúc qua thời gian liên quan career/skills/opportunities trong phạm vi nghiên cứu nào?|
+
 ## Market sources
 
 M01–M25 và metadata/URL/locator nằm duy nhất tại [market register](market-and-audience-research.md); R01–R12 được tái sử dụng, không đếm thêm origin. I004–I017 ở [internal notes](internal-reference-notes.md). Một format/kênh không phải nhiều observations độc lập.

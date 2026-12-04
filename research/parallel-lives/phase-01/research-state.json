@@ -2,135 +2,303 @@
   "schema": "parallel-lives-research-checkpoint-v1",
   "not_foundation_state": true,
   "baseline": "d913019202fe7ad9ac887febc03453e55d531f2d",
-  "status": "IN PROGRESS",
+  "status": "PARTIAL",
   "human_acceptance": "PENDING",
   "phase_02": "NOT AUTHORIZED",
   "workstreams": {
     "A": {
       "name": "market",
-      "status": "IN PROGRESS",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "PARTIAL",
+      "artifacts": [
+        "market-and-audience-research.md",
+        "market-corpus.json"
+      ],
+      "remaining_questions": [
+        "Chưa full-video/comments/audience coding."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "25 screened,19 format-level admitted,6 leads",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "B": {
       "name": "corpus",
-      "status": "IN PROGRESS",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "PARTIAL",
+      "artifacts": [
+        "reference-corpus.md",
+        "deep-narrative-analysis.md",
+        "transferable-patterns.md"
+      ],
+      "remaining_questions": [
+        "Chưa full-work viewing/reading, nhiều transition/ending dimensions U."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "12 screened works,7 bounded15-dimension analyses",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "C": {
       "name": "psychology",
-      "status": "IN PROGRESS",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "PARTIAL",
+      "artifacts": [
+        "decision-psychology-and-behavioral-economics.md",
+        "source-register.md"
+      ],
+      "remaining_questions": [
+        "Một số cơ chế chỉ có leads; chưa longitudinal/VN application validation."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "22 mechanism cards, nguồn scope/limits rõ",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "D": {
       "name": "path-dependency",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "path-dependency-and-life-development.md"
+      ],
+      "remaining_questions": [
+        "Chưa isolated endpoint-only ablation; không claim field causality."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Candidate causal/state method",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "E": {
       "name": "families",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "narrative-design-proposals.md"
+      ],
+      "remaining_questions": [
+        "FamilyD chưa actual writing probe."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Bốn families và boundaries",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "F": {
       "name": "structure",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "narrative-design-proposals.md",
+        "experiment-results.md"
+      ],
+      "remaining_questions": [
+        "Rhythm optimum chưa biết;009 PARTIAL."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Bảy structure options và transition functions",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "G": {
       "name": "characters",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "narrative-design-proposals.md",
+        "experiment-results.md"
+      ],
+      "remaining_questions": [
+        "Reader emotional effect chưa kiểm."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Action-based differentiation và independence/added value tests",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "H": {
       "name": "shared-world",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "narrative-design-proposals.md",
+        "path-dependency-and-life-development.md"
+      ],
+      "remaining_questions": [
+        "Full historical world chưa build;007 PARTIAL."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "World-year/branch/unknowns và causal categories",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "I": {
       "name": "economics",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "comparative-economics-standard-proposal.md"
+      ],
+      "remaining_questions": [
+        "Market calibration/realistic ranges còn thiếu."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Cash timeline và010 arithmetic sensitivity",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "J": {
       "name": "fairness-ending",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "narrative-design-proposals.md",
+        "experiment-results.md"
+      ],
+      "remaining_questions": [
+        "Không audience ranking của endings."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Fairness và10 ending options;004/006 actual probes",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "K": {
       "name": "concepts",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "concept-discovery-and-shortlist.md"
+      ],
+      "remaining_questions": [
+        "Không tiên đoán market winners."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "24 concepts,shortlist8",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "L": {
       "name": "experiments",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "experiments/protocol.md",
+        "experiments/freeze.json",
+        "experiment-results.md"
+      ],
+      "remaining_questions": [
+        "007–009 chưa isolated; independent review táchM."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Six experiments16samples frozen/self-evaluated",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "M": {
       "name": "independent-review",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "BLOCKED",
+      "artifacts": [
+        "independent-editorial-review.md",
+        "experiments/review-brief.md"
+      ],
+      "remaining_questions": [
+        "Runtime không expose callable collaboration/spawn; chưa reviewer execution."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Neutral packet sẵn, blocker documented",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "N": {
       "name": "failure-modes",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "parallel-lives-failure-modes.md"
+      ],
+      "remaining_questions": [
+        "Nhiều candidate chưa confirmed; không prevalence claims."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "18 candidates +12 scoped observations",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "O": {
       "name": "method",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "experimental-writing-method-v0.1.md",
+        "evidence-to-method-map.md"
+      ],
+      "remaining_questions": [
+        "Không validated capability."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Methodv0.1 và11 evidence links",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "P": {
       "name": "integration",
-      "status": "IN PROGRESS",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "integration-feasibility-and-skill-proposal.md"
+      ],
+      "remaining_questions": [
+        "Native genre unsupported; future implementation chưa authorized."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Actual architecture inspection;ABC comparison;recommendC",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "Q": {
       "name": "pilots",
-      "status": "PENDING",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "COMPLETE",
+      "artifacts": [
+        "pilot-validation-plan.md"
+      ],
+      "remaining_questions": [
+        "Chưa pilot writing/audience recruitment."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Three distinct pilot briefs",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     },
     "R": {
       "name": "resource-management",
-      "status": "IN PROGRESS",
-      "artifacts": [],
-      "remaining_questions": [],
-      "next_task": "See research-plan.md"
+      "status": "PARTIAL",
+      "artifacts": [
+        "research-plan.md",
+        "verification.md",
+        "verification-data.json"
+      ],
+      "remaining_questions": [
+        "Tổng retrieval/token/cost không khả dụng;global config fingerprint drift."
+      ],
+      "next_task": "Human review; any further validation requires next authorized scope.",
+      "completed_scope": "Checkpoint/commits/proportional checks",
+      "important_decisions": [
+        "Research proposal scope; no production admission or automatic Phase02."
+      ]
     }
-  }
+  },
+  "handover": "READY FOR HUMAN REVIEW; independent review blocked",
+  "last_updated": "2026-12-04",
+  "execution_limits": {
+    "independent_reviewer_dispatches": 0,
+    "independent_reviews_completed": 0,
+    "total_tokens": "UNAVAILABLE",
+    "monetary_cost": "UNAVAILABLE",
+    "retrieval_total": "UNAVAILABLE; not reset"
+  },
+  "verification_exception": "global_config fingerprint differs from baseline; cause unknown; unchanged by this task intentionally; no restoration performed"
 }
