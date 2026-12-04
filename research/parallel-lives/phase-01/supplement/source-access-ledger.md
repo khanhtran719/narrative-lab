@@ -1,3 +1,5 @@
+> Đính chính CORR01 (đợt review): dòng M04/VTV bên dưới gán sai ID. M04 chuẩn là Homentor SS02 EP04 trong market-corpus.json; VTV MONEYtalk là AUX-VTV01, không thêm admission. Xem [addendum](../review-execution/research-addendum.md). Phần còn lại giữ nguyên snapshot trước.
+
 # Nguồn bổ sung và phạm vi đọc
 
 Ngày 04/12/2026, Asia/Saigon. Đây là phần tiếp nối của [source register](../source-register.md), không thay các access records ban đầu. SOURCE chỉ xác nhận nội dung nguồn; không xác nhận mọi phát biểu của nguồn đúng. Raw tải về nằm ngoài repository. Không commit screenplay, truyện, transcript, bài báo hoặc bình luận nguyên văn.

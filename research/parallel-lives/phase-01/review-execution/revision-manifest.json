@@ -1,0 +1,60 @@
+{
+  "round": 1,
+  "author": "coordinator",
+  "status": "FOR_HUMAN_REVIEW",
+  "originals_preserved": true,
+  "revisions": [
+    {
+      "id": "Q06-r1",
+      "source": "Q06",
+      "source_sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+      "path": "revisions/Q06-r1.md",
+      "sha256": "c57d3766e39c4c0e964185171883c9af52ddaf5dd893951647eeec250543e869",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "review_status": "Coordinator scoped recheck; no independent re-review",
+      "purpose": "F02 temporal anchoring only; not new experiment or treatment winner"
+    },
+    {
+      "id": "Q39-r1",
+      "source": "Q39",
+      "source_sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+      "path": "revisions/Q39-r1.md",
+      "sha256": "fb3f0d613d5efef97964967c3d687a4650cf0ab7189e8e3580b8dd3446c23d3e",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "review_status": "Coordinator scoped recheck; no independent re-review",
+      "purpose": "F02 temporal anchoring only; not new experiment or treatment winner"
+    },
+    {
+      "id": "Q58-r1",
+      "source": "Q58",
+      "source_sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+      "path": "revisions/Q58-r1.md",
+      "sha256": "a596ff9d8b910bc91a6d8254cc4a1225aa501d8c218473460e42aa8d196c28e9",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "review_status": "Coordinator scoped recheck; no independent re-review",
+      "purpose": "F02 temporal anchoring only; not new experiment or treatment winner"
+    },
+    {
+      "id": "Q82-r1",
+      "source": "Q82",
+      "source_sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+      "path": "revisions/Q82-r1.md",
+      "sha256": "f4e07fa0eeb5e5a06658e86bad21b0e2be65816ad521b413a2cd93621fd955f1",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "review_status": "Coordinator scoped recheck; no independent re-review",
+      "purpose": "F02 temporal anchoring only; not new experiment or treatment winner"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "sample_count": 16,
+  "sample_bytes": 46726,
+  "packet_files": {
+    "core-identity.md": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+    "editorial-standard.md": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+    "freeze.json": "1b980ad99f24b35e7b721d14e9091050e764334e4c8b9060fa67e104e61c1443",
+    "prompt.txt": "6d8e5ea783907f2390320bc5c8ad982cf0e2f18666f18fd58bb62afb1caa5dca",
+    "review-brief.md": "6aebe71b7a13d12ce65abb7ffd11777d6bd7a317eb9d40d96c841d5de1f79d87",
+    "s3.md": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "samples/Q06.md": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+    "samples/Q08.md": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+    "samples/Q14.md": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe",
+    "samples/Q17.md": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54",
+    "samples/Q21.md": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+    "samples/Q33.md": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5",
+    "samples/Q39.md": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+    "samples/Q42.md": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7",
+    "samples/Q55.md": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+    "samples/Q58.md": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+    "samples/Q61.md": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad",
+    "samples/Q63.md": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb",
+    "samples/Q70.md": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+    "samples/Q82.md": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+    "samples/Q89.md": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+    "samples/Q94.md": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3"
+  },
+  "excluded": [
+    "protocol",
+    "coordinator mapping",
+    "author results",
+    "development notes"
+  ],
+  "masking": "Method labels/expected verdict withheld; not double-blind; instruction boundary not read ACL",
+  "state_at_registration": {
+    "revision": 23,
+    "status": "PENDING",
+    "reserved_seconds": 0
+  },
+  "duration_note": "Foundation default 30 minutes is unused metadata; assignment consists of 16 micro narratives with no timed delivery requirement."
+}

@@ -1,0 +1,136 @@
+{
+  "frozen_date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "scope": "16 original micro narratives; no editorial verdict",
+  "body_count_rule": "Paragraph bodies Pxx only; split() on whitespace; excludes title, disclosure and Pxx labels",
+  "samples": [
+    {
+      "id": "Q06",
+      "path": "samples/Q06.md",
+      "sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+      "bytes": 3114,
+      "body_whitespace_units": 482,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q08",
+      "path": "samples/Q08.md",
+      "sha256": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+      "bytes": 2752,
+      "body_whitespace_units": 448,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q14",
+      "path": "samples/Q14.md",
+      "sha256": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe",
+      "bytes": 2371,
+      "body_whitespace_units": 376,
+      "paragraphs": 4
+    },
+    {
+      "id": "Q17",
+      "path": "samples/Q17.md",
+      "sha256": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54",
+      "bytes": 3696,
+      "body_whitespace_units": 585,
+      "paragraphs": 7
+    },
+    {
+      "id": "Q21",
+      "path": "samples/Q21.md",
+      "sha256": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+      "bytes": 2379,
+      "body_whitespace_units": 380,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q33",
+      "path": "samples/Q33.md",
+      "sha256": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5",
+      "bytes": 2689,
+      "body_whitespace_units": 422,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q39",
+      "path": "samples/Q39.md",
+      "sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+      "bytes": 3074,
+      "body_whitespace_units": 485,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q42",
+      "path": "samples/Q42.md",
+      "sha256": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7",
+      "bytes": 3696,
+      "body_whitespace_units": 585,
+      "paragraphs": 7
+    },
+    {
+      "id": "Q55",
+      "path": "samples/Q55.md",
+      "sha256": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+      "bytes": 2709,
+      "body_whitespace_units": 435,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q58",
+      "path": "samples/Q58.md",
+      "sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+      "bytes": 3023,
+      "body_whitespace_units": 472,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q61",
+      "path": "samples/Q61.md",
+      "sha256": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad",
+      "bytes": 2690,
+      "body_whitespace_units": 430,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q63",
+      "path": "samples/Q63.md",
+      "sha256": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb",
+      "bytes": 3696,
+      "body_whitespace_units": 585,
+      "paragraphs": 7
+    },
+    {
+      "id": "Q70",
+      "path": "samples/Q70.md",
+      "sha256": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+      "bytes": 2713,
+      "body_whitespace_units": 440,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q82",
+      "path": "samples/Q82.md",
+      "sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+      "bytes": 3042,
+      "body_whitespace_units": 476,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q89",
+      "path": "samples/Q89.md",
+      "sha256": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+      "bytes": 2433,
+      "body_whitespace_units": 386,
+      "paragraphs": 4
+    },
+    {
+      "id": "Q94",
+      "path": "samples/Q94.md",
+      "sha256": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3",
+      "bytes": 2649,
+      "body_whitespace_units": 424,
+      "paragraphs": 5
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "PL01-REVIEW-16",
+  "attempt": 1,
+  "inputs": {
+    "review-brief": {
+      "version": 1,
+      "sha256": "6aebe71b7a13d12ce65abb7ffd11777d6bd7a317eb9d40d96c841d5de1f79d87"
+    },
+    "freeze": {
+      "version": 1,
+      "sha256": "1b980ad99f24b35e7b721d14e9091050e764334e4c8b9060fa67e104e61c1443"
+    },
+    "s3": {
+      "version": 1,
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+    },
+    "editorial-standard": {
+      "version": 1,
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    "core-identity": {
+      "version": 1,
+      "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+    },
+    "Q06": {
+      "version": 1,
+      "sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d"
+    },
+    "Q08": {
+      "version": 1,
+      "sha256": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989"
+    },
+    "Q14": {
+      "version": 1,
+      "sha256": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe"
+    },
+    "Q17": {
+      "version": 1,
+      "sha256": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54"
+    },
+    "Q21": {
+      "version": 1,
+      "sha256": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea"
+    },
+    "Q33": {
+      "version": 1,
+      "sha256": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5"
+    },
+    "Q39": {
+      "version": 1,
+      "sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42"
+    },
+    "Q42": {
+      "version": 1,
+      "sha256": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7"
+    },
+    "Q55": {
+      "version": 1,
+      "sha256": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c"
+    },
+    "Q58": {
+      "version": 1,
+      "sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43"
+    },
+    "Q61": {
+      "version": 1,
+      "sha256": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad"
+    },
+    "Q63": {
+      "version": 1,
+      "sha256": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb"
+    },
+    "Q70": {
+      "version": 1,
+      "sha256": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2"
+    },
+    "Q82": {
+      "version": 1,
+      "sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9"
+    },
+    "Q89": {
+      "version": 1,
+      "sha256": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290"
+    },
+    "Q94": {
+      "version": 1,
+      "sha256": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3"
+    },
+    "prompt": {
+      "version": 1,
+      "sha256": "6d8e5ea783907f2390320bc5c8ad982cf0e2f18666f18fd58bb62afb1caa5dca"
+    }
+  },
+  "outputs": {
+    "raw-review": {
+      "version": 1,
+      "sha256": "cfbebf6dc2134986ed06f6a4d039cb3d8c70a45d1845d1024e5c427a129a9d9c"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "coordinator",
+  "method": "Read complete raw report; checked all 16 read ranges/hashes, six groups/12 dimensions/5 questions, strengths, findings and limits; exact source bytes embedded in prompt; actual CLI receipt binds a fresh runtime ID. Review complete, not publication acceptance."
+}

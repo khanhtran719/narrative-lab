@@ -1,0 +1,25 @@
+{
+  "started": "2026-12-04T04:55:15.035804+00:00",
+  "pid": 86812,
+  "task_id": "PL01-REVIEW-16",
+  "actor_id": "pl-cli-review-20261204-01",
+  "state_revision_at_start": 24,
+  "reserved_seconds": 450,
+  "command": [
+    "codex",
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--json",
+    "--cd",
+    "<isolated-packet>",
+    "--skip-git-repo-check",
+    "--output-last-message",
+    "<local-report>",
+    "-"
+  ],
+  "model_configured": "gpt-6-astra",
+  "reasoning_configured": "ultra",
+  "model_actual": "not yet observed"
+}

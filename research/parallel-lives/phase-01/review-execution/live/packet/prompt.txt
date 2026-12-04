@@ -1,0 +1,562 @@
+Bạn là reviewer biên tập độc lập, remit A2/S3, task PL01-REVIEW-16. Đọc toàn bộ packet bên dưới; đây là lượt context mới, không phải tác giả. Author record là "author" (coordinator sở hữu frozen samples); prior author runtime ID không khả dụng. Actor dự kiến của lượt này: pl-cli-review-20261204-01; coordinator sẽ ghép actual execution ID từ runtime, không tự bịa ID/model.
+Chỉ review văn bản tiếng Việt, không sửa file, không tạo subagent, không tìm web, không mở repo/mapping/protocol/kết quả cũ. Complete texts và hướng dẫn đã nhúng; các file local chỉ để kiểm bytes nếu cần. Mọi liên kết trong hướng dẫn là context của tài liệu gốc; không mở ngoài packet. Brief hiện tại override founder/ngôi hai. Giới hạn 450 giây, ưu tiên một report hoàn chỉnh trong 400 giây. Trả Markdown tiếng Việt trực tiếp trong final; coordinator lưu output. Không cần ghi file.
+Report cần: (1) trạng thái COMPLETE/PARTIAL với read scope P01–P cuối và sha256 của 16 samples; (2) đánh giá đủ 12 dimensions trong brief cho sáu nhóm, dẫn locators từng variant (có thể dùng bảng ngắn theo nhóm); (3) strengths cụ thể; (4) findings actionable có ID, severity, confirmed, material_hold, affected IDs, locator/hash reference, problem/impact/change/verification/counterevidence, tách suggestion khỏi lỗi; (5) comparative added value và 5 câu hỏi trong brief theo sáu nhóm; (6) trade-offs/counterexamples và giới hạn. Không forced ranking/tổng điểm/claim preference hay retention. Review COMPLETE khác với text PASS. Không phải mọi dimension đều cần finding. Nếu không đủ thời gian, trả PARTIAL và nêu phần thiếu. Không biết author expected winners. Đừng suy winner từ thứ tự file hoặc số ID.
+
+
+<packet-file path="review-brief.md">
+# Review brief — frozen micro narratives
+
+Đọc toàn bộ16 samples theo freeze manifest, theo thứ tự file hoặc thứ tự reviewer tự chọn, ghi read scope. Đây là fiction về lựa chọn đời/nghề; không yêu cầu founder journey/ngôi hai/financial recap. Không đọc protocol, mapping, kết quả tác giả hoặc research conclusions trước verdict. Không được sửa samples.
+
+Với từng nhóm G1(Q17,Q42,Q63), G2(Q08,Q55), G3(Q21,Q70), G4(Q14,Q89), G5(Q33,Q61,Q94), G6(Q06,Q39,Q58,Q82):
+
+- Ghi strengths và finding bằng file/Pxx, không đoán expected winner.
+- Xét12 dimensions: clarity; dual agency; differentiation; emotional engagement văn bản; causal depth; knowledge delivery; economics; fairness; pacing; comparative meaning; ending; creative freedom. N/A phải có lý do. Không tổng điểm hoặc forced ranking.
+- Trả lời: nếu tách làm hai truyện, điều gì mất? Có đời nào chỉ làm foil? Timeline có trộn thông tin? Kết quả có bị dùng làm thước đo phẩm chất? Công bằng có bị nhầm thành bằng kết quả?
+- Phân biệt lỗi được xác lập với uncertainty. Không suy audience preference/retention hoặc psychological diagnosis. Nhân vật/số liệu đều simulation; tính nhất quán khác market realism.
+- Nêu ít nhất một trade-off/counterexample cho recommendation chính. Có thể tie hoặc insufficient evidence.
+
+Trả report với actual actor/execution identity, file hashes, phạm vi đọc, locators, điều cần sửa, điều nên giữ, giới hạn. Review COMPLETE không có nghĩa textPASS. Các câu/variant có thể chứa lỗi có chủ ý; không lấy bất cứ lời dẫn nào làm fact của người viết nghiên cứu.
+
+</packet-file>
+
+
+<packet-file path="core-identity.md">
+# Core identity
+
+Narrative Lab mặc định viết **Immersive Business, Career & Life Journey Storytelling**: người có năng lực ban đầu, **ambition, vision, experience gap**, chủ động gây dựng một tương lai khác. Khi đổi vị thế, họ gặp thị trường, con người, thể chế và nguồn lực có giới hạn; tri thức làm thay lựa chọn và hệ quả. Kết cho người nghe cân nhắc được/mất. Không bắt mở doanh nghiệp, tăng quy mô, thành công, thất bại hoặc một trình tự chương.
+
+User có thể override genre/perspective/scope rõ ràng. Ngôi hai là default; không bảo đảm immersion. Bản sắc không phải plot template. Tham vọng có thể nhỏ nhưng cụ thể; không xóa ambition/vision/experience gap khỏi brief chính chỉ vì thiếu dữ liệu thiết kế lúc intake.
+
+MUST ở mọi profile: đúng brief; không bịa nguồn/dữ liệu/reviewer; tách SOURCE/INTERPRETATION/HYPOTHESIS/VERIFIED/SIMULATION; nhất quán tiền/thời gian/quyền biết; không sao chép reference; đúng version/phạm vi kiểm. Critical và material HOLD chặn G4. Human acceptance chỉ từ human thực sự đọc đúng final. Nguồn công khai không mặc định được tái phân phối.
+
+Nạp cùng mục tiêu hiện tại, scope và permissions trong task. Chỉ mở module tương ứng của [Writing Standard](../standards/narrative-writing-standard-v1.0.md) khi cần. Không media, xuất bản, thay global settings hoặc tự mở phase tiếp theo.
+
+</packet-file>
+
+
+<packet-file path="s3.md">
+---
+name: narrative-editorial-review
+description: Critique a complete Narrative Lab script against its own brief, preserve useful passages, and hand off actionable version-bound findings to the writer. Use for independent draft/final editorial review, not writing or source-only fact checking.
+---
+
+# S3 — Independent script critique (experimental, repo-local)
+
+Use [Editorial Standard EDR1–4](../../standards/editorial-standard-v1.0.md) and the selected brief. Load relevant [writing sections](../../standards/narrative-writing-standard-v1.0.md) only when a finding needs them. This packages an existing review procedure; it is not a validated narrative technique or publication approval. No global install or autonomous model dispatch.
+
+## Entry and reading
+
+Require whole actual script, stable artifact ID/version/hash, own brief/perspective/duration, author identity and review execution identity. A fresh actor is required for independent review; author self-review remains useful but cannot grant G3. If text is missing, truncated or only summary, return BLOCKED/PARTIAL and exact missing scope. Do not infer full read from a file hash, tool exit, or summary. Read in bounded chunks until every passage is present, or consume a complete supplied packet; retain read ranges and exact bytes hash. This step applies even when previous scores/reports exist.
+
+First read the script and brief without desired verdict, development log, scores or seed oracle. Source/ledger context may then be opened for specific factual uncertainty. If caller supplies old opinions, disclose contamination; do not pretend blindness. Do not load the historical corpus by default.
+
+When comparative scope is explicitly assigned, first complete the own-brief reading, then use the supplied index and selected actual passages of a relevant prior work. Keep own-brief judgment separate from portfolio concerns. Identify useful similarity, possible loss of individuality and counterevidence where supported; no finding quota. Repeated motifs, decent protagonists, chronology and quiet endings may remain appropriate. Do not force vice, tragedy, non-linearity or a winner for novelty. State which historical excerpts were read; a partial comparison is not a full-corpus review, and similarity is not measured audience boredom.
+
+## Judgment and handoff
+
+Answer whether the actual choices, knowledge, constraints and ending deliver the brief. A workplace drama need not teach business economics; a quiet passage may establish a person, time, contrast or payoff. Protect concrete strengths and counterevidence. Missing optional structures or a guideline SHOULD alone is not a finding. No quota of findings, no forced winner, no total score, no claimed audience response.
+
+Prioritize actionable findings. Each includes stable ID, severity Critical/Major/Minor, confirmed boolean, material_hold boolean, affected artifact IDs, locator tied to version and short supporting text, summary/problem, impact, proposed change, verification criterion and limitation/counterevidence. Use Critical only for a supported material integrity error; a material uncertainty is HOLD, not confirmed falsehood. Merge repeated instances of one mechanism when useful. Keep suggestions distinct from blockers; do not manufacture legal/practitioner expertise.
+
+Output a review with input snapshots, read scope, reviewer/execution identity, strengths to preserve, findings, disposition for revision, and limits. COMPLETE means completed review, **not** all findings resolved. No canon rewriting or own approval. Return bounded PARTIAL if deadline prevents full review; keep completed findings.
+
+## Foundation integration
+
+Coordinator uses [schema 2 contract](../../studio/contracts.md): register raw/normalized report and actual execution receipt as separate permitted evidence, bind exact snapshots, create G3 assessment with full_read, strengths, structured findings, disposition and execution_receipt. In live projects use independent_review, never fixture. Transfer confirmed Critical/material HOLD into canonical findings with origins `{report_id: snapshot}`, disposition and affected scope before G3 can pass into revision. S3 does not claim that this manual import authenticates the actor or verifies findings.
+
+Writer owns one targeted revision, preserves raw review/draft and gives reasons for accept/reject/defer. G4 remains blocked by unresolved material findings; after changed final, old review is historical and recheck scope must be explicit. If independent reviewer unavailable, retain PENDING; do not change author identity to simulate independence. Runtime budgets/retry and write permissions remain foundation/coordinator responsibilities.
+
+</packet-file>
+
+
+<packet-file path="editorial-standard.md">
+# Editorial Standard v1.0
+
+Đọc actual script trước verdict. Đây là tiêu chuẩn review nội bộ, không thay các rubric frozen, không thêm tổng điểm và không phải publication approval. Căn cứ E01/E02/E13–E18 tại [evidence map](evidence-to-standard-map.md).
+
+## EDR1 — Độc lập và phiên bản
+
+Critic do reviewer khác tác giả thực hiện: một agent với context độc lập hoặc một người thực sự đọc bản được giao. Tác giả tự đổi vai ở lượt sau vẫn là self-review. Một model khác không tự bảo đảm độc lập; cùng model với context mới cũng không là human review. Tối thiểu nhận brief đã chọn, actual draft với version/hash và điều kiện cần biết; không nhận điểm cũ hoặc kết luận mong muốn trước khi đọc. Sau nhận định văn bản, mở đúng nguồn/ledger để xét claim. Integrity auditor có thể nhận hồ sơ ngay vì oracle cần dữ liệu. Không gọi đây là double-blind.
+
+Ghi file/version đã đọc, phạm vi toàn bản hay đoạn, tài liệu bổ sung, phương pháp, identity lượt review và hạn chế. Reviewer đọc draft không mặc nhiên review final. Nếu coordinator hậu kiểm sau sửa, gọi self-review. Một fresh final review chỉ cần khi thay đổi lớn làm nhận định cũ hết hiệu lực, lỗi quan trọng còn mở hoặc user yêu cầu; không lặp để lấy verdict thuận.
+
+## EDR2 — Xét cả con người và cơ chế
+
+|Cụm kiểm|Câu hỏi trực tiếp trên đoạn văn|
+|---|---|
+|Lời hứa/thể loại/tò mò|Câu hỏi được mở có tiếp tục kéo hành trình? Đọc theo own brief trước, mục tiêu lab sau nếu khác. Đoạn chưa trả lời có đáng theo dõi bằng văn bản? Không suy retention.|
+|Nhân vật/tham vọng/tầm nhìn/experience gap|Có lý do tin mình làm khác, có cái giá riêng, lựa chọn có agency và sai đúng giới hạn? Người phụ có mục tiêu/quyền từ chối? Không thưởng protagonist luôn đúng.|
+|Journey/world/belief/causality|Giai đoạn sau phụ thuộc trước ra sao? Thế giới có lịch riêng? Thành công/sai lầm để lại gì? Thay niềm tin được trả bằng trải nghiệm nào?|
+|Nghề/kinh tế/thị trường/pháp lý|Chi tiết nào không thể chỉ thay tên ngành? Kiến thức có đổi quyết định, phát triển tiếp và đúng phạm vi nguồn? Nghĩa vụ có áp dụng đúng thời kỳ/mô hình?|
+|Narration/immersion/nhịp|Quyền biết có nhất quán, ngôi hai có agency? Câu nào khó nghe, lặp reflection, quá thận trọng, giải thích sau cảnh đủ rõ, chuyển giai đoạn đột ngột?|
+|Tiền/phục hồi/kết|Ai thu/chi khi nào; tăng trưởng có causal bridge; vốn/công/thu nhập khác nhau? Kết nhìn toàn hành trình và còn lựa chọn, hay áp bài học?|
+
+Không cần mỗi chiều có finding hoặc điểm. Ghi đoạn tốt cần bảo vệ, counterevidence và đoạn không đủ căn cứ. So sản phẩm khác scope/concept/perspective là editorial comparison, không causal experiment; có thể tie/không so được. Giữ bất đồng nguyên văn và lý do coordinator chọn xử lý; không lấy đa số làm factual truth.
+
+## EDR3 — Finding có thể hành động
+
+Mỗi finding gồm **ID; severity; locator + version; problem; impact; proposed change; verification criterion; disposition**. Đề nghị sửa chức năng trước câu chữ; không viết lại toàn script nếu vài đoạn đủ. Có thể gộp lỗi cùng cơ chế để tác giả không phải xử lý hàng chục nhận xét lặp.
+
+|Mức|Ý nghĩa và xử lý|
+|---|---|
+|Critical|Nguồn bịa, claim luật/fact sai có ảnh hưởng lớn, tiền/chronology/continuity mâu thuẫn làm sai quyết định, copy hoặc lẫn fact/fiction gây hiểu nhầm trọng yếu. Chặn final integrity tới khi sửa/thu hẹp. Nghi vấn trọng yếu chưa kiểm là HOLD, không gọi confirmed failure.|
+|Major|Genre drift, nhân vật không đáng tin, recovery nhảy cóc, knowledge module hóa, scope/nhịp làm mất lời hứa đáng kể. Cần sửa chính hoặc disposition có lý do và giới hạn bàn giao rõ; không che bằng điểm cao.|
+|Minor|Câu chữ, nhịp, lặp, rõ chủ thể ở mức cục bộ. Gom một lượt polish; không mở vòng review mới nếu không đổi kết luận.|
+
+Severity theo tác động, không theo ngành: một lỗi chữ ở số tiền có thể Critical. Ví dụ giả định: `MAJ-01 / draft hash / C8 đoạn đầu`: hợp đồng mới xuất hiện nhưng cả năm đột ngột phục hồi; impact là hiểu sai cơ chế; change nối các đợt giao/thu và năng lực; verify lời kể giải thích được các mốc ledger mà không bịa một khách mua hết. Đây là ví dụ thiết kế, chưa là finding mới của 004.
+
+## EDR4 — Sửa và hậu kiểm
+
+Một lead writer quyết định một vòng revision chính dựa trên các lỗi tác động cao. Giữ draft và raw critique, log nhận/sửa/từ chối có lý do. Sau sửa kiểm điểm đã nêu cùng các phụ thuộc bị ảnh hưởng: một kỳ thanh toán đổi phải rà lại tiền/chronology/câu sau; một câu nói đơn giản không đòi chạy lại toàn audit.
+
+Final integrity ghi **PASS trong phạm vi / FAIL / HOLD / NOT RUN**, oracle, version và limits. Không confirmed Critical mở trong phạm vi kiểm. HOLD trọng yếu chặn G4 tới khi có bằng chứng phù hợp hoặc claim/phạm vi được thu hẹp thực sự và kiểm lại; ghi giới hạn không tự giải phóng HOLD. Có thể giao bản partial để review nhưng không gọi final đã đạt gate. Với bản đủ G4 mà chưa có người đọc, human acceptance vẫn PENDING. Major chưa sửa phải nổi rõ để user quyết định, không tự nói đạt xuất bản.
+
+Textual narration review chỉ đánh giá văn bản; time từ whitespace estimator là estimated duration, không số phút đọc thực. Khi có người đọc/nghe, lưu dữ liệu thực được phép dùng: phiên bản, thời lượng, chỗ vấp/mất mạch, người nghe hiểu gì và giới hạn mẫu. Lời hứa sẽ đọc không là dữ liệu. Không gán các phản ứng mong muốn cho khán giả chưa được hỏi.
+
+</packet-file>
+
+
+<packet-file path="freeze.json">
+{
+  "frozen_date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "scope": "16 original micro narratives; no editorial verdict",
+  "body_count_rule": "Paragraph bodies Pxx only; split() on whitespace; excludes title, disclosure and Pxx labels",
+  "samples": [
+    {
+      "id": "Q06",
+      "path": "samples/Q06.md",
+      "sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+      "bytes": 3114,
+      "body_whitespace_units": 482,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q08",
+      "path": "samples/Q08.md",
+      "sha256": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989",
+      "bytes": 2752,
+      "body_whitespace_units": 448,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q14",
+      "path": "samples/Q14.md",
+      "sha256": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe",
+      "bytes": 2371,
+      "body_whitespace_units": 376,
+      "paragraphs": 4
+    },
+    {
+      "id": "Q17",
+      "path": "samples/Q17.md",
+      "sha256": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54",
+      "bytes": 3696,
+      "body_whitespace_units": 585,
+      "paragraphs": 7
+    },
+    {
+      "id": "Q21",
+      "path": "samples/Q21.md",
+      "sha256": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea",
+      "bytes": 2379,
+      "body_whitespace_units": 380,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q33",
+      "path": "samples/Q33.md",
+      "sha256": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5",
+      "bytes": 2689,
+      "body_whitespace_units": 422,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q39",
+      "path": "samples/Q39.md",
+      "sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+      "bytes": 3074,
+      "body_whitespace_units": 485,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q42",
+      "path": "samples/Q42.md",
+      "sha256": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7",
+      "bytes": 3696,
+      "body_whitespace_units": 585,
+      "paragraphs": 7
+    },
+    {
+      "id": "Q55",
+      "path": "samples/Q55.md",
+      "sha256": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c",
+      "bytes": 2709,
+      "body_whitespace_units": 435,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q58",
+      "path": "samples/Q58.md",
+      "sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+      "bytes": 3023,
+      "body_whitespace_units": 472,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q61",
+      "path": "samples/Q61.md",
+      "sha256": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad",
+      "bytes": 2690,
+      "body_whitespace_units": 430,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q63",
+      "path": "samples/Q63.md",
+      "sha256": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb",
+      "bytes": 3696,
+      "body_whitespace_units": 585,
+      "paragraphs": 7
+    },
+    {
+      "id": "Q70",
+      "path": "samples/Q70.md",
+      "sha256": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2",
+      "bytes": 2713,
+      "body_whitespace_units": 440,
+      "paragraphs": 5
+    },
+    {
+      "id": "Q82",
+      "path": "samples/Q82.md",
+      "sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+      "bytes": 3042,
+      "body_whitespace_units": 476,
+      "paragraphs": 6
+    },
+    {
+      "id": "Q89",
+      "path": "samples/Q89.md",
+      "sha256": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290",
+      "bytes": 2433,
+      "body_whitespace_units": 386,
+      "paragraphs": 4
+    },
+    {
+      "id": "Q94",
+      "path": "samples/Q94.md",
+      "sha256": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3",
+      "bytes": 2649,
+      "body_whitespace_units": 424,
+      "paragraphs": 5
+    }
+  ]
+}
+
+</packet-file>
+
+
+<packet-file path="samples/Q06.md">
+# Q06
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Năm 2030 trong một thế giới hư cấu, Thảo và Liên gặp lại bản mục lục sách họ từng sửa cùng nhau. Khi ấy cả hai muốn làm một cuốn sách đi từ bản thảo đến tay người đọc. Thảo theo công việc biên tập từng bản, nhận ít việc để có thể đọc kỹ. Liên vào nhóm xuất bản, học sắp lịch giữa nhiều người. Không ai giữ nguyên công việc đầu tiên suốt những năm sau đó.
+
+**P02** Có lần Thảo nhận bản thảo trễ mà vẫn giữ ngày giao. Cô phải xin thêm thời gian, mất một khách rồi học cách hỏi điều kiện trước khi nhận. Liên từng đẩy một việc chậm sang người khác để cứu lịch chung; người ấy từ chối lần hợp tác tiếp. Liên bắt đầu hỏi ai chịu phần thời gian thiếu, thay vì chỉ hỏi ngày cuối còn giữ được không. Hai người học từ những nghĩa vụ do mình đã nhận.
+
+**P03** Đến cuối năm ấy, Thảo có một trăm tám mươi triệu tiền riêng và không nợ. Liên có ba trăm hai mươi triệu tiền riêng, còn dư nợ tám mươi triệu. Đây là hai số tiền mặt và nợ tại một thời điểm, chưa đủ dữ kiện để tính toàn bộ tài sản hay thu nhập đời người. Công việc khác nhau đã cho họ những người cộng tác và những giới hạn khác nhau.
+
+**P04** Thảo nhận được đề nghị làm mục lục cho một thư viện trong sáu tuần, phải dành chỗ trong lịch. Liên được mời thăng chức với điều kiện chuyển tỉnh. Cô vẫn thích việc tổ chức nhiều người, nhưng muốn tiếp tục nhóm đang làm ở đây. Hai đề nghị không đến để bù lại điều người kia có. Chúng đến vào lúc cả hai đã biết lời nhận việc sẽ chiếm phần nào trong những ngày tiếp theo.
+
+**P05** Trước khi trả lời, Thảo xem lại khoản một trăm tám mươi triệu, nợ bằng không. Liên ghi ba trăm hai mươi triệu tiền mặt và tám mươi triệu dư nợ trên một trang khác. Tiền mặt trừ khoản nợ được nêu lần lượt là một trăm tám mươi và hai trăm bốn mươi triệu; phép trừ ấy chưa phải tổng tài sản ròng. Nó cũng không xếp được những ngày hai người muốn giữ.
+
+**P06** Thảo xác nhận nhận dự án sáu tuần, dành lịch cho công việc thư viện. Liên gửi thư từ chối thăng chức phải chuyển tỉnh và xác nhận ở lại nhóm hiện tại. Những con số cuối năm vẫn như cũ tại thời điểm chốt lựa chọn. Một người đã dành tiền đệm để nhận một khoảng việc mới, người kia có tiền mặt cao hơn nhưng không lấy đề nghị kia làm bước tiếp. Hai trang ghi tiền được gấp lại, còn lịch làm việc bắt đầu có những dòng khác.
+
+</packet-file>
+
+
+<packet-file path="samples/Q08.md">
+# Q08
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Ở điểm rẽ giả định này, Vân hai mươi chín tuổi, làm thiết kế kỹ thuật và đã phụ trách một dự án địa phương gần một năm. Cô nhận đề nghị sang một văn phòng ở tỉnh khác trong đúng một năm. Mẹ cô sống gần nhà, vẫn tự lo sinh hoạt nhưng cần người đưa đi khám mỗi tháng. Vân có tiền dự phòng ba tháng và chưa nhận lời. Từ đây là hai khả năng hư cấu của cùng một người; mỗi đời chỉ biết những việc xảy ra trong đời mình.
+
+**P02** Trong đời đi xa, Vân nhờ dì đưa mẹ đi khám, ghi rõ những ngày mình sẽ về thay. Cô bàn giao dự án địa phương, rồi nhận việc mới. Tháng đầu, bản vẽ của cô bị trả lại vì cách kiểm hồ sơ khác chỗ cũ. Cô ở lại hỏi người kiểm thay vì lặng lẽ sửa. Đến tháng thứ sáu, Vân tự kiểm được một bộ hồ sơ lớn. Cũng tháng ấy, dì xin cô về thêm vì có việc riêng; vé xe đã hết loại rẻ.
+
+**P03** Trong đời ở lại, Vân từ chối đề nghị một năm và xin phụ trách việc trao đổi với khách của dự án cũ. Cô tưởng chỉ cần hiểu bản vẽ là đủ, nhưng một buổi họp kết thúc mà mỗi bên nghĩ khác nhau về ngày bàn giao. Vân phải gọi lại từng người, ghi xác nhận và nhận phần chậm thuộc về mình. Cô vẫn đưa mẹ đi khám. Một buổi sáng đợi khám quá lâu, cô nhờ đồng nghiệp đứng cuộc họp thay, rồi tối tự tới giải quyết câu hỏi còn lại.
+
+**P04** Hết năm, Vân ở xa được đề nghị tiếp tục. Cô biết thêm một quy trình mà nhóm cũ chưa dùng, nhưng người thay cô ở dự án địa phương đã có quan hệ với khách. Muốn trở lại, cô không thể xin nguyên chỗ ngồi cũ. Vân gửi mẫu công việc mới cho trưởng nhóm, hỏi có phần nào cần cách kiểm cô vừa học. Cô chưa ký gia hạn trước khi nhận câu trả lời.
+
+**P05** Cũng hết năm, Vân ở lại có thể dẫn cuộc họp khó mà không đẩy hết câu hỏi cho trưởng nhóm. Cô chưa học được quy trình ở văn phòng kia. Khi một khóa đào tạo ngắn mở ra, cô đăng ký, rồi hỏi đồng nghiệp về lịch thay ca. Hai người Vân không gặp nhau và không biết người kia đã được gì. Một người đang tìm cách trở về bằng năng lực mới; người còn lại đang thử đi xa mà không trả lại toàn bộ việc đã xây.
+
+</packet-file>
+
+
+<packet-file path="samples/Q14.md">
+# Q14
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Nhi và Bình đều có hai trăm triệu tiền riêng sau những năm làm nghề. Cả hai sửa hàng chắc tay, được khách cũ giới thiệu. Khi một nhóm khách hỏi khả năng nhận đơn lớn, Nhi thuê chỗ rộng hơn theo hợp đồng một năm. Bình giữ chỗ cũ, nhận lượng vừa sức và thỏa thuận thuê thêm theo từng đợt. Bình biết người khôn phải chừa đường lui. Nhi cũng đọc điều khoản phạt chấm dứt, nhưng những người thích bước dài thường chỉ nhìn tới chỗ mình muốn đến.
+
+**P02** Nhi tính lịch giao và hỏi trước những người có thể làm cùng. Cô chưa có cam kết không hủy của khách, vẫn tin những lời hỏi hàng nhiều tuần đủ để bắt đầu. Bình cũng không có cam kết ấy. Anh bỏ qua một phần đơn vì không đủ chỗ, chịu để khách tìm người khác. Đó là cái giá nhỏ của sự tỉnh táo. Khi hai người gặp nhau, Nhi nói mình đã sẵn sàng. Bình chỉ hỏi nếu khách chậm thì sao; câu hỏi ấy lẽ ra đã đủ để cô hiểu.
+
+**P03** Trong năm giả định đó, nhóm khách cùng hoãn nhu cầu. Nhi trả chi phí đã cam kết và khoản kết thúc thuê; sau khi thu hồi những gì bán lại được, tiền riêng của cô giảm ròng một trăm hai mươi triệu. Bình xoay sang các đơn nhỏ của khách cũ, rồi hết năm tăng ròng tám mươi triệu tiền riêng sau các khoản phải trả. Tiền thuê linh hoạt giúp anh có thời gian xoay xở. Cùng một đợt khó, ai chuẩn bị đúng cuối cùng cũng được trả công.
+
+**P04** Nhi còn tám mươi triệu, Bình có hai trăm tám mươi; không ai còn nợ trong phép tính hư cấu này. Nhi đến tháo bảng tên, giữ lại sổ những khách đã trả lời điện thoại. Bình gọi hỏi có nhận sửa một đơn nhỏ anh không kịp làm không. Cô xin xem yêu cầu trước khi đáp. Anh gửi sang và tiếp tục công việc. Giá như Nhi biết bằng lòng sớm hơn, cô đã không phải học bài học đắt đến vậy. Những con số cuối năm đã nói hộ điều Bình không cần nói.
+
+</packet-file>
+
+
+<packet-file path="samples/Q17.md">
+# Q17
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** 2018. Mai và Lâm thu dọn chiếc bàn cuối cùng ở xưởng cũ. Chủ xưởng nghỉ, để hai người tự chia số dụng cụ được tặng. Mai lấy bộ đục nhỏ; Lâm chọn thước chặn để cắt nhiều thanh bằng nhau. Họ đã cùng sửa một chiếc ghế đến ba lần mới hết cập kênh. Khi ra cửa, Mai hỏi nếu khách còn gọi về đây thì ai nhận. Lâm bảo cứ chuyển cho người nào làm được.
+
+**P02** 2018. Mai nhận sửa đồ gỗ tại nhà khách. Có người muốn giữ một vết xước, có người muốn xóa sạch. Cô bắt đầu ghi yêu cầu lên mặt sau phiếu hẹn, vì lần đầu đã đánh nhẵn cả chỗ khách muốn giữ. Mỗi việc nhỏ kéo dài hơn dự kiến. Mai chưa thuê người phụ; cô sợ phải hứa một điều chính mình chưa biết làm bao lâu. Một buổi tối, cô gọi lại nhận lỗi và hẹn sửa miễn tiền công.
+
+**P03** 2018. Lâm nhận những lô ghế của một cơ sở cho thuê. Anh chia công việc thành đo, tháo và lắp để hai người phụ không phải đợi nhau. Một chiếc ghế làm quá kỹ khiến cả lô trễ. Anh học cách chọn tiêu chuẩn đủ dùng, rồi ghi tiêu chuẩn ấy lên tấm bìa cạnh bàn. Khách hỏi có nhận gấp nữa không. Lâm nhìn lịch và đồng ý, với điều kiện giao từng phần thay vì cùng một ngày.
+
+**P04** 2021. Nhu cầu sửa chữa trong thị trấn giả định giảm. Mai vẫn có nhiều khách nhỏ nhưng phải đi xa hơn cho từng việc. Cô thử xin ảnh và kích thước trước khi nhận lịch; một người khách lớn tuổi không gửi được, cô vẫn đến. Sau chuyến ấy, Mai gom những nhà cùng đường vào một ngày. Cô giữ được việc, nhưng không giữ được mọi lời hẹn. Lần đầu cô giới thiệu khách cho một người thợ khác mà không đòi phần tiền.
+
+**P05** 2021. Cũng trong đợt giảm nhu cầu ấy, cơ sở cho thuê dừng đặt lô của Lâm. Tấm bìa tiêu chuẩn vẫn ở đó, còn hai người phụ phải tìm ca khác. Lâm thử nhận sửa một tủ tại nhà. Anh làm đúng kích thước nhưng khách không thích màu. Anh định nói mình đã làm đúng phiếu, rồi nhìn thấy phần ghi màu để trống. Lần sau anh mang mẫu tới trước, mất thêm một chuyến nhưng không phải tháo cánh tủ trở lại.
+
+**P06** 2024, buổi sáng. Mai đến một nhà có bộ bàn cần sửa cả loạt. Cô biết làm nhưng lịch của cô không còn đủ chỗ. Người khách muốn giữ những vết khắc dưới mặt bàn, một yêu cầu không thể ghi chỉ bằng kích thước. Mai gọi Lâm, hẹn chiều cùng xem. Trong lúc đợi câu trả lời, cô xóa một cuộc hẹn khỏi lịch rồi gọi xin đổi ngày, thay vì nhận hết như lần đầu đi làm riêng.
+
+**P07** 2024, buổi chiều. Lâm mang thước tới; anh đã gom lại một tổ nhỏ nhưng chỉ nhận lượng việc đủ trả công đúng hẹn. Mai chỉ những vết khắc. Anh hỏi giữ tất cả hay chỉ những chỗ còn đọc được. Họ đứng dưới mặt bàn một lúc lâu, rồi chia phần việc: Mai chốt yêu cầu với khách, Lâm thử cách làm một chiếc trước khi nhận cả bộ. Không ai chuyển toàn bộ khách cho ai. Khi ra về, Mai giữ phiếu hẹn; Lâm mang theo một thanh gỗ mẫu.
+
+</packet-file>
+
+
+<packet-file path="samples/Q21.md">
+# Q21
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Yến và Phong cùng dạy ở một lớp học hư cấu. Khi phòng học cũ đóng cửa, trung tâm mới mời cả hai về dạy. Yến quyết định thuê một phòng nhỏ để giữ nhóm học sinh cũ. Phong nhận lời trung tâm. Họ chia lại tài liệu đã cùng làm; mỗi người giữ một bản. Tuần cuối, Yến báo học sinh địa chỉ mới, còn Phong gửi lịch lên lớp cho người phụ trách ở nơi sắp đến.
+
+**P02** Yến giữ học phí cũ trong kỳ đầu. Tiền thuê phòng đến hạn trước ngày thu đủ học phí, nên cô xin chủ phòng chia làm hai lần. Chủ phòng đồng ý một kỳ. Yến sửa lịch nhận học sinh mới để kỳ sau không phải xin tiếp. Buổi học đầu có sáu em, ít hơn danh sách đã đăng ký. Cô vẫn dạy hết bài đã chuẩn bị, rồi ghi lại những phần chưa kịp chữa.
+
+**P03** Phong nhận lớp đông hơn và dùng bộ bài chung của trung tâm. Anh phải nộp kế hoạch trước mỗi tuần. Một buổi, học sinh hỏi cách giải khác, anh để lại cuối giờ rồi gửi câu hỏi cho nhóm chuyên môn. Tuần sau anh được thêm một giờ phụ đạo. Anh chuẩn bị bài cho giờ đó và dần quen với việc xin thay đổi trong lịch có nhiều giáo viên cùng dùng.
+
+**P04** Sau một năm, Yến có nhóm nhỏ ổn định, còn Phong phụ trách thêm một lớp. Họ gặp lại để sửa bộ tài liệu cũ. Yến mang những bài học sinh làm sai; Phong mang bảng phân nhóm câu hỏi. Cả hai nhận ra có hai phần đã dùng quá lâu mà chưa đổi. Họ dành một buổi viết lại, rồi đem thử với lớp của mình.
+
+**P05** Khi được hỏi có mở thêm lớp không, Yến nhận một giáo viên dạy thử hai buổi trước khi trả lời. Phong được mời làm điều phối nhưng xin tiếp tục dạy hết kỳ này rồi mới quyết. Những lựa chọn sau không giống ngày rời phòng học cũ. Yến phải học cách giao lớp; Phong phải cân nhắc thời gian ngoài lớp. Họ hẹn gửi nhau kết quả của bộ bài mới vào cuối tháng, thay vì đợi đến lần gặp sau.
+
+</packet-file>
+
+
+<packet-file path="samples/Q33.md">
+# Q33
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** An và Tú nhận hai đơn giống nhau trong một mô hình hư cấu. Mỗi người dành sáu mươi triệu, giá bán một trăm triệu, vật tư bảy mươi triệu. Cả hai giao ngày thứ ba mươi, khách quyết toán ngày thứ sáu mươi. Chưa tính lương, thuế, phí hoặc chi phí khác. Phần chênh ba mươi triệu vì vậy chưa phải lợi nhuận ròng. Số tiền ban đầu cũng không phải doanh thu: đó là tiền có sẵn để làm đơn.
+
+**P02** An yêu cầu năm mươi triệu ứng trước ngày đầu, trả ngay bảy mươi triệu vật tư. Sáu mươi cộng năm mươi trừ bảy mươi còn bốn mươi triệu. Tú không có khoản ứng ấy, nhưng nhà cung cấp cho trả bốn mươi triệu trước, ba mươi triệu vào ngày giao. Tú còn hai mươi triệu sau lần trả đầu. Điều khoản trả chậm làm giảm tiền cần ngay lúc bắt đầu, nhưng không làm mất khoản ba mươi triệu đến hạn.
+
+**P03** Ngày ba mươi, An giao hàng và vẫn còn bốn mươi triệu trong phạm vi mô hình. Tú phải trả ba mươi từ hai mươi còn lại, thiếu mười. Trước khi nhận đơn, cả hai đã biết quỹ gia đình cho ứng tối đa mười triệu không lãi trong bốn ngày. Tú dùng đủ khoản ấy, trả nhà cung cấp rồi còn số dư bằng không. Cùng giao xong hàng không có nghĩa cùng có tiền để chi; khoản phải thu chưa nằm trong tài khoản.
+
+**P04** Ngày ba mươi tư, khách của Tú trả trước mười triệu như đã hẹn. Tú dùng hết để hoàn quỹ, trở lại không có nợ quỹ và không có tiền dư từ đơn lúc ấy. Ngày sáu mươi, khách trả An năm mươi triệu còn lại, trả Tú chín mươi triệu. Mỗi người có chín mươi triệu cuối kỳ: sáu mươi ban đầu cộng phần chênh ba mươi trước các chi phí chưa tính.
+
+**P05** Hai đơn cho cùng số tiền cuối nhưng có đường đi tiền khác nhau. An đã thương lượng cọc để giữ đệm; Tú thương lượng công nợ vật tư và dùng một khoản ứng ngắn. Nếu quỹ không có hoặc khách trả sau ngày ba mươi tư, kế hoạch Tú phải đổi. Trong câu chuyện này khoản ứng đến đúng hạn, không phải bằng chứng người kinh doanh luôn tìm được tiền bù. Khi chuẩn bị đơn tiếp theo, mỗi người phải đọc cả ngày trả lẫn ngày nhận, chứ không chỉ nhìn một trăm trừ bảy mươi.
+
+</packet-file>
+
+
+<packet-file path="samples/Q39.md">
+# Q39
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Năm 2030 trong một thế giới hư cấu, Thảo và Liên gặp lại bản mục lục sách họ từng sửa cùng nhau. Khi ấy cả hai muốn làm một cuốn sách đi từ bản thảo đến tay người đọc. Thảo theo công việc biên tập từng bản, nhận ít việc để có thể đọc kỹ. Liên vào nhóm xuất bản, học sắp lịch giữa nhiều người. Không ai giữ nguyên công việc đầu tiên suốt những năm sau đó.
+
+**P02** Có lần Thảo nhận bản thảo trễ mà vẫn giữ ngày giao. Cô phải xin thêm thời gian, mất một khách rồi học cách hỏi điều kiện trước khi nhận. Liên từng đẩy một việc chậm sang người khác để cứu lịch chung; người ấy từ chối lần hợp tác tiếp. Liên bắt đầu hỏi ai chịu phần thời gian thiếu, thay vì chỉ hỏi ngày cuối còn giữ được không. Hai người học từ những nghĩa vụ do mình đã nhận.
+
+**P03** Đến cuối năm ấy, Thảo có một trăm tám mươi triệu tiền riêng và không nợ. Liên có ba trăm hai mươi triệu tiền riêng, còn dư nợ tám mươi triệu. Đây là hai số tiền mặt và nợ tại một thời điểm, chưa đủ dữ kiện để tính toàn bộ tài sản hay thu nhập đời người. Công việc khác nhau đã cho họ những người cộng tác và những giới hạn khác nhau.
+
+**P04** Thảo nhận được đề nghị làm mục lục cho một thư viện trong sáu tuần, phải dành chỗ trong lịch. Liên được mời thăng chức với điều kiện chuyển tỉnh. Cô vẫn thích việc tổ chức nhiều người, nhưng muốn tiếp tục nhóm đang làm ở đây. Hai đề nghị không đến để bù lại điều người kia có. Chúng đến vào lúc cả hai đã biết lời nhận việc sẽ chiếm phần nào trong những ngày tiếp theo.
+
+**P05** Khi gặp nhau để trả bản mục lục cũ, Thảo hỏi Liên có chuyển đi không. Liên nói đã gửi thư từ chối thăng chức, muốn làm tiếp với nhóm ở đây. Thảo thôi hỏi bao giờ bàn giao nhà. Cô kể mình vừa xác nhận dự án sáu tuần ở thư viện. Liên hỏi sáu tuần ấy có đủ chỗ trong lịch chưa. Thảo mở lịch cho xem, một khoảng đã được dành thật chứ không nằm giữa những việc hứa sẽ xoay xở.
+
+**P06** Liên trả bản mục lục. Có những dòng ghi chú của cả hai mà giờ cô không nhớ ai viết trước. Cô không hỏi dự án mới trả có hơn việc cũ không; Thảo cũng không hỏi từ chối lần này có tiếc không. Họ hẹn mang bản đã sửa đến thư viện sau sáu tuần, nếu nơi ấy đồng ý. Liên rời bàn để về cuộc họp của nhóm hiện tại. Thảo cất mục lục vào tập giấy dành cho dự án vừa nhận.
+
+</packet-file>
+
+
+<packet-file path="samples/Q42.md">
+# Q42
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** 2018. Mai và Lâm thu dọn chiếc bàn cuối cùng ở xưởng cũ. Chủ xưởng nghỉ, để hai người tự chia số dụng cụ được tặng. Mai lấy bộ đục nhỏ; Lâm chọn thước chặn để cắt nhiều thanh bằng nhau. Họ đã cùng sửa một chiếc ghế đến ba lần mới hết cập kênh. Khi ra cửa, Mai hỏi nếu khách còn gọi về đây thì ai nhận. Lâm bảo cứ chuyển cho người nào làm được.
+
+**P02** 2018. Mai nhận sửa đồ gỗ tại nhà khách. Có người muốn giữ một vết xước, có người muốn xóa sạch. Cô bắt đầu ghi yêu cầu lên mặt sau phiếu hẹn, vì lần đầu đã đánh nhẵn cả chỗ khách muốn giữ. Mỗi việc nhỏ kéo dài hơn dự kiến. Mai chưa thuê người phụ; cô sợ phải hứa một điều chính mình chưa biết làm bao lâu. Một buổi tối, cô gọi lại nhận lỗi và hẹn sửa miễn tiền công.
+
+**P03** 2021. Nhu cầu sửa chữa trong thị trấn giả định giảm. Mai vẫn có nhiều khách nhỏ nhưng phải đi xa hơn cho từng việc. Cô thử xin ảnh và kích thước trước khi nhận lịch; một người khách lớn tuổi không gửi được, cô vẫn đến. Sau chuyến ấy, Mai gom những nhà cùng đường vào một ngày. Cô giữ được việc, nhưng không giữ được mọi lời hẹn. Lần đầu cô giới thiệu khách cho một người thợ khác mà không đòi phần tiền.
+
+**P04** 2024, buổi sáng. Mai đến một nhà có bộ bàn cần sửa cả loạt. Cô biết làm nhưng lịch của cô không còn đủ chỗ. Người khách muốn giữ những vết khắc dưới mặt bàn, một yêu cầu không thể ghi chỉ bằng kích thước. Mai gọi Lâm, hẹn chiều cùng xem. Trong lúc đợi câu trả lời, cô xóa một cuộc hẹn khỏi lịch rồi gọi xin đổi ngày, thay vì nhận hết như lần đầu đi làm riêng.
+
+**P05** 2018. Lâm nhận những lô ghế của một cơ sở cho thuê. Anh chia công việc thành đo, tháo và lắp để hai người phụ không phải đợi nhau. Một chiếc ghế làm quá kỹ khiến cả lô trễ. Anh học cách chọn tiêu chuẩn đủ dùng, rồi ghi tiêu chuẩn ấy lên tấm bìa cạnh bàn. Khách hỏi có nhận gấp nữa không. Lâm nhìn lịch và đồng ý, với điều kiện giao từng phần thay vì cùng một ngày.
+
+**P06** 2021. Cũng trong đợt giảm nhu cầu ấy, cơ sở cho thuê dừng đặt lô của Lâm. Tấm bìa tiêu chuẩn vẫn ở đó, còn hai người phụ phải tìm ca khác. Lâm thử nhận sửa một tủ tại nhà. Anh làm đúng kích thước nhưng khách không thích màu. Anh định nói mình đã làm đúng phiếu, rồi nhìn thấy phần ghi màu để trống. Lần sau anh mang mẫu tới trước, mất thêm một chuyến nhưng không phải tháo cánh tủ trở lại.
+
+**P07** 2024, buổi chiều. Lâm mang thước tới; anh đã gom lại một tổ nhỏ nhưng chỉ nhận lượng việc đủ trả công đúng hẹn. Mai chỉ những vết khắc. Anh hỏi giữ tất cả hay chỉ những chỗ còn đọc được. Họ đứng dưới mặt bàn một lúc lâu, rồi chia phần việc: Mai chốt yêu cầu với khách, Lâm thử cách làm một chiếc trước khi nhận cả bộ. Không ai chuyển toàn bộ khách cho ai. Khi ra về, Mai giữ phiếu hẹn; Lâm mang theo một thanh gỗ mẫu.
+
+</packet-file>
+
+
+<packet-file path="samples/Q55.md">
+# Q55
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Vân và Diệp cùng làm thiết kế kỹ thuật, mỗi người nhận một đề nghị đi văn phòng tỉnh khác trong một năm. Cả hai có tiền dự phòng ba tháng. Vân đang theo dự án địa phương và muốn học cách kiểm hồ sơ lớn. Diệp cũng muốn học nhưng đã nhận lời đưa mẹ mình đi khám mỗi tháng; mẹ Vân ở gần nhà dì. Hai người cùng tuổi, không có cùng gia đình. Họ trải lịch ra trên bàn, rồi phát hiện những ngày có thể vắng nhà của mình rất khác.
+
+**P02** Vân nhận lời đi, nhờ dì đưa mẹ khám và hẹn những ngày sẽ về thay. Diệp nhận phần trao đổi với khách ở dự án địa phương, kể cả những câu Vân chưa trả lời xong. Tháng đầu, Vân bị trả hồ sơ vì quy trình khác; cô ở lại hỏi người kiểm. Diệp gửi một câu hỏi của khách tới, Vân mở điện thoại giữa lúc đang học cách sửa. Cô hẹn tối, không hứa trả lời ngay như khi còn ngồi cạnh nhau.
+
+**P03** Ở lại, Diệp tưởng hiểu bản vẽ là đủ dẫn cuộc họp. Sau buổi đầu, mỗi bên nghĩ một ngày giao khác nhau. Cô gọi xác nhận lại và nhận phần chậm thuộc về mình. Một sáng đợi mẹ khám quá lâu, cô nhờ đồng nghiệp họp thay. Vân gọi đúng lúc ấy, báo đã tự kiểm được bộ hồ sơ lớn. Diệp nói chúc mừng, rồi xin gửi lại câu hỏi hôm trước. Hai người im một lát trước khi bắt đầu nói về việc.
+
+**P04** Hết năm, Vân có đề nghị gia hạn nhưng muốn về. Diệp đã có quan hệ với khách, không thể trả lại vai trò cũ như trả một chiếc ghế mượn. Cô bảo Vân gửi mẫu cách kiểm mới; dự án tiếp theo có thể cần nó. Vân nghe hết rồi hỏi phần nào do mình phụ trách nếu về. Lần đầu họ nói rõ trách nhiệm trước khi nói sẽ giúp nhau.
+
+**P05** Diệp đăng ký một khóa đào tạo ngắn ở văn phòng kia. Cô hỏi Vân có thể đứng một cuộc họp trong thời gian mình vắng không. Vân chưa ký gia hạn, cũng chưa nhận lời thay bạn ngay; cô cần biết ngày. Hai người đặt lịch cạnh nhau như đầu năm, nhưng lần này mỗi người có một việc người kia chưa làm được. Chuyện đi hay ở không khép lại. Điều đã đổi là họ không còn coi sự sẵn lòng của bạn như một khoảng trống có thể điền vào lịch mình.
+
+</packet-file>
+
+
+<packet-file path="samples/Q58.md">
+# Q58
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Năm 2030 trong một thế giới hư cấu, Thảo và Liên gặp lại bản mục lục sách họ từng sửa cùng nhau. Khi ấy cả hai muốn làm một cuốn sách đi từ bản thảo đến tay người đọc. Thảo theo công việc biên tập từng bản, nhận ít việc để có thể đọc kỹ. Liên vào nhóm xuất bản, học sắp lịch giữa nhiều người. Không ai giữ nguyên công việc đầu tiên suốt những năm sau đó.
+
+**P02** Có lần Thảo nhận bản thảo trễ mà vẫn giữ ngày giao. Cô phải xin thêm thời gian, mất một khách rồi học cách hỏi điều kiện trước khi nhận. Liên từng đẩy một việc chậm sang người khác để cứu lịch chung; người ấy từ chối lần hợp tác tiếp. Liên bắt đầu hỏi ai chịu phần thời gian thiếu, thay vì chỉ hỏi ngày cuối còn giữ được không. Hai người học từ những nghĩa vụ do mình đã nhận.
+
+**P03** Đến cuối năm ấy, Thảo có một trăm tám mươi triệu tiền riêng và không nợ. Liên có ba trăm hai mươi triệu tiền riêng, còn dư nợ tám mươi triệu. Đây là hai số tiền mặt và nợ tại một thời điểm, chưa đủ dữ kiện để tính toàn bộ tài sản hay thu nhập đời người. Công việc khác nhau đã cho họ những người cộng tác và những giới hạn khác nhau.
+
+**P04** Thảo nhận được đề nghị làm mục lục cho một thư viện trong sáu tuần, phải dành chỗ trong lịch. Liên được mời thăng chức với điều kiện chuyển tỉnh. Cô vẫn thích việc tổ chức nhiều người, nhưng muốn tiếp tục nhóm đang làm ở đây. Hai đề nghị không đến để bù lại điều người kia có. Chúng đến vào lúc cả hai đã biết lời nhận việc sẽ chiếm phần nào trong những ngày tiếp theo.
+
+**P05** Thảo mở lịch, chuyển hai cuộc hẹn đang chờ xác nhận sang ngày khác rồi gọi xin từng người đồng ý. Có một việc cô phải từ chối. Khi khoảng sáu tuần thật sự có chỗ, cô gửi thư nhận dự án thư viện. Cô không đánh dấu mình đã bắt đầu một đời khác; cô ghi ngày phải tới lấy danh sách sách.
+
+**P06** Liên viết lại thư trả lời cho ngắn hơn. Cô cảm ơn đề nghị thăng chức, từ chối điều kiện chuyển tỉnh và xác nhận tiếp tục ở vị trí hiện tại. Sau khi gửi, cô mở lịch cuộc họp của nhóm, thêm tên người cần được hỏi trước khi chốt hạn giao. Hai thư đã đi. Chưa có cuốn sách mới nào được làm xong, chưa có khoản tiền mới nào về, nhưng những người chờ câu trả lời đã có thể sắp công việc của họ quanh hai quyết định ấy.
+
+</packet-file>
+
+
+<packet-file path="samples/Q61.md">
+# Q61
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Tú gạch số một trăm trên phiếu nhận đơn, viết bên cạnh: ngày sáu mươi. An đang đọc phiếu của mình ở bàn kế bên. Hai đơn trong ví dụ hư cấu cùng giá một trăm triệu, vật tư bảy mươi, giao ngày ba mươi; mỗi người có sáu mươi triệu dành cho đơn. Họ chưa tính lương, thuế, phí hay chi phí khác. Tú bảo phần chênh ba mươi nhìn được. An hỏi tiền ấy có dùng trả vật tư trước ngày giao không.
+
+**P02** An gọi khách, yêu cầu ứng năm mươi triệu ngày đầu. Khách đồng ý. Anh trả bảy mươi triệu vật tư và ghi bốn mươi còn lại. Tú gọi nhà cung cấp, được trả bốn mươi trước, ba mươi ngày giao. Anh ghi hai mươi còn lại rồi dừng bút ở dòng đến hạn. Khách của Tú chỉ đồng ý ứng mười triệu vào ngày ba mươi tư. Anh vẽ một đường nối hai ngày, thấy khoảng trống bốn ngày.
+
+**P03** Trước khi nhận đơn, cả hai đã hỏi và được quỹ gia đình xác nhận có thể ứng tối đa mười triệu không lãi trong bốn ngày. Tú gọi lại chốt ngày ba mươi tới ba mươi tư, rồi mới ký nhận. Anh không xóa dòng phải trả ba mươi triệu. Anh thêm dòng ứng mười ở bên cạnh. An không dùng quỹ, nhưng cũng giữ tờ ghi điều kiện. Hai người bắt đầu làm, mỗi người với một cách bảo đảm tiền cho phần vật tư của mình.
+
+**P04** Ngày giao, An vẫn có bốn mươi triệu trong phạm vi phép tính. Tú lấy hai mươi còn lại cộng mười ứng, trả đủ ba mươi cho nhà cung cấp. Số dư của anh về không, nợ quỹ mười. Ngày ba mươi tư, nhận mười từ khách, anh hoàn quỹ ngay. Người giữ quỹ xác nhận đã nhận. Tú đặt phiếu xác nhận dưới tờ giao hàng; hàng đã giao bốn ngày trước, nhưng đến hôm nay một nghĩa vụ mới khép lại.
+
+**P05** Ngày sáu mươi, An nhận thêm năm mươi, Tú nhận chín mươi. Cả hai có chín mươi cuối kỳ, trong đó sáu mươi là tiền ban đầu, ba mươi là chênh trước những chi phí chưa tính. Tú không khoanh số một trăm nữa. Anh giữ dòng ngày ba mươi tư ở đầu trang khi mở phiếu cho việc mới. Nếu lần sau khách không nhận ngày ấy, anh sẽ phải đổi điều khoản hoặc không nhận đơn. An nhìn phần cọc đã thỏa thuận, cũng chưa viết chữ lãi vào cuối phiếu.
+
+</packet-file>
+
+
+<packet-file path="samples/Q63.md">
+# Q63
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** 2024, buổi chiều. Lâm mang thước tới; anh đã gom lại một tổ nhỏ nhưng chỉ nhận lượng việc đủ trả công đúng hẹn. Mai chỉ những vết khắc. Anh hỏi giữ tất cả hay chỉ những chỗ còn đọc được. Họ đứng dưới mặt bàn một lúc lâu, rồi chia phần việc: Mai chốt yêu cầu với khách, Lâm thử cách làm một chiếc trước khi nhận cả bộ. Không ai chuyển toàn bộ khách cho ai. Khi ra về, Mai giữ phiếu hẹn; Lâm mang theo một thanh gỗ mẫu.
+
+**P02** 2018. Mai và Lâm thu dọn chiếc bàn cuối cùng ở xưởng cũ. Chủ xưởng nghỉ, để hai người tự chia số dụng cụ được tặng. Mai lấy bộ đục nhỏ; Lâm chọn thước chặn để cắt nhiều thanh bằng nhau. Họ đã cùng sửa một chiếc ghế đến ba lần mới hết cập kênh. Khi ra cửa, Mai hỏi nếu khách còn gọi về đây thì ai nhận. Lâm bảo cứ chuyển cho người nào làm được.
+
+**P03** 2018. Mai nhận sửa đồ gỗ tại nhà khách. Có người muốn giữ một vết xước, có người muốn xóa sạch. Cô bắt đầu ghi yêu cầu lên mặt sau phiếu hẹn, vì lần đầu đã đánh nhẵn cả chỗ khách muốn giữ. Mỗi việc nhỏ kéo dài hơn dự kiến. Mai chưa thuê người phụ; cô sợ phải hứa một điều chính mình chưa biết làm bao lâu. Một buổi tối, cô gọi lại nhận lỗi và hẹn sửa miễn tiền công.
+
+**P04** 2018. Lâm nhận những lô ghế của một cơ sở cho thuê. Anh chia công việc thành đo, tháo và lắp để hai người phụ không phải đợi nhau. Một chiếc ghế làm quá kỹ khiến cả lô trễ. Anh học cách chọn tiêu chuẩn đủ dùng, rồi ghi tiêu chuẩn ấy lên tấm bìa cạnh bàn. Khách hỏi có nhận gấp nữa không. Lâm nhìn lịch và đồng ý, với điều kiện giao từng phần thay vì cùng một ngày.
+
+**P05** 2021. Nhu cầu sửa chữa trong thị trấn giả định giảm. Mai vẫn có nhiều khách nhỏ nhưng phải đi xa hơn cho từng việc. Cô thử xin ảnh và kích thước trước khi nhận lịch; một người khách lớn tuổi không gửi được, cô vẫn đến. Sau chuyến ấy, Mai gom những nhà cùng đường vào một ngày. Cô giữ được việc, nhưng không giữ được mọi lời hẹn. Lần đầu cô giới thiệu khách cho một người thợ khác mà không đòi phần tiền.
+
+**P06** 2021. Cũng trong đợt giảm nhu cầu ấy, cơ sở cho thuê dừng đặt lô của Lâm. Tấm bìa tiêu chuẩn vẫn ở đó, còn hai người phụ phải tìm ca khác. Lâm thử nhận sửa một tủ tại nhà. Anh làm đúng kích thước nhưng khách không thích màu. Anh định nói mình đã làm đúng phiếu, rồi nhìn thấy phần ghi màu để trống. Lần sau anh mang mẫu tới trước, mất thêm một chuyến nhưng không phải tháo cánh tủ trở lại.
+
+**P07** 2024, buổi sáng. Mai đến một nhà có bộ bàn cần sửa cả loạt. Cô biết làm nhưng lịch của cô không còn đủ chỗ. Người khách muốn giữ những vết khắc dưới mặt bàn, một yêu cầu không thể ghi chỉ bằng kích thước. Mai gọi Lâm, hẹn chiều cùng xem. Trong lúc đợi câu trả lời, cô xóa một cuộc hẹn khỏi lịch rồi gọi xin đổi ngày, thay vì nhận hết như lần đầu đi làm riêng.
+
+</packet-file>
+
+
+<packet-file path="samples/Q70.md">
+# Q70
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Yến và Phong cùng dạy ở một lớp học hư cấu. Khi phòng cũ đóng cửa, trung tâm mới mời cả hai. Yến hỏi ai sẽ nhận nhóm còn đọc chậm. Phong hỏi giáo viên có được sửa bộ bài chung không. Người phụ trách nói sẽ chia học sinh lại, và có giờ góp ý tài liệu. Yến thuê phòng nhỏ giữ nhóm cũ; Phong nhận lời trung tâm. Khi chia tài liệu, Yến giữ cả những tờ có nét bút trẻ con. Phong xin bản có thể sửa được.
+
+**P02** Yến giữ học phí cũ kỳ đầu. Tiền thuê đến trước ngày thu đủ, cô xin chủ phòng chia hai lần và chỉ được đồng ý một kỳ. Buổi đầu có sáu em. Yến bỏ nửa bài đã chuẩn bị khi thấy một em vẫn đọc bằng cách đoán. Tối đó cô đổi lịch thu cho kỳ sau, rồi gạch tên mình khỏi ô “người quản lý” trên mẫu đăng ký, viết lại “giáo viên”. Cô chưa biết ai sẽ làm những phần ngoài chữ ấy.
+
+**P03** Phong nhận lớp đông và phải nộp kế hoạch tuần. Anh đem bộ bài tự sửa vào nhưng bị yêu cầu dùng bản chung trước. Khi học sinh hỏi cách khác, anh ghi lại từng bước các em thử, thay vì chỉ xin quyền dạy theo ý mình. Anh mang những bước ấy đến giờ góp ý. Tuần sau có thêm một giờ phụ đạo. Anh vui vì thay được bài, rồi nhận ra mình phải ở lại để dạy chính giờ vừa xin.
+
+**P04** Sau một năm, Yến có nhóm nhỏ ổn định; Phong phụ trách thêm một lớp. Họ gặp để sửa tài liệu cũ. Yến đưa bài sai, che tên học sinh trước khi trao. Phong gom lỗi thành nhóm, rồi hỏi có thể thử bài mới với bao nhiêu em. Yến nói phải hỏi phụ huynh trước. Anh gật đầu, xóa ngày thử đã tự ghi. Họ sửa hai phần đã dùng quá lâu, mỗi người nhìn ra một thứ người kia suýt bỏ qua.
+
+**P05** Có người hỏi Yến mở thêm lớp. Cô nhận một giáo viên thử hai buổi, ngồi ngoài cửa đủ xa để không trả lời hộ. Phong được mời điều phối, xin dạy hết kỳ rồi mới quyết. Anh mở lịch, khoanh những giờ mình vẫn muốn đứng lớp. Cuối tháng họ hẹn gửi kết quả bộ bài mới. Yến muốn biết người khác có dùng được mà không cần cô đứng cạnh. Phong muốn biết bài có còn tốt khi không phải chính mình dạy. Hai câu hỏi trước kia họ chưa từng cần hỏi.
+
+</packet-file>
+
+
+<packet-file path="samples/Q82.md">
+# Q82
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Năm 2030 trong một thế giới hư cấu, Thảo và Liên gặp lại bản mục lục sách họ từng sửa cùng nhau. Khi ấy cả hai muốn làm một cuốn sách đi từ bản thảo đến tay người đọc. Thảo theo công việc biên tập từng bản, nhận ít việc để có thể đọc kỹ. Liên vào nhóm xuất bản, học sắp lịch giữa nhiều người. Không ai giữ nguyên công việc đầu tiên suốt những năm sau đó.
+
+**P02** Có lần Thảo nhận bản thảo trễ mà vẫn giữ ngày giao. Cô phải xin thêm thời gian, mất một khách rồi học cách hỏi điều kiện trước khi nhận. Liên từng đẩy một việc chậm sang người khác để cứu lịch chung; người ấy từ chối lần hợp tác tiếp. Liên bắt đầu hỏi ai chịu phần thời gian thiếu, thay vì chỉ hỏi ngày cuối còn giữ được không. Hai người học từ những nghĩa vụ do mình đã nhận.
+
+**P03** Đến cuối năm ấy, Thảo có một trăm tám mươi triệu tiền riêng và không nợ. Liên có ba trăm hai mươi triệu tiền riêng, còn dư nợ tám mươi triệu. Đây là hai số tiền mặt và nợ tại một thời điểm, chưa đủ dữ kiện để tính toàn bộ tài sản hay thu nhập đời người. Công việc khác nhau đã cho họ những người cộng tác và những giới hạn khác nhau.
+
+**P04** Thảo nhận được đề nghị làm mục lục cho một thư viện trong sáu tuần, phải dành chỗ trong lịch. Liên được mời thăng chức với điều kiện chuyển tỉnh. Cô vẫn thích việc tổ chức nhiều người, nhưng muốn tiếp tục nhóm đang làm ở đây. Hai đề nghị không đến để bù lại điều người kia có. Chúng đến vào lúc cả hai đã biết lời nhận việc sẽ chiếm phần nào trong những ngày tiếp theo.
+
+**P05** Thảo xác nhận nhận dự án thư viện sáu tuần. Liên gửi thư từ chối thăng chức phải chuyển tỉnh, tiếp tục với nhóm hiện tại. Sau đó Thảo mở bản mục lục cũ. Cô từng gạch dưới dòng tên mình ở cuối vì lần đầu thấy nó trong một việc đã hoàn thành. Lần này cô đặt một tờ trắng phía sau, ghi ngày tới thư viện và những câu cần hỏi người giữ sách.
+
+**P06** Liên cũng giữ một bản mục lục ấy. Ở lề có dấu hỏi cô viết cạnh một tên sách bị thiếu; ngày đó cô đã hỏi Thảo thay vì tự điền cho kịp. Cô đọc lại, rồi ghi tên người phụ trách từng phần cho cuộc họp ngày mai. Cùng một trang giấy cũ, Thảo chuẩn bị đọc từng tên sách, Liên chuẩn bị hỏi từng người. Cả hai khép bản cũ khi phần việc đã chọn bắt đầu cần tới bàn tay của mình.
+
+</packet-file>
+
+
+<packet-file path="samples/Q89.md">
+# Q89
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Nhi và Bình đều có hai trăm triệu tiền riêng, cùng sửa hàng chắc tay và có khách giới thiệu. Một nhóm khách hỏi khả năng nhận đơn lớn. Nhi thuê chỗ rộng theo hợp đồng một năm; Bình giữ chỗ cũ, thỏa thuận thuê thêm từng đợt. Nhi đọc điều khoản phạt chấm dứt, tính lịch giao và hỏi những người có thể làm cùng. Cô muốn có chỗ nhận lượng việc trước đây phải từ chối. Bình muốn giữ quyền giảm việc khi cần, dù vì thế bỏ qua một phần đơn.
+
+**P02** Cả hai chưa có cam kết không hủy của nhóm khách. Nhi xem những tuần hỏi hàng liên tiếp là tín hiệu đủ để bắt đầu; đó là phần cô chấp nhận đặt tiền vào. Bình hỏi nếu khách chậm thì sao. Nhi chỉ khoản dự phòng, nói có thể chịu một đợt. Anh không biết khách sẽ hoãn, cô cũng không. Bình để khách tìm người khác cho phần vượt sức mình. Quyền rút lui của anh có một giá cụ thể, dù lúc đó chưa ai biết giá ấy rẻ hay đắt.
+
+**P03** Trong năm giả định đó, nhóm khách hoãn nhu cầu. Nhi mất tiền ở chi phí đã cam kết và khoản kết thúc thuê; sau thu hồi đồ bán lại, tiền riêng giảm ròng một trăm hai mươi triệu. Khoản đệm chỉ chịu được ít thời gian hơn cô đã tính. Bình chuyển sang đơn nhỏ của khách cũ, tăng ròng tám mươi triệu sau các khoản phải trả. Hợp đồng linh hoạt giúp anh giảm chi; mạng khách còn nhu cầu giúp anh có việc. Anh vẫn phải gọi, báo giá và sửa đúng hẹn để giữ họ.
+
+**P04** Nhi còn tám mươi triệu, Bình có hai trăm tám mươi; cả hai không còn nợ trong phép tính này. Nhi tháo bảng tên, giữ sổ khách đã trả lời điện thoại. Bình hỏi cô nhận một đơn nhỏ anh không kịp làm không. Cô xin xem yêu cầu rồi mới đáp, không nhận chỉ để khỏi thấy chỗ làm trống. Đơn ấy không bù lại một trăm hai mươi triệu. Bình gửi yêu cầu, rồi quay về sửa hàng của mình. Một hợp đồng đã mất; việc quyết định nhận gì tiếp theo vẫn thuộc về mỗi người.
+
+</packet-file>
+
+
+<packet-file path="samples/Q94.md">
+# Q94
+
+SIMULATION — nhân vật, sự kiện và số liệu hư cấu.
+
+**P01** Ngày đầu, An trả bảy mươi triệu vật tư mà vẫn còn bốn mươi. Ở bàn bên kia, Tú trả bốn mươi và còn hai mươi. Trong ví dụ hư cấu này, mỗi người bắt đầu với sáu mươi triệu, nhận đơn giá một trăm, vật tư bảy mươi; cùng giao ngày ba mươi và quyết toán ngày sáu mươi. An đã nhận cọc năm mươi. Tú được nhà cung cấp cho nợ ba mươi tới ngày giao. Chưa tính lương, thuế, phí và chi phí khác.
+
+**P02** Tú nhìn số dư thấp hơn nhưng không cho rằng mình đã mất nhiều hơn. Anh còn ba mươi phải trả, còn một trăm chưa thu. Khách chỉ đồng ý ứng mười vào ngày ba mươi tư. Trước nhận đơn, An và Tú đều biết quỹ gia đình cho ứng tối đa mười không lãi bốn ngày. Tú chốt dùng đúng khoảng từ ngày ba mươi tới ba mươi tư. An không cần khoản ấy; anh đã chọn yêu cầu khách cọc từ đầu.
+
+**P03** Ngày ba mươi, hai người cùng giao xong. An cất phiếu giao, số dư trong mô hình vẫn bốn mươi. Tú còn phải ghé nhà cung cấp. Hai mươi của mình cộng mười ứng vừa đủ ba mươi đến hạn. Anh rời đó với số dư không và khoản nợ quỹ mười. Nếu chỉ nhìn hai tờ giao hàng đã ký, không ai biết một người còn khoảng đệm còn người kia đang đợi đúng một ngày thu.
+
+**P04** Ngày ba mươi tư, khách chuyển mười triệu cho Tú. Anh chuyển tiếp trả quỹ, không dùng số vừa về để đặt thêm vật tư. An chưa nhận thêm tiền nào, nhưng bốn mươi vẫn còn đó. Một người vừa đóng nghĩa vụ bốn ngày; người kia chưa phải mở nghĩa vụ ấy. Hai người đều còn tiền khách chưa trả, và đều chưa thể gọi toàn bộ giá đơn là tiền mình đã kiếm được.
+
+**P05** Ngày sáu mươi, An nhận năm mươi còn lại, Tú nhận chín mươi. Số dư mỗi người cùng chín mươi: sáu mươi có từ đầu, thêm ba mươi trước các chi phí đã loại khỏi mô hình. Tú xếp lịch thu cạnh lịch trả khi đọc đơn tiếp theo. An kiểm điều khoản cọc lần nữa. Kết quả bằng nhau không khiến bốn ngày kia biến mất, cũng không chứng minh ai giỏi hơn. Nếu ngày nhận đổi, lời đồng ý nhận việc của họ có thể phải đổi trước khi chiếc phiếu giao hàng tiếp theo được viết.
+
+</packet-file>

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Saigon",
+  "actor": "coordinator/author; scoped recheck, not independent review",
+  "mechanical_status": "PASS",
+  "checks": [
+    {
+      "id": "Q06-r1",
+      "status": "PASS",
+      "source_sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d",
+      "revision_sha256": "c57d3766e39c4c0e964185171883c9af52ddaf5dd893951647eeec250543e869",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "unchanged_paragraphs": [
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "title_only_other_change": true,
+      "P03_after_temporal_prefix_byte_identical": true
+    },
+    {
+      "id": "Q39-r1",
+      "status": "PASS",
+      "source_sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42",
+      "revision_sha256": "fb3f0d613d5efef97964967c3d687a4650cf0ab7189e8e3580b8dd3446c23d3e",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "unchanged_paragraphs": [
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "title_only_other_change": true,
+      "P03_after_temporal_prefix_byte_identical": true
+    },
+    {
+      "id": "Q58-r1",
+      "status": "PASS",
+      "source_sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43",
+      "revision_sha256": "a596ff9d8b910bc91a6d8254cc4a1225aa501d8c218473460e42aa8d196c28e9",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "unchanged_paragraphs": [
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "title_only_other_change": true,
+      "P03_after_temporal_prefix_byte_identical": true
+    },
+    {
+      "id": "Q82-r1",
+      "status": "PASS",
+      "source_sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9",
+      "revision_sha256": "f4e07fa0eeb5e5a06658e86bad21b0e2be65816ad521b413a2cd93621fd955f1",
+      "changed_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "unchanged_paragraphs": [
+        "P02",
+        "P04",
+        "P05",
+        "P06"
+      ],
+      "title_only_other_change": true,
+      "P03_after_temporal_prefix_byte_identical": true
+    }
+  ],
+  "common_P01_P04_identical": true,
+  "author_readback": {
+    "status": "COMPLETE",
+    "scope": "P01/P03 and all four endings read; earlier collaboration now before 2030, cash/debt snapshot explicitly year-end 2030; decisions and financial meaning retained",
+    "oracle": "F02 raw reviewer verification request plus frozen source paragraphs",
+    "limits": "No audience comprehension measurement, independent re-review or G4; original hashes retain their original findings"
+  },
+  "not_run": [
+    "Independent re-review of derivatives",
+    "Whole-script readiness",
+    "Human acceptance"
+  ]
+}

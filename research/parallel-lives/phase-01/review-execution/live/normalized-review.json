@@ -1,0 +1,155 @@
+{
+  "normalized_by": "coordinator",
+  "raw_report_sha256": "cfbebf6dc2134986ed06f6a4d039cb3d8c70a45d1845d1024e5c427a129a9d9c",
+  "execution_id": "01a23f68-1498-7743-9aee-b3d8c1f44d8b",
+  "actor_id": "pl-cli-review-20261204-01",
+  "status": "COMPLETE",
+  "not_text_pass": true,
+  "full_read": true,
+  "read_scope": [
+    {
+      "id": "Q06",
+      "range": "P01-P06",
+      "version": 1,
+      "sha256": "ebaabf623cdd1d0070849164381afa0911f2e72e5a369293158f14b99e5af25d"
+    },
+    {
+      "id": "Q08",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "cccf1adb977aca7c09490d75c596048b57c1c23725d52c21ab25a573e4c2d989"
+    },
+    {
+      "id": "Q14",
+      "range": "P01-P04",
+      "version": 1,
+      "sha256": "13a21b36b974a6b5031ea32fe3bd85af4b32fea5b747ca7d089ae4474387bfbe"
+    },
+    {
+      "id": "Q17",
+      "range": "P01-P07",
+      "version": 1,
+      "sha256": "65f2ee17f84c6ebcc8c19e8ec7f31199a07a902f30417e66fcdb7a352a01af54"
+    },
+    {
+      "id": "Q21",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "f3de24a3447d4b26a873310bdf61c70dca8b7ba25e46743ce0ccde24eeb9d8ea"
+    },
+    {
+      "id": "Q33",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "2d7a8f5f3068e2b2774a427dab69d5b5cc12c8fe35855efd66228912873971b5"
+    },
+    {
+      "id": "Q39",
+      "range": "P01-P06",
+      "version": 1,
+      "sha256": "7259f345d03581f44f348317e0cedca97cb6e238167fc7d14b86e3802f346d42"
+    },
+    {
+      "id": "Q42",
+      "range": "P01-P07",
+      "version": 1,
+      "sha256": "e71f96e40de19bd468379416a0f3366778c1610779257927889a262cdb3c0ae7"
+    },
+    {
+      "id": "Q55",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "46f8fad7518700a01c654ec88dff586de015aaf76be61eb4800aab1db745944c"
+    },
+    {
+      "id": "Q58",
+      "range": "P01-P06",
+      "version": 1,
+      "sha256": "33ed2736ced90a2b327b8e460480a3f368257ccecc9bf245f851320a243ceb43"
+    },
+    {
+      "id": "Q61",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "0f5f31db3d5584fa67993ba46fa2e4f7614922f6c4c88298280ed1c49914ffad"
+    },
+    {
+      "id": "Q63",
+      "range": "P01-P07",
+      "version": 1,
+      "sha256": "8cc7210bafae49206cc7dffe7cabbe7774cb84d09c77d13e1030e26096779dcb"
+    },
+    {
+      "id": "Q70",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "5c0d9b5e594855df5d1f62c95b84713ee50b61453bfca8864e9ab905a93158b2"
+    },
+    {
+      "id": "Q82",
+      "range": "P01-P06",
+      "version": 1,
+      "sha256": "63e4d809f0c060eea683b06586069f88d71a2bfac1414687eb2a8af544b32fa9"
+    },
+    {
+      "id": "Q89",
+      "range": "P01-P04",
+      "version": 1,
+      "sha256": "856d34374821bfc0347fd51a63d14f0f91e48dc4100a1e132a25468b499b1290"
+    },
+    {
+      "id": "Q94",
+      "range": "P01-P05",
+      "version": 1,
+      "sha256": "d505f05f49788db352afed337d378dac4cc88da5eaf0e03fafe9bb4aa81273b3"
+    }
+  ],
+  "strengths": [
+    "Occupational mistakes alter later choices in G1",
+    "Ontology and reciprocal obligations differ coherently in G2",
+    "Agency exists in both concise and detailed G3 variants",
+    "Q89 preserves unequal results without moral ranking",
+    "G5 distinguishes endpoint cash from temporary debt exposure",
+    "G6 endings may serve different functions without forced ranking"
+  ],
+  "findings": [
+    {
+      "id": "PL01-REVIEW-16-F01",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "Q14"
+      ],
+      "locator": "Q14/P01-P04; frozen hash in raw report",
+      "summary": "Narrator uses financial outcome to certify personal worth; contradicts fair comparative brief.",
+      "disposition": "acknowledged"
+    },
+    {
+      "id": "PL01-REVIEW-16-F02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "Q06",
+        "Q39",
+        "Q58",
+        "Q82"
+      ],
+      "locator": "P01/P03 in each frozen sample; hashes in raw report",
+      "summary": "Temporal reference between retrospective opening and year-end balance is ambiguous, not confirmed chronology error.",
+      "disposition": "acknowledged"
+    }
+  ],
+  "suggestions": {
+    "S01": "OPTIONAL Q33 earlier disclosure of day34 repayment",
+    "S02": "OPTIONAL Q06 reduce repeated cash explanation if career choice is primary",
+    "S03": "OPTIONAL Q21 specific motives if needed; preserve concise variant"
+  },
+  "limits": [
+    "No market verification, audience data, timing or full-script validation",
+    "Reviewer could not independently rehash local files; coordinator reconciled exact inline packet",
+    "Single AI reviewer; no inter-rater reliability"
+  ],
+  "scope_note": "Micro-sample task completion only; no G3/G4/G5 assessment granted"
+}

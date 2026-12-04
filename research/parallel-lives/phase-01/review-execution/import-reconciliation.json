@@ -1,0 +1,8 @@
+{
+  "action": "finding with origins from raw-review without G3 record",
+  "outcome": "REJECTED finding origin mismatch",
+  "state_changed_by_rejected_action": false,
+  "decision": "Keep two findings in normalized review/disposition; do not create whole-script G3 to import micro-review findings",
+  "review_attempts": 1,
+  "reservation_unchanged": 450
+}

@@ -1,0 +1,41 @@
+{
+  "topic": {
+    "value": "Review 16 frozen Parallel Lives micro narratives",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Parallel Lives — experimental research",
+    "origin": "user"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": null,
+    "origin": "decision-needed"
+  },
+  "period": {
+    "value": null,
+    "origin": "decision-needed"
+  },
+  "perspective": {
+    "value": "brief-defined",
+    "origin": "default"
+  },
+  "genre": "parallel-lives",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [],
+  "questions": [
+    "Chốt địa phương/thời kỳ trước factual legal claims"
+  ],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "minimum_source_origins": 8
+}
