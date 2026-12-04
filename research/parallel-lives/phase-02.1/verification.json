@@ -1,0 +1,185 @@
+{
+  "created_utc": "2026-12-04T07:04:42.116225+00:00",
+  "baseline": "581edfaed26214dafe05d6d80cf9a5b436b8102a",
+  "checked_head": "d14fd166bf99fc0e9134e2e6d81a290952525dcb",
+  "checks": [
+    {
+      "check": "baseline_preservation",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "tracked_files": 1138,
+        "changed": []
+      }
+    },
+    {
+      "check": "global_fingerprints",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "json_parse",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "parsed": 22,
+        "failed": []
+      }
+    },
+    {
+      "check": "protocol_frozen_bytes",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "changed": []
+      }
+    },
+    {
+      "check": "protocol_precedes_samples",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "protocol_commit": "e3aae86",
+        "samples_commit": "e238844",
+        "samples_absent_in_protocol_commit": true
+      }
+    },
+    {
+      "check": "eight_originals",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "counts_body": {
+          "R14": 595,
+          "R28": 584,
+          "R37": 577,
+          "R46": 590,
+          "R51": 594,
+          "R63": 577,
+          "R82": 572,
+          "R95": 583
+        },
+        "changed_or_invalid": [],
+        "not_claimed": "No duration, quality or human reading measurement"
+      }
+    },
+    {
+      "check": "exact_complete_pair_delivery",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "errors": [],
+        "not_claimed": "Packet delivery is not proof of reading; reported read scope and locators inspected separately"
+      }
+    },
+    {
+      "check": "canonical_snapshot_bytes",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "count": 2,
+        "embedded_links_resolved_at": "original canonical location per packet-provenance"
+      }
+    },
+    {
+      "check": "relative_local_links",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "checked": 146,
+        "missing_or_absolute": []
+      }
+    },
+    {
+      "check": "research_resource_bounds",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "search_batches": 8,
+        "queries": 25,
+        "retrieval_bundles": 13,
+        "includes_failures": true
+      }
+    },
+    {
+      "check": "cash_arithmetic",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "oracle": "Frozen common-facts E2–E9",
+        "unit": "million VND per fictional contract",
+        "excluded": "labor electricity rent tax depreciation; no net-profit claim"
+      }
+    },
+    {
+      "check": "foundation_consistency",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "errors": [],
+        "tasks": {
+          "PL21-REVIEW-A": "COMPLETE",
+          "PL21-REVIEW-B": "COMPLETE"
+        },
+        "budget": {
+          "limit_seconds": 1800,
+          "reserved_seconds": 720
+        },
+        "gates": {
+          "G1": "PENDING",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "no_whole_script_gates_claimed": true
+      }
+    },
+    {
+      "check": "review_task_scope_completed",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "tasks": {
+          "PL21-REVIEW-A": "COMPLETE",
+          "PL21-REVIEW-B": "COMPLETE"
+        },
+        "not_claimed": "Does not mean all prose accepted or G5"
+      }
+    },
+    {
+      "check": "authorized_diff_scope",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "changed_paths": 84,
+        "outside_scope": []
+      }
+    },
+    {
+      "check": "git_whitespace",
+      "status": "PASS",
+      "scope": "mechanical",
+      "details": {
+        "output": ""
+      }
+    }
+  ],
+  "result": "PASS_MECHANICAL_SCOPE",
+  "semantic_evidence": [
+    "experiments/control-audit.md",
+    "review/independent-literary-review.md",
+    "review/disposition.md"
+  ],
+  "not_run": [
+    "Human listening or audience/retention study",
+    "Full novel reading",
+    "Long-form pilot",
+    "Engineering regression rerun: no runtime/active-skill behavior changes"
+  ],
+  "human_acceptance": "PENDING",
+  "phase_02_2": "NOT_AUTHORIZED"
+}

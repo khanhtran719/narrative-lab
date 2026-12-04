@@ -1,6 +1,6 @@
 {
   "phase": "02.1",
-  "status": "IN_PROGRESS",
+  "status": "READY_FOR_HUMAN_REVIEW",
   "baseline": "581edfaed26214dafe05d6d80cf9a5b436b8102a",
   "human_acceptance": "PENDING",
   "phase_02_2": "NOT_AUTHORIZED",
@@ -11,12 +11,17 @@
     "D": "COMPLETE_RESEARCH_SCOPE",
     "E": "COMPLETE_RESEARCH_SCOPE",
     "F": "COMPLETE_RESEARCH_SCOPE",
-    "G": "PROTOCOL_FROZEN_BEFORE_SAMPLES",
-    "H": "PENDING",
-    "I": "PENDING",
-    "J": "PENDING"
+    "G": "COMPLETE_EXPERIMENT_SCOPE",
+    "H": "COMPLETE_INDEPENDENT_REVIEW_SCOPE",
+    "I": "COMPLETE_EXPERIMENTAL_SYNTHESIS",
+    "J": "COMPLETE_READINESS_ASSESSMENT"
   },
-  "current": "write eight controlled variants",
+  "current": "Phase 02.1 execution complete; research, experiments, independent review, targeted revisions, experimental method and pilot readiness handed over for human review",
+  "completion_scope": "Deliverables complete within bounded Creative R&D; not long-form validation, production admission or human acceptance",
+  "verification": "verification.json",
+  "initial_verification_failure": "verification-initial-failure.json",
+  "long_form_validation": "PL-F35_OPEN",
+  "next_action": "Human review of Phase 02.1; no Phase 02.2 execution without a new user decision",
   "resource_bounds": {
     "search_batches": 12,
     "queries_per_batch": 4,
