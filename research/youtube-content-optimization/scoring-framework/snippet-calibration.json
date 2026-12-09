@@ -1,0 +1,1172 @@
+{
+  "computed_at_utc": "2026-12-09T10:06:36.225376+00:00",
+  "agreement": {
+    "Q": {
+      "joint_n": 11,
+      "exact_agreement": 0.7272727272727273,
+      "within_one": 1.0,
+      "MAE": 0.2727272727272727,
+      "quadratic_weighted_kappa": 0.2325581395348839,
+      "r1_mean": 3.8181818181818183,
+      "r2_mean": 3.727272727272727
+    },
+    "C": {
+      "joint_n": 24,
+      "exact_agreement": 0.7083333333333334,
+      "within_one": 1.0,
+      "MAE": 0.2916666666666667,
+      "quadratic_weighted_kappa": 0.641025641025641,
+      "r1_mean": 3.4583333333333335,
+      "r2_mean": 3.25
+    },
+    "O": {
+      "joint_n": 24,
+      "exact_agreement": 0.75,
+      "within_one": 1.0,
+      "MAE": 0.25,
+      "quadratic_weighted_kappa": 0.48571428571428577,
+      "r1_mean": 3.5833333333333335,
+      "r2_mean": 3.5833333333333335
+    },
+    "E": {
+      "joint_n": 22,
+      "exact_agreement": 0.6363636363636364,
+      "within_one": 1.0,
+      "MAE": 0.36363636363636365,
+      "quadratic_weighted_kappa": 0.6071428571428571,
+      "r1_mean": 3.6363636363636362,
+      "r2_mean": 3.272727272727273
+    },
+    "P": {
+      "joint_n": 9,
+      "exact_agreement": 0.8888888888888888,
+      "within_one": 1.0,
+      "MAE": 0.1111111111111111,
+      "quadratic_weighted_kappa": 0.0,
+      "r1_mean": 4.0,
+      "r2_mean": 3.888888888888889
+    },
+    "I": {
+      "joint_n": 24,
+      "exact_agreement": 0.8333333333333334,
+      "within_one": 1.0,
+      "MAE": 0.16666666666666666,
+      "quadratic_weighted_kappa": -0.06666666666666665,
+      "r1_mean": 3.9583333333333335,
+      "r2_mean": 3.875
+    },
+    "pooled_descriptive": {
+      "joint_n": 114,
+      "exact_agreement": 0.7456140350877193,
+      "within_one": 1.0,
+      "MAE": 0.2543859649122807,
+      "note": "Repeated axes and similar stimuli not independent; no inferential CI."
+    }
+  },
+  "sensitivity": [
+    {
+      "set_id": "S001",
+      "reviewer": 1,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V16114": 3.4,
+        "V37744": 4.0,
+        "V68781": 3.8,
+        "V86129": 3.6
+      },
+      "equal_top_set": [
+        "V37744"
+      ],
+      "top_sets": {
+        "equal": [
+          "V37744"
+        ],
+        "drop_Q": [
+          "V37744"
+        ],
+        "double_Q": [
+          "V37744"
+        ],
+        "drop_C": [
+          "V37744"
+        ],
+        "double_C": [
+          "V37744"
+        ],
+        "drop_O": [
+          "V37744"
+        ],
+        "double_O": [
+          "V37744"
+        ],
+        "drop_E": [
+          "V37744",
+          "V68781"
+        ],
+        "double_E": [
+          "V37744"
+        ],
+        "drop_I": [
+          "V37744"
+        ],
+        "double_I": [
+          "V37744"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_E"
+      ]
+    },
+    {
+      "set_id": "S001",
+      "reviewer": 2,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V16114": 2.6,
+        "V37744": 3.8,
+        "V68781": 3.6,
+        "V86129": 3.6
+      },
+      "equal_top_set": [
+        "V37744"
+      ],
+      "top_sets": {
+        "equal": [
+          "V37744"
+        ],
+        "drop_Q": [
+          "V37744"
+        ],
+        "double_Q": [
+          "V37744"
+        ],
+        "drop_C": [
+          "V37744",
+          "V68781",
+          "V86129"
+        ],
+        "double_C": [
+          "V37744"
+        ],
+        "drop_O": [
+          "V37744"
+        ],
+        "double_O": [
+          "V37744"
+        ],
+        "drop_E": [
+          "V37744"
+        ],
+        "double_E": [
+          "V37744"
+        ],
+        "drop_I": [
+          "V37744"
+        ],
+        "double_I": [
+          "V37744"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_C"
+      ]
+    },
+    {
+      "set_id": "S002",
+      "reviewer": 1,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V69521": 3.75,
+        "V49664": 3.25,
+        "V53460": 4.0
+      },
+      "equal_top_set": [
+        "V53460"
+      ],
+      "top_sets": {
+        "equal": [
+          "V53460"
+        ],
+        "drop_C": [
+          "V53460"
+        ],
+        "double_C": [
+          "V53460"
+        ],
+        "drop_O": [
+          "V53460",
+          "V69521"
+        ],
+        "double_O": [
+          "V53460"
+        ],
+        "drop_E": [
+          "V53460"
+        ],
+        "double_E": [
+          "V53460"
+        ],
+        "drop_I": [
+          "V53460"
+        ],
+        "double_I": [
+          "V53460"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_O"
+      ]
+    },
+    {
+      "set_id": "S002",
+      "reviewer": 2,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V69521": 4.0,
+        "V49664": 2.75,
+        "V53460": 3.75
+      },
+      "equal_top_set": [
+        "V69521"
+      ],
+      "top_sets": {
+        "equal": [
+          "V69521"
+        ],
+        "drop_C": [
+          "V69521"
+        ],
+        "double_C": [
+          "V69521"
+        ],
+        "drop_O": [
+          "V69521"
+        ],
+        "double_O": [
+          "V69521"
+        ],
+        "drop_E": [
+          "V53460",
+          "V69521"
+        ],
+        "double_E": [
+          "V69521"
+        ],
+        "drop_I": [
+          "V69521"
+        ],
+        "double_I": [
+          "V69521"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_E"
+      ]
+    },
+    {
+      "set_id": "S003",
+      "reviewer": 1,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V91059": 4.0,
+        "V36711": 3.5,
+        "V22252": 4.0
+      },
+      "equal_top_set": [
+        "V22252",
+        "V91059"
+      ],
+      "top_sets": {
+        "equal": [
+          "V22252",
+          "V91059"
+        ],
+        "drop_C": [
+          "V22252",
+          "V91059"
+        ],
+        "double_C": [
+          "V22252",
+          "V91059"
+        ],
+        "drop_O": [
+          "V22252",
+          "V91059"
+        ],
+        "double_O": [
+          "V22252",
+          "V91059"
+        ],
+        "drop_E": [
+          "V22252",
+          "V91059"
+        ],
+        "double_E": [
+          "V22252",
+          "V91059"
+        ],
+        "drop_I": [
+          "V22252",
+          "V91059"
+        ],
+        "double_I": [
+          "V22252",
+          "V91059"
+        ]
+      },
+      "changed_top_schemes": []
+    },
+    {
+      "set_id": "S003",
+      "reviewer": 2,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V91059": 3.25,
+        "V36711": 3.5,
+        "V22252": 3.75
+      },
+      "equal_top_set": [
+        "V22252"
+      ],
+      "top_sets": {
+        "equal": [
+          "V22252"
+        ],
+        "drop_C": [
+          "V22252",
+          "V36711"
+        ],
+        "double_C": [
+          "V22252"
+        ],
+        "drop_O": [
+          "V22252"
+        ],
+        "double_O": [
+          "V22252",
+          "V36711"
+        ],
+        "drop_E": [
+          "V22252",
+          "V36711"
+        ],
+        "double_E": [
+          "V22252"
+        ],
+        "drop_I": [
+          "V22252"
+        ],
+        "double_I": [
+          "V22252"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_C",
+        "double_O",
+        "drop_E"
+      ]
+    },
+    {
+      "set_id": "S004",
+      "reviewer": 1,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V28337": 4.0,
+        "V45940": 3.2
+      },
+      "equal_top_set": [
+        "V28337"
+      ],
+      "top_sets": {
+        "equal": [
+          "V28337"
+        ],
+        "drop_C": [
+          "V28337"
+        ],
+        "double_C": [
+          "V28337"
+        ],
+        "drop_O": [
+          "V28337"
+        ],
+        "double_O": [
+          "V28337"
+        ],
+        "drop_E": [
+          "V28337"
+        ],
+        "double_E": [
+          "V28337"
+        ],
+        "drop_P": [
+          "V28337"
+        ],
+        "double_P": [
+          "V28337"
+        ],
+        "drop_I": [
+          "V28337"
+        ],
+        "double_I": [
+          "V28337"
+        ]
+      },
+      "changed_top_schemes": []
+    },
+    {
+      "set_id": "S004",
+      "reviewer": 2,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V28337": 4.0,
+        "V45940": 3.2
+      },
+      "equal_top_set": [
+        "V28337"
+      ],
+      "top_sets": {
+        "equal": [
+          "V28337"
+        ],
+        "drop_C": [
+          "V28337"
+        ],
+        "double_C": [
+          "V28337"
+        ],
+        "drop_O": [
+          "V28337"
+        ],
+        "double_O": [
+          "V28337"
+        ],
+        "drop_E": [
+          "V28337"
+        ],
+        "double_E": [
+          "V28337"
+        ],
+        "drop_P": [
+          "V28337"
+        ],
+        "double_P": [
+          "V28337"
+        ],
+        "drop_I": [
+          "V28337"
+        ],
+        "double_I": [
+          "V28337"
+        ]
+      },
+      "changed_top_schemes": []
+    },
+    {
+      "set_id": "S005",
+      "reviewer": 1,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V73615": 3.6,
+        "V14068": 3.6
+      },
+      "equal_top_set": [
+        "V14068",
+        "V73615"
+      ],
+      "top_sets": {
+        "equal": [
+          "V14068",
+          "V73615"
+        ],
+        "drop_Q": [
+          "V73615"
+        ],
+        "double_Q": [
+          "V14068"
+        ],
+        "drop_C": [
+          "V14068",
+          "V73615"
+        ],
+        "double_C": [
+          "V14068",
+          "V73615"
+        ],
+        "drop_O": [
+          "V14068"
+        ],
+        "double_O": [
+          "V73615"
+        ],
+        "drop_P": [
+          "V14068",
+          "V73615"
+        ],
+        "double_P": [
+          "V14068",
+          "V73615"
+        ],
+        "drop_I": [
+          "V14068",
+          "V73615"
+        ],
+        "double_I": [
+          "V14068",
+          "V73615"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_Q",
+        "double_Q",
+        "drop_O",
+        "double_O"
+      ]
+    },
+    {
+      "set_id": "S005",
+      "reviewer": 2,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V73615": 3.6,
+        "V14068": 3.6
+      },
+      "equal_top_set": [
+        "V14068",
+        "V73615"
+      ],
+      "top_sets": {
+        "equal": [
+          "V14068",
+          "V73615"
+        ],
+        "drop_Q": [
+          "V73615"
+        ],
+        "double_Q": [
+          "V14068"
+        ],
+        "drop_C": [
+          "V14068",
+          "V73615"
+        ],
+        "double_C": [
+          "V14068",
+          "V73615"
+        ],
+        "drop_O": [
+          "V14068"
+        ],
+        "double_O": [
+          "V73615"
+        ],
+        "drop_P": [
+          "V14068",
+          "V73615"
+        ],
+        "double_P": [
+          "V14068",
+          "V73615"
+        ],
+        "drop_I": [
+          "V14068",
+          "V73615"
+        ],
+        "double_I": [
+          "V14068",
+          "V73615"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_Q",
+        "double_Q",
+        "drop_O",
+        "double_O"
+      ]
+    },
+    {
+      "set_id": "S006",
+      "reviewer": 1,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V57288": 3.4,
+        "V86400": 3.4,
+        "V56412": 3.6
+      },
+      "equal_top_set": [
+        "V56412"
+      ],
+      "top_sets": {
+        "equal": [
+          "V56412"
+        ],
+        "drop_Q": [
+          "V56412",
+          "V86400"
+        ],
+        "double_Q": [
+          "V56412"
+        ],
+        "drop_C": [
+          "V56412"
+        ],
+        "double_C": [
+          "V56412"
+        ],
+        "drop_O": [
+          "V56412",
+          "V57288"
+        ],
+        "double_O": [
+          "V56412"
+        ],
+        "drop_E": [
+          "V56412"
+        ],
+        "double_E": [
+          "V56412"
+        ],
+        "drop_I": [
+          "V56412"
+        ],
+        "double_I": [
+          "V56412"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_Q",
+        "drop_O"
+      ]
+    },
+    {
+      "set_id": "S006",
+      "reviewer": 2,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V57288": 2.6,
+        "V86400": 3.6,
+        "V56412": 3.4
+      },
+      "equal_top_set": [
+        "V86400"
+      ],
+      "top_sets": {
+        "equal": [
+          "V86400"
+        ],
+        "drop_Q": [
+          "V86400"
+        ],
+        "double_Q": [
+          "V86400"
+        ],
+        "drop_C": [
+          "V86400"
+        ],
+        "double_C": [
+          "V86400"
+        ],
+        "drop_O": [
+          "V86400"
+        ],
+        "double_O": [
+          "V86400"
+        ],
+        "drop_E": [
+          "V86400"
+        ],
+        "double_E": [
+          "V86400"
+        ],
+        "drop_I": [
+          "V56412",
+          "V86400"
+        ],
+        "double_I": [
+          "V86400"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_I"
+      ]
+    },
+    {
+      "set_id": "S007",
+      "reviewer": 1,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V16699": 3.8,
+        "V19949": 4.0,
+        "V25529": 3.8
+      },
+      "equal_top_set": [
+        "V19949"
+      ],
+      "top_sets": {
+        "equal": [
+          "V19949"
+        ],
+        "drop_C": [
+          "V19949"
+        ],
+        "double_C": [
+          "V19949"
+        ],
+        "drop_O": [
+          "V16699",
+          "V19949",
+          "V25529"
+        ],
+        "double_O": [
+          "V19949"
+        ],
+        "drop_E": [
+          "V19949"
+        ],
+        "double_E": [
+          "V19949"
+        ],
+        "drop_P": [
+          "V19949"
+        ],
+        "double_P": [
+          "V19949"
+        ],
+        "drop_I": [
+          "V19949"
+        ],
+        "double_I": [
+          "V19949"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_O"
+      ]
+    },
+    {
+      "set_id": "S007",
+      "reviewer": 2,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V16699": 3.4,
+        "V19949": 4.0,
+        "V25529": 4.0
+      },
+      "equal_top_set": [
+        "V19949",
+        "V25529"
+      ],
+      "top_sets": {
+        "equal": [
+          "V19949",
+          "V25529"
+        ],
+        "drop_C": [
+          "V19949",
+          "V25529"
+        ],
+        "double_C": [
+          "V19949",
+          "V25529"
+        ],
+        "drop_O": [
+          "V19949",
+          "V25529"
+        ],
+        "double_O": [
+          "V19949",
+          "V25529"
+        ],
+        "drop_E": [
+          "V19949",
+          "V25529"
+        ],
+        "double_E": [
+          "V19949",
+          "V25529"
+        ],
+        "drop_P": [
+          "V19949",
+          "V25529"
+        ],
+        "double_P": [
+          "V19949",
+          "V25529"
+        ],
+        "drop_I": [
+          "V19949",
+          "V25529"
+        ],
+        "double_I": [
+          "V19949",
+          "V25529"
+        ]
+      },
+      "changed_top_schemes": []
+    },
+    {
+      "set_id": "S008",
+      "reviewer": 1,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V66003": 3.5,
+        "V55934": 3.75
+      },
+      "equal_top_set": [
+        "V55934"
+      ],
+      "top_sets": {
+        "equal": [
+          "V55934"
+        ],
+        "drop_C": [
+          "V55934"
+        ],
+        "double_C": [
+          "V55934"
+        ],
+        "drop_O": [
+          "V55934",
+          "V66003"
+        ],
+        "double_O": [
+          "V55934"
+        ],
+        "drop_E": [
+          "V55934"
+        ],
+        "double_E": [
+          "V55934"
+        ],
+        "drop_I": [
+          "V55934"
+        ],
+        "double_I": [
+          "V55934"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_O"
+      ]
+    },
+    {
+      "set_id": "S008",
+      "reviewer": 2,
+      "common_axes": [
+        "C",
+        "O",
+        "E",
+        "I"
+      ],
+      "equal_means": {
+        "V66003": 3.5,
+        "V55934": 3.75
+      },
+      "equal_top_set": [
+        "V55934"
+      ],
+      "top_sets": {
+        "equal": [
+          "V55934"
+        ],
+        "drop_C": [
+          "V55934"
+        ],
+        "double_C": [
+          "V55934"
+        ],
+        "drop_O": [
+          "V55934",
+          "V66003"
+        ],
+        "double_O": [
+          "V55934"
+        ],
+        "drop_E": [
+          "V55934"
+        ],
+        "double_E": [
+          "V55934"
+        ],
+        "drop_I": [
+          "V55934"
+        ],
+        "double_I": [
+          "V55934"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_O"
+      ]
+    },
+    {
+      "set_id": "S009",
+      "reviewer": 1,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "E",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V33269": 3.8333333333333335,
+        "V34272": 4.0
+      },
+      "equal_top_set": [
+        "V34272"
+      ],
+      "top_sets": {
+        "equal": [
+          "V34272"
+        ],
+        "drop_Q": [
+          "V34272"
+        ],
+        "double_Q": [
+          "V34272"
+        ],
+        "drop_C": [
+          "V34272"
+        ],
+        "double_C": [
+          "V34272"
+        ],
+        "drop_O": [
+          "V33269",
+          "V34272"
+        ],
+        "double_O": [
+          "V34272"
+        ],
+        "drop_E": [
+          "V34272"
+        ],
+        "double_E": [
+          "V34272"
+        ],
+        "drop_P": [
+          "V34272"
+        ],
+        "double_P": [
+          "V34272"
+        ],
+        "drop_I": [
+          "V34272"
+        ],
+        "double_I": [
+          "V34272"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_O"
+      ]
+    },
+    {
+      "set_id": "S009",
+      "reviewer": 2,
+      "common_axes": [
+        "Q",
+        "C",
+        "O",
+        "E",
+        "P",
+        "I"
+      ],
+      "equal_means": {
+        "V33269": 3.8333333333333335,
+        "V34272": 4.0
+      },
+      "equal_top_set": [
+        "V34272"
+      ],
+      "top_sets": {
+        "equal": [
+          "V34272"
+        ],
+        "drop_Q": [
+          "V34272"
+        ],
+        "double_Q": [
+          "V34272"
+        ],
+        "drop_C": [
+          "V34272"
+        ],
+        "double_C": [
+          "V34272"
+        ],
+        "drop_O": [
+          "V33269",
+          "V34272"
+        ],
+        "double_O": [
+          "V34272"
+        ],
+        "drop_E": [
+          "V34272"
+        ],
+        "double_E": [
+          "V34272"
+        ],
+        "drop_P": [
+          "V34272"
+        ],
+        "double_P": [
+          "V34272"
+        ],
+        "drop_I": [
+          "V34272"
+        ],
+        "double_I": [
+          "V34272"
+        ]
+      },
+      "changed_top_schemes": [
+        "drop_O"
+      ]
+    }
+  ],
+  "repeated_control": [
+    {
+      "reviewer": 1,
+      "same_text_different_set_context": [
+        "S001/V16114",
+        "S006/V57288"
+      ],
+      "vector_1": [
+        "4",
+        "3",
+        "3",
+        "3",
+        "NE",
+        "4"
+      ],
+      "vector_2": [
+        "4",
+        "3",
+        "3",
+        "3",
+        "NE",
+        "4"
+      ],
+      "equal": true
+    },
+    {
+      "reviewer": 2,
+      "same_text_different_set_context": [
+        "S001/V16114",
+        "S006/V57288"
+      ],
+      "vector_1": [
+        "3",
+        "2",
+        "3",
+        "2",
+        "NE",
+        "3"
+      ],
+      "vector_2": [
+        "3",
+        "2",
+        "3",
+        "2",
+        "3",
+        "3"
+      ],
+      "equal": false
+    }
+  ],
+  "limitations": [
+    "Ordinal scores, selected related snippets, shared AI family, variable NE coverage.",
+    "Equal means use only axes jointly observed for ALL variants and BOTH reviewers within a set. Never compare cross-set totals.",
+    "Drop/double axis analyses are exploratory; do not alter preregistered primary/preference verdicts.",
+    "Single repeated excerpt with different context is not a formal test-retest study."
+  ]
+}

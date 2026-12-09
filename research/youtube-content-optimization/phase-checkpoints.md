@@ -89,3 +89,13 @@
 - Evidence:analysis001–009,EXP010/analysis, hai serial locks. Phiên22955 và66903 exit0 và được thu tuần tự. Auditmarket3228 đã exit0 trước hai lượt này. Requested Astra/high; actual UNKNOWN.
 - Limitations: multi-method combination NOT_RUN vì chỉ một phương pháp qua gate; audience/audio/CTR/retention NOT_RUN.009 author confound vàfactpack chronology ambiguity đã công bố.1435protected file nguyên SHA.
 - Handoff: B002 tích hợp008; B001/003 vàC là thử biên tập có giới hạn từ forensic, không gọi proven. Phase09 giữC1 experimental, rồi fullA/B/C độc lập.
+
+## Phase 09 — bàn giao
+
+- Objective/inputs: audit rubric cũ vàC1, giữ lịch sử;12case timeline,24variants paired,baselinev1 vàforensicv2.
+- Method: raw vectors/coverage, agreement theo trục, sensitivity drop/double, joinvideo_id, rank Spearman có ties; không inference với mẫu tiện lợi.
+- Outputs:26–29,scoring-comparison378rows,marketCSV/notes,calculationJSON,raw26 vàerratum.
+- Findings:85/114numericpairs trùng,114/114≤1;14/18sensitivity top sets thay; marketrho không chứng validity. C1 EXPERIMENTAL; NO-GO thay thang cũ bằng tổng mới.
+- Evidence/verification:marketcoordinatorcalculation khớp raw; report26v2đính chính córeport16oracle;378rows/coverage/links kiểm; không sửa anchors hoặc points. Researcher3228 exit0.
+- Limits: single market scorer, holdout4case dị thể, không test–retest/human/Studio. AI review khônglàlistenertest.
+- Handoff: dùng rubric cũ vàC1khóa choA/B/C riêng; không gộp scope và không gọi điểm tăng là hiệu quả người xem.

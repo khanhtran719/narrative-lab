@@ -1,0 +1,166 @@
+{
+  "task_id": "ytco-scoring-market-audit",
+  "date": "2026-12-09",
+  "status": "COMPLETE_WITH_LIMITATIONS",
+  "scope": "Independent research assistant audit of existing scoring systems and C1 market discrimination using exactly the 12 preregistered timeline cases. Content only.",
+  "deliverables": [
+    "research/youtube-content-optimization/scoring-framework/26-existing-scoring-system-audit.md",
+    "research/youtube-content-optimization/scoring-framework/27-candidate-scoring-framework.md",
+    "research/youtube-content-optimization/market-c1-comparison.csv",
+    "research/youtube-content-optimization/market-calibration-notes.md",
+    "research/youtube-content-optimization/council/scoring-market-receipt.json"
+  ],
+  "requested_runtime": {
+    "model": "gpt-6-luna",
+    "effort": "high",
+    "actual_model": "UNKNOWN",
+    "actual_effort": "UNKNOWN"
+  },
+  "case_ids": [
+    "CONTENT-01",
+    "CONTENT-02",
+    "CONTENT-04",
+    "CONTENT-10",
+    "CONTENT-11",
+    "CONTENT-14",
+    "CONTENT-16",
+    "CONTENT-18",
+    "CONTENT-21",
+    "CONTENT-24",
+    "CONTENT-25",
+    "CONTENT-28"
+  ],
+  "cases_by_channel_split": {
+    "development": [
+      "CONTENT-01",
+      "CONTENT-02",
+      "CONTENT-04",
+      "CONTENT-10",
+      "CONTENT-11",
+      "CONTENT-14",
+      "CONTENT-16",
+      "CONTENT-18"
+    ],
+    "holdout": [
+      "CONTENT-21",
+      "CONTENT-24",
+      "CONTENT-25",
+      "CONTENT-28"
+    ]
+  },
+  "scores_source_locators": {
+    "CONTENT-01": "market-research/content-group-1.md:L36-L47",
+    "CONTENT-02": "market-research/content-group-1.md:L80-L91",
+    "CONTENT-04": "market-research/content-group-1.md:L140-L150",
+    "CONTENT-10": "market-research/content-group-1b.md:L89-L100",
+    "CONTENT-11": "market-research/content-group-2.md:L216",
+    "CONTENT-14": "market-research/content-group-2.md:L81",
+    "CONTENT-16": "market-research/content-group-2.md:L126",
+    "CONTENT-18": "market-research/content-group-2.md:L171",
+    "CONTENT-21": "market-research/content-group-3.md:L33",
+    "CONTENT-24": "market-research/content-group-3.md:L84",
+    "CONTENT-25": "market-research/content-25-timeline.md:L19-L21",
+    "CONTENT-28": "market-research/content-group-3.md:L147"
+  },
+  "metadata_join": {
+    "key": "video_id",
+    "files": [
+      "datasets/benchmark-videos.csv",
+      "datasets/content-case-index.csv"
+    ],
+    "snapshot_date": "2026-12-09",
+    "unknown_policy": "Preserved UNKNOWN values; no inference/imputation. Public age, counts and calendar-day VPD denominator retained."
+  },
+  "analysis_receipt": {
+    "complete_six_dimension_vectors": 11,
+    "E_NE_nonapplicable": "CONTENT-25; comedic work reminiscence; not scored 0",
+    "exploratory_equal_weight_views": [
+      "six-dimension mean for the 11 complete-coverage cases only",
+      "common five-dimension mean Q/C/O/P/I across all 12, explicitly not an official C1 total"
+    ],
+    "descriptive_spearman_vpd": {
+      "six_dimensional_n11": 0.162,
+      "common_five_n12": -0.205,
+      "common_five_excluding_CONTENT_25_n11": 0.0
+    },
+    "descriptive_spearman_cumulative_views": {
+      "six_dimensional_n11": -0.125,
+      "common_five_n12": -0.403,
+      "common_five_excluding_CONTENT_25_n11": -0.226
+    },
+    "weight_sensitivity": "On 11 complete vectors, doubling one C1 dimension at a time and renormalizing gives descriptive Spearman rho vs VPD ~0.01 to 0.33 vs equal-weight ~0.16; exploratory fragility only, no p-values or weight selection.",
+    "criterion_validity": "NOT_ESTIMABLE",
+    "holdout_performance": "NOT_ESTIMABLE",
+    "causal_claims": false,
+    "inferential_p_values": false
+  },
+  "evidence_read": [
+    "benchmarks/narrative-quality-rubric.md",
+    "benchmarks/script-quality-rubric.md",
+    "docs/youtube-content-experiment-round-01-plan.md",
+    "research/youtube-content-optimization/sources/calibration-preregistration.md",
+    "research/youtube-content-optimization/market-research/05-market-landscape.md",
+    "research/youtube-content-optimization/market-research/06-normalized-performance-analysis.md",
+    "research/youtube-content-optimization/market-research/07-deep-dive-case-studies.md",
+    "research/youtube-content-optimization/market-research/08-underperforming-content-analysis.md",
+    "research/youtube-content-optimization/council/market-coordinator-verification.md",
+    "research/youtube-content-optimization/council/market-coordinator-verification.json",
+    "research/youtube-content-optimization/datasets/benchmark-videos.csv",
+    "research/youtube-content-optimization/datasets/content-case-index.csv",
+    "research/youtube-content-optimization/datasets/matched-performance-pairs.csv",
+    "research/youtube-content-optimization/market-research/content-group-1.md (selected C1/timeline sections only)",
+    "research/youtube-content-optimization/market-research/content-group-1b.md (CONTENT-10 C1/timeline section only)",
+    "research/youtube-content-optimization/market-research/content-group-2.md (selected C1/timeline sections only)",
+    "research/youtube-content-optimization/market-research/content-group-3.md (selected C1/timeline sections only)",
+    "research/youtube-content-optimization/market-research/content-25-timeline.md (CONTENT-25)"
+  ],
+  "not_read": [
+    "research/youtube-content-optimization/experiments/ content",
+    "research/youtube-content-optimization/rewrites/ content",
+    "raw transcript exports"
+  ],
+  "operations": {
+    "web_search": "NOT_RUN; user prohibited new sources",
+    "code_runtime": "No product/runtime execution; Python standard library used for ephemeral tabular calculations and CSV generation; no script saved.",
+    "calculation": "Python standard library only, ephemeral calculations; no script saved",
+    "rubric_or_score_changes": false,
+    "raw_source_changes": false,
+    "delegation": false,
+    "commit_or_publish": false,
+    "audience_data": "NONE"
+  },
+  "limits": [
+    "Convenience sample; 12 cases selected for transcript timelines, not representative or powered.",
+    "One C1 reader score per case; no inter-rater reliability.",
+    "Holdout channel split retained and not used to alter criteria, but n=4 and heterogeneous.",
+    "Performance metadata are public snapshots; no impressions, traffic source, Studio retention, title history, distribution or audience response.",
+    "Raw reader reports support their locator/interpretation; this assistant did not reread transcript exports or rerate scripts.",
+    "Requested model/effort actual is unknown."
+  ],
+  "interpretation": "C1 descriptive market discriminative ability and holdout performance are NOT_ESTIMABLE. Reported associations are exploratory only and do not validate performance prediction.",
+  "output_validation": {
+    "csv_rows": 12,
+    "unique_video_ids": 12,
+    "development_rows": 8,
+    "holdout_rows": 4,
+    "E_NE_rows": 1,
+    "all_score_locators_present": true,
+    "all_metadata_and_case_index_join_locators_present": true,
+    "json_parse": "PASS",
+    "markdown_or_csv_behavior_tests": "NOT_RUN; artifacts checked by targeted review and structural consistency only"
+  },
+  "deliverable_sha256": {
+    "research/youtube-content-optimization/scoring-framework/26-existing-scoring-system-audit.md": "d1d264bbbd449e91bf2557a54dbbc701935be01e1637fa0d80114dc53fdb60e2",
+    "research/youtube-content-optimization/scoring-framework/27-candidate-scoring-framework.md": "34c14de9d9e45db5a776992688f96d2e1f2699fe825e773be6c4dffd7fd42e84",
+    "research/youtube-content-optimization/market-c1-comparison.csv": "2bc572c96a0aadbe6a36aa211ba4029c2e325e407988ce37a751da296b926a35",
+    "research/youtube-content-optimization/market-calibration-notes.md": "aae29c106fcd6e0307b6ed090bf993bf65717bef6fab52a02628939017952796"
+  },
+  "targeted_reader_report_ranges": {
+    "market-research/content-group-1.md": "L1-L48, L50-L95, L136-L151; selected cases CONTENT-01/02/04 and adjacent locator context",
+    "market-research/content-group-1b.md": "L75-L105; CONTENT-10 timeline and C1",
+    "market-research/content-group-2.md": "L55-L90, L109-L136, L158-L177, L200-L221; selected cases CONTENT-14/16/18/11",
+    "market-research/content-group-3.md": "L19-L35, L71-L87, L132-L151; selected cases CONTENT-21/24/28",
+    "market-research/content-25-timeline.md": "L1-L24; supplementary CONTENT-25 timeline and C1"
+  },
+  "scope_note": "Initial marker search on the four raw reader report files surfaced some neighboring C1 snippets outside the 12 preregistered cases in command output. Those cases were not transcribed into the comparison CSV, scored, or used in the calibration analysis; all analysis artifacts contain only the 12 preregistered cases. No raw transcript exports or experiments/rewrites file contents were opened."
+}

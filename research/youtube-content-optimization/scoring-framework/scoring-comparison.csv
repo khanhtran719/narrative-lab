@@ -1,0 +1,379 @@
+corpus,version,item,reviewer,rubric,dimension,value,coverage,source,limitation
+full scripts,v1,YT-EXP-001,historical,Narrative,total,60,100,../datasets/baseline-scores.csv,Different versions/reviewers; no causal uplift; text judgment
+full scripts,v1,YT-EXP-001,historical,YouTube v1 scorecard,assessed total,55,80,../datasets/baseline-scores.csv,Demand15/Competition5 NE; no normalization to100
+full scripts,v1,YT-EXP-001,historical,Trend,total,UNKNOWN,0,../datasets/baseline-scores.csv,No independent numeric Trend score
+full scripts,v2,YT-EXP-001,fresh forensic reviewer,Narrative,total,75,100,../script-audits/13-script-01-forensic-audit.md,Different versions/reviewers; no causal uplift; text judgment
+full scripts,v2,YT-EXP-001,fresh forensic reviewer,YouTube v1 scorecard,assessed total,58.75,80,../script-audits/13-script-01-forensic-audit.md,Demand15/Competition5 NE; no normalization to100
+full scripts,v2,YT-EXP-001,fresh forensic reviewer,Trend,total,UNKNOWN,0,../script-audits/13-script-01-forensic-audit.md,No independent numeric Trend score
+full scripts,v1,YT-EXP-002,historical,Narrative,total,76.25,100,../datasets/baseline-scores.csv,Different versions/reviewers; no causal uplift; text judgment
+full scripts,v1,YT-EXP-002,historical,YouTube v1 scorecard,assessed total,66.25,80,../datasets/baseline-scores.csv,Demand15/Competition5 NE; no normalization to100
+full scripts,v1,YT-EXP-002,historical,Trend,total,UNKNOWN,0,../datasets/baseline-scores.csv,No independent numeric Trend score
+full scripts,v2,YT-EXP-002,fresh forensic reviewer,Narrative,total,90,100,../script-audits/14-script-02-forensic-audit.md,Different versions/reviewers; no causal uplift; text judgment
+full scripts,v2,YT-EXP-002,fresh forensic reviewer,YouTube v1 scorecard,assessed total,67.5,80,../script-audits/14-script-02-forensic-audit.md,Demand15/Competition5 NE; no normalization to100
+full scripts,v2,YT-EXP-002,fresh forensic reviewer,Trend,total,UNKNOWN,0,../script-audits/14-script-02-forensic-audit.md,No independent numeric Trend score
+full scripts,v1,YT-EXP-003,historical,Narrative,total,80,100,../datasets/baseline-scores.csv,Different versions/reviewers; no causal uplift; text judgment
+full scripts,v1,YT-EXP-003,historical,YouTube v1 scorecard,assessed total,50,80,../datasets/baseline-scores.csv,Demand15/Competition5 NE; no normalization to100
+full scripts,v1,YT-EXP-003,historical,Trend,total,UNKNOWN,0,../datasets/baseline-scores.csv,No independent numeric Trend score
+full scripts,v2,YT-EXP-003,fresh forensic reviewer,Narrative,total,90,100,../script-audits/15-script-03-forensic-audit.md,Different versions/reviewers; no causal uplift; text judgment
+full scripts,v2,YT-EXP-003,fresh forensic reviewer,YouTube v1 scorecard,assessed total,61.25,80,../script-audits/15-script-03-forensic-audit.md,Demand15/Competition5 NE; no normalization to100
+full scripts,v2,YT-EXP-003,fresh forensic reviewer,Trend,total,UNKNOWN,0,../script-audits/15-script-03-forensic-audit.md,No independent numeric Trend score
+experiment snippets,frozen001-009,S007/V25529,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-1,C1,Q,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-1,C1,E,2,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-1,C1,Q,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-1,C1,Q,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-1,C1,E,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-1,C1,C,2,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-1,C1,P,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-1,C1,I,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-1,C1,O,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-1,C1,C,3,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-1,C1,E,2,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-1,C1,Q,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-1,C1,C,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-1,C1,O,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-1,C1,E,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-1,C1,P,NE,0,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-1,C1,I,4,1,../experiments/review-1/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V45940,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S004/V28337,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-2,C1,Q,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V53460,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-2,C1,Q,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-2,C1,C,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-2,C1,E,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V49664,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-2,C1,Q,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S002/V69521,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V68781,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V86129,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V37744,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-2,C1,Q,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-2,C1,C,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-2,C1,E,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S001/V16114,reviewer-2,C1,I,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V19949,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V16699,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S007/V25529,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V86400,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V56412,reviewer-2,C1,I,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-2,C1,Q,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-2,C1,C,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-2,C1,E,2,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S006/V57288,reviewer-2,C1,I,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V55934,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-2,C1,P,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S008/V66003,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-2,C1,Q,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-2,C1,E,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V73615,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-2,C1,E,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S005/V14068,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V91059,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V22252,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-2,C1,Q,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-2,C1,C,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-2,C1,E,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-2,C1,P,NE,0,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S003/V36711,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-2,C1,O,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V34272,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-2,C1,Q,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-2,C1,C,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-2,C1,O,3,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-2,C1,E,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-2,C1,P,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+experiment snippets,frozen001-009,S009/V33269,reviewer-2,C1,I,4,1,../experiments/review-2/ratings.csv,Related variants/axes; text-only; ordinal0–4; NE retained
+market transcript,snapshot2026-12-09,CONTENT-01,one original reader/case,C1,Q,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-01,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-01,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-01,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-01,one original reader/case,C1,P,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-01,one original reader/case,C1,I,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-02,one original reader/case,C1,Q,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-02,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-02,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-02,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-02,one original reader/case,C1,P,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-02,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-04,one original reader/case,C1,Q,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-04,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-04,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-04,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-04,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-04,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-10,one original reader/case,C1,Q,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-10,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-10,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-10,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-10,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-10,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-11,one original reader/case,C1,Q,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-11,one original reader/case,C1,C,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-11,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-11,one original reader/case,C1,E,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-11,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-11,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-14,one original reader/case,C1,Q,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-14,one original reader/case,C1,C,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-14,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-14,one original reader/case,C1,E,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-14,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-14,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-16,one original reader/case,C1,Q,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-16,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-16,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-16,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-16,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-16,one original reader/case,C1,I,2,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-18,one original reader/case,C1,Q,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-18,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-18,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-18,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-18,one original reader/case,C1,P,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-18,one original reader/case,C1,I,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-21,one original reader/case,C1,Q,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-21,one original reader/case,C1,C,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-21,one original reader/case,C1,O,2,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-21,one original reader/case,C1,E,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-21,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-21,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-24,one original reader/case,C1,Q,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-24,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-24,one original reader/case,C1,O,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-24,one original reader/case,C1,E,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-24,one original reader/case,C1,P,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-24,one original reader/case,C1,I,2,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-25,one original reader/case,C1,Q,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-25,one original reader/case,C1,C,2,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-25,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-25,one original reader/case,C1,E,NE,0,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-25,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-25,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-28,one original reader/case,C1,Q,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-28,one original reader/case,C1,C,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-28,one original reader/case,C1,O,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-28,one original reader/case,C1,E,4,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-28,one original reader/case,C1,P,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation
+market transcript,snapshot2026-12-09,CONTENT-28,one original reader/case,C1,I,3,1,../market-c1-comparison.csv,Single rating; heterogeneous convenience sample; no outcome validation

@@ -21,7 +21,7 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |06 packaging|COMPLETE concept scope; click validation NOT_RUN|24 titles +15 text concepts;39 alignment rows; no media generated|
 |07 root causes|COMPLETE bounded synthesis|8layers;5Whys with evidence stop;8priorities; no claimed causal/Pareto estimate|
 |08 experiments|COMPLETE text trials / PARTIAL combined multi-method|28variants;008 and010 integration promising;010 transfer tie/trade-off; multi-method combination NOT_RUN; serial reviewers complete|
-|09 scoring|IN_PROGRESS|114 joint snippet ratings; market12case audit completed; v2 erratum and28/29 ready for verification; C1 EXPERIMENTAL|
+|09 scoring|COMPLETE descriptive audit / validity NOT_ESTIMABLE|26–29;378 comparison rows;114 paired ratings;12market cases;C1 EXPERIMENTAL|
 |10 rewrites|PENDING|A/B/C sau thử|
 |11 system proposal|PENDING|Đề xuất tối thiểu, chưa áp dụng|
 |12 validation plan|PENDING|Người nghe, post-publication|

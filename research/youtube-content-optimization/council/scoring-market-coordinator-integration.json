@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "task": "ytco-scoring-market-audit",
+  "session_id": 3228,
+  "collected_exit_code": 0,
+  "requested_model": "gpt-6-luna",
+  "requested_effort": "high",
+  "actual_serving_model": "UNKNOWN",
+  "correction": "Preserved raw26 then corrected v2 unknown using report16; fixed report28 relative market links",
+  "raw26_sha256": "d1d264bbbd449e91bf2557a54dbbc701935be01e1637fa0d80114dc53fdb60e2"
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "scope": "artifact links and dataset separation; calculations in linked JSON",
+  "broken_local_links": [],
+  "comparison_rows": 378,
+  "market_dimension_rows": 72,
+  "snippet_dimension_rows": 288,
+  "full_script_total_rows": 18,
+  "C1_status": "EXPERIMENTAL",
+  "predictive_validity": "NOT_ESTIMABLE",
+  "human_testing": "NOT_RUN"
+}
