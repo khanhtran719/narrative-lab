@@ -116,3 +116,9 @@
 - Findings:ưu tiên version/coverage, promise/evidence và check tiền/listening trong S1–S4; chưa có căn cứ17agents/gates hoặc rubric replacement.
 - Checks:đường dẫn file đích hiện hữu, đề xuất có evidence/risk/validation/rollback;25logs,18cóusage; tiềnUSD/model thực UNKNOWN.
 - Limit:full-review Phase10 và final red-team chưa xong, nên đề xuất PROVISIONAL, không admission hay phê duyệt triển khai. Chi phí thiếu không quy0.
+
+## Phase 12 — Kế hoạch kiểm chứng thực
+
+-36/37 và hai template hoàn tất; có concept/title/thumbnail/opening/full listening/interview/recall, consent, các mốc24h/7d/28d/evergreen, scope/denominator/traffic/missingness.
+- Ba nguồn YouTube Help đã refresh; hash bản cục bộ khớp receipt. Phiếu dữ liệu chưa điền, không participant/Studio/media/publication.
+- COMPLETE PLAN, execution NOT_RUN; không automation hoặc liên hệ người xem.

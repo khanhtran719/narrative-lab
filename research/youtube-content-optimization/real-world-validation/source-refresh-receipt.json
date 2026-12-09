@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "YT-HELP-9314415-REFRESH",
+    "url": "https://support.google.com/youtube/answer/9314415?hl=en",
+    "access_date": "2026-12-09",
+    "retrieval": "curl after web route404 and sandboxDNS failure; approved network read",
+    "local_text": "/private/tmp/ytco-analytics-retention-current.txt",
+    "sha256": "fbb01927bf134b9f16a66bf8f5b73c028c7d23a1e2c756cd43ac1b74e3ff16b6",
+    "read_scope": "main article body",
+    "source_claims_only": true
+  },
+  {
+    "source_id": "YT-HELP-7628154-REFRESH",
+    "url": "https://support.google.com/youtube/answer/7628154?hl=en",
+    "access_date": "2026-12-09",
+    "retrieval": "curl after web route404 and sandboxDNS failure; approved network read",
+    "local_text": "/private/tmp/ytco-analytics-ctr-current.txt",
+    "sha256": "5189f1420db25ca12d093a7bbc13d58e2083fe88c5401c14bd2eb41ef3f0e197",
+    "read_scope": "main article body",
+    "source_claims_only": true
+  },
+  {
+    "source_id": "YT-HELP-141805-REFRESH",
+    "url": "https://support.google.com/youtube/answer/141805?hl=en",
+    "access_date": "2026-12-09",
+    "retrieval": "curl after web route404 and sandboxDNS failure; approved network read",
+    "local_text": "/private/tmp/ytco-analytics-performance-current.txt",
+    "sha256": "1277fd42803a5b5933e45a689fa44595d7ac94e712f3babf7d7a65de30334e94",
+    "read_scope": "main article body",
+    "source_claims_only": true
+  }
+]

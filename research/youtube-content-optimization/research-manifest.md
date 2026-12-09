@@ -24,7 +24,7 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |09 scoring|COMPLETE descriptive audit / validity NOT_ESTIMABLE|26–29;378 comparison rows;114 paired ratings;12market cases;C1 EXPERIMENTAL|
 |10 rewrites|ARTIFACTS_COMPLETE / REVIEW_BLOCKED_RUNTIME|9 full scripts, 3 dossiers; protocol and packets frozen;0/3 independent full reviews; gateway failures logged|
 |11 system proposal|PROPOSAL_READY / PROVISIONAL|32–35;25observedlogs/18withusage; no implementation; Phase10/red-team dependency unresolved|
-|12 validation plan|DRAFT_READY|36–37 and2templates; awaiting scoped handover; execution NOT_RUN|
+|12 validation plan|COMPLETE_PLAN / EXECUTION_NOT_RUN|36–37 and2templates; source hash and document checks complete; no participants/Studio|
 |Final acceptance|BLOCKED_RESEARCH_REVIEW / PENDING_OWNER|Missing3whole-script critics and final red-team; no study acceptance or roadmap approval|
 
 YouTube Studio, impressions, CTR, AVD/APV, returning viewers, retention, traffic sources, demographics, search volume UNKNOWN. Tiếp tục phần công khai và thiết kế thu thập; không suy số liệu từ văn bản. V2 forensic được ghi riêng ở Phase04, không thay điểm lịch sử. Không tự cấp G5 hoặc production admission.

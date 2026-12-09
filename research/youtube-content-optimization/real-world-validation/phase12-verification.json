@@ -1,0 +1,39 @@
+{
+  "checked_at_utc": "2026-12-09T13:05:39.028230+00:00",
+  "type": "coordinator document verification, not experiment",
+  "required_artifacts": {
+    "36-real-world-validation-plan.md": "26b8867b271979125b2a5bccb6ba7513d1fdbeb725108a46435debcb14fd60ff",
+    "37-youtube-analytics-feedback-loop.md": "c9d71b779b9f5c14d2197a378c8f898c8c1d65e5f8c61f8c2d55f842a001b8e0",
+    "viewer-feedback-template.md": "f6e9cfecd75dbc43a8bd1ba8bc811b1080ce16b75518b5c9935b854da873f81b",
+    "post-publication-review-template.md": "c58ab25a3956dbf69c3e883779848c00b2dd6e4132300e552ebbdced2d429c95"
+  },
+  "source_refresh_hash_checks": [
+    {
+      "source_id": "YT-HELP-9314415-REFRESH",
+      "local_copy_exists": true,
+      "sha_matches_receipt": true
+    },
+    {
+      "source_id": "YT-HELP-7628154-REFRESH",
+      "local_copy_exists": true,
+      "sha_matches_receipt": true
+    },
+    {
+      "source_id": "YT-HELP-141805-REFRESH",
+      "local_copy_exists": true,
+      "sha_matches_receipt": true
+    }
+  ],
+  "scope_checks": {
+    "concept_title_thumbnail_opening_full_listening_interview_recall_planned": true,
+    "separate_comprehension_preference_click_and_natural_retention": true,
+    "24h_7d_28d_evergreen_windows_planned": true,
+    "traffic_denominators_missingness_version_scope_explicit": true,
+    "consent_no_actual_contacts_or_participants": true,
+    "analytics_templates_unpopulated": true
+  },
+  "execution": "NOT_RUN",
+  "studio_access": "UNKNOWN",
+  "audience_outcomes": "UNKNOWN",
+  "publication_or_production_authorized_by_this_report": false
+}
