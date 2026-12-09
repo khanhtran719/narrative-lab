@@ -1,0 +1,85 @@
+{
+  "date_utc": "2026-12-09T13:36:22.716860+00:00",
+  "reviewer": "coordinator self-review, not independent critic",
+  "financial_checks": [
+    {
+      "case": "001",
+      "unit": "nghin VND, one item, incremental options",
+      "oracle": "A-original L61-69; B same; C L31-35",
+      "formula": "220-120=100;130-100=30",
+      "actual": [
+        100,
+        30
+      ],
+      "expected": [
+        100,
+        30
+      ],
+      "limit": "Not total profit; sunk return freight common to both options.",
+      "arithmetic_matches": true
+    },
+    {
+      "case": "002",
+      "unit": "million VND; Thursday then Friday then Monday then project close",
+      "oracle": "projects/YT-EXP-002/financial-simulation.md L7-20; C L9-89; B L99-107",
+      "actual": [
+        28,
+        2,
+        222,
+        1222,
+        1110,
+        112,
+        232
+      ],
+      "expected": [
+        28,
+        2,
+        222,
+        1222,
+        1110,
+        112,
+        232
+      ],
+      "limit": "112 before tax and owner work; final ledger rows aggregate periods, not daily liquidity.",
+      "arithmetic_matches": true
+    },
+    {
+      "case": "003",
+      "unit": "million VND/month, partial baskets",
+      "oracle": "projects/YT-EXP-003/financial-simulation.md L3-13; C L15,L51",
+      "actual": [
+        5.7,
+        5.4,
+        3.5
+      ],
+      "expected": [
+        5.7,
+        5.4,
+        3.5
+      ],
+      "limit": "Different expense baskets; not comparable savings, no9year accumulation.",
+      "arithmetic_matches": true
+    }
+  ],
+  "chronology_checks": [
+    {
+      "case": "001",
+      "result": "Order reconstructs returned/prepaid Hạ and uncollected COD separately; Vinh checks, shop chooses classification, buyer sees condition before purchase; C flashback returns to same dispatch.",
+      "locator": "C L7-63; author Dossier chronology table"
+    },
+    {
+      "case": "002",
+      "result": "Thursday conversation leads to Friday16:30 deadline;80 received before64and42paid;220Monday; roof scope signed separately and collected later.",
+      "locator": "C L7-89; B L53-107"
+    },
+    {
+      "case": "003",
+      "result": "2015 shared work;2017 separation;2021 disruption;2023 failed and withheld requests distinct; late2023/early2024 handoff learning;2024 responsibilities before order. No character learns an unsent request.",
+      "locator": "C L5-99; B only L9 changed"
+    }
+  ],
+  "read_scope": "C001 entire1-63 and C002 entire1-95 read in prior continuous coordinator work; C003 entire1-99 read now. B changes checked against author dossiers and byte diff. Not independent full scoring, not external source revalidation.",
+  "independent_reviews_completed": 0,
+  "independent_review_status": "BLOCKED_RUNTIME_GATEWAY",
+  "listener_validation": "NOT_RUN"
+}

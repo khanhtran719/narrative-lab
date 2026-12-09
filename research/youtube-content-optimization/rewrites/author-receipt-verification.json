@@ -1,0 +1,372 @@
+{
+  "checks": [
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "docs/lab-charter.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "docs/scope-and-boundaries.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "docs/research-methodology.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/rewrites/protocol.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/experiments/25-experiment-synthesis.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-001/final-script-v2.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-001/brief.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-001/research.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-001/architecture.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-001/packaging-v2.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/script-audits/13-script-01-forensic-audit.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/rewrites/script-01/A-original.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-01/A-original.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-01/C-structural.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-01/architecture-note.md",
+      "hash_match": true
+    },
+    {
+      "set": 1,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-01/Dossier.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "docs/lab-charter.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "docs/scope-and-boundaries.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "docs/research-methodology.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/rewrites/protocol.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/experiments/25-experiment-synthesis.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/script-audits/14-script-02-forensic-audit.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/experiments/EXP-010/set-1-integration.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-002/brief.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-002/research.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-002/financial-simulation.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-002/architecture.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-002/packaging-v2.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-002/final-script-v2.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-02/C-structural.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-02/architecture-note.md",
+      "hash_match": true
+    },
+    {
+      "set": 2,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-02/Dossier.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-003/final-script-v2.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-003/brief.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-003/research.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-003/financial-simulation.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-003/architecture.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "projects/YT-EXP-003/packaging-v2.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/script-audits/15-script-03-forensic-audit.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/rewrites/protocol.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/experiments/25-experiment-synthesis.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/experiments/EXP-010/analysis.json",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "docs/lab-charter.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "docs/scope-and-boundaries.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "docs/research-methodology.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "inputs",
+      "path": "research/youtube-content-optimization/rewrites/script-03/A-original.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-03/A-original.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-03/B-targeted.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-03/C-structural.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-03/architecture-note.md",
+      "hash_match": true
+    },
+    {
+      "set": 3,
+      "kind": "outputs",
+      "path": "research/youtube-content-optimization/rewrites/script-03/Dossier.md",
+      "hash_match": true
+    }
+  ],
+  "mismatches": [],
+  "scope": "SHA matches identify artifacts, not proof of cognition or review quality; read ranges remain author attestation."
+}

@@ -99,3 +99,12 @@
 - Evidence/verification:marketcoordinatorcalculation khớp raw; report26v2đính chính córeport16oracle;378rows/coverage/links kiểm; không sửa anchors hoặc points. Researcher3228 exit0.
 - Limits: single market scorer, holdout4case dị thể, không test–retest/human/Studio. AI review khônglàlistenertest.
 - Handoff: dùng rubric cũ vàC1khóa choA/B/C riêng; không gộp scope và không gọi điểm tăng là hiệu quả người xem.
+
+
+## Phase 10 — Toàn văn hoàn tất, review bị chặn
+
+- Inputs: protocol đóng băng, A=v2, forensic và kết quả001–010; không có treatment mặc định thắng.
+- Outputs:9 toàn văn,3 dossier/architecture/receipt; packet21file đã khóa; báo cáo30/31 và inventory.
+- Checks:3A nguyên byte,61hash tác giả khớp, protocol/packet không đổi; B002 chỉ thayC7 đúng010; B003 chỉ neo2024; số học và chronology được coordinator tự kiểm.
+- Execution:3 tác giả hoàn tất tuần tự; critic001 thử Astra, retry Astra và Sol đều không có output chấm hoàn tất. Hai lượt có exit1/gateway, một lượt mất terminal/session và không còn process.0/3 full reviews; red-team NOT_RUN. Xem31 và failed-review-attempts.json.
+- Handoff: giữ A làm control, B/C chưa chọn; khôi phục runtime rồi chạy critic mới từng bộ, khóa trước unmask; không dùng self-check thay independent approval. Phase10 và study chưa được đóng acceptance.

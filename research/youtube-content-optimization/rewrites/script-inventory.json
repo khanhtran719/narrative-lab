@@ -1,0 +1,105 @@
+{
+  "A_exact_for_all_3": true,
+  "method": "whitespace units excluding headings/disclosure line3;175units/min plus10-25%pause, NOT measured listening",
+  "scripts": [
+    {
+      "set": 1,
+      "version": "A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "lines": 101,
+      "body_units": 1946,
+      "estimated_minutes_with_pause10_to25": [
+        12.23,
+        13.9
+      ]
+    },
+    {
+      "set": 1,
+      "version": "B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "lines": 101,
+      "body_units": 1976,
+      "estimated_minutes_with_pause10_to25": [
+        12.42,
+        14.11
+      ]
+    },
+    {
+      "set": 1,
+      "version": "C-structural.md",
+      "sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "lines": 63,
+      "body_units": 1805,
+      "estimated_minutes_with_pause10_to25": [
+        11.35,
+        12.89
+      ]
+    },
+    {
+      "set": 2,
+      "version": "A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "lines": 116,
+      "body_units": 2912,
+      "estimated_minutes_with_pause10_to25": [
+        18.3,
+        20.8
+      ]
+    },
+    {
+      "set": 2,
+      "version": "B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "lines": 118,
+      "body_units": 2920,
+      "estimated_minutes_with_pause10_to25": [
+        18.35,
+        20.86
+      ]
+    },
+    {
+      "set": 2,
+      "version": "C-structural.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "lines": 95,
+      "body_units": 2598,
+      "estimated_minutes_with_pause10_to25": [
+        16.33,
+        18.56
+      ]
+    },
+    {
+      "set": 3,
+      "version": "A-original.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "lines": 145,
+      "body_units": 3977,
+      "estimated_minutes_with_pause10_to25": [
+        25.0,
+        28.41
+      ]
+    },
+    {
+      "set": 3,
+      "version": "B-targeted.md",
+      "sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+      "lines": 145,
+      "body_units": 3977,
+      "estimated_minutes_with_pause10_to25": [
+        25.0,
+        28.41
+      ]
+    },
+    {
+      "set": 3,
+      "version": "C-structural.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "lines": 99,
+      "body_units": 3607,
+      "estimated_minutes_with_pause10_to25": [
+        22.67,
+        25.76
+      ]
+    }
+  ]
+}

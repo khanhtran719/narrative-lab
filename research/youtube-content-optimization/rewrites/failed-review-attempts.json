@@ -1,0 +1,33 @@
+{
+  "attempts": [
+    {
+      "task": "full-review-1",
+      "session": 61450,
+      "exit_code": 1,
+      "status": "FAILED_BEFORE_REVIEW_OUTPUT",
+      "reason": "429 Too Many Requests; gateway connection failed before outcome confirmed",
+      "event_log_sha256": "cbc386bf71225d92eff0e9e60180fdd8e157d5d76d76d7f4401f1b251421f222",
+      "ratings_used": false,
+      "retry": "fresh context with same frozen packet, new event log"
+    },
+    {
+      "task": "full-review-1-retry",
+      "session": 89763,
+      "exit_code": "UNKNOWN; session no longer exists",
+      "status": "INTERRUPTED_WITHOUT_TERMINAL_EVENT_OR_OUTPUT",
+      "event_log_sha256": "f3554032d091e668b772623e72b63dca737e65ce9cbd7334fb78f80f02b21c32",
+      "process_check": "approved pgrep -fl codex exec returned no process before retry",
+      "ratings_used": false
+    },
+    {
+      "task": "full-review-1-sol",
+      "session": 15808,
+      "exit_code": 1,
+      "status": "GATEWAY_FAILED_BEFORE_REVIEW_OUTPUT",
+      "model_requested": "gpt-6.1-sol/high",
+      "model_actual": "UNKNOWN",
+      "event_log_sha256": "ca313f7bc21200906bbd4ac28d9653c5c2fbf38fa850ed7956dfd1b9673399cd",
+      "ratings_used": false
+    }
+  ]
+}

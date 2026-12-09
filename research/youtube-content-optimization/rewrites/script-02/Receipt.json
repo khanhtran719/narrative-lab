@@ -1,0 +1,397 @@
+{
+  "task": "rewrite-author-2",
+  "case": "YT-EXP-002",
+  "role": "Narrative Development generic / S2 author of both rewrites",
+  "model_requested": "gpt-6.2-astra",
+  "effort_requested": "high",
+  "model_actual": "UNKNOWN",
+  "effort_actual": "UNKNOWN",
+  "independent_review": false,
+  "paths_relative_to": "repository root",
+  "line_ranges": "1-based, inclusive; SHA-256 on unmodified bytes",
+  "read_method": "Actual local text displayed and read across each entire input, including the numbered original project script and the separately displayed A copy. Hashes identify texts, not proof of reading.",
+  "inputs": [
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856",
+      "bytes": 5163,
+      "line_ranges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+      "bytes": 14319,
+      "line_ranges": [
+        [
+          1,
+          78
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "docs/lab-charter.md",
+      "sha256": "250586acb9d98bb00a0315f61547be7ccc8ac1d9f0933f3c7b9a0ba0bff147ff",
+      "bytes": 3596,
+      "line_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "docs/scope-and-boundaries.md",
+      "sha256": "9c431cac4e46a4cd986fe92c04d3bbbf24bde8e89fa12f12d73c42837fcd76e7",
+      "bytes": 2748,
+      "line_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "docs/research-methodology.md",
+      "sha256": "51a23ee04bcb691f18613e0065c5a57361e3a7efdf417301caf3dc06001e86ba",
+      "bytes": 3453,
+      "line_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/protocol.md",
+      "sha256": "e9763ec1f2d89f6cbe127d279190b500dd5cee765452b6b4846cceeb7847563e",
+      "bytes": 2577,
+      "line_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/experiments/25-experiment-synthesis.md",
+      "sha256": "752031caa085889db49a51173002bd9e7587469a9afa107882ee6803996ede0a",
+      "bytes": 5029,
+      "line_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/script-audits/14-script-02-forensic-audit.md",
+      "sha256": "4e94961cb41576769546bb9919920391b0ea505081c4d54a6d8aff8c7f09fd74",
+      "bytes": 20767,
+      "line_ranges": [
+        [
+          1,
+          122
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/experiments/EXP-010/set-1-integration.md",
+      "sha256": "6aa2c85939cda25cdc92b46e34d5e98283f11212e5779429679d7831d46fd44a",
+      "bytes": 2134,
+      "line_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "projects/YT-EXP-002/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "bytes": 1986,
+      "line_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "projects/YT-EXP-002/research.md",
+      "sha256": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc",
+      "bytes": 4825,
+      "line_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "projects/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25",
+      "bytes": 2904,
+      "line_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "projects/YT-EXP-002/architecture.md",
+      "sha256": "7de9cce9ba787bd0510a82cdd01409833e5d4834b46e736a86664babe6363550",
+      "bytes": 1480,
+      "line_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "projects/YT-EXP-002/packaging-v2.md",
+      "sha256": "1840546188d6d9b1ecf4cb2b6aba8cc37f80adb9abe5718746f763e2d667b85e",
+      "bytes": 4173,
+      "line_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "projects/YT-EXP-002/final-script-v2.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817,
+      "line_ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817,
+      "line_ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "fullread": true
+    }
+  ],
+  "outputs": [
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817,
+      "line_ranges": [
+        [
+          1,
+          116
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "bytes": 17890,
+      "line_ranges": [
+        [
+          1,
+          118
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/C-structural.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "bytes": 15862,
+      "line_ranges": [
+        [
+          1,
+          95
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/architecture-note.md",
+      "sha256": "81605015423b37a0b73ab21e4bfff02a0eea2aefed6bad2fbdff2f94f278b5a4",
+      "bytes": 2004,
+      "line_ranges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/Dossier.md",
+      "sha256": "6abb0a45dd91a2b93f2b3d706fd8327783ff931ad774dc6ce51a9544dae8af7e",
+      "bytes": 11429,
+      "line_ranges": [
+        [
+          1,
+          56
+        ]
+      ]
+    }
+  ],
+  "full_scripts_read": [
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "bytes": 17817,
+      "line_ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "bytes": 17890,
+      "line_ranges": [
+        [
+          1,
+          118
+        ]
+      ],
+      "fullread": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-02/C-structural.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2",
+      "bytes": 15862,
+      "line_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "fullread": true
+    }
+  ],
+  "estimator": "Count whitespace-separated units (Python str.split) in UTF-8 lines excluding all heading lines, empty lines and disclosure L3. 175 units/min for speech, then add 10-25% of speech duration for pauses. Disclosure separate. No listening run.",
+  "durations": {
+    "A-original.md": {
+      "body_units": 2912,
+      "disclosure_units": 29,
+      "delta_vs_A_pct": 0.0,
+      "speech_minutes": 16.64,
+      "pause_addition_minutes": [
+        1.664,
+        4.16
+      ],
+      "total_with_pause_minutes": [
+        18.304,
+        20.8
+      ]
+    },
+    "B-targeted.md": {
+      "body_units": 2920,
+      "disclosure_units": 29,
+      "delta_vs_A_pct": 0.2747,
+      "speech_minutes": 16.6857,
+      "pause_addition_minutes": [
+        1.6686,
+        4.1714
+      ],
+      "total_with_pause_minutes": [
+        18.3543,
+        20.8571
+      ]
+    },
+    "C-structural.md": {
+      "body_units": 2598,
+      "disclosure_units": 29,
+      "delta_vs_A_pct": -10.783,
+      "speech_minutes": 14.8457,
+      "pause_addition_minutes": [
+        1.4846,
+        3.7114
+      ],
+      "total_with_pause_minutes": [
+        16.3303,
+        18.5571
+      ]
+    }
+  },
+  "checks": {
+    "A_exact_source_bytes": true,
+    "B_only_C7_body": true,
+    "B_integration_exact_bytes": {
+      "source_lines": [
+        1,
+        9
+      ],
+      "B_lines": [
+        99,
+        107
+      ],
+      "unchanged_A_to_B": [
+        [
+          [
+            1,
+            98
+          ],
+          [
+            1,
+            98
+          ]
+        ],
+        [
+          [
+            106,
+            116
+          ],
+          [
+            108,
+            118
+          ]
+        ]
+      ]
+    },
+    "disclosure_exact": true,
+    "chronology_oracles": [
+      "actual final-script-v2 L53-57, L91-95",
+      "financial-simulation L7-20",
+      "Loi deadline Friday 16:30; Thursday conversation"
+    ],
+    "financial_oracle": "Ledger arithmetic checked at Thursday, Friday transfers, Monday, and project close; unit: million VND; simulation only.",
+    "sizes_within_requested_bounds": true
+  },
+  "limits": [
+    "Author self-check only",
+    "No independent whole-script review or real audience observation in this task",
+    "No reopening external sources or legal/market verification",
+    "No preferred variant selected"
+  ]
+}

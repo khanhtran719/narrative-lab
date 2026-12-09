@@ -1,0 +1,24 @@
+{
+  "protocol_sha_unchanged": true,
+  "packet_checks": [
+    {
+      "set": 1,
+      "packet_files": 7,
+      "hashes_match": true,
+      "before_review_frozen_at": "2026-12-09T10:27:11.216656+00:00"
+    },
+    {
+      "set": 2,
+      "packet_files": 7,
+      "hashes_match": true,
+      "before_review_frozen_at": "2026-12-09T10:34:15.830314+00:00"
+    },
+    {
+      "set": 3,
+      "packet_files": 7,
+      "hashes_match": true,
+      "before_review_frozen_at": "2026-12-09T10:40:27.825110+00:00"
+    }
+  ],
+  "scope": "Artifact identity only; does not prove reading or blind effectiveness."
+}

@@ -1,0 +1,370 @@
+{
+  "task": "rewrite-author-1",
+  "case": "YT-EXP-001",
+  "role": "Narrative Development generic / S2, single author for B and C",
+  "model_requested": "gpt-6.2-astra",
+  "effort_requested": "high",
+  "model_actual": "UNKNOWN",
+  "effort_actual": "UNKNOWN",
+  "attestation": null,
+  "independent_review_performed_by_author": false,
+  "path_base": "repository root",
+  "hash_method": "SHA-256 of original file bytes",
+  "line_convention": "1-based inclusive physical lines, blanks included",
+  "fullread_basis": "Author read numbered text of each listed input to its end, including both the actual project script and the separate A copy. SHA-256 binds identity only. Underlying external source pages were not opened.",
+  "inputs": [
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856",
+      "bytes": 5163,
+      "line_range": [
+        1,
+        26
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          26
+        ]
+      ]
+    },
+    {
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+      "bytes": 14319,
+      "line_range": [
+        1,
+        78
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          78
+        ]
+      ]
+    },
+    {
+      "path": "docs/lab-charter.md",
+      "sha256": "250586acb9d98bb00a0315f61547be7ccc8ac1d9f0933f3c7b9a0ba0bff147ff",
+      "bytes": 3596,
+      "line_range": [
+        1,
+        29
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          29
+        ]
+      ]
+    },
+    {
+      "path": "docs/scope-and-boundaries.md",
+      "sha256": "9c431cac4e46a4cd986fe92c04d3bbbf24bde8e89fa12f12d73c42837fcd76e7",
+      "bytes": 2748,
+      "line_range": [
+        1,
+        25
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    {
+      "path": "docs/research-methodology.md",
+      "sha256": "51a23ee04bcb691f18613e0065c5a57361e3a7efdf417301caf3dc06001e86ba",
+      "bytes": 3453,
+      "line_range": [
+        1,
+        28
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/protocol.md",
+      "sha256": "e9763ec1f2d89f6cbe127d279190b500dd5cee765452b6b4846cceeb7847563e",
+      "bytes": 2577,
+      "line_range": [
+        1,
+        11
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/experiments/25-experiment-synthesis.md",
+      "sha256": "752031caa085889db49a51173002bd9e7587469a9afa107882ee6803996ede0a",
+      "bytes": 5029,
+      "line_range": [
+        1,
+        35
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          35
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-001/final-script-v2.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "bytes": 12123,
+      "line_range": [
+        1,
+        101
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          101
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-001/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "bytes": 2097,
+      "line_range": [
+        1,
+        11
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-001/research.md",
+      "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+      "bytes": 6819,
+      "line_range": [
+        1,
+        27
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          27
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-001/architecture.md",
+      "sha256": "552355b37bfbcb111d80772e8e38024c9268265c4261beae4f731ac00e8afb26",
+      "bytes": 1864,
+      "line_range": [
+        1,
+        14
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-001/packaging-v2.md",
+      "sha256": "100860cc911fb8acaebc075992f20fcec8d788e41502e73e84f763f237ffcd68",
+      "bytes": 3937,
+      "line_range": [
+        1,
+        21
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          21
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/script-audits/13-script-01-forensic-audit.md",
+      "sha256": "d2cd4e72cc2d4e9c3b38e01eb413f83e442e64243f7d0f72d404ea1095867ef1",
+      "bytes": 19460,
+      "line_range": [
+        1,
+        116
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          116
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "bytes": 12123,
+      "line_range": [
+        1,
+        101
+      ],
+      "fullread": true,
+      "read_ranges": [
+        [
+          1,
+          101
+        ]
+      ]
+    }
+  ],
+  "missing_optional_input": {
+    "path": "projects/YT-EXP-001/financial-simulation.md",
+    "status": "ABSENT",
+    "substitute": "final-script-v2.md L61–69, L95–97; only arithmetic and labels in this fictional example"
+  },
+  "authorship_order": [
+    "read inputs",
+    "write architecture-note.md",
+    "derive B from A",
+    "write and revise C",
+    "self-check scripts and write Dossier.md",
+    "write Receipt.json"
+  ],
+  "outputs": [
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "bytes": 12123,
+      "line_range": [
+        1,
+        101
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "bytes": 12292,
+      "line_range": [
+        1,
+        101
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/C-structural.md",
+      "sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119",
+      "bytes": 11085,
+      "line_range": [
+        1,
+        63
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/architecture-note.md",
+      "sha256": "cd06587ee69a1e26606146fa3f92369fe06ba2cfdca99a09fd1d74e5b5b4903a",
+      "bytes": 2072,
+      "line_range": [
+        1,
+        12
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/script-01/Dossier.md",
+      "sha256": "a06e7e12b024893281271c5c5d1f6c08c43a18896ccc26a2b00f67474efe60f7",
+      "bytes": 10387,
+      "line_range": [
+        1,
+        56
+      ]
+    }
+  ],
+  "receipt_scope": "This manifest binds all five other handoff files. A was supplied and was only read.",
+  "timing_method": {
+    "unit": "str.split() by whitespace on each non-heading body line; blank lines contribute zero; exclude L3 disclosure",
+    "rate_units_per_minute": 175,
+    "pause_fraction_of_speech_minutes": [
+      0.1,
+      0.25
+    ],
+    "status": "text estimate; no listening measurement"
+  },
+  "timing": {
+    "A-original.md": {
+      "body_whitespace_units": 1946,
+      "disclosure_units_excluded": 33,
+      "body_delta_percent_from_A": 0.0,
+      "speech_minutes": 11.12,
+      "additional_pause_minutes": [
+        1.112,
+        2.78
+      ],
+      "speech_plus_pause_minutes": [
+        12.232,
+        13.9
+      ]
+    },
+    "B-targeted.md": {
+      "body_whitespace_units": 1976,
+      "disclosure_units_excluded": 33,
+      "body_delta_percent_from_A": 1.5416,
+      "speech_minutes": 11.2914,
+      "additional_pause_minutes": [
+        1.1291,
+        2.8229
+      ],
+      "speech_plus_pause_minutes": [
+        12.4206,
+        14.1143
+      ]
+    },
+    "C-structural.md": {
+      "body_whitespace_units": 1805,
+      "disclosure_units_excluded": 33,
+      "body_delta_percent_from_A": -7.2456,
+      "speech_minutes": 10.3143,
+      "additional_pause_minutes": [
+        1.0314,
+        2.5786
+      ],
+      "speech_plus_pause_minutes": [
+        11.3457,
+        12.8929
+      ]
+    }
+  },
+  "verified_checks": {
+    "A_matches_project_v2": "byte comparison",
+    "B_preservation": "Exact line-array equality A1–70=B1–70, A85–88=B71–74, A72–84=B76–88, A89–101=B89–101. Replace only A71 with B75.",
+    "disclosure": "L3 identical in A/B/C",
+    "length_bands": "B within ±15%, C within ±25% of A body units",
+    "machine_arithmetic": "One simulated machine, thousand VND: 220-120=100; 130-100=30. Only branch comparison.",
+    "manual_text_oracles": "Dossier.md, Tự kiểm theo văn bản và phép tính; self-check of chronology, rights, cost labels and environmental limits"
+  },
+  "not_run": [
+    "independent scoring or recommendation",
+    "external source or market verification",
+    "human listening, measured duration, CTR or retention",
+    "publication or production"
+  ],
+  "status": "AUTHOR_HANDOFF_FOR_COORDINATOR_FREEZE"
+}

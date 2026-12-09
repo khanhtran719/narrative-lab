@@ -1,0 +1,22 @@
+{
+  "checked_at_utc": "2026-12-09T14:33:00.545855+00:00",
+  "status": "ARTIFACTS_COMPLETE_REVIEW_BLOCKED",
+  "checks": {
+    "B002_prefix_A_L1_98_unchanged": true,
+    "B002_suffix_A_L106_116_unchanged": true,
+    "B002_L99_107_exact_EXP010": true,
+    "A001_exact_baseline": true,
+    "A002_exact_baseline": true,
+    "A003_exact_baseline": true
+  },
+  "full_scripts": 9,
+  "author_hash_checks": 61,
+  "packet_files": 21,
+  "protocol_unchanged": true,
+  "financial_chronology": "coordinator self-check, see economic-chronology-self-check.json",
+  "independent_whole_script_reviews_completed": 0,
+  "independent_red_team": "NOT_RUN",
+  "critical_failures": "No confirmed material financial/chronology contradiction in coordinator checked scope; independent full CF review NOT_RUN",
+  "audience_outcomes": "UNKNOWN",
+  "acceptance": "PENDING"
+}
