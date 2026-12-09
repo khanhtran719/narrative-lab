@@ -1,0 +1,5 @@
+# S4 · kiểm có giới hạn trên bản đọc hiện hành
+
+Tác giả tự kiểm C1–C7. C1–C3: C2 nói phiên bản COD từ chối, không thu, C1 nói phiên bản đã trả có hoàn; khớp R01/R02/R06 và giả định. C3–C4: kiểm nhận khác kiểm đủ và lịch sử đơn khác trạng thái kệ; R02/R03. C4: phí ví dụ gắn hợp đồng dựng, không khẳng định ai trả theo luật hoặc quy định một sàn cụ thể. C5: tiền nghìn đồng/1 máy, phương án bán linh kiện 130, dự tính bán nếu sửa 220 trừ chi thêm 120 = 100; chênh 30 về phương án linh kiện. Chưa tính lại chi phí đã chi vào ngã rẽ; tất cả giá SIM. Quyết định chọn phương án có người mua và cơ sở kiểm phương án sửa, không chứng nhận cơ sở bán thật. C6: tái chế/thu hồi tách biệt R02/R05/R08; kết quả môi trường ròng chưa biết. C7: payoff mỗi đôi có dấu vết; mô tả và thumbnail phù hợp, không hứa đại diện mọi ngành. G4 BLOCKED do G3; S4 không thay gate.
+
+Đọc dự kiến khoảng 10–13 phút ở 160–190 tiếng/phút với khoảng dừng; đo người đọc NOT RUN. Human listening NOT RUN. G5 PENDING. Dùng [C1](final-script.md#c1--hai-chiếc-hộp), bản hỏi trong [mở bài](openings.md), [C5](final-script.md#c5--một-món-đồ-có-hai-giá), và thumbnail số 1 để kiểm nghe.
