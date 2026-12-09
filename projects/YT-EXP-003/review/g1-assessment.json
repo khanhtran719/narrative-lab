@@ -1,0 +1,27 @@
+{
+  "source_origins": [
+    "UNFPA/GSO khảo sát di cư",
+    "VTV24",
+    "UNICEF",
+    "GS1",
+    "World Bank",
+    "Ryan–Deci",
+    "FTA",
+    "Opportunity Insights"
+  ],
+  "coverage": [
+    {
+      "domain": "central mechanism",
+      "question": "Hai quỹ đạo nghề và quan hệ qua chín năm",
+      "status": "COVERED",
+      "central": true,
+      "implication": "Causal structure and material outcomes bounded to researched mechanisms and fictional agreements",
+      "gap": "No market effect, representative rates or verified contracts in the real setting",
+      "locator": "L01–L09; bối cảnh, nghề và shock, không sử dụng tỷ lệ"
+    }
+  ],
+  "legal": {
+    "applicable": false,
+    "reason": "No applicable law asserted by script; fictional transaction terms scoped to story"
+  }
+}

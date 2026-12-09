@@ -1,0 +1,114 @@
+{
+  "scale": "Literary Quality",
+  "score": 86.25,
+  "coverage": 100,
+  "recommendation_scope": "frozen draft only",
+  "draft": {
+    "version": 1,
+    "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+  },
+  "raw_review_sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61",
+  "execution_id": "01a25908-cd13-7e90-ac75-f3842124bf05",
+  "dimensions": [
+    {
+      "id": "N01",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C2 hai lựa chọn nơi làm; C6 buổi bàn giao; C7–C8 hai lời mời",
+      "rationale": "Mức 100%. Mai có thể chọn điều phối và Vân có thể từ chối đổi giờ. Cả hai chọn theo năng lực, quyền hạn và chi phí đã gặp. Mai để người mới tự trả lời, còn Vân trao quyền gửi bản khi mình vắng.",
+      "weakness_or_action": "Giữ phương án điều phối và cách Vân thương lượng lịch để lựa chọn của mỗi người có đối trọng cụ thể.",
+      "confidence": "Cao",
+      "limitation": "Đánh giá động cơ được dựng trong truyện."
+    },
+    {
+      "id": "N02",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C3 tem và mã in; C4 phiếu bàn giao; C7 quyền gửi bản; C8 phạm vi ca",
+      "rationale": "Mức 100%. Nếp gấp túi và khả năng đọc mã làm đổi thao tác. Quy trình duyệt bản còn làm thay đổi chi phí giao hàng, cách chia ca và quyền quyết định khi một người vắng.",
+      "weakness_or_action": "Giữ chi phí chuyến lấy lần hai và giới hạn quyền theo ca khi rút gọn chi tiết nghề.",
+      "confidence": "Cao",
+      "limitation": "Chiều sâu của thế giới hư cấu được chấm trên văn bản. Quy trình và điều kiện nghề ngoài đời chưa được đối chiếu."
+    },
+    {
+      "id": "N03",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C1 đoạn quán cơm; C3 đoạn cuối; C6 cảnh chỉ trang báo lỗi; C7 cuộc gọi hỏi quyền gửi",
+      "rationale": "Mức 75%. Kiến thức đến qua việc cụ thể và giới hạn của người đang làm. Câu kể đôi lúc biết đồng thời hai ký ức hoặc hai kỳ vọng trong một cảnh.",
+      "weakness_or_action": "Thêm tín hiệu đổi điểm nhìn ở C1 và xác định người giữ kỳ vọng ở cuối C3.",
+      "confidence": "Cao",
+      "limitation": "Chấm cách phân phối thông tin trên chữ. Mức nhập vai khi nghe chưa được quan sát."
+    },
+    {
+      "id": "N04",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C2 phép tính chuyển chỗ; C5 lịch đón; C6 lịch khám trùng bàn giao; C8 hai lời mời",
+      "rationale": "Mức 100%. Lợi thế gần nhà khiến Vân thành người đón mặc định, rồi buộc cả nhà phân lại tiền và giờ khi cô nhận việc. Mai đổi cơ hội tăng lương cao hơn lấy phạm vi trách nhiệm kỹ thuật, vẫn phải chịu hệ quả khi tự quyết dừng lô.",
+      "weakness_or_action": "Giữ hai chiều Vân ít gặp con và khoản tăng nhỏ hơn của Mai để cái giá hiện diện sau quyết định.",
+      "confidence": "Cao",
+      "limitation": "Chi phí được đánh giá theo từng tình huống mô phỏng."
+    },
+    {
+      "id": "N05",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C1 ô ký trống; C4 bảng qua ca; C5 chữ ‘thôi’; C7 xe quay lại; C9 chữ ký",
+      "rationale": "Mức 75%. Câu hỏi ai sẽ được quyền quyết thay đổi qua những tình huống có hậu quả. Từ C4 đến C7, các biến thể quanh chuyện gọi đúng người có lúc nhắc lại vấn đề trước khi bổ sung hệ quả mới.",
+      "weakness_or_action": "Ở mỗi lần trở lại chuyện liên lạc, giữ nổi phần rủi ro mới: mất giờ, vướng quan hệ hoặc thiếu quyền gửi bản.",
+      "confidence": "Khá cao",
+      "limitation": "Điểm phản ánh câu hỏi do văn bản tạo ra. Chưa có dữ liệu giữ chân."
+    },
+    {
+      "id": "N06",
+      "score": 7.5,
+      "max": 10,
+      "locator": "C3–C4 lưu bản và bàn giao; C5–C6 bước nhảy năm; C7–C9 trao quyền theo ca",
+      "rationale": "Mức 75%. Sai sót và việc chia ca dẫn đến cách bàn giao mới, rồi quyền bàn giao thành điều kiện của công việc năm 2024. Mốc C5–C6 và bước từ lần nhờ file trễ đến lần hai người làm việc chung ở cuối truyện còn phải suy ra qua khoảng cách thời gian.",
+      "weakness_or_action": "Neo thứ tự C5–C6 và kiểm xem lần giao việc C9 có thể gợi lại thỏa thuận về giờ trả lời bằng hành động sẵn có.",
+      "confidence": "Khá cao",
+      "limitation": "Các cảnh chọn lát cắt qua nhiều năm, nên có khoảng thời gian truyện chủ ý lược qua."
+    },
+    {
+      "id": "N07",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C4 cuộc gọi video; C5 lịch đón và chữ ‘thôi’; C6 ghi chú sau khám; C8 lịch nhà",
+      "rationale": "Mức 100%. Việc mẹ Vân đòi tự bấm điện thoại đổi nghĩa khi bà giữ giờ tập và tự đi học. Mai sắp xếp được người đi khám cùng mẹ nhưng vẫn vướng một chữ chưa hiểu trên tờ ghi chú, giữ được cả giá trị lẫn giới hạn của việc chăm từ xa.",
+      "weakness_or_action": "Giữ lời mẹ Vân và chữ chưa đọc được trong giấy khám khi biên tập lời dẫn.",
+      "confidence": "Cao",
+      "limitation": "Đánh giá sắc thái do văn bản tạo ra, không suy diễn phản ứng người nghe thực."
+    },
+    {
+      "id": "N08",
+      "score": 7.5,
+      "max": 10,
+      "locator": "C2 đoạn tính tiền và đoạn dọn đi; C4 thoại mẹ Vân; C5 đoạn nhắn tin",
+      "rationale": "Mức 75%. Động từ và vật thể dẫn cảnh rõ, thoại có việc phải làm. Sáu nhóm thông tin tiền và chi phí chen trong một đoạn ở C2 khiến đoạn khó nhất chưa đạt mức theo được dễ dàng khi chỉ nghe.",
+      "weakness_or_action": "Chia nhịp phép tính C2 và rà các cụm cần thêm tân ngữ hoặc thao tác cụ thể ở C7, nhất là ‘mở máy trên điện thoại’.",
+      "confidence": "Khá cao",
+      "limitation": "Chưa đọc thu âm hoặc đo chỗ vấp."
+    },
+    {
+      "id": "N09",
+      "score": 3.75,
+      "max": 5,
+      "locator": "C1 bìa và ô tên; C7 xác nhận người được gửi; C9 cảnh nhớ lại và bàn giao",
+      "rationale": "Mức 75%. Chiếc bìa và ô phân công có việc cụ thể từ đầu rồi trở lại với nghĩa mới. Sai khác giữa ‘bìa thử mất chữ’ và ‘danh sách sai’ làm cơ chế của một lần hồi đáp kém chính xác.",
+      "weakness_or_action": "Chốt nơi phát sinh lỗi năm 2015 và giữ chi tiết người vợ đến muộn trong ký ức của Mai.",
+      "confidence": "Cao",
+      "limitation": "Có thể đọc chỗ sai khác là lỗi nhớ của Mai. Bản hiện tại chưa đánh dấu cách hiểu đó."
+    },
+    {
+      "id": "N10",
+      "score": 5.0,
+      "max": 5,
+      "locator": "C1 câu ‘Ai bảo tao muốn ngồi bàn?’; C8 hai quyết định; C9 hai đoạn cuối",
+      "rationale": "Mức 100%. Mai ký đúng phần mình chịu trách nhiệm rồi để chỗ cho ca sau. Vân có thể tắt tiếng điện thoại vì người khác đã được phân nghe máy. Hai hành động trả lời câu hỏi tên mình cần xuất hiện ở đâu và giữ giới hạn công việc đã xây từ trước.",
+      "weakness_or_action": "Giữ điểm dừng ở người vào ca sau tự điền tên để hành động cuối tự khép câu hỏi đầu.",
+      "confidence": "Cao",
+      "limitation": "Điểm dành cho cách kết trên văn bản. Dư âm sau khi nghe chưa được đo."
+    }
+  ]
+}

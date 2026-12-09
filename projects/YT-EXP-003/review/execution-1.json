@@ -1,0 +1,30 @@
+{
+  "task_id": "YT003-S3-01",
+  "attempt": 1,
+  "actor_id": "yt003-cli-editorial",
+  "execution_id": "01a25908-cd13-7e90-ac75-f3842124bf05",
+  "started": "2026-12-09T04:21:17.597232+00:00",
+  "finished": "2026-12-09T04:23:00.657589+00:00",
+  "elapsed_seconds": 103.059,
+  "returncode": 0,
+  "timed_out": false,
+  "limit_seconds": 450,
+  "reserved_seconds": 450,
+  "packet_sha256": "cb7c0fadd63a20f53a20fadd098f548fbd0c3c4ee1173e6f8f8b1556fe535472",
+  "packet_bytes": 78968,
+  "raw_events_sha256": "5c716f207409b3cbec1b20defbdfc409037dac04925fa9e60981e3c2dd61b09a",
+  "raw_stderr_sha256": "2d25c96e067f8c273ce859f0f8ef14b93db86c9ab7e393103c6a2d8af8f3e62f",
+  "raw_report_sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61",
+  "model_actual": "UNAVAILABLE",
+  "usage": {
+    "input_tokens": 51904,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7207,
+    "reasoning_output_tokens": 0
+  },
+  "monetary_cost": "UNAVAILABLE",
+  "errors": [],
+  "command": "codex exec --ephemeral --skip-git-repo-check --sandbox read-only --json --color never -C <temporary-dir> -o <temporary-report> -",
+  "independence": "Fresh CLI context requested; independent verdict requires completed full read; no manual filesystem ACL test"
+}

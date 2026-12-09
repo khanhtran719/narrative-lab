@@ -1,0 +1,99 @@
+{
+  "full_read": true,
+  "sections_read": ["C1 · Tên trên bìa", "C2 · Một chỗ ngủ ở Mỹ Tho", "C3 · Hai kiểu người gọi", "C4 · Chỗ làm vừa mất một loại việc", "C5 · Người có tên trong lịch đón", "C6 · Tên người ngồi nghe", "C7 · Trong ngày cô đi vắng", "C8 · Hai công việc được mời", "C9 · Cái tên vừa đủ chỗ"],
+  "strengths": [
+    "C1 đoạn mở và C9 hai đoạn cuối. Ô họ tên trên bìa và ô ký của người kiểm mở ra hai loại quyền khác nhau. Kết trả cả hai bằng những hành động cụ thể: mẹ Vân viết đủ tên và Mai để người ca sau tự ký.",
+    "C2 đoạn Vân tính tiền và đoạn Mai cân nhắc xưởng mới, đối chiếu C8 hai lời mời. Mỗi người có lý do nghề nghiệp để chọn nơi sống, và mỗi lựa chọn tiếp theo có giá cụ thể bằng tiền, thời gian hoặc trách nhiệm.",
+    "C3 cảnh tem lọt vào nếp gấp và C7 cảnh xe phải quay lại. Cái túi buộc Vân sửa thiết kế, còn câu hỏi ai được phép gửi bản buộc cô sửa cách giao việc. Chi tiết nghề đổi được kết quả của cảnh.",
+    "C4 cảnh mẹ Vân giữ lại điện thoại, C5 cảnh bà nhờ người khác đi đón và C8 cảnh bà giữ buổi tập. Bà chủ động bảo vệ việc riêng qua những hành động có hệ quả với lịch cả nhà.",
+    "C5 từ chữ ‘thôi’ đến cuộc trao đổi hôm sau. Hai người sửa được cách nhờ nhau bằng một thỏa thuận cụ thể về giờ trả lời, và Mai có thể từ chối khi lịch của mình không cho phép."
+  ],
+  "findings": [
+    {
+      "id": "YT003-MIN-01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Chi tiết hồi tưởng ở đoạn kết đổi vị trí của lỗi ban đầu từ bìa in sang danh sách.",
+      "locator": "draft-v1.md, C1 đoạn mở bằng ‘Cuối năm 2015’ và C9 đoạn 2",
+      "evidence": "C1 xác lập chú học viên có mặt trong danh sách và chữ cuối mất trên bìa thử. C9 kể theo trí nhớ Mai rằng ‘danh sách sai đúng một chỗ’.",
+      "impact": "Nguyên nhân buộc Mai sửa bìa trở nên mơ hồ ngay lúc truyện dùng kỷ niệm này để đổi cách cô nhìn việc Vân hỏi thêm.",
+      "proposed_change": "Ưu tiên rà hồi đáp C1–C9. Quy chiếu lỗi ở C9 về chỗ tên bị cắt trên bìa thử, hoặc làm rõ đây là điều Mai đã nhớ sai nếu chủ ý giữ sai khác.",
+      "verification": "Đọc liền hai đoạn và xác định được tên đầy đủ nằm ở đâu, chữ mất ở công đoạn nào và lời kể C9 đang xác nhận hay hiệu chỉnh điều Mai nhớ.",
+      "limitations": "Hai người vốn nhớ khác nhau từ C1, nên sai khác có thể có chủ ý. Cách đọc nào cũng giữ được động cơ và kết quả chính."
+    },
+    {
+      "id": "YT003-MIN-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Một vài câu đổi quyền biết ngay trong cảnh đang bám một nhân vật.",
+      "locator": "draft-v1.md, C1 đoạn cuối cảnh quán cơm và C3 câu cuối cuộc gọi năm 2019",
+      "evidence": "C1 đặt ‘Mai nhớ’ và ‘Vân nhớ’ liền nhau trong cùng đoạn. C3 dùng ‘Chúng tưởng’ để xác nhận một kỳ vọng chung sau khi hai người vừa bộc lộ hai mong muốn khác nhau.",
+      "impact": "Hai điểm nhìn ngôi ba giới hạn đã cam kết trong brief kém rõ ở những đoạn đặt hai trải nghiệm cạnh nhau.",
+      "proposed_change": "Giữ cả hai ký ức ở C1 và đặt một tín hiệu chuyển điểm nhìn hoặc để ký ức thứ hai xuất hiện qua lời Vân. Ở C3, đặt kỳ vọng vào một người cụ thể hoặc để tiếng cười kết cảnh.",
+      "verification": "Ở từng câu đã sửa, chỉ ra được ai biết điều đó và nhân vật đang giữ điểm nhìn nghe hoặc thấy thông tin bằng cách nào.",
+      "limitations": "Các cảnh C6 và C7 giữ điểm nhìn rõ. Nhận xét chỉ áp dụng cho vài chỗ chuyển gần nhau."
+    },
+    {
+      "id": "YT003-MIN-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Đoạn đối chiếu thu nhập ở bước ngoặt năm 2017 dồn nhiều khoản vào một lượt nghe giả định.",
+      "locator": "draft-v1.md, C2 đoạn mở bằng ‘Lương tháng đầu thấp hơn ở thành phố’",
+      "evidence": "Trong một đoạn có hai mức lương, chi phí phòng và điện nước, tiền chợ, tiền đi lại, tiền thay quạt và tiền xe. Hai câu cuối mới nêu điều phép tính cho phép Vân quyết định.",
+      "impact": "Trên văn bản, người đọc có thể nhìn lại các khoản. Với lời kể tuyến tính, chi tiết dễ lấn mất điều kiện quan trọng nhất: Vân có thể thử một tháng mà chưa cần vay tiền thuê chỗ mới.",
+      "proposed_change": "Chia theo hai nhịp thu nhập và chi phí chuyển chỗ ở, dùng thao tác với hai tờ giấy để ngắt nhịp. Giữ chi tiết cái quạt và kết quả thận trọng của phép tính.",
+      "verification": "Ở bản đọc thành tiếng, kiểm tra người nghe thử có thể nói lại vì sao Vân dám thử và khoản nào cô còn chưa biết sau một lượt nghe.",
+      "limitations": "Mật độ thông tin được xác nhận trên chữ. Khả năng theo dõi khi nghe và thời lượng thực tế chưa được đo."
+    },
+    {
+      "id": "YT003-MIN-04",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Mốc cuối C5 thiếu điểm tựa để đặt cuộc hẹn sửa file cạnh tuyến năm 2023.",
+      "locator": "draft-v1.md, C4 mở năm 2021, C5 đoạn 1 và 3, C6 đoạn mở",
+      "evidence": "C5 bắt đầu bằng ‘cuối năm đó’, nhảy đến khi có con nhỏ rồi đến ‘Năm con gần hai tuổi’. C6 rẽ sang Mai bằng ‘Qua năm 2023’.",
+      "impact": "Người nghe phải tự suy ra C6 đang tiến tới hay quay lại trên trục thời gian, trong khi brief yêu cầu neo rõ các bước nhảy năm.",
+      "proposed_change": "Chọn mốc tác giả dự định cho cuộc nhờ sửa file, rồi neo năm đó hoặc nói rõ quan hệ thời gian khi chuyển sang Mai. Giữ phần lịch đón ở đúng giai đoạn của gia đình Vân.",
+      "verification": "Có thể xếp thứ tự cuộc nhờ sửa file, ngày mẹ Mai đi khám và đơn nhãn thử cuối năm 2023 từ các dấu hiệu trong lời kể.",
+      "limitations": "Văn bản chưa khóa ngày sinh của con Vân. Có cách xếp lịch phù hợp, nên đây là vấn đề định vị thời gian."
+    }
+  ],
+  "disposition": "COMPLETE — Hoàn tất review bản đông cứng. Đề nghị một lượt chỉnh cục bộ, ưu tiên chi tiết bìa C1–C9, dấu mốc C5–C6, điểm nhìn C1/C3 và đoạn tiền C2. Bản thảo triển khai đúng hai quỹ đạo song song, hai địa bàn và các quyết định nghề, chăm sóc, tiền theo brief. Độ dài mục tiêu 25 phút và ngưỡng tám nguồn chưa được xác nhận. Hậu kiểm trên bản sửa thuộc lượt riêng.",
+  "limitations": "Reviewer AI yt003-cli-editorial, lượt đọc mới độc lập với tác giả theo phân công, ngày 2026-12-09. Đã đọc toàn văn draft-v1.md gồm lời dẫn và C1–C9, brief-v2.json, brief.md, SKILL.md, Editorial Standard v1.0, hai rubric v0.1 và YT SCORE FREEZE trong gói. SHA256 do đề bài cung cấp là 624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985, chưa băm lại. Không dùng công cụ, web, tệp ngoài, agent khác hay sửa bản gốc. Gói cho biết thể loại, brief và yêu cầu chấm, không kèm điểm cũ, kết luận mong muốn hoặc nhãn điều kiện thử nghiệm. Sau khi khóa điểm, có thể nhận ra Type B từ brief và cấu trúc, còn điều kiện thực nghiệm không xác định được từ gói. Chưa có hồ sơ nguồn, sổ đối chiếu, bản thu, dữ liệu thị trường hoặc thử nghiệm người nghe. Các điểm là nhận định biên tập trên chữ. Coverage ghi tổng trọng số thực chấm, nên YouTube 65.00/85.00 và Demand N/E.",
+  "literary": {
+    "dimensions": [
+      {"id":"N01","score":10.00,"max":10,"locator":"C2 hai lựa chọn nơi làm; C6 buổi bàn giao; C7–C8 hai lời mời","rationale":"Mức 100%. Mai có thể chọn điều phối và Vân có thể từ chối đổi giờ. Cả hai chọn theo năng lực, quyền hạn và chi phí đã gặp. Mai để người mới tự trả lời, còn Vân trao quyền gửi bản khi mình vắng.","weakness_or_action":"Giữ phương án điều phối và cách Vân thương lượng lịch để lựa chọn của mỗi người có đối trọng cụ thể.","confidence":"Cao","limitation":"Đánh giá động cơ được dựng trong truyện."},
+      {"id":"N02","score":10.00,"max":10,"locator":"C3 tem và mã in; C4 phiếu bàn giao; C7 quyền gửi bản; C8 phạm vi ca","rationale":"Mức 100%. Nếp gấp túi và khả năng đọc mã làm đổi thao tác. Quy trình duyệt bản còn làm thay đổi chi phí giao hàng, cách chia ca và quyền quyết định khi một người vắng.","weakness_or_action":"Giữ chi phí chuyến lấy lần hai và giới hạn quyền theo ca khi rút gọn chi tiết nghề.","confidence":"Cao","limitation":"Chiều sâu của thế giới hư cấu được chấm trên văn bản. Quy trình và điều kiện nghề ngoài đời chưa được đối chiếu."},
+      {"id":"N03","score":11.25,"max":15,"locator":"C1 đoạn quán cơm; C3 đoạn cuối; C6 cảnh chỉ trang báo lỗi; C7 cuộc gọi hỏi quyền gửi","rationale":"Mức 75%. Kiến thức đến qua việc cụ thể và giới hạn của người đang làm. Câu kể đôi lúc biết đồng thời hai ký ức hoặc hai kỳ vọng trong một cảnh.","weakness_or_action":"Thêm tín hiệu đổi điểm nhìn ở C1 và xác định người giữ kỳ vọng ở cuối C3.","confidence":"Cao","limitation":"Chấm cách phân phối thông tin trên chữ. Mức nhập vai khi nghe chưa được quan sát."},
+      {"id":"N04","score":10.00,"max":10,"locator":"C2 phép tính chuyển chỗ; C5 lịch đón; C6 lịch khám trùng bàn giao; C8 hai lời mời","rationale":"Mức 100%. Lợi thế gần nhà khiến Vân thành người đón mặc định, rồi buộc cả nhà phân lại tiền và giờ khi cô nhận việc. Mai đổi cơ hội tăng lương cao hơn lấy phạm vi trách nhiệm kỹ thuật, vẫn phải chịu hệ quả khi tự quyết dừng lô.","weakness_or_action":"Giữ hai chiều Vân ít gặp con và khoản tăng nhỏ hơn của Mai để cái giá hiện diện sau quyết định.","confidence":"Cao","limitation":"Chi phí được đánh giá theo từng tình huống mô phỏng."},
+      {"id":"N05","score":11.25,"max":15,"locator":"C1 ô ký trống; C4 bảng qua ca; C5 chữ ‘thôi’; C7 xe quay lại; C9 chữ ký","rationale":"Mức 75%. Câu hỏi ai sẽ được quyền quyết thay đổi qua những tình huống có hậu quả. Từ C4 đến C7, các biến thể quanh chuyện gọi đúng người có lúc nhắc lại vấn đề trước khi bổ sung hệ quả mới.","weakness_or_action":"Ở mỗi lần trở lại chuyện liên lạc, giữ nổi phần rủi ro mới: mất giờ, vướng quan hệ hoặc thiếu quyền gửi bản.","confidence":"Khá cao","limitation":"Điểm phản ánh câu hỏi do văn bản tạo ra. Chưa có dữ liệu giữ chân."},
+      {"id":"N06","score":7.50,"max":10,"locator":"C3–C4 lưu bản và bàn giao; C5–C6 bước nhảy năm; C7–C9 trao quyền theo ca","rationale":"Mức 75%. Sai sót và việc chia ca dẫn đến cách bàn giao mới, rồi quyền bàn giao thành điều kiện của công việc năm 2024. Mốc C5–C6 và bước từ lần nhờ file trễ đến lần hai người làm việc chung ở cuối truyện còn phải suy ra qua khoảng cách thời gian.","weakness_or_action":"Neo thứ tự C5–C6 và kiểm xem lần giao việc C9 có thể gợi lại thỏa thuận về giờ trả lời bằng hành động sẵn có.","confidence":"Khá cao","limitation":"Các cảnh chọn lát cắt qua nhiều năm, nên có khoảng thời gian truyện chủ ý lược qua."},
+      {"id":"N07","score":10.00,"max":10,"locator":"C4 cuộc gọi video; C5 lịch đón và chữ ‘thôi’; C6 ghi chú sau khám; C8 lịch nhà","rationale":"Mức 100%. Việc mẹ Vân đòi tự bấm điện thoại đổi nghĩa khi bà giữ giờ tập và tự đi học. Mai sắp xếp được người đi khám cùng mẹ nhưng vẫn vướng một chữ chưa hiểu trên tờ ghi chú, giữ được cả giá trị lẫn giới hạn của việc chăm từ xa.","weakness_or_action":"Giữ lời mẹ Vân và chữ chưa đọc được trong giấy khám khi biên tập lời dẫn.","confidence":"Cao","limitation":"Đánh giá sắc thái do văn bản tạo ra, không suy diễn phản ứng người nghe thực."},
+      {"id":"N08","score":7.50,"max":10,"locator":"C2 đoạn tính tiền và đoạn dọn đi; C4 thoại mẹ Vân; C5 đoạn nhắn tin","rationale":"Mức 75%. Động từ và vật thể dẫn cảnh rõ, thoại có việc phải làm. Sáu nhóm thông tin tiền và chi phí chen trong một đoạn ở C2 khiến đoạn khó nhất chưa đạt mức theo được dễ dàng khi chỉ nghe.","weakness_or_action":"Chia nhịp phép tính C2 và rà các cụm cần thêm tân ngữ hoặc thao tác cụ thể ở C7, nhất là ‘mở máy trên điện thoại’.","confidence":"Khá cao","limitation":"Chưa đọc thu âm hoặc đo chỗ vấp."},
+      {"id":"N09","score":3.75,"max":5,"locator":"C1 bìa và ô tên; C7 xác nhận người được gửi; C9 cảnh nhớ lại và bàn giao","rationale":"Mức 75%. Chiếc bìa và ô phân công có việc cụ thể từ đầu rồi trở lại với nghĩa mới. Sai khác giữa ‘bìa thử mất chữ’ và ‘danh sách sai’ làm cơ chế của một lần hồi đáp kém chính xác.","weakness_or_action":"Chốt nơi phát sinh lỗi năm 2015 và giữ chi tiết người vợ đến muộn trong ký ức của Mai.","confidence":"Cao","limitation":"Có thể đọc chỗ sai khác là lỗi nhớ của Mai. Bản hiện tại chưa đánh dấu cách hiểu đó."},
+      {"id":"N10","score":5.00,"max":5,"locator":"C1 câu ‘Ai bảo tao muốn ngồi bàn?’; C8 hai quyết định; C9 hai đoạn cuối","rationale":"Mức 100%. Mai ký đúng phần mình chịu trách nhiệm rồi để chỗ cho ca sau. Vân có thể tắt tiếng điện thoại vì người khác đã được phân nghe máy. Hai hành động trả lời câu hỏi tên mình cần xuất hiện ở đâu và giữ giới hạn công việc đã xây từ trước.","weakness_or_action":"Giữ điểm dừng ở người vào ca sau tự điền tên để hành động cuối tự khép câu hỏi đầu.","confidence":"Cao","limitation":"Điểm dành cho cách kết trên văn bản. Dư âm sau khi nghe chưa được đo."}
+    ],
+    "score": 86.25,
+    "coverage": 100
+  },
+  "youtube": {
+    "dimensions": [
+      {"id":"Nhu cầu và liên quan","score":null,"max":15,"locator":"brief-v2.json mục audience; brief.md đoạn Người nghe giả thuyết","rationale":"N/E. Brief mô tả nhóm người nghe giả thuyết. Gói thiếu dữ liệu để chấm nhu cầu và mức liên quan với nhóm đó.","weakness_or_action":"Giữ chiều này ở N/E cho đến khi có dữ liệu phù hợp với đề tài và tệp giả thuyết.","confidence":"Cao về giới hạn bằng chứng","limitation":"Thiếu dữ liệu thị trường, tìm kiếm, kênh và người nghe."},
+      {"id":"Sức hút đề tài","score":11.25,"max":15,"locator":"brief.md đoạn mở; C2 quyết định năm 2017; C8 hai lời mời","rationale":"Mức 75%. Hai bạn cùng quê, cùng nghề rẽ hướng và gặp những đánh đổi khác nhau. Tiền phòng, quyền gặp khách và lịch đón trẻ biến câu hỏi nơi sống thành những quyết định có thể hình dung.","weakness_or_action":"Giữ quyết định rẽ hướng năm 2017 hiện rõ trong phần giới thiệu video để đề tài được nhận ra sớm.","confidence":"Khá cao","limitation":"Chấm sức hút của tình huống trên giấy, không dự báo mức quan tâm."},
+      {"id":"Tiềm năng title/thumbnail","score":11.25,"max":15,"locator":"brief.md đoạn mở; C1 tấm bìa và ô ký; C2 chia đường","rationale":"Mức 75%. Tựa đề video giả thuyết ‘Hai người bạn cùng nghề, một người ở lại thành phố, một người về quê’ nêu đúng tiền đề. Hình bìa sổ và phiếu ký có thể gợi câu hỏi về vị trí của mỗi người trong công việc.","weakness_or_action":"Thử một bố cục dùng hai tờ giấy thật dễ phân biệt ở kích thước nhỏ. Tựa văn học ‘Chừa chỗ cho một cái tên’ có thể giữ trong phần mở.","confidence":"Trung bình","limitation":"Chưa có thumbnail hoàn chỉnh, thử nghiệm hiển thị hoặc dữ liệu nhấp."},
+      {"id":"Hook và phút đầu","score":11.25,"max":15,"locator":"C1 từ yêu cầu nới chỗ tên đến câu ‘Ai bảo tao muốn ngồi bàn?’; C2 đoạn mở","rationale":"Mức 75%. Một yêu cầu in cụ thể nhanh chóng mở câu hỏi vì sao hai người muốn được ghi tên theo những cách khác nhau. Lựa chọn ở lại hay về quê chỉ được xác lập ở C2.","weakness_or_action":"Khi đọc thử phần mở, kiểm xem địa điểm và việc hai người đã rẽ hướng có cần một tín hiệu ngắn sớm hơn.","confidence":"Trung bình","limitation":"Chấm phần mở theo thứ tự văn bản. Chưa có cơ sở xác định câu nào rơi vào giây thứ 60."},
+      {"id":"Động lượng","score":11.25,"max":15,"locator":"C2 đổi việc; C4 giảm ca; C5 lỡ hẹn; C7 khách phải quay lại; C8 nhận vai trò mới","rationale":"Mức 75%. Từng bước ngoặt thay đổi khả năng hành động của nhân vật. Các cảnh về cuộc gọi và bản duyệt ở đoạn giữa đến gần nhau, khiến nét tiến triển đôi lúc kém rõ khi đọc liền.","weakness_or_action":"Làm nổi hệ quả mới của từng cảnh: C4 mất thời gian vì thiếu người biết bản, C5 mất một cam kết giữa bạn bè, C7 mất một chuyến giao vì thiếu quyền.","confidence":"Khá cao","limitation":"Chưa có bản dựng để chấm nhịp thực tế hoặc dữ liệu rời video."},
+      {"id":"Kiến thức và khám phá","score":7.50,"max":10,"locator":"C3 nếp gấp và thử mã ở cỡ thật; C4 phiếu qua ca; C7 bản đã duyệt","rationale":"Mức 75%. Kịch bản cho thấy cách kiểm mẫu trên vật thật và vì sao bản mới nhất vẫn có thể chưa được phép giao. Những phát hiện đó thay đổi hành động của cả hai tuyến.","weakness_or_action":"Làm rõ thao tác Vân xem file từ xa ở C7 để giới hạn kiểm bản dễ hình dung khi nghe.","confidence":"Khá cao","limitation":"Điểm dành cho điều khám phá trong tình huống mô phỏng. Tính đại diện cho ngành chưa được kiểm chứng."},
+      {"id":"Cảm xúc và thảo luận","score":5.00,"max":5,"locator":"C5 lịch đón trẻ; C6 cuộc gọi sau khám; C8 khoản chi chung và giờ tập; C9 kết","rationale":"Mức 100%. Những quyết định cụ thể mở được nhiều góc nhìn có căn cứ: ai được giữ giờ riêng, người ở xa có thể chăm bằng cách nào, và ai gánh phần thời gian phát sinh khi công việc đổi.","weakness_or_action":"Giữ phần mẹ Vân thương lượng giờ của mình và việc Mai gọi sau khám để các góc nhìn đều có hành động chứng minh.","confidence":"Cao về bằng chứng văn bản","limitation":"Chưa quan sát cảm xúc thực hoặc cuộc thảo luận của người nghe."},
+      {"id":"Khác biệt cạnh tranh","score":3.75,"max":5,"locator":"brief.md đoạn Khác biệt đề tài; C3 hai kiểu gọi; C7–C9 quyền duyệt và đứng tên","rationale":"Mức 75%. Bản thảo hiện thực hóa điểm khác biệt mà brief đề xuất. Hai tuyến xuất phát từ cùng nghề và đổi nghĩa cho nhau qua những việc cụ thể như giữ bản duyệt, nhận cuộc gọi và ký giao ca.","weakness_or_action":"Giữ các bản lề nghề khi đóng gói để đặc trưng của câu chuyện hiện lên ngay trong lời hứa của video.","confidence":"Trung bình","limitation":"Đối chiếu với dạng tác phẩm được mô tả trong brief. Chưa khảo sát video cạnh tranh hay xác nhận độ hiếm của cách kể."},
+      {"id":"Khả năng chuyển thể","score":3.75,"max":5,"locator":"C1 bìa sổ; C2 hai tờ tính tiền; C3 nếp túi; C5 lịch đón; C9 hai ô tên","rationale":"Mức 75%. Có chuỗi vật và thao tác cụ thể để dựng cảnh hoặc minh họa cho lời kể. Hai tuyến và các lần nhảy năm vẫn cần dấu hiệu đủ rõ nếu hình ảnh chỉ dùng để minh họa.","weakness_or_action":"Ở bản phân cảnh, dùng dấu mốc năm và địa điểm tại các điểm chuyển khó nhất, rồi đọc thử để kiểm tra mục tiêu 25 phút.","confidence":"Khá cao","limitation":"Chưa có phân cảnh, giọng đọc hoặc bản dựng để kiểm chứng."}
+    ],
+    "score": 65.00,
+    "coverage": 85
+  },
+  "integrity_screen": "PASS trong phạm vi sàng lọc văn bản draft-v1.md theo SHA256 được cung cấp. Oracle là bản thảo, hai brief và CF-01–08. Không phát hiện Critical đã xác nhận hoặc nghi vấn trọng yếu cần HOLD. CF-01 không có nguồn được viện dẫn trong truyện để kiểm bịa nguồn. CF-02 các khoản ở C2 và C4 thuộc người, nơi hoặc kỳ được phân biệt, chưa thấy mâu thuẫn làm sai quyết định. CF-03 hồi tưởng C1 được đánh dấu, C5–C6 cần neo rõ hơn nhưng hiện có cách xếp lịch phù hợp. CF-04 và CF-08 lời dẫn ghi rõ mô phỏng và các cảnh được giữ ở phạm vi cá nhân. CF-05–07 các bước ngoặt có điều kiện, động cơ và hệ quả nhìn thấy được ở C2, C6–C8. Sai khác bìa và danh sách ở C1/C9 là lỗi cục bộ. Audit nguồn và tính đúng ngoài đời ở trạng thái NOT RUN, bao gồm xác minh yêu cầu tám nguồn trong brief-v2.json. Kết quả này chỉ áp dụng cho bản đã đọc, chưa xác nhận G4 hay phê duyệt xuất bản."
+}

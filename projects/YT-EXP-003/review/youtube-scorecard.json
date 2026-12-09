@@ -1,0 +1,104 @@
+{
+  "scale": "YouTube Content Potential",
+  "score": 65.0,
+  "coverage": 85,
+  "recommendation_scope": "frozen draft only",
+  "draft": {
+    "version": 1,
+    "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+  },
+  "raw_review_sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61",
+  "execution_id": "01a25908-cd13-7e90-ac75-f3842124bf05",
+  "dimensions": [
+    {
+      "id": "Nhu cầu và liên quan",
+      "score": null,
+      "max": 15,
+      "locator": "brief-v2.json mục audience; brief.md đoạn Người nghe giả thuyết",
+      "rationale": "N/E. Brief mô tả nhóm người nghe giả thuyết. Gói thiếu dữ liệu để chấm nhu cầu và mức liên quan với nhóm đó.",
+      "weakness_or_action": "Giữ chiều này ở N/E cho đến khi có dữ liệu phù hợp với đề tài và tệp giả thuyết.",
+      "confidence": "Cao về giới hạn bằng chứng",
+      "limitation": "Thiếu dữ liệu thị trường, tìm kiếm, kênh và người nghe."
+    },
+    {
+      "id": "Sức hút đề tài",
+      "score": 11.25,
+      "max": 15,
+      "locator": "brief.md đoạn mở; C2 quyết định năm 2017; C8 hai lời mời",
+      "rationale": "Mức 75%. Hai bạn cùng quê, cùng nghề rẽ hướng và gặp những đánh đổi khác nhau. Tiền phòng, quyền gặp khách và lịch đón trẻ biến câu hỏi nơi sống thành những quyết định có thể hình dung.",
+      "weakness_or_action": "Giữ quyết định rẽ hướng năm 2017 hiện rõ trong phần giới thiệu video để đề tài được nhận ra sớm.",
+      "confidence": "Khá cao",
+      "limitation": "Chấm sức hút của tình huống trên giấy, không dự báo mức quan tâm."
+    },
+    {
+      "id": "Tiềm năng title/thumbnail",
+      "score": 11.25,
+      "max": 15,
+      "locator": "brief.md đoạn mở; C1 tấm bìa và ô ký; C2 chia đường",
+      "rationale": "Mức 75%. Tựa đề video giả thuyết ‘Hai người bạn cùng nghề, một người ở lại thành phố, một người về quê’ nêu đúng tiền đề. Hình bìa sổ và phiếu ký có thể gợi câu hỏi về vị trí của mỗi người trong công việc.",
+      "weakness_or_action": "Thử một bố cục dùng hai tờ giấy thật dễ phân biệt ở kích thước nhỏ. Tựa văn học ‘Chừa chỗ cho một cái tên’ có thể giữ trong phần mở.",
+      "confidence": "Trung bình",
+      "limitation": "Chưa có thumbnail hoàn chỉnh, thử nghiệm hiển thị hoặc dữ liệu nhấp."
+    },
+    {
+      "id": "Hook và phút đầu",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C1 từ yêu cầu nới chỗ tên đến câu ‘Ai bảo tao muốn ngồi bàn?’; C2 đoạn mở",
+      "rationale": "Mức 75%. Một yêu cầu in cụ thể nhanh chóng mở câu hỏi vì sao hai người muốn được ghi tên theo những cách khác nhau. Lựa chọn ở lại hay về quê chỉ được xác lập ở C2.",
+      "weakness_or_action": "Khi đọc thử phần mở, kiểm xem địa điểm và việc hai người đã rẽ hướng có cần một tín hiệu ngắn sớm hơn.",
+      "confidence": "Trung bình",
+      "limitation": "Chấm phần mở theo thứ tự văn bản. Chưa có cơ sở xác định câu nào rơi vào giây thứ 60."
+    },
+    {
+      "id": "Động lượng",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C2 đổi việc; C4 giảm ca; C5 lỡ hẹn; C7 khách phải quay lại; C8 nhận vai trò mới",
+      "rationale": "Mức 75%. Từng bước ngoặt thay đổi khả năng hành động của nhân vật. Các cảnh về cuộc gọi và bản duyệt ở đoạn giữa đến gần nhau, khiến nét tiến triển đôi lúc kém rõ khi đọc liền.",
+      "weakness_or_action": "Làm nổi hệ quả mới của từng cảnh: C4 mất thời gian vì thiếu người biết bản, C5 mất một cam kết giữa bạn bè, C7 mất một chuyến giao vì thiếu quyền.",
+      "confidence": "Khá cao",
+      "limitation": "Chưa có bản dựng để chấm nhịp thực tế hoặc dữ liệu rời video."
+    },
+    {
+      "id": "Kiến thức và khám phá",
+      "score": 7.5,
+      "max": 10,
+      "locator": "C3 nếp gấp và thử mã ở cỡ thật; C4 phiếu qua ca; C7 bản đã duyệt",
+      "rationale": "Mức 75%. Kịch bản cho thấy cách kiểm mẫu trên vật thật và vì sao bản mới nhất vẫn có thể chưa được phép giao. Những phát hiện đó thay đổi hành động của cả hai tuyến.",
+      "weakness_or_action": "Làm rõ thao tác Vân xem file từ xa ở C7 để giới hạn kiểm bản dễ hình dung khi nghe.",
+      "confidence": "Khá cao",
+      "limitation": "Điểm dành cho điều khám phá trong tình huống mô phỏng. Tính đại diện cho ngành chưa được kiểm chứng."
+    },
+    {
+      "id": "Cảm xúc và thảo luận",
+      "score": 5.0,
+      "max": 5,
+      "locator": "C5 lịch đón trẻ; C6 cuộc gọi sau khám; C8 khoản chi chung và giờ tập; C9 kết",
+      "rationale": "Mức 100%. Những quyết định cụ thể mở được nhiều góc nhìn có căn cứ: ai được giữ giờ riêng, người ở xa có thể chăm bằng cách nào, và ai gánh phần thời gian phát sinh khi công việc đổi.",
+      "weakness_or_action": "Giữ phần mẹ Vân thương lượng giờ của mình và việc Mai gọi sau khám để các góc nhìn đều có hành động chứng minh.",
+      "confidence": "Cao về bằng chứng văn bản",
+      "limitation": "Chưa quan sát cảm xúc thực hoặc cuộc thảo luận của người nghe."
+    },
+    {
+      "id": "Khác biệt cạnh tranh",
+      "score": 3.75,
+      "max": 5,
+      "locator": "brief.md đoạn Khác biệt đề tài; C3 hai kiểu gọi; C7–C9 quyền duyệt và đứng tên",
+      "rationale": "Mức 75%. Bản thảo hiện thực hóa điểm khác biệt mà brief đề xuất. Hai tuyến xuất phát từ cùng nghề và đổi nghĩa cho nhau qua những việc cụ thể như giữ bản duyệt, nhận cuộc gọi và ký giao ca.",
+      "weakness_or_action": "Giữ các bản lề nghề khi đóng gói để đặc trưng của câu chuyện hiện lên ngay trong lời hứa của video.",
+      "confidence": "Trung bình",
+      "limitation": "Đối chiếu với dạng tác phẩm được mô tả trong brief. Chưa khảo sát video cạnh tranh hay xác nhận độ hiếm của cách kể."
+    },
+    {
+      "id": "Khả năng chuyển thể",
+      "score": 3.75,
+      "max": 5,
+      "locator": "C1 bìa sổ; C2 hai tờ tính tiền; C3 nếp túi; C5 lịch đón; C9 hai ô tên",
+      "rationale": "Mức 75%. Có chuỗi vật và thao tác cụ thể để dựng cảnh hoặc minh họa cho lời kể. Hai tuyến và các lần nhảy năm vẫn cần dấu hiệu đủ rõ nếu hình ảnh chỉ dùng để minh họa.",
+      "weakness_or_action": "Ở bản phân cảnh, dùng dấu mốc năm và địa điểm tại các điểm chuyển khó nhất, rồi đọc thử để kiểm tra mục tiêu 25 phút.",
+      "confidence": "Khá cao",
+      "limitation": "Chưa có phân cảnh, giọng đọc hoặc bản dựng để kiểm chứng."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "topic": {
+    "value": "Hai người bạn: ở lại thành phố hay trở về quê",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông của Đời Thừa, tệp giả thuyết",
+    "origin": "assumption"
+  },
+  "objective": {
+    "value": "Parallel Lives Type B, hai người thật trong thế giới hư cấu",
+    "origin": "assumption"
+  },
+  "duration_minutes": {
+    "value": 25,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "TP.HCM và Mỹ Tho, Tiền Giang theo địa giới giai đoạn truyện",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "2015–2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "Hai điểm nhìn ngôi ba giới hạn",
+    "origin": "assumption"
+  },
+  "genre": "parallel-lives",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [],
+  "questions": [
+    "Hai quỹ đạo nghề và quan hệ qua chín năm"
+  ],
+  "assumptions": [
+    "Cá nhân, giao dịch và công việc là mô phỏng trong bối cảnh đã chọn."
+  ],
+  "minimum_source_origins": 8
+}

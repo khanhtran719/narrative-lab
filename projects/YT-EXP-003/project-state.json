@@ -1,0 +1,752 @@
+{
+  "schema_version": 2,
+  "project_id": "YT-EXP-003",
+  "mode": "live",
+  "revision": 28,
+  "profile": "deep",
+  "stage": "human_acceptance",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Hai người bạn: ở lại thành phố hay trở về quê",
+      "origin": "user"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông của Đời Thừa, tệp giả thuyết",
+      "origin": "assumption"
+    },
+    "objective": {
+      "value": "Parallel Lives Type B, hai người thật trong thế giới hư cấu",
+      "origin": "assumption"
+    },
+    "duration_minutes": {
+      "value": 25,
+      "origin": "user"
+    },
+    "geography": {
+      "value": "TP.HCM và Mỹ Tho, Tiền Giang theo địa giới giai đoạn truyện",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "2015–2024",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "Hai điểm nhìn ngôi ba giới hạn",
+      "origin": "assumption"
+    },
+    "genre": "parallel-lives",
+    "references": [],
+    "constraints": [],
+    "identity_requirements": [],
+    "questions": [
+      "Hai quỹ đạo nghề và quan hệ qua chín năm"
+    ],
+    "assumptions": [
+      "Cá nhân, giao dịch và công việc là mô phỏng trong bối cảnh đã chọn."
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "2e9e042af1176e6d2140e9c32cb74abf4c2577302a3a9ef239acfe82f023c4e0",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "prose-brief": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        }
+      },
+      "history": []
+    },
+    "assessment-g1": {
+      "path": "review/g1-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "a4e7d5c01b707c236c63d09b3200e84ac073a66c56839efc3e1cdc529316fa95",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "architecture": {
+      "path": "architecture.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "77ad2779f4d3c0b524abf7243881a08a527564c46227baef5e1b3607a6761f9e",
+      "status": "READY",
+      "dependencies": {
+        "research": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "research": {
+          "version": 1,
+          "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        }
+      },
+      "history": []
+    },
+    "assessment-g2": {
+      "path": "review/g2-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b1886beadf91dc81b87ca6773113074b45c8f84ecfa222ed60120a9de5535d47",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "draft": {
+      "path": "draft-v1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985",
+      "status": "FROZEN",
+      "dependencies": {
+        "architecture": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "architecture": {
+          "version": 1,
+          "sha256": "77ad2779f4d3c0b524abf7243881a08a527564c46227baef5e1b3607a6761f9e"
+        }
+      },
+      "history": []
+    },
+    "review-packet": {
+      "path": "review/packet.txt",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "cb7c0fadd63a20f53a20fadd098f548fbd0c3c4ee1173e6f8f8b1556fe535472",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "execution-g3": {
+      "path": "review/execution-1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e68b19e0887245f82d4a8e480d000dedc063d3bcfdd168abe65d5a4d3c122d42",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-g3": {
+      "path": "review/raw-1.txt",
+      "kind": "evidence",
+      "owner": "yt003-cli-editorial",
+      "version": 1,
+      "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61",
+      "status": "FROZEN",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "review-acceptance": {
+      "path": "review/task-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "000e7beb59621ed231cfb9628b60583ad1eedd990fd91d45d0392386f5d3fd51",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "integrity-report": {
+      "path": "integrity.md",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "689c320ed3a847c9a92b07d8c2eeb40a7f067bfd2ecdfc8c09f1d41e55a61a39",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "ledger": {
+      "path": "financial-simulation.md",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        }
+      },
+      "history": []
+    },
+    "final": {
+      "path": "final-script.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0",
+      "status": "FROZEN",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "review-g3": [
+          "editorial"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+        },
+        "review-g3": {
+          "version": 1,
+          "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+        }
+      },
+      "history": []
+    }
+  },
+  "tasks": {
+    "YT003-S3-01": {
+      "id": "YT003-S3-01",
+      "project_id": "YT-EXP-003",
+      "purpose": "Independent whole draft critique and separate scorecards",
+      "role": "A2",
+      "actor": "yt003-cli-editorial",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        },
+        "prose-brief": {
+          "version": 1,
+          "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+        },
+        "review-packet": {
+          "version": 1,
+          "sha256": "cb7c0fadd63a20f53a20fadd098f548fbd0c3c4ee1173e6f8f8b1556fe535472"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "required for A2",
+          "required": true
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "EDR1–EDR4",
+          "reason": "required for A2",
+          "required": true
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "required for A2",
+          "required": true
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        },
+        {
+          "path": "brief.md",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+        },
+        {
+          "path": "draft-v1.md",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "benchmarks/narrative-quality-rubric.md",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73"
+        },
+        {
+          "path": "benchmarks/script-quality-rubric.md",
+          "section": "FULL",
+          "reason": "Full artifact embedded in review packet",
+          "required": true,
+          "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "review-g3"
+      ],
+      "outputs": [
+        "review-g3"
+      ],
+      "acceptance_criteria": [
+        "Actual isolated execution; all script sections covered; two separate scorecards"
+      ],
+      "limit_seconds": 450,
+      "stop_conditions": [
+        "450 second supervisor timeout",
+        "input mismatch"
+      ],
+      "failure_behavior": "Preserve actual receipt and status; no synthetic review",
+      "escalation": "Material integrity unknown or execution gap",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 450,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+            },
+            "prose-brief": {
+              "version": 1,
+              "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+            },
+            "assessment-g1": {
+              "version": 1,
+              "sha256": "a4e7d5c01b707c236c63d09b3200e84ac073a66c56839efc3e1cdc529316fa95"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "77ad2779f4d3c0b524abf7243881a08a527564c46227baef5e1b3607a6761f9e"
+            },
+            "assessment-g2": {
+              "version": 1,
+              "sha256": "b1886beadf91dc81b87ca6773113074b45c8f84ecfa222ed60120a9de5535d47"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+            },
+            "review-packet": {
+              "version": 1,
+              "sha256": "cb7c0fadd63a20f53a20fadd098f548fbd0c3c4ee1173e6f8f8b1556fe535472"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Actual full frozen draft critique and two scorecards",
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Disposition and scoped revision",
+            "evidence": [
+              "review-g3",
+              "execution-g3"
+            ],
+            "acceptance": {
+              "evidence": {
+                "review-acceptance": {
+                  "version": 1,
+                  "sha256": "000e7beb59621ed231cfb9628b60583ad1eedd990fd91d45d0392386f5d3fd51"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "review-g3": {
+                "version": 1,
+                "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+              },
+              "execution-g3": {
+                "version": 1,
+                "sha256": "e68b19e0887245f82d4a8e480d000dedc063d3bcfdd168abe65d5a4d3c122d42"
+              }
+            },
+            "actual_outputs": {
+              "review-g3": {
+                "version": 1,
+                "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Actual full frozen draft critique and two scorecards",
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Disposition and scoped revision",
+        "evidence": [
+          "review-g3",
+          "execution-g3"
+        ],
+        "acceptance": {
+          "evidence": {
+            "review-acceptance": {
+              "version": 1,
+              "sha256": "000e7beb59621ed231cfb9628b60583ad1eedd990fd91d45d0392386f5d3fd51"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "review-g3": {
+            "version": 1,
+            "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+          },
+          "execution-g3": {
+            "version": 1,
+            "sha256": "e68b19e0887245f82d4a8e480d000dedc063d3bcfdd168abe65d5a4d3c122d42"
+          }
+        },
+        "actual_outputs": {
+          "review-g3": {
+            "version": 1,
+            "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+          }
+        }
+      }
+    }
+  },
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "round01-coordinator",
+      "report": "assessment-g1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+        }
+      },
+      "scope": "Hồ sơ đúng brief và phạm vi script mô phỏng",
+      "limitations": "Author assessment; no practitioner or human listener validation",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "UNFPA/GSO khảo sát di cư",
+          "VTV24",
+          "UNICEF",
+          "GS1",
+          "World Bank",
+          "Ryan–Deci",
+          "FTA",
+          "Opportunity Insights"
+        ],
+        "coverage": [
+          {
+            "domain": "central mechanism",
+            "question": "Hai quỹ đạo nghề và quan hệ qua chín năm",
+            "status": "COVERED",
+            "central": true,
+            "implication": "Causal structure and material outcomes bounded to researched mechanisms and fictional agreements",
+            "gap": "No market effect, representative rates or verified contracts in the real setting",
+            "locator": "L01–L09; bối cảnh, nghề và shock, không sử dụng tỷ lệ"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "No applicable law asserted by script; fictional transaction terms scoped to story"
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "a4e7d5c01b707c236c63d09b3200e84ac073a66c56839efc3e1cdc529316fa95"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "round01-coordinator",
+      "report": "assessment-g2",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "77ad2779f4d3c0b524abf7243881a08a527564c46227baef5e1b3607a6761f9e"
+        }
+      },
+      "scope": "Hồ sơ đúng brief và phạm vi script mô phỏng",
+      "limitations": "Author assessment; no practitioner or human listener validation",
+      "result": "PASS",
+      "details": {
+        "promise": "Hai quỹ đạo nghề và quan hệ qua chín năm",
+        "scope": "TP.HCM và Mỹ Tho, Tiền Giang theo địa giới giai đoạn truyện 2015–2024",
+        "genre": "Parallel Lives Type B, hai người thật trong thế giới hư cấu",
+        "causality": "See beat and consequence chain in architecture",
+        "industry": "Industry and social evidence bounded to declared setting",
+        "world": "Fictional participants retain own obligations and agency",
+        "ending": "Resolved choice with consequences left where evidenced"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "b1886beadf91dc81b87ca6773113074b45c8f84ecfa222ed60120a9de5535d47"
+      }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "yt003-cli-editorial",
+      "execution_id": "01a25908-cd13-7e90-ac75-f3842124bf05",
+      "report": "review-g3",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "77ad2779f4d3c0b524abf7243881a08a527564c46227baef5e1b3607a6761f9e"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+        }
+      },
+      "scope": "FULL C1, C2, C3, C4, C5, C6, C7, C8, C9",
+      "limitations": "Reviewer AI yt003-cli-editorial, lượt đọc mới độc lập với tác giả theo phân công, ngày 2026-12-09. Đã đọc toàn văn draft-v1.md gồm lời dẫn và C1–C9, brief-v2.json, brief.md, SKILL.md, Editorial Standard v1.0, hai rubric v0.1 và YT SCORE FREEZE trong gói. SHA256 do đề bài cung cấp là 624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985, chưa băm lại. Không dùng công cụ, web, tệp ngoài, agent khác hay sửa bản gốc. Gói cho biết thể loại, brief và yêu cầu chấm, không kèm điểm cũ, kết luận mong muốn hoặc nhãn điều kiện thử nghiệm. Sau khi khóa điểm, có thể nhận ra Type B từ brief và cấu trúc, còn điều kiện thực nghiệm không xác định được từ gói. Chưa có hồ sơ nguồn, sổ đối chiếu, bản thu, dữ liệu thị trường hoặc thử nghiệm người nghe. Các điểm là nhận định biên tập trên chữ. Coverage ghi tổng trọng số thực chấm, nên YouTube 65.00/85.00 và Demand N/E.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "C1 đoạn mở và C9 hai đoạn cuối. Ô họ tên trên bìa và ô ký của người kiểm mở ra hai loại quyền khác nhau. Kết trả cả hai bằng những hành động cụ thể: mẹ Vân viết đủ tên và Mai để người ca sau tự ký.",
+          "C2 đoạn Vân tính tiền và đoạn Mai cân nhắc xưởng mới, đối chiếu C8 hai lời mời. Mỗi người có lý do nghề nghiệp để chọn nơi sống, và mỗi lựa chọn tiếp theo có giá cụ thể bằng tiền, thời gian hoặc trách nhiệm.",
+          "C3 cảnh tem lọt vào nếp gấp và C7 cảnh xe phải quay lại. Cái túi buộc Vân sửa thiết kế, còn câu hỏi ai được phép gửi bản buộc cô sửa cách giao việc. Chi tiết nghề đổi được kết quả của cảnh.",
+          "C4 cảnh mẹ Vân giữ lại điện thoại, C5 cảnh bà nhờ người khác đi đón và C8 cảnh bà giữ buổi tập. Bà chủ động bảo vệ việc riêng qua những hành động có hệ quả với lịch cả nhà.",
+          "C5 từ chữ ‘thôi’ đến cuộc trao đổi hôm sau. Hai người sửa được cách nhờ nhau bằng một thỏa thuận cụ thể về giờ trả lời, và Mai có thể từ chối khi lịch của mình không cho phép."
+        ],
+        "findings": [
+          {
+            "id": "YT003-MIN-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Chi tiết hồi tưởng ở đoạn kết đổi vị trí của lỗi ban đầu từ bìa in sang danh sách.",
+            "locator": "draft-v1.md, C1 đoạn mở bằng ‘Cuối năm 2015’ và C9 đoạn 2"
+          },
+          {
+            "id": "YT003-MIN-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Một vài câu đổi quyền biết ngay trong cảnh đang bám một nhân vật.",
+            "locator": "draft-v1.md, C1 đoạn cuối cảnh quán cơm và C3 câu cuối cuộc gọi năm 2019"
+          },
+          {
+            "id": "YT003-MIN-03",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Đoạn đối chiếu thu nhập ở bước ngoặt năm 2017 dồn nhiều khoản vào một lượt nghe giả định.",
+            "locator": "draft-v1.md, C2 đoạn mở bằng ‘Lương tháng đầu thấp hơn ở thành phố’"
+          },
+          {
+            "id": "YT003-MIN-04",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "summary": "Mốc cuối C5 thiếu điểm tựa để đặt cuộc hẹn sửa file cạnh tuyến năm 2023.",
+            "locator": "draft-v1.md, C4 mở năm 2021, C5 đoạn 1 và 3, C6 đoạn mở"
+          }
+        ],
+        "disposition": "COMPLETE — Hoàn tất review bản đông cứng. Đề nghị một lượt chỉnh cục bộ, ưu tiên chi tiết bìa C1–C9, dấu mốc C5–C6, điểm nhìn C1/C3 và đoạn tiền C2. Bản thảo triển khai đúng hai quỹ đạo song song, hai địa bàn và các quyết định nghề, chăm sóc, tiền theo brief. Độ dài mục tiêu 25 phút và ngưỡng tám nguồn chưa được xác nhận. Hậu kiểm trên bản sửa thuộc lượt riêng.",
+        "execution_receipt": {
+          "execution-g3": {
+            "version": 1,
+            "sha256": "e68b19e0887245f82d4a8e480d000dedc063d3bcfdd168abe65d5a4d3c122d42"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "round01-coordinator",
+      "report": "integrity-report",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+        }
+      },
+      "scope": "Current final, claim and continuity audit in fictional scope",
+      "limitations": "Self-check, no legal advice or human test; independent literary review was on draft",
+      "result": "PASS",
+      "details": {
+        "rechecks": "Final revision targeted scope and dependencies checked in actual integrity report",
+        "claims": "Claim and simulated timeline review with ledger",
+        "limits": "No market prevalence, legal clearance, reader study or publicity clearance"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "689c320ed3a847c9a92b07d8c2eeb40a7f067bfd2ecdfc8c09f1d41e55a61a39"
+      }
+    }
+  ],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1800,
+    "reserved_seconds": 450
+  },
+  "checkpoint": {
+    "stage": "human_acceptance",
+    "reason": "Scoped G4 complete; G5 only by user on exact final"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Bind actual artifact for Round 01",
+      "invalidated": []
+    }
+  ]
+}

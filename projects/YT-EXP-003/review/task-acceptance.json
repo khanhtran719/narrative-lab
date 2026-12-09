@@ -1,0 +1,31 @@
+{
+  "task_id": "YT003-S3-01",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "2611a888efd17e2268d0a7e5e2903bba7a7e5b42113c3cd8fe7317904f277c80"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+    },
+    "review-packet": {
+      "version": 1,
+      "sha256": "cb7c0fadd63a20f53a20fadd098f548fbd0c3c4ee1173e6f8f8b1556fe535472"
+    }
+  },
+  "outputs": {
+    "review-g3": {
+      "version": 1,
+      "sha256": "451afaf3edf2fd6e6c307d6a039daf0b06a4c1d7589e15966bb200fa6b957f61"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author",
+  "method": "Compare actual draft IDs and review range, score anchors/arithmetic and byte hashes"
+}
