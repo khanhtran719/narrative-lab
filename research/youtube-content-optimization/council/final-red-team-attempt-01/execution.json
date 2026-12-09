@@ -1,0 +1,13 @@
+{
+  "task": "final-red-team-20261210",
+  "session": 74509,
+  "collected_exit_code": 0,
+  "artifact_status": "INCOMPLETE_EMISSION",
+  "runtime_turn": "turn.completed",
+  "failure": "Original emitter invocation reported non-UTF8 SyntaxError. No final artifact directory was created. File is valid UTF8 and parses now; cause UNKNOWN. No research result silently marked complete.",
+  "original_emitter_sha256": "d51288bcd9041557a0e4cf378c84738d4aa567902d9ffc990dd75c0da9da8efa",
+  "event_log_sha256": "ef96c3065cb2a95e96f6909fe4f71ca92a94c0810814997f06df9a5c56cdb3d3",
+  "mechanical_recovery": "Exact independent auditor source; only output path redirected to temporary draft. Final independent completion still required.",
+  "requested_model": "gpt-6.2-astra/high",
+  "actual_model": "UNKNOWN"
+}

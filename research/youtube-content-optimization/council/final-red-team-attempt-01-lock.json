@@ -1,0 +1,12 @@
+{
+  "status": "INCOMPLETE_ATTEMPT_WITH_RECOVERED_DRAFT",
+  "files": {
+    "draft-receipt.json": "4ca9d125d0bf6f37c7fb6e162cbc10a9ce80f1b74177e7e7f4bc448e7664f85f",
+    "draft-audit.md": "8b6788b1c3f039574b130d443cbca59a40b080e0833548c78acf30f1d48dc9ec",
+    "mechanical-replay.json": "adf570b362133e2ebe729b5e687dd5082ce14a604736d95a4baad16510a41e11",
+    "draft-findings.json": "d0c53df64496b3f02e3e0aa248d18618f82ffae397b2226ef7c0d1823e4d4e7f",
+    "completion-message.md": "14210dcfe1404c9cd61bac99f861c31558c5ba2fa3325a11ddb64a9a7ed0dab0",
+    "execution.json": "30b809e8d7f35f36ad45e2cd8cfe8b06710528758d4f0c443625b0bd34d0f9a9",
+    "reading-log.jsonl": "a6f32b5f9042a05080fab6afd66b5f7c0d9a26a6ee70f9032fc33b2e1c2c2ae6"
+  }
+}

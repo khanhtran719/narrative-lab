@@ -1,0 +1,10 @@
+{
+  "task": "final-red-team-20261210",
+  "input_checkpoint": "13db84a",
+  "prompt_sha256": "ccdf817f068c3c4e0c0de1be9485a6afa1e6c4d83f267f70b522f8d59f7e41fb",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "input_delivery": "Instructions plus adaptive bounded local reads; no full-text preload",
+  "one_codex_at_a_time": true
+}

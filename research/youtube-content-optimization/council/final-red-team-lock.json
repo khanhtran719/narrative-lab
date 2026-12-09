@@ -1,0 +1,15 @@
+{
+  "locked_at_utc": "2026-12-09T17:31:35.895027+00:00",
+  "completion_session": 84744,
+  "collected_exit_code": 0,
+  "predecessor_session": 74509,
+  "predecessor_collected_exit_code": 0,
+  "predecessor_artifact_status": "INCOMPLETE_EMISSION_RECOVERED_AS_DRAFT",
+  "before_coordinator_reconciliation_edits": true,
+  "files": {
+    "SHA256SUMS": "8ebfc138c63934c0b40efab7c0f9de95122b637d9e08dd4170d2eff559ed5a25",
+    "audit.md": "4a03fc45d201e8229c1563d2f2567624d2a7dce765743d7b92c2d620aec20fd8",
+    "findings.json": "f652d22932f03756cdd5635bd144ce6a67941e91588df15f451b0b64b5bab366",
+    "receipt.json": "3cca5c01a25b561cc8fa660a59e77835fecb07325479ac03a0bb956f47376b22"
+  }
+}

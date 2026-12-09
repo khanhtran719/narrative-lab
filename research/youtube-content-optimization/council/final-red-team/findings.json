@@ -1,0 +1,116 @@
+{
+  "task": "final-red-team",
+  "checkpoint": "13db84a237cb30b592f3c7b10ba79cc84754d2b7",
+  "verdict": "CONDITIONAL GO",
+  "scope": "Owner xem xét pilot biên tập có đối chứng và kiểm hiểu. Không cấp quyền triển khai.",
+  "blocking_material_CF_on_selected_scripts": [],
+  "open_study_wide_blockers": [],
+  "findings": [
+    {
+      "id": "RT-01",
+      "severity": "Moderate",
+      "status": "CLAIM_HOLD",
+      "title": "Mức xác minh danh tính của 67 kênh",
+      "locators": [
+        "acceptance-report.md:8",
+        "datasets/benchmark-channels.csv:2-68",
+        "market-research/05-market-landscape.md:9-16",
+        "datasets/public-watch-observations.json:1-1141 (55 record, video_id/channel_id/public_views)",
+        "datasets/public-watch-observations.json:1067,1106",
+        "datasets/benchmark-videos.csv:2-210 (video_id/channel_id/public_views)"
+      ],
+      "observation": "Có 67 channel ID. Cột identity_status ghi 11 WATCH_CANONICAL_ID và 56 PUBLIC_SEARCH_CHANNEL_ENDPOINT. Join độc lập 55 watchpage theo video_id cho 13 channel ID, gồm hai ID ở CSV dòng 7 và 15 được ghi nguồn search. Còn 54 ID không có watchpage trong bảng này.",
+      "counterevidence": "Cả 55 video có watchpage đều khớp channel_id và views với bảng video. Mục tiêu số lượng 30 kênh/120 video đạt ở mức metadata. Số 11 display subscriber thuộc một phép đếm riêng.",
+      "coordinator_action": "Ghi “209 video, 67 ID kênh từ search/watch, 55 watchpage thuộc 13 kênh”. Giữ trạng thái provenance của từng hàng.",
+      "blocking_scope": "Chỉ chặn cách hiểu cả 67 kênh đã được xác minh qua watchpage hoặc được phân tầng quy mô."
+    },
+    {
+      "id": "RT-02",
+      "severity": "Moderate",
+      "status": "DESIGN_CONDITION",
+      "title": "Người nghe có thể gặp lại phần mở trước phép đo hồi tưởng",
+      "locators": [
+        "real-world-validation/36-real-world-validation-plan.md:15-23",
+        "real-world-validation/viewer-feedback-template.md:8-11",
+        "system-improvement/35-implementation-roadmap.md:9"
+      ],
+      "observation": "Thứ tự đề xuất gồm concept, tiêu đề, opening audio rồi toàn bài. Quy tắc một variant/người vẫn cho phép nghe opening rồi nghe lại chính opening đó trong toàn bài. Khi ấy recall hoặc chỗ tự dừng có thể phản ánh lần tiếp xúc trước.",
+      "counterevidence": "Đã yêu cầu xoay thứ tự, ghi exposure và chỉ so hai bản sau recall chính. Chưa có người tham gia hoặc kết quả nào bị nhiễm.",
+      "coordinator_action": "Trước khi tuyển, tách nhóm nghe opening khỏi nhóm đo lần nghe đầu của cùng truyện. Nếu dùng lại người đã nghe opening, định trước phép đo sau tiếp xúc lặp và báo riêng. Với 002, phân ngẫu nhiên một bản A hoặc B cho mỗi người, giữ cùng giọng và gói, hỏi mở trước khi gợi số.",
+      "blocking_scope": "Điều kiện trước thu dữ liệu để diễn giải recall lần đầu. Không chặn owner chọn roadmap."
+    },
+    {
+      "id": "RT-03",
+      "severity": "Minor",
+      "status": "CORRECTION_NEEDED",
+      "title": "Hai đường dẫn cho mốc caption cuối CONTENT-22 cho kết quả khác nhau",
+      "locators": [
+        "council/market-coordinator-verification.md:12",
+        "market-research/07-deep-dive-case-studies.md:30",
+        "market-research/07-deep-dive-case-studies.md:59-63",
+        "datasets/content-case-index.csv:23",
+        "final-research-report.md:28"
+      ],
+      "observation": "Ghi chú errata cũ dùng 11:56. Bảng case và đính chính sau dùng 13:24. Với duration 815 giây, hai cách đọc cho 99 và 11 giây. Chênh ở đầu vào timestamp, phép trừ theo từng đầu vào đều đúng.",
+      "counterevidence": "Báo cáo cuối dùng đúng 815 − 804 = 11 theo bảng hiện hành. CONTENT-28 có 2.617 − 2.583 = 34 giây. Chưa mở lại caption hoặc AV.",
+      "coordinator_action": "Trong bàn giao hiện hành, dẫn từ ghi chú 11:56 tới đính chính báo cáo 07 dòng 63 và bảng case dòng 23. Ghi 11 giây từ lúc bắt đầu caption cuối tới cuối video. Giữ nguyên ghi chú lịch sử.",
+      "blocking_scope": "Không chặn lựa chọn bản viết. HOLD cho khẳng định riêng về audio hoặc timestamp gốc đã được audit trực tiếp."
+    },
+    {
+      "id": "RT-04",
+      "severity": "Minor",
+      "status": "CORRECTION_NEEDED",
+      "title": "21:55 có thể bị đọc thành giờ đăng của video Đời Thừa",
+      "locators": [
+        "final-research-report.md:28",
+        "market-research/05-market-landscape.md:24",
+        "datasets/public-watch-observations.json:870-887",
+        "datasets/benchmark-videos.csv:210"
+      ],
+      "observation": "Snapshot lưu duration 1.315 giây = 21 phút 55 giây. publish_date ở UTC−08 quy đổi thành 19:30:26 ICT ngày 08/12/2026.",
+      "counterevidence": "Báo cáo 05 ghi rõ duration. Snapshot có 31 views, ngày quan sát 09/12. Không có phán quyết nội dung từ số views này.",
+      "coordinator_action": "Trong handover ghi “đăng ngày 08/12, dài 21 phút 55 giây, snapshot 31 views”.",
+      "blocking_scope": "Không chặn pilot. Giờ đăng 21:55 không được snapshot hỗ trợ."
+    },
+    {
+      "id": "RT-05",
+      "severity": "Minor",
+      "status": "HANDOFF_CLARIFICATION",
+      "title": "Lợi ích của bản sửa và ưu điểm chung của A/B cần hai căn cứ riêng",
+      "locators": [
+        "rewrites/selection-and-dispositions.md:7-8",
+        "rewrites/review-02/Preferences.json:6-10",
+        "rewrites/review-02/Review.md:19-22",
+        "rewrites/script-01/A-original.md:7-11",
+        "rewrites/script-01/B-targeted.md:7-11",
+        "rewrites/script-02/A-original.md:7-13",
+        "rewrites/script-02/B-targeted.md:7-13",
+        "rewrites/script-01/A-original.md:71-73",
+        "rewrites/script-01/B-targeted.md:75",
+        "rewrites/script-02/A-original.md:103-105",
+        "rewrites/script-02/B-targeted.md:103-107"
+      ],
+      "observation": "Hai trạng thái tiền ở mở đầu 001 và căn cứ lời hẹn ở mở đầu 002 đã có nguyên văn ở A. Chúng giúp A/B khi đối chiếu C. Chúng không thể giải thích riêng B hơn A.",
+      "counterevidence": "A001 L71–73 đã cho shop chờ hai ngày. B001 L75 nói rõ bán riêng còn nhỉnh hơn và shop sẽ giao theo lô nếu đến hạn vẫn chưa có người nhận đúng đôi với giá và cước đã báo. A002 L103–105 đã có cả ba khoản. B002 L103–107 tách chúng thành ba nhịp. Critic 02 ghi rõ ranh giới này.",
+      "coordinator_action": "Khi trình lựa chọn, chỉ viện dẫn khác biệt có thật giữa cặp đang xét. Giữ A làm đối chứng và bảo toàn nhận xét gốc.",
+      "blocking_scope": "Không chặn B001 hoặc B002. HOLD cho suy luận bản sửa cải thiện chính phần mở chung."
+    },
+    {
+      "id": "RT-06",
+      "severity": "Minor",
+      "status": "HANDOFF_CLARIFICATION",
+      "title": "Receipt cũ còn hiển thị 0 review bên cạnh kết quả đã khóa",
+      "locators": [
+        "local-handoff-verification.json:2-17",
+        "rewrites/phase10-verification.json:2-19",
+        "rewrites/phase10-review-completion.json:2-16",
+        "rewrites/31-independent-blind-review.md:31-45"
+      ],
+      "observation": "Hai receipt trước lúc hoàn tất ghi 0 review. Loader hay người đọc lấy theo tên file có thể báo nhầm trạng thái hiện tại.",
+      "counterevidence": "Ba bộ 99 hàng có khóa riêng. Receipt hoàn tất nêu 3/3, 297 dòng và sáu Minor chấp nhận chưa sửa. Mốc thời gian giải thích được sự khác nhau.",
+      "coordinator_action": "Ghi rõ checkpoint và đường dẫn có thẩm quyền trong handover cuối. Bảo toàn receipt cũ. Chỉ cập nhật trạng thái audit sau khi coordinator tự thu process exit và kiểm checksum.",
+      "blocking_scope": "Không chặn kết luận đã có ba review toàn văn."
+    }
+  ],
+  "decision_basis": "Hai lượt auditor nối tiếp. Lượt hoàn tất đối chiếu sáu finding, giữ verdict và mức độ, làm rõ điều kiện đo và khác biệt A/B. Chi tiết nguồn gốc và độ phủ ở council/final-red-team/receipt.json."
+}

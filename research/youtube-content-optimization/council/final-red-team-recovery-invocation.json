@@ -1,0 +1,10 @@
+{
+  "task": "final-red-team-recovery",
+  "prompt_sha256": "e2198721f1a3ca0cd7b0a8436fc7a919a6bb9fde4c789bbc18b6fd9955071d3e",
+  "model_requested": "gpt-6.2-astra/high",
+  "actual_model": "UNKNOWN",
+  "predecessor_session": 74509,
+  "predecessor_collected_exit": 0,
+  "scope": "Bounded independent completion of prior independent audit; no repeat of three full-script ratings",
+  "one_codex_at_a_time": true
+}

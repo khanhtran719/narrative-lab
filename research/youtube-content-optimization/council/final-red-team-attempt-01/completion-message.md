@@ -1,0 +1,3 @@
+`final-red-team` đang tạm dừng tại checkpoint `13db84a`. Phần đọc bằng chứng và tính lại đã có nhật ký trong `/private/tmp/ytco-final-audit-read/`. Lần tạo bộ bàn giao gặp lỗi mã hóa UTF-8 trước khi ghi đầu ra. Chưa có `audit.md`, `receipt.json`, `findings.json` hay `SHA256SUMS` được khóa.
+
+Nhận định sơ bộ là **CONDITIONAL GO** để owner cân nhắc một pilot giới hạn. Verdict cuối vẫn đang chờ hoàn tất báo cáo. Khi công việc được tiếp tục, có thể dùng lại nhật ký và kết quả tính lại để kiểm tra phạm vi đã đọc, đối chiếu từng finding với dòng bằng chứng, rồi khóa ba tệp bằng SHA-256.
