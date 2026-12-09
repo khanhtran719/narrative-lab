@@ -1,0 +1,101 @@
+{
+  "selection": "19 of56 UNKNOWN subscriber rows, evenly spaced in original order; first entry replaced by Anh Tai because parser feasibility already fetched it. Convenience supplement, not representative; not chosen by subscriber outcome except this disclosed pilot.",
+  "scope": "Public channel metadata only; counts dated current retrieval and not used as contemporaneous denominator for older views",
+  "channels": [
+    {
+      "channel_id": "UCoAQqBYg32XlSejrtQIDWCQ",
+      "baseline_name": "Anh Tài Làm Kinh Tế",
+      "url": "https://www.youtube.com/channel/UCoAQqBYg32XlSejrtQIDWCQ/about"
+    },
+    {
+      "channel_id": "UCGFr4lrOXM9BbbDkpMVoatQ",
+      "baseline_name": "Kinh Tế Sở Hữu",
+      "url": "https://www.youtube.com/channel/UCGFr4lrOXM9BbbDkpMVoatQ/about"
+    },
+    {
+      "channel_id": "UCOqlLTqZ_QF67yQ-MXxqJjg",
+      "baseline_name": "Học viện Doanh nhân CEO Việt Nam Global",
+      "url": "https://www.youtube.com/channel/UCOqlLTqZ_QF67yQ-MXxqJjg/about"
+    },
+    {
+      "channel_id": "UC1VAL4j9yiPQVKMtIS1yUOA",
+      "baseline_name": "TV HUB",
+      "url": "https://www.youtube.com/channel/UC1VAL4j9yiPQVKMtIS1yUOA/about"
+    },
+    {
+      "channel_id": "UCF-8rX3Rg44mnz5sPz3Mnlg",
+      "baseline_name": "Lóng",
+      "url": "https://www.youtube.com/channel/UCF-8rX3Rg44mnz5sPz3Mnlg/about"
+    },
+    {
+      "channel_id": "UC7u3nSmEd9dF3WMqiHYwcJw",
+      "baseline_name": "Blog Khởi Nghiệp",
+      "url": "https://www.youtube.com/channel/UC7u3nSmEd9dF3WMqiHYwcJw/about"
+    },
+    {
+      "channel_id": "UCk74x5yRnognSy5AdnN4iOA",
+      "baseline_name": "Doctor Housing",
+      "url": "https://www.youtube.com/channel/UCk74x5yRnognSy5AdnN4iOA/about"
+    },
+    {
+      "channel_id": "UC-Bcrubp1bRwROl0Kr_IImw",
+      "baseline_name": "muabannhanh",
+      "url": "https://www.youtube.com/channel/UC-Bcrubp1bRwROl0Kr_IImw/about"
+    },
+    {
+      "channel_id": "UCZnhEIF8a5Uv4GMPwT6KafQ",
+      "baseline_name": "KÊNH VTC16",
+      "url": "https://www.youtube.com/channel/UCZnhEIF8a5Uv4GMPwT6KafQ/about"
+    },
+    {
+      "channel_id": "UCQ0Rm899RpYkdH3Ssyczt4w",
+      "baseline_name": "Học viện Bò và Gấu",
+      "url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w/about"
+    },
+    {
+      "channel_id": "UCR9zN1XXPpSHSFUT0v1Bdfg",
+      "baseline_name": "VỰA TIN",
+      "url": "https://www.youtube.com/channel/UCR9zN1XXPpSHSFUT0v1Bdfg/about"
+    },
+    {
+      "channel_id": "UCeUD9-4tOwIhA3gUsCxb7vA",
+      "baseline_name": "All i need is 20 minutes",
+      "url": "https://www.youtube.com/channel/UCeUD9-4tOwIhA3gUsCxb7vA/about"
+    },
+    {
+      "channel_id": "UCqvaXJ1K3HheTPNjH-KpwXQ",
+      "baseline_name": "Principles by Ray Dalio",
+      "url": "https://www.youtube.com/channel/UCqvaXJ1K3HheTPNjH-KpwXQ/about"
+    },
+    {
+      "channel_id": "UCQUnqaW8Q33siyLYhisN7HQ",
+      "baseline_name": "Antidote",
+      "url": "https://www.youtube.com/channel/UCQUnqaW8Q33siyLYhisN7HQ/about"
+    },
+    {
+      "channel_id": "UCY0cSBmpllqw2jZFewqRMiQ",
+      "baseline_name": "The Untold Stories",
+      "url": "https://www.youtube.com/channel/UCY0cSBmpllqw2jZFewqRMiQ/about"
+    },
+    {
+      "channel_id": "UCknLrEdhRCp1aegoMqRaCZg",
+      "baseline_name": "DW News",
+      "url": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg/about"
+    },
+    {
+      "channel_id": "UCsT0YIqwnpJCM-mx7-gSA4Q",
+      "baseline_name": "TEDx Talks",
+      "url": "https://www.youtube.com/channel/UCsT0YIqwnpJCM-mx7-gSA4Q/about"
+    },
+    {
+      "channel_id": "UCGznz4NfW5iymkvn1l40qyA",
+      "baseline_name": "Simon Squibb",
+      "url": "https://www.youtube.com/channel/UCGznz4NfW5iymkvn1l40qyA/about"
+    },
+    {
+      "channel_id": "UCLzAxxO7HLyBUlKrVhOK3-Q",
+      "baseline_name": "Đời Thừa",
+      "url": "https://www.youtube.com/channel/UCLzAxxO7HLyBUlKrVhOK3-Q/about"
+    }
+  ]
+}

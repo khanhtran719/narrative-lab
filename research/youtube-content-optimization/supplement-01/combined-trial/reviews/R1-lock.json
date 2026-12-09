@@ -1,0 +1,12 @@
+{
+  "locked_at_utc": "2026-12-09T17:56:54.906319+00:00",
+  "session": 63030,
+  "collected_exit_code": 0,
+  "sha256": "1faf942d08cefc8a387b272b05f58b495d09b3dea3dd4681f25323f315d3dc9b",
+  "events_sha256": "9005afb3c3653cf1ffee4f9e2e6e20521066671bbfb2beb7c5d207c3faec5e33",
+  "events_path_local": "/private/tmp/ytco-supp-R1/events.jsonl",
+  "independence": "fresh invocation; condition-hidden isolated packet; no author output or prior reviewer input",
+  "schema_and_coverage_check": "PASS",
+  "serving_model": "UNKNOWN",
+  "serving_effort": "UNKNOWN"
+}

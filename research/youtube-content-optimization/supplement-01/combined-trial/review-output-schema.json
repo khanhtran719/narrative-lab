@@ -1,0 +1,201 @@
+{
+  "type": "object",
+  "properties": {
+    "reviewer": {
+      "type": "string"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "V1649",
+              "V9274",
+              "V5832",
+              "V7061"
+            ]
+          },
+          "ratings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "Q",
+                    "C",
+                    "O",
+                    "E",
+                    "P",
+                    "I"
+                  ]
+                },
+                "score": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 4
+                    },
+                    {
+                      "type": "string",
+                      "enum": [
+                        "NE"
+                      ]
+                    }
+                  ]
+                },
+                "locator": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string"
+                },
+                "counterevidence": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "dimension",
+                "score",
+                "locator",
+                "evidence",
+                "counterevidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "money_answer": {
+            "type": "string"
+          },
+          "causality_answer": {
+            "type": "string"
+          },
+          "text_vs_context": {
+            "type": "string"
+          },
+          "integrity": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "HOLD",
+              "FAIL",
+              "NE"
+            ]
+          },
+          "integrity_issues": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "ratings",
+          "money_answer",
+          "causality_answer",
+          "text_vs_context",
+          "integrity",
+          "integrity_issues"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "O_ranking": {
+      "type": "object",
+      "properties": {
+        "groups_best_first": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "basis": {
+          "type": "string"
+        },
+        "counterevidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "groups_best_first",
+        "basis",
+        "counterevidence"
+      ],
+      "additionalProperties": false
+    },
+    "C_ranking": {
+      "type": "object",
+      "properties": {
+        "groups_best_first": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "basis": {
+          "type": "string"
+        },
+        "counterevidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "groups_best_first",
+        "basis",
+        "counterevidence"
+      ],
+      "additionalProperties": false
+    },
+    "overall_ranking": {
+      "type": "object",
+      "properties": {
+        "groups_best_first": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "basis": {
+          "type": "string"
+        },
+        "counterevidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "groups_best_first",
+        "basis",
+        "counterevidence"
+      ],
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "outside_inputs_used": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "reviewer",
+    "variants",
+    "O_ranking",
+    "C_ranking",
+    "overall_ranking",
+    "limitations",
+    "outside_inputs_used"
+  ],
+  "additionalProperties": false
+}

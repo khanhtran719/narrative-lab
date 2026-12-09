@@ -1,0 +1,87 @@
+{
+  "assignment": "supplement-method-audit",
+  "findings": [
+    {
+      "id": "S06-1",
+      "type": "VERIFIED",
+      "status": "NOT_RUN_FROZEN_PROTOCOL",
+      "conclusion_vi": "Chỉ EXP008 đủ điều kiện. Không có cặp hợp lệ trong chín quyết định.",
+      "limit_vi": "EXP004 duy trì agency. EXP003 có hòa và chênh độ dài.",
+      "locators": [
+        "experiments/24-experiment-design.md:L11–13,L19–28",
+        "experiments/001-009-analysis.json:decisions",
+        "experiments/EXP-003/record.md:L17–29",
+        "experiments/EXP-008/record.md:L17–28"
+      ]
+    },
+    {
+      "id": "S06-2",
+      "type": "INTERPRETATION",
+      "status": "PARTIAL",
+      "conclusion_vi": "EXP010 tích hợp rồi chuyển một cơ chế. Câu hỏi về hai cơ chế còn mở.",
+      "limit_vi": "Transfer có E tăng nhưng R1 giảm O và hòa. Bản viết lại C thiếu đối chứng đơn.",
+      "locators": [
+        "experiments/EXP-010/analysis.json:results[T1,T2]",
+        "experiments/EXP-010/protocol-adaptation.md:L3–7",
+        "experiments/25-experiment-synthesis.md:L29–35",
+        "sources/user-commission.md:L1049–1083,L1430–1432"
+      ]
+    },
+    {
+      "id": "S06-3",
+      "type": "HYPOTHESIS",
+      "status": "PROPOSED_NOT_RUN",
+      "conclusion_vi": "Một cảnh 002 C7, bốn ô 00, A008, B003 tạm thời, AB. Khóa trước sinh stimulus. Dừng sau hai review hợp lệ dù kết quả âm.",
+      "limit_vi": "B là phép chuyển cơ chế. C từng chạm trần ở T1; cần preference và locator bên cạnh điểm.",
+      "locators": [
+        "supplement-01/plan.md:L3,L14–19",
+        "experiments/EXP-003/record.md:L17–29",
+        "experiments/EXP-010/set-1-original.md:L1–7",
+        "experiments/EXP-010/set-1-integration.md:L1–9",
+        "experiments/EXP-010/review-1-serial/ratings.csv:T1",
+        "experiments/EXP-010/review-2-serial/ratings.csv:T1"
+      ]
+    },
+    {
+      "id": "S07-1",
+      "type": "VERIFIED",
+      "status": "DESCRIPTIVE_CHECKS_COMPLETED",
+      "conclusion_vi": "Tái tính kappa trên 114 cặp số, 85 trùng đúng. Tái tính và đối chiếu mọi tập dẫn đầu, 14/18 đổi dưới ít nhất một quy tắc trọng số.",
+      "limit_vi": "I có kappa âm dù trùng 20/24. R2 đổi P từ NE sang 3 ở control lặp khác context.",
+      "locators": [
+        "experiments/ratings-lock.json:files",
+        "experiments/review-1/ratings.csv:set_id+variant_id",
+        "experiments/review-2/ratings.csv:set_id+variant_id",
+        "scoring-framework/snippet-calibration.json:sensitivity",
+        "scoring-framework/28-scoring-calibration-report.md:L9–40"
+      ]
+    },
+    {
+      "id": "S07-2",
+      "type": "INTERPRETATION",
+      "status": "VALIDITY_NOT_ESTIMABLE",
+      "conclusion_vi": "8 development và 4 holdout tách theo tên kênh. Spearman với VPD cho 6D, 5D, 5D bỏ CONTENT-25 lần lượt là 0,162 (11), −0,205 (12), 0,000 (11).",
+      "limit_vi": "Chỉ ba holdout đủ 6D. Mỗi case được chấm một lần, genre và tuổi khác nhau.",
+      "locators": [
+        "sources/calibration-preregistration.md:L5–11",
+        "market-c1-comparison.csv:case_id,development_holdout,channel,C1_*,VPD_views_per_calendar_day",
+        "scoring-framework/market-coordinator-calculations.json:6D,5D,5D_without25",
+        "scoring-framework/29-rubric-validation-report.md:L9–23"
+      ]
+    },
+    {
+      "id": "S07-3",
+      "type": "INTERPRETATION",
+      "status": "CLOSE_DESCRIPTIVE_AUDIT_KEEP_EXPERIMENTAL",
+      "conclusion_vi": "Dừng chấm cho audit. Giữ NO-GO thay rubric. Lượt chấm mới cùng packet chỉ kiểm độ ổn định giữa lượt.",
+      "limit_vi": "Retest cùng người, criterion người nghe và predictive validity cần đúng thiết kế và dữ liệu tương ứng.",
+      "locators": [
+        "sources/user-commission.md:L1125–1148,L1423–1432",
+        "scoring-framework/29-rubric-validation-report.md:L27–37",
+        "supplement-01/plan.md:L15"
+      ]
+    }
+  ],
+  "next_owner": "Coordinator",
+  "next_action_vi": "Khóa giao thức bổ sung S06 theo audit.md. Giữ hồ sơ lịch sử. Kết thúc S07 ở mức audit mô tả."
+}

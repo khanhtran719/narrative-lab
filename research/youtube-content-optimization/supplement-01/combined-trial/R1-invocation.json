@@ -1,0 +1,11 @@
+{
+  "reviewer": "R1",
+  "started_at_utc": "2026-12-09T17:54:45.780702+00:00",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "serial_previous_exit": "method audit exit 0 collected; no active codex exec observed",
+  "prompt_sha256": "fa864ebae4b258c79588aec31be1679c6caaf1a48089f88c62bfb41414db975e",
+  "schema_sha256": "5e83de64fc6a15160b8c2595e01a3a9444a8b19c429f6dcc700a179ad1226e25"
+}

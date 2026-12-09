@@ -1,0 +1,33 @@
+{
+  "frozen_at_utc": "2026-12-09T17:54:34.545676+00:00",
+  "orders": {
+    "R1": [
+      "V1649",
+      "V9274",
+      "V5832",
+      "V7061"
+    ],
+    "R2": [
+      "V7061",
+      "V5832",
+      "V9274",
+      "V1649"
+    ]
+  },
+  "checks": {
+    "source_bytes_identical": true,
+    "orthogonal_splice": true,
+    "length_within_10_percent": true
+  },
+  "files": {
+    "protocol.md": "571e105e7f72ee59cd2ddf571dcc77e1777cd7025060a3208a9246f623a119f8",
+    "protocol-freeze.json": "4c1ee9cee48818869366aaed8362bb4a994c4a8497794da290bae15b0ee19ee7",
+    "mapping.json": "e8fceccfb3d23cdc8d7cf4b5dbdafb9caef60d11154909dd3557a4d9d720fe31",
+    "stimuli/V1649.md": "2e22c783dd9a6f09acd1cc579270692c713f39313176c3a46251ad977f8c04ff",
+    "stimuli/V5832.md": "884e106edea90777e236a0359a14c48bdcf806a042c5c5e831d0e92fce55cfad",
+    "stimuli/V7061.md": "e80004cfebb7e0d991128ab2c28f246e173f200e88b086dfe1c2ec95e04d587b",
+    "stimuli/V9274.md": "6aa2c85939cda25cdc92b46e34d5e98283f11212e5779429679d7831d46fd44a",
+    "packets/R1.md": "2b3ea4a7e1c4e4a591f565244a5eaeb17c4354b1027b4f323d4553731f15756e",
+    "packets/R2.md": "cff159f696b37ff9141d05d03a7f1cec0c798f871d2894fc6260fd193d91b2ec"
+  }
+}

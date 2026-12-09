@@ -1,0 +1,16 @@
+{
+  "source_sha256": "aada978b88ad237136b5f9fe9f5c6e0b089176eef4c8d8eec7f1d730678b3196",
+  "rule_sha256": "a369def8f8ff297d66007eaaeb6bb74a93f53a71a083fa76e30a99d68f326f1b",
+  "range_check": "PASS",
+  "weekly_spacing": "PASS",
+  "excluded_partial_week": "2026-12-06",
+  "previous52_range": [
+    "2024-12-08",
+    "2025-11-30"
+  ],
+  "recent52_range": [
+    "2025-12-07",
+    "2026-11-29"
+  ],
+  "formula": "mean=sum(index)/52; delta=recent_mean-previous_mean; ratio=recent_mean/previous_mean; no volume inference"
+}

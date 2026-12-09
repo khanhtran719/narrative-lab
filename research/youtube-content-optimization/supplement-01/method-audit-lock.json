@@ -1,0 +1,12 @@
+{
+  "locked_at_utc": "2026-12-09T17:52:23.617816+00:00",
+  "session": 66484,
+  "collected_exit_code": 0,
+  "files": {
+    "audit.md": "77233d6a421a47c014c0daf475a847243ce7a524cf7655d873f1e18f29dc84e1",
+    "findings.json": "8fb37b8da6403be90385dbe78f3fe6e407c23cf26b0e926fcf88e149e78c69cb",
+    "receipt.json": "34b637bcb45db0d98f59c01afaf75ff8407e971f1f7aa5e4354eeb9f604b5764"
+  },
+  "independent_scope": "Method audit only; no new full-script ratings",
+  "event_log_sha256": "d7c4a2b0da78ed313304d5d297b882a410798b2fd417c22f325e4d9170627dc8"
+}

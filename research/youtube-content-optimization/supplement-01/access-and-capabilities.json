@@ -1,0 +1,28 @@
+{
+  "recorded_at_utc": "2026-12-09T18:02:08.300642+00:00",
+  "web_run": {
+    "status": "BLOCKED_TOOL_ROUTE",
+    "observed_response": "HTTP404 route_not_found",
+    "latest_attempt": "open Q&Me public video report",
+    "fallback": "direct public publisher HTTPS reads; no browser bypass"
+  },
+  "google_browser": {
+    "status": "ORIGIN_APPROVAL_DECLINED_PREVIOUS_SEGMENT",
+    "action": "not retried or bypassed; no CDP/shell browser/proxy; no takeover pending",
+    "timing": "Exact denial time not present in handoff; not invented"
+  },
+  "public_search_before_denial": {
+    "Google_HTML": "no usable results",
+    "DuckDuckGo": "CAPTCHA not solved",
+    "Bing_RSS": "irrelevant result set"
+  },
+  "audiovisual_capabilities": {
+    "available_computer_tool_surface": "screenshots/accessibility and input controls; no audio observation endpoint found",
+    "tool_catalog_audio_analysis_candidates": [],
+    "available_local_image_inspection": "used for local SVG-derived PNGs only",
+    "audio_perceived": false,
+    "video_perceived": false,
+    "media_downloaded_to_bypass_limits": false
+  },
+  "limits": "Absence of audio-capable endpoint in current tool catalog is a session capability finding, not a universal claim about all possible systems."
+}

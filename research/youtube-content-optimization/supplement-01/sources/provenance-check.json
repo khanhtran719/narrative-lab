@@ -1,0 +1,576 @@
+{
+  "checked_at_utc": "2026-12-09T17:57:49.342597+00:00",
+  "raw_location": "temporary local files outside repository; no raw source redistribution",
+  "all_html_have_matching_logged_hash": true,
+  "files": [
+    {
+      "id": "channel-UC-Bcrubp1bRwROl0Kr_IImw",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "cfe8a4f92aec1bdc0ebe984ddbe34af2a9d9f53eeb1468786941664c220ef541",
+      "text_sha256": "2d77606b3809b27cb61a1f72c49923f0a9978c4d91e4c9045b3012c33f318477",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UC1VAL4j9yiPQVKMtIS1yUOA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "08e29f1b43c042bda5f1555ede8d3b0c1b201ff3b83579eec79d5d6f4897c109",
+      "text_sha256": "9441de35fc899b643ec8de99a10e18583191e2e2cfd84510255524c8b02fceae",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UC5F2ISL06HKd58phiiQH9lQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "16cd1b558c47973270f573df9bf9e7ea0cd97020f5d6e838080358db50127478",
+      "text_sha256": "750c10a465db9622a9399c1ae15593bfbd00ec121d3bd4c28a8e807e63cfe1b5",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UC7u3nSmEd9dF3WMqiHYwcJw",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "de7977eb179eee1cc3e06e5e4ec4c6ca1bd5eab05baf04acfb9e3dc9df0b8dfa",
+      "text_sha256": "cce1aa4d8b485590cbb8e97ff5d37773ad321acf6ee7b9e5ea6c5fa0fce0c067",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UC8BSSHuVeBKhdUUcUDjpkpA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "5b75004a24119534fda5b8568ba535c56c8e422d931cee4b4f1f5468ff6a558a",
+      "text_sha256": "8764c862b8051ba449d22e8246164163f1c6e35ce6447b1507972e4db3b564db",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UC9ZRaMRtVgYRfBc-ojzzTnQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "651d0d07216bca35dfe843224886fad76afa261e7858fde3fb297cf702c88f25",
+      "text_sha256": "e35e5c7c0c84aa4d3cc19aa65c9da46850960ae0d74852a73fddc367b9c042c5",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCASM0cgfkJxQ1ICmRilfHLw",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "e9b09bb9b2162a76c63672d7b71f6fa046448333107d63e7f581d2c74b0ccc42",
+      "text_sha256": "45839a53700a904f2a9e2dbcc629d7fd69edb396a6ab5b3156c8fd4c516baca9",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCAuABS1l0bYXb1iMhteGIpA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "70f02e44b5cd9025fe2f6cc85152b5ffe5795c329fbe56f8889392979f7cf8c7",
+      "text_sha256": "ca23ab5a91dabcd1da35ab50a10fc7349125be53084861f4e000aded403ebecd",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCAuUUnT6oDeKwE6v1NGQxug",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "ad00ac31e4442e037f30c1b3931fd6d6cff61249f1f49c604559ad2f68f0bc17",
+      "text_sha256": "2b41e264aa91185ca0b054b5b8b1e7949799b5a4098ba28d93d10490a50566c1",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCE4Gn00XZbpWvGUfIslT-tA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "77931e8238ba8bc638127b35dab3bec19e361156b95ccf6a36ed9b4674e69e2a",
+      "text_sha256": "baa3d62617eec9296e836df61c774acfc40207fc26ecebaca53c45fcce1e4d10",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCF-8rX3Rg44mnz5sPz3Mnlg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "f8a17f39b682dfcdb788b0af901c95a12556a188eb4650498b89b51730ac014f",
+      "text_sha256": "dfdb3dd7ca813a58cdd2c7bf2f40b6feb151fff6d0d5506b6773292328211b67",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCFl2fxV6u95-sx84tbsaN0Q",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "9c7885cdefa87601a0da554dbac17e0396b7f2b759e3511bfc9bc363558d3d3c",
+      "text_sha256": "24d6d52204d6da0d923508947d03c9a3516a4f4688e77629ef3d6f956407b156",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCGFr4lrOXM9BbbDkpMVoatQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "55f00b522e0aa185a3d819d20caff1316be268adf200eec73dba828766f21723",
+      "text_sha256": "b0e878b7ace2ade3bdf2fe20369a026ba840703eaa28bae231bfe943b87088e6",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCGTfkcZ87IcsE9B3IGtnXtQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "06f60e568b7976bb6c4a3df55aedd887237c5826f6f5c1f069d1babc3d89fdf0",
+      "text_sha256": "3f549add73cb6a74d27b7e26b831d4f9e6f1cc56b90424896132a9d69e82b874",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCGznz4NfW5iymkvn1l40qyA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "49d00915dbfb596cafcc42ed8eb88d95f8fd51bcab1647ef44f56c12e768b3b9",
+      "text_sha256": "ad451534f67d1f2a487174c8d08991458c32dc32704e9ea3a9b3885229eb32c7",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCLzAxxO7HLyBUlKrVhOK3-Q",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "5511f0b87fdf535a61c91e9357848766699de5cac69c419fa8ce2d496039ccf0",
+      "text_sha256": "6f1a0174308fa11b00c4fbe126092c3e74f1bf1cabf13460d73b2eb9d12682b4",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCOqlLTqZ_QF67yQ-MXxqJjg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "deb6c017bcd360f51c4d92fa71f46590bebbe4de755b0b5e44438a623fc569ae",
+      "text_sha256": "c9bce1f62a34cbd1c169c585699f31d3913f24ba8732f5141ff1f7a3ffb773bc",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCQ0Rm899RpYkdH3Ssyczt4w",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "76a3157dfc37a5ba4aab816c556f39763e84360a75281f6ecf70693237824d0a",
+      "text_sha256": "0fffa1a6730cd4bf68abbb1a872857afb294fc19cd41a5cb93f0dff82c5aca7b",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCQUnqaW8Q33siyLYhisN7HQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "4414fca014769eb41804ab03ba38449ff6aab8953a71f73caaeafb71668e4922",
+      "text_sha256": "9fdf53378ec16092d7e4273bce639bfa056968e1b6fbdd7caf4181427b01c7a6",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCR9zN1XXPpSHSFUT0v1Bdfg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "b3175ed48b0bd943a0918d70fc7786cd2ecfed4407ba9673e06d09755174558f",
+      "text_sha256": "0a090498a666c7e2eeb95f7c74202e0ffdfc7e5c0b58ed58d8d35eca877fef25",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCUdbtFDtgp6LoHNlEP5Uafg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "9b5b234974cadd7292afbd8b3907a98304029ef56b4343f7a2efe3181d32f077",
+      "text_sha256": "c67aa1afa303b4b273f2d40385d77c55adb45b457675f05567a285fcb07d33e1",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCVG9JCpWzvEVDEd5aLABGmA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "95810ec7cc914cab1ef5d0110981d1bf763970ddf3490d173848476b38b6a5ff",
+      "text_sha256": "975bc7a6264fc3ecfe21ddfd2a2b60a48945739d137ffc40411d7844e3ef4877",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCWg69wpqpMMN1P05i1z2nsQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "5a35de9b92f78d2a5da4011d294c93241281f6f3179895356bbb8fb2fc2f46a3",
+      "text_sha256": "815241b33c7da12153b0c4b1dbbad80e7b53b515d817dd2c7637ccdc40ab14f3",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCXftqsHd3KSHLm_dJkf35yQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "03f50be5d80de8fb178c6c7db9892e4f83a0e6ec0525f5467050e36a02140464",
+      "text_sha256": "4d68681e81f3ed7f9f2c6825367b53e0d6e921b4fc0a515c7ce16118abd041e4",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCY0cSBmpllqw2jZFewqRMiQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "8713609ac7b36ec6972d6311aefdaba4a4bc82afca57d549b50407762dcb52cd",
+      "text_sha256": "b883c1741690c3f04aaa37b1dde8a5bafcf8fbff4d2f9873b4497c8ff1835473",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCYJ5QMtzbQbahCuPCulrlhw",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "aaa04c5d923e5dfe7bbbbc6bb5ca9b34ecd7199eab8cd14cfb432af62e06652b",
+      "text_sha256": "ffcf9a7bdabccf3d0ac3eacab5eafd2b4b30d853b3a7ed0c1666219024c4c44f",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCZ4AMrDcNrfy3X6nsU8-rPg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "6e807f53857d01a025f7b099553f8afb7b08823bf153bacd0fb047da188f471c",
+      "text_sha256": "e1dafb5613841c2c4d8e0c1bd3162f4fd26f7ce5dbb0291f1d585963b352b640",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCZFX6pLjhPr96Wo5tlxuJOg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "f378f8f384e92fe09faeb6c70daf53ce680c91e58953f4c25e3fe438d59ea527",
+      "text_sha256": "3f1b6a94b655de9361209d69f04503e7bc0b9502e653ece9022dda8d16e5fba5",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCZb7d_d1gbhpMBTKj2fcWpQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "2c88b0edc620b5aee429788e4eff515e6fe0f075279d80d61f1fb9a8ce10ca91",
+      "text_sha256": "b9b99cb9c3b83d084fea272d130ad71dcecf1c5134389061799cc5df0cdd587b",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCZjVE44LOvxPyKA-tymFoyQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "7f36ec8a669c5d5151835eb6a40f685d8ba2a812d1278d7d5f65479c4a6473fc",
+      "text_sha256": "e1119128cfb4e11904d9faebbb1838044b4336bbcafb189c77c4d88fc360b620",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCZnhEIF8a5Uv4GMPwT6KafQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "9bf1bfc15a9d8e9bd660515afa2a04d36f5470651cec62ac85edea84519909dc",
+      "text_sha256": "d123c46d735222163ba307f3ef7257c74ed5e573e4174682da6513aa58a3c92a",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCafq56IpjLct37GO7-7kQLQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "c2ef096782610afc711a94e089bdefe9425b6fe666ae5224f7d8e3c95ab6c546",
+      "text_sha256": "33219e26c15441117325acf81db69d934f3b0bd0b444480dfd834a7f20a7c866",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCb72Gn5LXaLEcsOuPKGfQOg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "5a4c74da489395023420ac9f4104a0061935643e589b12446388335334c60153",
+      "text_sha256": "943f7211494d8edc3e6037c22d987c848cbac0ad9a9ac271f6d020141956c078",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCeUD9-4tOwIhA3gUsCxb7vA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "fe99a8fb0b0e38a07e62b250562bb6a966965bb814b70d64b7b40a094e4ce21a",
+      "text_sha256": "aca998317773afc47fe55679811c2b0d7a05f0a9e91257630319224afac2b73c",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCfGn2JDKc4faJw29XiC95PQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "fd4c2398098514c15677389dd3722523840554bc9288dd6d4abddc7b46767ea6",
+      "text_sha256": "00a44638599539915548ba72f3efac674f0a12a8567f6c298f8cd613821156ea",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCfU6Dd43n18xQvEUQL_CdhA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "de1316645b97078f666ea39ed02b876701837efb2e95b19e548f39cbbb581f44",
+      "text_sha256": "adf6cb6c815d682b5d7d55003da087217a1853ab901860bed3e821b97f890ebf",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UChxPLf8zRqR2GD55KDHPrGA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "2cd0d16532394cb93c99bb1f57d65ab597d06475e846015868e5d8097f2b0db8",
+      "text_sha256": "b1d450f044aa228a193edf08a6d8a8f4a1991a83dbd6991459406ba485037cdc",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCiNqmz3wzh-XSCgM8EQNSTA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "ee5979f1e330be1d810ae8d05011f0c481129312b0e23f56761cc54c00d9e594",
+      "text_sha256": "0a113b72ba13ca53279412c50f71e8b81b9b206cc048dc4b605a9f33e8895f20",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCigUBIf-zt_DA6xyOQtq2WA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "ba6b2724cdb6dffcda4436ef92e0be0c49e246ee1d63ecc58740f4ecef39567d",
+      "text_sha256": "d0636c5d7d76c7a602f2caad696b5b3008cf7091a089903de5814f410ccfce84",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCk52qSNJjjo9ftWT4LKrsZA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "0dc9288bb712b31338f881d069b34cfcabf62277543b30962e873ef223d68e1b",
+      "text_sha256": "463ccfbd60659c4edb2a817ef7bf9468f823b5bb89f93c5d05efbbbabe9ddb8a",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCk74x5yRnognSy5AdnN4iOA",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "232f7bcc953e0292f2d6bff37353339149f018a08c7ed6e14842bfe0eccf6e62",
+      "text_sha256": "d96e20d32f0c89985366340dc7ae980f04f9ae62f4b9ff90681d19101cfd8a9c",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCkWhIViGzPI5Bu8EVh3KkzQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "0237bacaede976e41819fdaa52e2092e87d3378e4f2de3e3e9b8cd1ff5316847",
+      "text_sha256": "9c1c152736e527e754225447187e2941c963a9353215e9e507d5ff6e8a6f402f",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCknLrEdhRCp1aegoMqRaCZg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "347192e58cda25cca2535bbbe542cacc10a2f3b80ae3a42382af035ae2acc69f",
+      "text_sha256": "4b82ade13ae240962d89492366fad50e8a6a99c66663540914acb2542111ee60",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCl6Ma_HIY4_dL9dYH0v0Nag",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "44accecd986fd5fba28cd50a8243e4adaf2d3cdc4a5f2a6836b0220b09ee0663",
+      "text_sha256": "5072b0120023409f7c76c552a943abda39c974966bc3a7a0f0918b5432207463",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UClymi1TlaRBASpiXypsXExQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "5aca77a117cf7ba5116bba790bb12c1c7985660c55f5d878c75f80bf87b8df1d",
+      "text_sha256": "cdf4a8445056f64179d09eb0edf5e6962de286f8cb54157a23c3e724bd570975",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCmQFN1bBhfT4H8cA_R04Isw",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "1883169abf0a849194a616e57d4c8e7488fbe769715da1a4bc37e39e528e5839",
+      "text_sha256": "70472ac8e1329395b621f97b0db0ef7ffa3c1198bd6ff282d409b29b4c7eca4a",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCmX1Yl3IZnYF4QucJmrg0vQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "7e1fa2e4dd17d01b5f771d56ea107d4ed8873a2d59d6858ca675791294aebfff",
+      "text_sha256": "0ddc6223b5836196b54fe9e3b3cf4850f1d2ae544253c01cf30ac2930ed123f8",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCqvaXJ1K3HheTPNjH-KpwXQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "18cbf069569d7727941a9619a0a0d14bb8c5cb970be010d7f42742646ff01a30",
+      "text_sha256": "05ea8401465f4d552121f9a26d6c3a05849239476f310cc8260b07601cbd43ab",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCrlEWoJgdSJhX8d83mV9o6A",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "71119c6dd9cae3d2a0cf70fc1149d69f99f492405c858506c081832e50d6ca7a",
+      "text_sha256": "69723a813a30971103cb9a5ff43ba7d7a0e901237794bbcf1de04b689014edfb",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCs8o1mdWAfefJkdBg632_tg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "81bd159a822d3df50dd2b02ea7fd380a71f1e56e3529fa566ae0d319d4b33660",
+      "text_sha256": "364a941a2182465c2ae9b36fd55efc1032daa2c65cc4a1ac1d269cb3e62979b4",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCsT0YIqwnpJCM-mx7-gSA4Q",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "2700b433756fba4640d7bfd352ad5862f7b7f736b4c583e63e903adfa668f737",
+      "text_sha256": "47f03c7e7ca0f306b5ce1daaeb761cf06468b9838258320b3734f84c903473da",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCslJCEjLRh61hFZYvDOjl_Q",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "16d5deaea1072f4ce0d5fc833064fedbf77df177f69fbce2dda4757318b0d552",
+      "text_sha256": "789cc732362101eba48026cd297fafe4ff86139fad173991875516d56fda976d",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCtlU6OF6gRyJL5gVlb0LVzQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "a71c45309c88f848cd98c2ecba08158d2c329a2e0383e3f55e5e7bd6b864e526",
+      "text_sha256": "43c0e6052a2cab65573a912cbed265d01cc649d1b0e720dddabda190644ff4de",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCtmaL5XPziag_xYsDZACA7Q",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "b966a78facc7e7840c89af98a08d33c6d11c458932fa150f54baecc74abb7452",
+      "text_sha256": "5de54ba429386bb650074a7f30cc90ba5d5065cf06d80385a422c6cb5e479bf6",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-UCyVTqtFrlNU0gkmFAVDBLGQ",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "dec7afb707bea5f9c396a1ed48c1ea554c4e6634c98190e1cb5b467d9b3243be",
+      "text_sha256": "cdde5821da224238e5a039fd0f89ba8faa9cc89ff29a460df8bee4843a6f1fb6",
+      "text_lines": 14
+    },
+    {
+      "id": "channel-test",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "d0e7cd7af31924a779f6fc7278be72fd9dddf0997b4bd36126cf3c6a0b0decb4",
+      "text_sha256": "3957a1b3fcb8b25e2755062fff88be87fe6eaa91e37b0c2e0044916cc16d587d",
+      "text_lines": 14
+    },
+    {
+      "id": "datareportal-vn",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "394964854d3d6abc6af1363671a6b746dcbaaef06a2d0b329bfea9910f27de87",
+      "text_sha256": "b8a14ea8c9825382476bebdb7c9ca8ca06b20c624a59dd9817282af2b80ce811",
+      "text_lines": 1064
+    },
+    {
+      "id": "decisionlab-home",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "5fdcebd3d0c5f58df432094f3b65d6d0970ecf07b13b324b77b767678df9bcc5",
+      "text_sha256": "e6fab3893a824ae163434ccafaf1b8173c2a5ad3ea1d31506fca1a38bda81318",
+      "text_lines": 129
+    },
+    {
+      "id": "decisionlab-insights",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "3ddf51c037804a8635cc0ebb9594ebd5e8960597b20980dd7315e6c0e282f58b",
+      "text_sha256": "dccc0531b9393c1e3303582971afe9b2557ab18dc6171ea92fcd73e29e2b36db",
+      "text_lines": 398
+    },
+    {
+      "id": "decisionlab-q3-report",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "20224d48a8a63e03bbfd1ddd86bff785d918078f1ae42a22e2dcda148bd7d58b",
+      "text_sha256": "5bfd0bea9147000c3238ebf4d66b150c980569f0deeaa607a12c8edf7a1beae4",
+      "text_lines": 47
+    },
+    {
+      "id": "decisionlab-q3",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "9bffd40deb2129347a4a6d0ba6ec24ca4c75a8e75418a9a48c102cc2394680d9",
+      "text_sha256": "b89e1e8567daeffa76c873a702e3a41d716c857052dfde2cfe7015c930e5b307",
+      "text_lines": 84
+    },
+    {
+      "id": "decisionlab-q4-report",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "6ba7d57f1d117bba21e193ca1b5b63a7ace5ce3ca6bbae75e051cafcf2bc69bf",
+      "text_sha256": "c03ae3e59df58dc32f041bd67915a2bbeaf0a2240492dabdaf959248824f7742",
+      "text_lines": 46
+    },
+    {
+      "id": "decisionlab-q4",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "a14d1ceec9af7a120948240c926566ff6ef541f7d0fa8c1e6378dfccc632f678",
+      "text_sha256": "4e2daf042ecb46012de1fa40ef1c4042c84f8e944d951aa8f997c7ac634741ab",
+      "text_lines": 131
+    },
+    {
+      "id": "google-trends-method",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "0d552b4c1e99be14eb0aa2fd623cdfa611b4606e1d7b298f52c0a45ea69747f0",
+      "text_sha256": "0da53ae57017ce15f66c7406a3e920cf0b269f11e26334fe306a639cecc61de5",
+      "text_lines": 157
+    },
+    {
+      "id": "qandme-home",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "f3f40720731e4de05e8f667a4bc414e9d154b1e06446101c93fd75c59f8bdb97",
+      "text_sha256": "944c30ea9dddeb9bf08fd6420990b5a78cc3496bb4cb581a31a71af0182503e3",
+      "text_lines": 169
+    },
+    {
+      "id": "qandme-reports",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "11ba500d26cb2484ac34a57bf1ee5d4210a8b2bf8c7aea62ec10e51200b5d6cc",
+      "text_sha256": "cb1b246edf734159d019c4591ff620bbdd7e56e28eded6ba18986184a5687f69",
+      "text_lines": 692
+    },
+    {
+      "id": "qandme-video",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "384905c7b49ff93aacd03a8f204213e321cb6423c6e8d3be5df415fe10d3fc92",
+      "text_sha256": "7c3e06171bca275558f6eac3e1827d9f3edaeeadcc90ed0074e00cf30b0f439a",
+      "text_lines": 128
+    },
+    {
+      "id": "search-bing",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "10fc2ab5091b32998d8ceada81d5384ddb4a68b3b1fa439f132d457a0ac5a4c9",
+      "text_sha256": "84419f1fc2847bc8fcf32687223f915d2b67d642e7c3a414bf255ead0c45ce0a",
+      "text_lines": 47
+    },
+    {
+      "id": "search-ddg",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "c42c57471fd590e05d272b341ffc2c05a8195cff3b62cec300f54953d9d104f3",
+      "text_sha256": "1b35594950b86c185c4c048e821348088cd67cb6f888ba9df1853b0af6fefdba",
+      "text_lines": 10
+    },
+    {
+      "id": "search-demand",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "631742d841b1fa66ce497bcacf3cff5df2397335a5510757d2226bda47f10cce",
+      "text_sha256": "cba21eb26119b19ffa9b14357a9196212285aa2f0e09f9bcec3697154a24f25c",
+      "text_lines": 9
+    },
+    {
+      "id": "search-vn-youtube",
+      "record_exists": true,
+      "html_hash_match": true,
+      "html_sha256": "b46631fcdb5400e2571c9c0eea5114cc21fa3f0901e0e4579be818c7b7256d30",
+      "text_sha256": "cba21eb26119b19ffa9b14357a9196212285aa2f0e09f9bcec3697154a24f25c",
+      "text_lines": 9
+    }
+  ],
+  "note": "Earlier handoff flagged possible concurrent-writer loss. Actual file/hash audit found no missing surviving HTML records; failed web tool calls/browser denial are recorded separately, not inferred from this helper log."
+}

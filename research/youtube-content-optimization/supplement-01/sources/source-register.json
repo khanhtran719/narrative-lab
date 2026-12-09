@@ -1,0 +1,135 @@
+[
+  {
+    "source_id": "VN-S01",
+    "retrieval_id": "datareportal-vn",
+    "url": "https://datareportal.com/reports/digital-2026-vietnam",
+    "retrieved_at_utc": "2026-12-09T17:47:43.520616+00:00",
+    "html_sha256": "394964854d3d6abc6af1363671a6b746dcbaaef06a2d0b329bfea9910f27de87",
+    "text_sha256": "b8a14ea8c9825382476bebdb7c9ca8ca06b20c624a59dd9817282af2b80ce811",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        391,
+        456
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "Advertising resources; late2025; not MAU or survey sample",
+    "dependency_group": "Google ad tools via DataReportal",
+    "use": "YouTube ad reach and revision cautions",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  },
+  {
+    "source_id": "VN-S02",
+    "retrieval_id": "decisionlab-q3",
+    "url": "https://www.decisionlab.co/blog/vietnams-digital-landscape-q3-2025",
+    "retrieved_at_utc": "2026-12-09T17:52:01.137383+00:00",
+    "html_sha256": "9bffd40deb2129347a4a6d0ba6ec24ca4c75a8e75418a9a48c102cc2394680d9",
+    "text_sha256": "b89e1e8567daeffa76c873a702e3a41d716c857052dfde2cfe7015c930e5b307",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        42,
+        74
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "Q3 2025; n/recruitment/weighting not publicly specified in read article",
+    "dependency_group": "DecisionLab Connected Consumer Q3 2025",
+    "use": "Long-form description and generation differences",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  },
+  {
+    "source_id": "VN-S03",
+    "retrieval_id": "decisionlab-q3-report",
+    "url": "https://www.decisionlab.co/connected-consumer-q3-2025",
+    "retrieved_at_utc": "2026-12-09T17:56:57.090959+00:00",
+    "html_sha256": "20224d48a8a63e03bbfd1ddd86bff785d918078f1ae42a22e2dcda148bd7d58b",
+    "text_sha256": "5bfd0bea9147000c3238ebf4d66b150c980569f0deeaa607a12c8edf7a1beae4",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        33,
+        44
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "Same study as VN-S02; landing summary only; no full report",
+    "dependency_group": "DecisionLab Connected Consumer Q3 2025",
+    "use": "Gen Z entertainment counterevidence and unknown denominators",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  },
+  {
+    "source_id": "VN-S04",
+    "retrieval_id": "decisionlab-q4",
+    "url": "https://www.decisionlab.co/blog/vietnams-digital-dynamics-q4-2025",
+    "retrieved_at_utc": "2026-12-09T17:52:00.680063+00:00",
+    "html_sha256": "a14d1ceec9af7a120948240c926566ff6ef541f7d0fa8c1e6378dfccc632f678",
+    "text_sha256": "4e2daf042ecb46012de1fa40ef1c4042c84f8e944d951aa8f997c7ac634741ab",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        43,
+        71
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "Q4 2025; n/recruitment/weighting not publicly specified in read article",
+    "dependency_group": "DecisionLab Connected Consumer Q4 2025",
+    "use": "Generational fragmentation; Zalo, not ChatGPT, replaces YouTube in GenZ must-have top3",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  },
+  {
+    "source_id": "VN-S05",
+    "retrieval_id": "decisionlab-q4-report",
+    "url": "https://www.decisionlab.co/decision-lab-connected-consumer-q4-2025",
+    "retrieved_at_utc": "2026-12-09T17:54:55.458722+00:00",
+    "html_sha256": "6ba7d57f1d117bba21e193ca1b5b63a7ace5ce3ca6bbae75e051cafcf2bc69bf",
+    "text_sha256": "c03ae3e59df58dc32f041bd67915a2bbeaf0a2240492dabdaf959248824f7742",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        33,
+        43
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "Same study as VN-S04; landing summary only; no full report",
+    "dependency_group": "DecisionLab Connected Consumer Q4 2025",
+    "use": "Platform usage headline, not comparable change estimate",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  },
+  {
+    "source_id": "VN-S06",
+    "retrieval_id": "qandme-video",
+    "url": "https://qandme.net/en/report/vietnamese-video-content-watching-behavior.html",
+    "retrieved_at_utc": "2026-12-09T17:55:47.858899+00:00",
+    "html_sha256": "384905c7b49ff93aacd03a8f204213e321cb6423c6e8d3be5df415fe10d3fc92",
+    "text_sha256": "7c3e06171bca275558f6eac3e1827d9f3edaeeadcc90ed0074e00cf30b0f439a",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        43,
+        59
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "n=200, male/female,20-49,Hanoi/HCM; fieldwork/recruitment/weighting not stated in read page",
+    "dependency_group": "Q&Me public video behavior report; fieldwork UNKNOWN",
+    "use": "Video/platform/device use, sample boundary",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  },
+  {
+    "source_id": "GT-S01",
+    "retrieval_id": "google-trends-method",
+    "url": "https://support.google.com/trends/answer/4365533?hl=en",
+    "retrieved_at_utc": "2026-12-09T17:47:42.967748+00:00",
+    "html_sha256": "0d552b4c1e99be14eb0aa2fd623cdfa611b4606e1d7b298f52c0a45ea69747f0",
+    "text_sha256": "0da53ae57017ce15f66c7406a3e920cf0b269f11e26334fe306a639cecc61de5",
+    "locator": {
+      "extracted_text_lines_inclusive": [
+        15,
+        58
+      ],
+      "method": "HTMLParser text nodes, source hash above; raw kept temporary outside Git"
+    },
+    "measurement_scope": "Official data-method guidance, not empirical audience survey",
+    "dependency_group": "Google Trends FAQ",
+    "use": "Sampling, normalization, low volume0, statistical noise, not scientific poll",
+    "epistemic_label": "SOURCE; verified extraction does not validate population or causal claim"
+  }
+]

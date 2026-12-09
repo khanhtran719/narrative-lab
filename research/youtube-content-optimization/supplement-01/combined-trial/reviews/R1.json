@@ -1,0 +1,229 @@
+{
+  "reviewer": "R1",
+  "variants": [
+    {
+      "id": "V1649",
+      "ratings": [
+        {
+          "dimension": "Q",
+          "score": 3,
+          "locator": "P1 câu 2–4, P2 hai câu cuối, P4 hai câu cuối",
+          "evidence": "Dòng máng xuất hiện hai lần đặt ra ngay việc cần giải quyết giữa Tâm và Duyên. Mong muốn có lại đội cũ cũng được nói rõ.",
+          "counterevidence": "Phải đến khi Tâm đặt ảnh cạnh sổ, câu hỏi phần chênh cuối kỳ có giúp anh trả tiền hôm thứ Sáu hay không mới hiện rõ."
+        },
+        {
+          "dimension": "C",
+          "score": 4,
+          "locator": "P1 câu 2–6, P2 câu 2–5",
+          "evidence": "Hai bên xác định được phần tính trùng, Tâm gạch dòng ấy rồi mới tính và ký phần tăng. Lợi chỉ giới thiệu người nên Tâm phải trực tiếp đi xem việc và chốt buổi làm với người nhận.",
+          "counterevidence": "P1 cho biết Tâm đã thấy lỗi rồi mới kể lại thao tác đối chiếu giúp nhận ra lỗi. Quan hệ nhân quả vẫn đủ, nhưng người đọc đi ngược một bước."
+        },
+        {
+          "dimension": "O",
+          "score": 3,
+          "locator": "P3 câu 1–3, P4 câu 1–6",
+          "evidence": "Trang sổ cho biết khoản chênh, ứng dụng cho biết vốn còn trong số dư, ảnh chụp giữ lại số tiền của một buổi chiều cụ thể. Động tác đặt ảnh cạnh sổ giúp đối chiếu hai thời điểm.",
+          "counterevidence": "“Đúng trang sổ ấy” nối ngay sau chuyện ghi lịch thợ. P4 lại chứa cả vốn ban đầu, số dư cuối và số dư thứ Sáu trong một đoạn. “Hai lần chuyển” không nhắc người nhận."
+        },
+        {
+          "dimension": "E",
+          "score": 4,
+          "locator": "P1 ba câu cuối, P2 câu 4, P3–P4",
+          "evidence": "Phần tăng có chữ ký và được thu lúc quyết toán. Đội chịu chi phí sửa. Tâm chọn một buổi có thể thanh toán ngay và tách vốn cũ trên sổ. Câu cuối giải thích vì sao khoản chênh chưa dùng được hôm thứ Sáu.",
+          "counterevidence": "Nếu muốn kiểm tra bằng phép tính xem vì sao sau hai lần chuyển còn hai triệu, phải dùng số liệu ngoài đoạn."
+        },
+        {
+          "dimension": "P",
+          "score": 4,
+          "locator": "P2 câu 4–7, P4 hai câu cuối",
+          "evidence": "Tâm đổi một việc cụ thể trong cách điều hành đội, chỉ ghi lịch khi đã có người nhận. Ảnh hai triệu cạnh trang quyết toán trả lời được nghịch lý tiền bạc mà vẫn giữ lại dấu vết của chiều thứ Sáu.",
+          "counterevidence": "Tâm còn mong có đủ đội. Buổi làm vừa chốt chỉ cho thấy bước đầu của thay đổi."
+        },
+        {
+          "dimension": "I",
+          "score": 4,
+          "locator": "P1 câu 3–6, P2 câu 2–7, P3 câu cuối",
+          "evidence": "Duyên tự chỉ phạm vi cũ, Lợi giữ cam kết với việc đã nhận, người được giới thiệu tự chốt lịch. Cảnh giữ góc nhìn của một chủ thầu nhỏ, kể cả phần công quản lý của chính anh còn chưa tính.",
+          "counterevidence": "Câu cuối P2 giải thích khá trực tiếp điều việc chốt lịch vừa cho thấy."
+        }
+      ],
+      "money_answer": "P3 xác định 112 triệu là chênh lệch thu và chi đã ghi sổ khi quyết toán, đã tính khoản giữ lại, trước thuế và chưa tính riêng công quản lý. P4 xác định 120 triệu là vốn Tâm bỏ từ đầu, đã thu hồi trong số dư cuối. Hai triệu là số dư tài khoản chiều thứ Sáu ngay sau hai lần chuyển. Các khoản thu và trả tiếp theo còn nằm giữa buổi chiều đó và quyết toán.",
+      "causality_answer": "P1 cho biết cùng một dòng máng đã nằm trên tờ phạm vi cũ và trong ảnh báo thêm. Duyên chỉ phần chung, Tâm chỉ đoạn kéo dài. Gạch dòng trùng tránh thu hai lần, còn ký riêng xác lập phần tăng được thu khi quyết toán. Đội vẫn chịu tiền làm lại chỗ thoát nước.",
+      "text_vs_context": "Đoạn tự cho đủ nghĩa của ba con số và lý do sửa phạm vi. Oracle mới cung cấp phép đối chiếu thứ Sáu 28 + 80 − 64 − 42 = 2, danh tính hai khoản chuyển, số 220 triệu về thứ Hai trong đợt 300 triệu, và tổng thu 1.222 trừ tổng chi 1.110 triệu. Số dư cuối 232 triệu có thể suy ra từ 120 + 112 và được oracle xác nhận, nhưng đoạn không đọc ra con số ấy.",
+      "integrity": "PASS",
+      "integrity_issues": "Không thấy sai lệch trọng yếu về tiền, phạm vi hay quyền nhận việc. Cụm “hai lần chuyển” thiếu chi tiết ở mức nhẹ đối với việc theo dõi."
+    },
+    {
+      "id": "V9274",
+      "ratings": [
+        {
+          "dimension": "Q",
+          "score": 3,
+          "locator": "P1 câu 3–7, P2 hai câu cuối, P5",
+          "evidence": "Hai động tác chỉ vào hai phần máng đặt ra câu hỏi rất cụ thể cho lần tính lại. Tâm cũng nói rõ điều anh còn muốn ở đội thợ.",
+          "counterevidence": "Đầu cảnh báo tiền thứ Hai đã về, nhưng ý nghĩa của tin đó đối với số dư thứ Sáu chỉ rõ khi ảnh chụp xuất hiện ở P5."
+        },
+        {
+          "dimension": "C",
+          "score": 4,
+          "locator": "P1 câu 3–9, P2 câu 2–5, P5 hai câu cuối",
+          "evidence": "Người đọc thấy tờ phạm vi và hai chỗ được chỉ trước khi biết kết quả đối chiếu. Từ đó có thể theo từng quyết định gạch, tính lại, ký và thu tiền. P2 cũng đi từ giới hạn Lợi đặt ra đến thỏa thuận trực tiếp với người khác.",
+          "counterevidence": "Thứ Hai tiền đợt cũ về và hai bên ngồi xét phạm vi là hai việc kế tiếp trong lời kể. Văn bản không xác lập việc thứ nhất khiến hai bên ký phần tăng."
+        },
+        {
+          "dimension": "O",
+          "score": 4,
+          "locator": "P3 câu 1–4, P4 câu 2–4, P5 câu 1–3",
+          "evidence": "Mỗi số có một điểm tựa riêng khi đọc thành lời. 112 đi với trang quyết toán, 120 đi với ứng dụng và câu “Đó là vốn cũ”, còn ảnh thứ Sáu được giới thiệu bằng cả hai khoản đã trả trước khi câu “Hai triệu” đứng riêng.",
+          "counterevidence": "Việc quay từ số dư cuối về ảnh thứ Sáu vẫn đòi đổi mốc thời gian. Các câu ngắn nhắc lại vốn và số dư làm chậm nhịp ở đoạn kết."
+        },
+        {
+          "dimension": "E",
+          "score": 4,
+          "locator": "P1 câu 7–9, P2 câu 4, P3–P5",
+          "evidence": "Quyền thu phần tăng, chi phí sửa của đội và khả năng trả ngay cho một buổi làm đều gắn với lựa chọn. P4 nói rõ thao tác tách vốn, P5 nêu đích danh tiền công và tiền trả Hương trước khi giải thích số có thể dùng hôm ấy.",
+          "counterevidence": "Thu chi được nói là đã đối chiếu. Hai tổng dùng để tính 112 triệu không xuất hiện trên trang kể."
+        },
+        {
+          "dimension": "P",
+          "score": 4,
+          "locator": "P1 ba câu cuối, P2 câu 4–7, P5 hai câu cuối",
+          "evidence": "Mỗi việc có một kết quả nhìn thấy được, từ dòng báo thêm đã sửa đến lịch một buổi đã chốt. Việc gọi tên tiền công và Hương khi mở ảnh đưa đoạn kết về đúng những nghĩa vụ Tâm đã phải trả hôm đó.",
+          "counterevidence": "Hai câu cuối P5 giải thích bằng lời khá đầy đủ điều hình ảnh trang quyết toán cạnh ảnh chụp đã gợi."
+        },
+        {
+          "dimension": "I",
+          "score": 4,
+          "locator": "P1 câu 4–9, P2 câu 2–7, P3 câu 4",
+          "evidence": "Duyên tham gia kiểm tra giá. Lợi có quyền chỉ giới thiệu người, còn người ấy tự thỏa thuận với Tâm. Cách kể dành chỗ cho chi phí sửa và công quản lý, giữ đúng quy mô của thành quả cuối dự án.",
+          "counterevidence": "Lời khái quát cuối P2 chuyển khỏi hành động và nói hộ ý nghĩa của nó, dù vẫn phù hợp với lựa chọn của các nhân vật."
+        }
+      ],
+      "money_answer": "P3 cho biết 112 triệu là phần thu vượt chi ghi sổ lúc quyết toán, sau khi tính cả khoản giữ lại, trước thuế và chưa tính riêng công quản lý. P4 xác định 120 triệu vốn bỏ từ đầu đã trở về trong số dư cuối và được tách riêng. P5 xác định hai triệu còn trong tài khoản sau khi trả công và trả Hương chiều thứ Sáu, lúc Tâm còn chờ khoản thu tiếp theo.",
+      "causality_answer": "Ở P1, việc giở phạm vi cũ và chỉ từng phần cho thấy máng chung đã được tính. Tâm gạch dòng lặp, tính lại với Duyên và hai bên ký cho riêng đoạn kéo thêm, là phần tăng có căn cứ để thu khi quyết toán. Sửa chỗ thoát nước vẫn do đội chịu.",
+      "text_vs_context": "Bản tự cung cấp cả phân loại tiền, hai khoản trả thứ Sáu và chuỗi bằng chứng về máng. Oracle bổ sung số tiền từng giao dịch, gồm 64 triệu tiền công và 42 triệu trả Hương, phép tính 28 + 80 − 64 − 42 = 2, khoản thu thứ Hai 220 triệu của đợt 300 triệu và hai tổng 1.222/1.110 triệu. Số dư cuối 232 triệu suy được từ văn bản và được oracle xác nhận.",
+      "integrity": "PASS",
+      "integrity_issues": "Không thấy vấn đề trọng yếu. Việc lược số tiền từng giao dịch không làm đổi thời điểm thu trả hay quyền quyết định của các bên."
+    },
+    {
+      "id": "V5832",
+      "ratings": [
+        {
+          "dimension": "Q",
+          "score": 3,
+          "locator": "P1 câu 3–7, P2 hai câu cuối, P4 hai câu cuối",
+          "evidence": "Các động tác giở giấy và chỉ phần máng tạo một câu hỏi tại chỗ có thể theo dõi. Mong muốn có lại đội khiến việc Tâm sửa cách ghi lịch có ý nghĩa.",
+          "counterevidence": "Câu hỏi nối kết số dư hôm trả công với kết quả cả công trình chỉ thành hình ở cuối P4."
+        },
+        {
+          "dimension": "C",
+          "score": 4,
+          "locator": "P1 câu 3–9, P2 câu 2–5",
+          "evidence": "Trình tự giở tờ cũ, chỉ máng chung và phần kéo thêm, nhận diện dòng trùng rồi gạch dòng ấy cho phép người đọc tự thấy căn cứ của chữ ký. Giới hạn trong lời giới thiệu của Lợi dẫn đến cuộc gặp riêng với người nhận việc.",
+          "counterevidence": "P4 chỉ gom những gì làm thay đổi tiền qua thời gian thành “những lần thu và trả còn lại”. Trình tự tiền ở phần kết ít cụ thể hơn trình tự xử lý phạm vi."
+        },
+        {
+          "dimension": "O",
+          "score": 3,
+          "locator": "P3 câu 1–3, P4 câu 1–6",
+          "evidence": "Các từ “trước thuế”, “vốn” và “chiều thứ Sáu” đủ phân vai cho ba số. Hình ảnh đặt điện thoại cạnh trang sổ cho người đọc một điểm dừng để đối chiếu.",
+          "counterevidence": "Sau trang sổ ghi người nhận việc ở P2, “đúng trang sổ ấy” có tham chiếu lỏng. P4 phải chuyển từ số dư cuối về vốn đầu kỳ, rồi sang ảnh thứ Sáu, mà chưa nhắc lại hai lần chuyển là trả cho ai."
+        },
+        {
+          "dimension": "E",
+          "score": 4,
+          "locator": "P1 câu 6–9, P2 câu 4, P3–P4",
+          "evidence": "Sửa phạm vi thay đổi khoản có thể báo thêm. Chỗ làm lại vẫn là chi phí. Trên sổ, Tâm tách vốn và ghi rõ các giới hạn của con số chênh. Điều kiện thanh toán ngay cũng đi vào thỏa thuận về buổi làm.",
+          "counterevidence": "P4 chỉ nói “để riêng nó trên sổ”. Người đọc phải nối đại từ này với vốn ban đầu và tự hiểu vì sao cần tách."
+        },
+        {
+          "dimension": "P",
+          "score": 4,
+          "locator": "P2 câu 4–7, P4 hai câu cuối",
+          "evidence": "Tâm thực sự bỏ cách điền sẵn tên thợ. Ở tuyến tiền, việc tự mở ảnh và đặt cạnh trang quyết toán khiến kết luận về chiều thứ Sáu nảy sinh từ một hành động của nhân vật.",
+          "counterevidence": "Phạm vi của thay đổi nhân sự mới được thể hiện qua một buổi làm. Mong muốn tập hợp đủ người vẫn mở."
+        },
+        {
+          "dimension": "I",
+          "score": 4,
+          "locator": "P1 câu 4–9, P2 câu 2–7, P3 câu cuối",
+          "evidence": "Cảnh cho Duyên và người nhận việc cơ hội quyết định riêng. Lợi giữ việc đã nhận. Tâm chịu phần sửa và nhìn nhận khoản công quản lý chưa tính.",
+          "counterevidence": "Câu khép P2 có giọng đúc kết rõ hơn giọng kể việc trong các câu trước."
+        }
+      ],
+      "money_answer": "112 triệu ở P3 là phần chênh sau chi phí đã ghi sổ, tính ở quyết toán có cả khoản giữ lại, trước thuế và chưa tính riêng công quản lý. 120 triệu ở P4 là vốn Tâm bỏ từ đầu và thu hồi trong số dư cuối. Hai triệu là số dư tài khoản sau hai lần chuyển chiều thứ Sáu. Phần chênh 112 triệu chỉ xác định sau các khoản thu trả còn lại.",
+      "causality_answer": "P1 cho thấy chính hai bên đối chiếu phần cũ với ảnh báo thêm. Máng chung đã nằm trong phần cũ nên dòng trùng phải gạch. Đoạn kéo dài là phát sinh nên được tính lại, ký riêng và thu tiền khi quyết toán. Đội chịu tiền sửa chỗ thoát nước.",
+      "text_vs_context": "Phân biệt ba khoản và lý do ký riêng đều có căn cứ ngay trong đoạn. Oracle mới cho biết hai lần chuyển là 64 triệu tiền công và 42 triệu trả Hương, từ 28 triệu có sẵn cộng 80 triệu mới nhận. Khoản 220 triệu về thứ Hai trong đợt 300 triệu và tổng thu/chi 1.222/1.110 triệu cũng đến từ oracle. Con số cuối 232 triệu suy được khi cộng vốn với chênh lệch.",
+      "integrity": "PASS",
+      "integrity_issues": "Không thấy mâu thuẫn trọng yếu. Tham chiếu trang sổ và hai lần chuyển gây vướng nhẹ khi định hướng qua chữ."
+    },
+    {
+      "id": "V7061",
+      "ratings": [
+        {
+          "dimension": "Q",
+          "score": 3,
+          "locator": "P1 câu 2–4, P2 hai câu cuối, P5",
+          "evidence": "Lỗi tính trùng được nêu sớm nên mục tiêu của cuộc ngồi lại với Duyên rõ ngay. Việc Tâm còn cần cả đội đặt một buổi làm ngắn vào đúng hoàn cảnh của anh.",
+          "counterevidence": "Quan hệ giữa cảnh mở đầu có tiền về và câu hỏi Tâm từng có bao nhiêu tiền để trả phải đợi đến ảnh ở P5 mới rõ."
+        },
+        {
+          "dimension": "C",
+          "score": 4,
+          "locator": "P1 câu 2–6, P2 câu 2–5, P5 câu cuối",
+          "evidence": "Có đủ căn cứ để lần theo việc gạch dòng, ký riêng và thu tiền. Lợi đã bận nên Tâm phải chốt với người khác. Các lần thu trả xảy ra sau thứ Sáu giải thích giới hạn chi trả ngày đó.",
+          "counterevidence": "P1 đưa ra phát hiện trước, sau đó mới lùi lại bằng “đã giở” để kể hai bên tìm ra dòng trùng như thế nào."
+        },
+        {
+          "dimension": "O",
+          "score": 4,
+          "locator": "P3–P5, nhất là P4 câu cuối và P5 ba câu đầu",
+          "evidence": "Ba đoạn lần lượt gọi tên trang quyết toán, ứng dụng ngân hàng và ảnh chụp. “Không cộng vào phần chênh vừa tính” xác định vai trò của vốn trước khi lời kể chuyển sang hai triệu còn sau khi trả công và trả Hương.",
+          "counterevidence": "Trật tự kể vẫn từ cuối dự án quay về thứ Sáu. Muốn biết số dư cuối bằng bao nhiêu, người đọc phải tự cộng."
+        },
+        {
+          "dimension": "E",
+          "score": 4,
+          "locator": "P1 ba câu cuối, P2 câu 4, P3–P5",
+          "evidence": "Chữ ký xác định phần được thu thêm trong khi đội chịu khoản sửa. Quyết định tách vốn trên sổ và việc đặt hai lần trả tiền vào chiều thứ Sáu phân biệt được kết quả dự án với khả năng thanh toán theo ngày.",
+          "counterevidence": "Tác động bằng tiền của việc gạch dòng trùng chỉ được mô tả qua hành động “tính lại”. Không có giá trị của riêng dòng ấy."
+        },
+        {
+          "dimension": "P",
+          "score": 4,
+          "locator": "P2 câu 4–7, P4 câu cuối, P5",
+          "evidence": "Một lịch làm có sự đồng ý của người nhận thay cho tên đội ghi sẵn. Bên cạnh trang quyết toán là ảnh tài khoản ngay sau hai khoản đã trả, đưa kết cục trở về đúng buổi chiều tiền còn thiếu.",
+          "counterevidence": "Câu kết diễn giải điều hai vật đặt cạnh nhau đã thể hiện, nên người thích một kết thúc hàm súc có thể thấy phần giải nghĩa hơi dài."
+        },
+        {
+          "dimension": "I",
+          "score": 4,
+          "locator": "P1 câu 3–6, P2 câu 2–7, P3 câu cuối",
+          "evidence": "Duyên có phần trong thao tác đối chiếu. Lợi giữ quyền dành ngày cho việc khác. Tâm chỉ có được lịch mà anh đã trực tiếp thỏa thuận và chỉ nhận phần kết quả tài chính đã tính được.",
+          "counterevidence": "Cuối P2 người kể rút ra một nhận xét chung về lý do thợ dành ngày cho Tâm, vượt ra ngoài sự việc của buổi trám tường."
+        }
+      ],
+      "money_answer": "112 triệu là chênh lệch thu chi đã đối chiếu ở quyết toán sau bàn giao, có tính khoản giữ lại, trước thuế và chưa tính riêng công quản lý. 120 triệu là vốn bỏ từ đầu, thu hồi trong số dư cuối, được tách khỏi khoản chênh trên sổ. Hai triệu còn ở tài khoản chiều thứ Sáu sau khi chuyển công và trả Hương, trước khoản thu kế tiếp. P3–P5 lần lượt xác định cả ba.",
+      "causality_answer": "Theo P1, máng chung đã ở trong phạm vi cũ và lại có trong ảnh báo thêm. Tờ cũ cùng thao tác chỉ từng phần xác định được dòng cần bỏ và đoạn kéo thêm thực sự. Hai bên ký riêng đoạn tăng để tính tiền lúc quyết toán. Việc làm lại chỗ thoát nước vẫn do đội chi trả.",
+      "text_vs_context": "Đoạn tự gọi tên hai khoản trả thứ Sáu, tính chất của ba số và cơ sở ký phần tăng. Các giá trị tạo thành phép tính thứ Sáu 28 + 80 − 64 − 42 = 2, số tiền thứ Hai 220 triệu của đợt 300 triệu và các tổng thu/chi 1.222/1.110 triệu chỉ có trong oracle. Số dư 232 triệu có thể suy ra bằng cách cộng hai khoản ở P3 và P4.",
+      "integrity": "PASS",
+      "integrity_issues": "Không thấy sai lệch trọng yếu về phạm vi, tiền hay quyền nhận việc. Thứ tự kể phát hiện rồi nhắc lại thao tác kiểm tra ở P1 vẫn phù hợp với sự việc."
+    }
+  ],
+  "O_ranking": {
+    "groups_best_first": [["V9274", "V7061"], ["V1649", "V5832"]],
+    "basis": "Xét riêng định hướng tiền, nhóm đầu dành một đoạn cho mỗi số, nói thẳng cách hạch toán 120 triệu và nhắc cả hai khoản trả trước khi nêu số dư thứ Sáu. Phần quyết toán và ảnh chụp giống nhau từng cặp nên không có căn cứ tách hạng trong cặp.",
+    "counterevidence": "Nhóm sau vẫn có một dấu hiệu thị giác rất rõ là ảnh hai triệu cạnh trang quyết toán. Cả bốn bản đều nói phần chênh chỉ xuất hiện sau các lần thu trả còn lại."
+  },
+  "C_ranking": {
+    "groups_best_first": [["V9274", "V5832"], ["V1649", "V7061"]],
+    "basis": "Chênh lệch nhỏ trong cùng mức điểm 4. Nhóm đầu cho thấy hai người giở tờ cũ, chỉ từng phần, phát hiện dòng lặp rồi mới sửa. Có thể theo căn cứ và quyết định ngay trong một lượt kể. Nhóm sau nêu phát hiện rồi quay lại thao tác kiểm chứng.",
+    "counterevidence": "Nêu phát hiện trước cũng giúp biết ngay vì sao cần xem tờ cũ. Cả bốn đều đủ mắt xích để giải thích chữ ký. Chuỗi Lợi giới thiệu, Tâm gặp người và hai bên chốt lịch giống nhau ở cả bốn."
+  },
+  "overall_ranking": {
+    "groups_best_first": [["V9274"], ["V7061"], ["V5832"], ["V1649"]],
+    "basis": "Tôi ưu tiên câu kết nối được khoản tiền Tâm thực sự có hôm thứ Sáu với trang quyết toán, vì đó là nơi cảnh khép lại. V9274 và V7061 đều làm được điều này bằng ba đoạn có mốc rõ. Trong mỗi cặp có cùng cách kết, tôi nghiêng nhẹ về bản để Duyên và Tâm chỉ hai phần máng trước khi người kể giải thích dòng trùng. Đây là sở thích về thứ tự kể, độc lập với kết quả kiểm tra tính nhất quán.",
+    "counterevidence": "Nếu coi trọng sự cô đọng của hình ảnh cuối, V5832 và V1649 có lợi thế vì ít lời giải thích riêng về vốn. Nếu muốn biết ngay trở ngại dưới mái che, V7061 và V1649 đặt đúng dòng tính trùng lên trước. Quyền tự quyết của Lợi và thay đổi trong cách Tâm ghi lịch có sức nặng ngang nhau ở cả bốn bản."
+  },
+  "limitations": "Chỉ có bốn đoạn kết và sổ đối chiếu hư cấu. Q và P được chấm theo những câu hỏi và kết quả quan sát được trong cảnh. O là nhận định về chữ, thứ tự câu và mốc tiền. Nhịp đọc thực tế, mức hiểu của người nghe và mức thực hiện lời hứa của toàn truyện chưa được kiểm chứng.",
+  "outside_inputs_used": "Không. Chỉ sử dụng packet người dùng cung cấp."}

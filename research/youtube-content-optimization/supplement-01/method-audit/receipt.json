@@ -1,0 +1,183 @@
+{
+  "assignment": "supplement-method-audit",
+  "checkpoint": "7d445ba74be20d589ca251c6c4b2a334e2350e3b",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "role_vi": "Reviewer phương pháp độc lập với coordinator và tác giả stimulus. Tự kiểm các đầu ra của lượt này.",
+  "base_path": "research/youtube-content-optimization",
+  "inputs": [
+    {
+      "path": "../../docs/lab-charter.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "250586acb9d98bb00a0315f61547be7ccc8ac1d9f0933f3c7b9a0ba0bff147ff"
+    },
+    {
+      "path": "../../docs/scope-and-boundaries.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "9c431cac4e46a4cd986fe92c04d3bbbf24bde8e89fa12f12d73c42837fcd76e7"
+    },
+    {
+      "path": "../../docs/research-methodology.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "51a23ee04bcb691f18613e0065c5a57361e3a7efdf417301caf3dc06001e86ba"
+    },
+    {
+      "path": "supplement-01/plan.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "1b6a137e3b2f2e95e77350b6a994158ffd620ea221504cc85e354e5003fe8324"
+    },
+    {
+      "path": "experiments/24-experiment-design.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "ebf8b80a616ec941b12f2393dd60b9eddd36d4639289a4cce27d7af1d04b7fee"
+    },
+    {
+      "path": "experiments/25-experiment-synthesis.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "752031caa085889db49a51173002bd9e7587469a9afa107882ee6803996ede0a"
+    },
+    {
+      "path": "experiments/EXP-010/protocol-adaptation.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "ceeb5385c4da026abe5a9519825b0ea1691718ccbd50c7b437ecec5aadb98d6f"
+    },
+    {
+      "path": "experiments/EXP-010/record.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "c33c01fab6338fcfb0cca6232369ff482f7b12a2e5fc73a8b58cdeb09fc0c6f9"
+    },
+    {
+      "path": "scoring-framework/28-scoring-calibration-report.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "b6b4f2c1e64479e3ad01c1da95f41f28c30c10ae1ced1be961a0e88ab413c596"
+    },
+    {
+      "path": "scoring-framework/29-rubric-validation-report.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "6ce96431428a8a819919bb2328a1e174226c6852c7c5f4f0e5889e817ee848bd"
+    },
+    {
+      "path": "sources/calibration-preregistration.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a"
+    },
+    {
+      "path": "experiments/EXP-003/record.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "52f7f6282f891c9f7cbf81ab4efecd6ffe414111ebc19aea332ea88ce729d4a6"
+    },
+    {
+      "path": "experiments/EXP-008/record.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "a5fb7b188be6ba58a195d2c52679a0e4045505401e1070c9a6bb2db09dce823b"
+    },
+    {
+      "path": "experiments/EXP-010/set-1-original.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "884e106edea90777e236a0359a14c48bdcf806a042c5c5e831d0e92fce55cfad"
+    },
+    {
+      "path": "experiments/EXP-010/set-1-integration.md",
+      "read_scope_vi": "Văn bản, L1–EOF",
+      "sha256_full_file": "6aa2c85939cda25cdc92b46e34d5e98283f11212e5779429679d7831d46fd44a"
+    },
+    {
+      "path": "sources/user-commission.md",
+      "read_scope_vi": "L1049–1150 và L1410–1498",
+      "sha256_full_file": "af4b881c52f7ec6a5bdbf693f97f34bc95b50fbf467a5e8408509aba850a895e"
+    },
+    {
+      "path": "scoring-framework/26-existing-scoring-system-audit.md",
+      "read_scope_vi": "L3–31, mục audit 16 chiều, giới hạn, provenance và đính chính",
+      "sha256_full_file": "e8d868c127a2d527af76af011f7a0f6c13ef83d8ec02bb3cb9e1c45d056fe9f0"
+    },
+    {
+      "path": "scoring-framework/27-candidate-scoring-framework.md",
+      "read_scope_vi": "L3–67",
+      "sha256_full_file": "34c14de9d9e45db5a776992688f96d2e1f2699fe825e773be6c4dffd7fd42e84"
+    },
+    {
+      "path": "experiments/ratings-lock.json",
+      "read_scope_vi": "files, đối chiếu SHA của hai ratings.csv",
+      "sha256_full_file": "0b956ab8ccf17cfcf40a8e2f99679a1d23d5d010f9420221d701f40636751354"
+    },
+    {
+      "path": "experiments/001-009-analysis.json",
+      "read_scope_vi": "Cấu trúc và chín mục decisions",
+      "sha256_full_file": "f856a5766e29d35e1e02fb3ad897dc5660f3a4c707e3261b206ab9d532b00e1d"
+    },
+    {
+      "path": "experiments/EXP-010/analysis.json",
+      "read_scope_vi": "Cấu trúc và results T1/T2",
+      "sha256_full_file": "6b0ff787ccf48899a9fa1ccb2159107c4b1995e260db8816297067df838818fe"
+    },
+    {
+      "path": "scoring-framework/snippet-calibration.json",
+      "read_scope_vi": "sensitivity, mọi top_sets của 18 tổ hợp",
+      "sha256_full_file": "76972f53413681234817178e79916239acee81cccbeefb635ad36ccc1ce746ef"
+    },
+    {
+      "path": "scoring-framework/market-coordinator-calculations.json",
+      "read_scope_vi": "Cấu trúc, 6D, 5D, 5D_without25",
+      "sha256_full_file": "ae26f122fe7c76cc4ba8a43625d6dc4d8a4684f66ba57a431c19b5123396a765"
+    },
+    {
+      "path": "market-c1-comparison.csv",
+      "read_scope_vi": "12 hàng, case_id, development_holdout, channel, C1, VPD",
+      "sha256_full_file": "2bc572c96a0aadbe6a36aa211ba4029c2e325e407988ce37a751da296b926a35"
+    },
+    {
+      "path": "scoring-framework/scoring-comparison.csv",
+      "read_scope_vi": "Chỉ kiểm cấu trúc và số hàng (378)",
+      "sha256_full_file": "2e2c2efd1210e7cb534ddee6fdd2f199d091869c12ceb9d1a58f86ef2bfe6870"
+    },
+    {
+      "path": "datasets/experiment-results.csv",
+      "read_scope_vi": "Chỉ kiểm cấu trúc và số hàng (11)",
+      "sha256_full_file": "6c457912d0db3e971ca5ea95e08f032d5cf370e5ab3af3839db31e6ab6b55bf1"
+    },
+    {
+      "path": "experiments/review-1/ratings.csv",
+      "read_scope_vi": "24 hàng, set_id, variant_id, Q/C/O/E/P/I",
+      "sha256_full_file": "13d529c89c6587bc17b52aabbb6b22b740e6bd3a0e1ce9fef6fe153fd14333f2"
+    },
+    {
+      "path": "experiments/review-2/ratings.csv",
+      "read_scope_vi": "24 hàng, set_id, variant_id, Q/C/O/E/P/I",
+      "sha256_full_file": "90580851bdf3d15fa31a018973b9c87a47bed1b1155bf0f0b18f858ed938ff1d"
+    },
+    {
+      "path": "experiments/EXP-010/review-1-serial/ratings.csv",
+      "read_scope_vi": "4 hàng, set_id, variant_id, C/O/E/I",
+      "sha256_full_file": "cbf6774c7f0a4fc05a8d84b622191ec24994276ff324451591d8cfdb32e52e9a"
+    },
+    {
+      "path": "experiments/EXP-010/review-2-serial/ratings.csv",
+      "read_scope_vi": "4 hàng, set_id, variant_id, C/O/E/I",
+      "sha256_full_file": "f108ed61d6631a8034376ed107e723dcbffaa532c9c79f522e8aace79744d922"
+    }
+  ],
+  "checks_executed_vi": [
+    "Khớp hai SHA ratings với lock, ghép đúng 24 khóa duy nhất set_id/variant_id định danh cùng biến thể ở hai bảng.",
+    "Tính lại kappa bậc hai từng trục, loại NE theo cặp. Q/C/O/E/P/I lần lượt 0,232558 / 0,641026 / 0,485714 / 0,607143 / 0 / −0,066667.",
+    "Tính lại tập dẫn đầu dưới trọng số đều, bỏ từng chiều và nhân đôi từng chiều trên coverage chung. Khớp mọi tập ở 18 tổ hợp, 14 thay đổi.",
+    "Đối chiếu control lặp và kiểm 8/4 case, hai tập tên kênh rời nhau.",
+    "Tính lại Spearman từ C1 và VPD với hạng trung bình khi hòa. Cả ba hệ số khớp JSON đã lưu trong sai số tuyệt đối 1e-8.",
+    "Đọc eligibility của chín quyết định, đối chiếu record 003/008, kết quả 010 và C ở T1 từ cả hai bảng serial."
+  ],
+  "not_run": [
+    "new trial or rating",
+    "same-person test–retest",
+    "human/Studio outcomes",
+    "three full-script reviews",
+    "final project audit",
+    "subagents, Codex invocation, commits"
+  ],
+  "outputs_sha256": {
+    "audit.md": "77233d6a421a47c014c0daf475a847243ce7a524cf7655d873f1e18f29dc84e1",
+    "findings.json": "8fb37b8da6403be90385dbe78f3fe6e407c23cf26b0e926fcf88e149e78c69cb"
+  },
+  "limits_vi": "Xác nhận phép tính và nội dung hồ sơ. Không quan sát trực tiếp quy trình chấm lịch sử. SHA chỉ định danh file."
+}

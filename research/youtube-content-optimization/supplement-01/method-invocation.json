@@ -1,0 +1,11 @@
+{
+  "task": "supplement-method-audit",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "one_codex_at_a_time": true,
+  "prompt_sha256": "f5f72a84935ceeb2566cdfb7b576e54df1c4549c9e8409e56b5c814cf448976c",
+  "prelaunch_helper_failure": "tomllib unavailable; no Codex invocation started; role extracted from TOML literal instead",
+  "started_at_utc": "2026-12-09T17:47:27.545467+00:00"
+}

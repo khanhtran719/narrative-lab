@@ -1,0 +1,40 @@
+{
+  "newly_observed_channels": 56,
+  "canonical_identity_matches": 56,
+  "new_subscriber_displays": 55,
+  "combined_coverage_total": 67,
+  "combined_known": 66,
+  "combined_scales": {
+    "small <100K": 30,
+    "large >=1M": 17,
+    "medium 100K–<1M": 19,
+    "UNKNOWN": 1
+  },
+  "historical_displays_not_refreshed": 11,
+  "pairs_filter_replay_exact": true,
+  "all_eligible_pairs": 11,
+  "sector_coherent_pairs": [
+    {
+      "pair_id": "SUPPAIR-01",
+      "a_title": "Kinh Tế của Quán Phở",
+      "b_title": "Kinh Tế của Quán Cà Phê",
+      "a_views": 354365,
+      "b_views": 123393,
+      "a_vpd": 11073.90625,
+      "b_vpd": 4570.111111111111,
+      "higher_lower_vpd_ratio": 2.4231153205611338
+    },
+    {
+      "pair_id": "SUPPAIR-11",
+      "a_title": "Work Stories (sooubway)",
+      "b_title": "Annoying Customers",
+      "a_views": 98547267,
+      "b_views": 118738839,
+      "a_vpd": 25236.175928297056,
+      "b_vpd": 30500.600821988184,
+      "higher_lower_vpd_ratio": 1.2086062844326657
+    }
+  ],
+  "views_subscriber_ratio": "NOT_COMPUTED; snapshot dates differ and proxy would not establish exposure",
+  "retention": "UNKNOWN"
+}

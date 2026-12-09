@@ -1,0 +1,74 @@
+{
+  "scope": "3 supplemental Codex invocations only; historical31 logs and coordinator usage excluded; not billing",
+  "invocations": [
+    {
+      "task": "method-audit",
+      "log_sha256": "d7c4a2b0da78ed313304d5d297b882a410798b2fd417c22f325e4d9170627dc8",
+      "terminal_events": [
+        {
+          "type": "turn.completed",
+          "usage": {
+            "input_tokens": 1103267,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 17784,
+            "reasoning_output_tokens": 0
+          }
+        }
+      ],
+      "log_lines": 57,
+      "serving_model": "UNKNOWN",
+      "serving_effort": "UNKNOWN"
+    },
+    {
+      "task": "R1",
+      "log_sha256": "9005afb3c3653cf1ffee4f9e2e6e20521066671bbfb2beb7c5d207c3faec5e33",
+      "terminal_events": [
+        {
+          "type": "turn.completed",
+          "usage": {
+            "input_tokens": 32674,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 6539,
+            "reasoning_output_tokens": 0
+          }
+        }
+      ],
+      "log_lines": 5,
+      "serving_model": "UNKNOWN",
+      "serving_effort": "UNKNOWN"
+    },
+    {
+      "task": "R2",
+      "log_sha256": "740df68989011aa27fb45377df43bfd332bf5bf454f4a0d0e97e5ff5e1537f7b",
+      "terminal_events": [
+        {
+          "type": "turn.completed",
+          "usage": {
+            "input_tokens": 32674,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5943,
+            "reasoning_output_tokens": 0
+          }
+        }
+      ],
+      "log_lines": 4,
+      "serving_model": "UNKNOWN",
+      "serving_effort": "UNKNOWN"
+    }
+  ],
+  "summed_explicit_usage": {
+    "cache_write_input_tokens": 0,
+    "cached_input_tokens": 0,
+    "input_tokens": 1168615,
+    "output_tokens": 30266,
+    "reasoning_output_tokens": 0
+  },
+  "failed_new_invocations": 0,
+  "serial": "method exit0 before R1; R1 exit0 and lock before R2; R2 exit0 collected",
+  "requested_model": "gpt-6.2-astra",
+  "requested_effort": "high",
+  "USD": "UNKNOWN"
+}

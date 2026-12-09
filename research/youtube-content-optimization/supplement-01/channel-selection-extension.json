@@ -1,0 +1,155 @@
+{
+  "at_utc": "2026-12-09T17:55:47.557037+00:00",
+  "rule": "All baseline UNKNOWN-subscriber channels not yet observed in initial 19; no views/performance selection. The previously absent Doi Thua subscriber count is not retried.",
+  "count": 37,
+  "channels": [
+    {
+      "id": "UCFl2fxV6u95-sx84tbsaN0Q",
+      "name": "Chuyện Lợi"
+    },
+    {
+      "id": "UCUdbtFDtgp6LoHNlEP5Uafg",
+      "name": "Chuyện Bạc Tỷ"
+    },
+    {
+      "id": "UCiNqmz3wzh-XSCgM8EQNSTA",
+      "name": "XB Khám Phá"
+    },
+    {
+      "id": "UCWg69wpqpMMN1P05i1z2nsQ",
+      "name": "Minh Trí Võ"
+    },
+    {
+      "id": "UCfGn2JDKc4faJw29XiC95PQ",
+      "name": "Người Thành Công"
+    },
+    {
+      "id": "UCafq56IpjLct37GO7-7kQLQ",
+      "name": "Lên Đỉnh Podcast"
+    },
+    {
+      "id": "UClymi1TlaRBASpiXypsXExQ",
+      "name": "Tư Duy Giàu Có"
+    },
+    {
+      "id": "UCZFX6pLjhPr96Wo5tlxuJOg",
+      "name": "Phạm Thành Long Official"
+    },
+    {
+      "id": "UCl6Ma_HIY4_dL9dYH0v0Nag",
+      "name": "Mark Ton Pet Products"
+    },
+    {
+      "id": "UCtmaL5XPziag_xYsDZACA7Q",
+      "name": "Không Ai Nói"
+    },
+    {
+      "id": "UCmQFN1bBhfT4H8cA_R04Isw",
+      "name": "Tản Mạn Đời Người"
+    },
+    {
+      "id": "UCtlU6OF6gRyJL5gVlb0LVzQ",
+      "name": "Quân Talks"
+    },
+    {
+      "id": "UCrlEWoJgdSJhX8d83mV9o6A",
+      "name": "Sơn săn cà - Chư Bluk Cafe"
+    },
+    {
+      "id": "UChxPLf8zRqR2GD55KDHPrGA",
+      "name": "Hoàng Việt"
+    },
+    {
+      "id": "UCVG9JCpWzvEVDEd5aLABGmA",
+      "name": "Hà Coffee"
+    },
+    {
+      "id": "UC8BSSHuVeBKhdUUcUDjpkpA",
+      "name": "KIEN THUC KINH TE"
+    },
+    {
+      "id": "UCfU6Dd43n18xQvEUQL_CdhA",
+      "name": "Chuyển động 24h"
+    },
+    {
+      "id": "UCmX1Yl3IZnYF4QucJmrg0vQ",
+      "name": "KTTY Lưu Duy"
+    },
+    {
+      "id": "UCkWhIViGzPI5Bu8EVh3KkzQ",
+      "name": "Chuyên Cấn"
+    },
+    {
+      "id": "UCyVTqtFrlNU0gkmFAVDBLGQ",
+      "name": "Trại Tùng Gà"
+    },
+    {
+      "id": "UCslJCEjLRh61hFZYvDOjl_Q",
+      "name": "VTV Index"
+    },
+    {
+      "id": "UCE4Gn00XZbpWvGUfIslT-tA",
+      "name": "MagnatesMedia"
+    },
+    {
+      "id": "UCZ4AMrDcNrfy3X6nsU8-rPg",
+      "name": "Economics Explained"
+    },
+    {
+      "id": "UCZjVE44LOvxPyKA-tymFoyQ",
+      "name": "Martik Finance"
+    },
+    {
+      "id": "UCYJ5QMtzbQbahCuPCulrlhw",
+      "name": "20 Minute University"
+    },
+    {
+      "id": "UC9ZRaMRtVgYRfBc-ojzzTnQ",
+      "name": "Adam's Axiom"
+    },
+    {
+      "id": "UCZb7d_d1gbhpMBTKj2fcWpQ",
+      "name": "Dr Jackson 360"
+    },
+    {
+      "id": "UCAuABS1l0bYXb1iMhteGIpA",
+      "name": "Tera.Animation"
+    },
+    {
+      "id": "UCXftqsHd3KSHLm_dJkf35yQ",
+      "name": "Ssoftoons Animation Hindi"
+    },
+    {
+      "id": "UC5F2ISL06HKd58phiiQH9lQ",
+      "name": "Stickymillionaire"
+    },
+    {
+      "id": "UCASM0cgfkJxQ1ICmRilfHLw",
+      "name": "Patrick Boyle"
+    },
+    {
+      "id": "UCb72Gn5LXaLEcsOuPKGfQOg",
+      "name": "DW Planet A"
+    },
+    {
+      "id": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "name": "TED"
+    },
+    {
+      "id": "UCGTfkcZ87IcsE9B3IGtnXtQ",
+      "name": "Tom Scryleus"
+    },
+    {
+      "id": "UCs8o1mdWAfefJkdBg632_tg",
+      "name": "Film Courage"
+    },
+    {
+      "id": "UCigUBIf-zt_DA6xyOQtq2WA",
+      "name": "ClearValue Tax"
+    },
+    {
+      "id": "UCk52qSNJjjo9ftWT4LKrsZA",
+      "name": "A Life After Layoff"
+    }
+  ]
+}

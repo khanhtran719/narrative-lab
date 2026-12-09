@@ -1,0 +1,18 @@
+{
+  "coordinator_only": true,
+  "cells": {
+    "00": "V5832",
+    "10": "V9274",
+    "01": "V1649",
+    "11": "V7061"
+  },
+  "word_units": {
+    "00": 352,
+    "10": 360,
+    "01": 352,
+    "11": 360
+  },
+  "factor_B_note": "Order/emphasis of existing duplicate-gutter finding; no new event. Retrospective sentence retains actual old-scope-first checking order.",
+  "source_00": "../../experiments/EXP-010/set-1-original.md",
+  "source_10": "../../experiments/EXP-010/set-1-integration.md"
+}

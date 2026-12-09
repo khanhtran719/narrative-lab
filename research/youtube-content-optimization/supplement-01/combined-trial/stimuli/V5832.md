@@ -1,0 +1,7 @@
+Thứ Hai sau đó, phần còn lại của đợt đã ký về. Tâm cũng ngồi lại với Duyên ngay dưới mái che. Hai người giở lại tờ phạm vi cũ trước, rồi mới nhìn vào phần mới. Duyên chỉ chỗ máng chung. Tâm chỉ phần kéo thêm. Dòng máng chung đang bị tính cả trong phạm vi cũ lẫn ảnh báo thêm. Tâm gạch nó, tính lại trước mặt chị rồi hai bên ký riêng phần tăng thêm. Tiền phần đó vào khi quyết toán. Chỗ thoát nước làm lại vẫn là chi phí của đội.
+
+Sang tháng sau, Tâm cần người trám mép tường ở một chỗ khác. Lợi đã nhận việc hai tuần, nói chỉ có thể giới thiệu một người, còn giờ giấc thì anh phải hỏi trực tiếp. Tâm đi xem chỗ làm với người đó. Hai bên chốt một buổi ngắn có thể thanh toán ngay hôm xong. Trong sổ, Tâm thôi ghi tên đội cũ vào những ngày chưa có ai nhận. Anh vẫn cần cái đội mình từng hình dung. Để có đủ người lại, mỗi người phải có một lý do để dành ngày về cho anh.
+
+Khi tính xong cả đợt bàn giao và khoản giữ lại theo thỏa thuận riêng của căn nhà, anh giở đúng trang sổ ấy. Sau khi trừ các chi phí dự án ghi trong sổ, anh còn chênh một trăm mười hai triệu. Đó là số trước thuế, và cũng chưa tính riêng công quản lý của anh.
+
+Lần mở ứng dụng nhìn số dư sau khi đã trả mọi khoản, anh nhớ lại mình từng bỏ một trăm hai mươi triệu vào đó từ đầu. Vốn ấy vẫn nằm trong số dư cuối cùng. Anh để riêng nó trên sổ. Trong một ảnh khác trên điện thoại, số dư sau hai lần chuyển chiều thứ Sáu chỉ còn hai triệu. Anh mở ảnh hai triệu ấy cạnh trang quyết toán. Khoản chênh cuối công trình chỉ hiện ra sau những lần thu và trả còn lại; chiều thứ Sáu, anh chưa thể chuyển nó cho ai.

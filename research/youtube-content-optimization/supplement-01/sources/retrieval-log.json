@@ -1,0 +1,653 @@
+[
+  {
+    "id": "search-vn-youtube",
+    "url": "https://www.google.com/search?q=Vietnam%20YouTube%202025%20Decision%20Lab%20connected%20consumer%20long%20form",
+    "resolved_url": "https://www.google.com/search?q=Vietnam%20YouTube%202025%20Decision%20Lab%20connected%20consumer%20long%20form",
+    "status": 200,
+    "sha256": "b46631fcdb5400e2571c9c0eea5114cc21fa3f0901e0e4579be818c7b7256d30",
+    "bytes": 94311,
+    "at_utc": "2026-12-09T17:47:40.307434+00:00"
+  },
+  {
+    "id": "search-demand",
+    "url": "https://www.google.com/search?q=site.thinkwithgoogle.com%20Vietnam%20YouTube%20long%20form%20viewers%20research",
+    "resolved_url": "https://www.google.com/search?q=site.thinkwithgoogle.com%20Vietnam%20YouTube%20long%20form%20viewers%20research",
+    "status": 200,
+    "sha256": "631742d841b1fa66ce497bcacf3cff5df2397335a5510757d2226bda47f10cce",
+    "bytes": 94208,
+    "at_utc": "2026-12-09T17:47:40.735837+00:00"
+  },
+  {
+    "id": "decisionlab",
+    "url": "https://www.decisionlab.co/reports/the-connected-consumer-q4-2025",
+    "error": "HTTP Error 404: Not Found",
+    "at_utc": "2026-12-09T17:47:41.847883+00:00"
+  },
+  {
+    "id": "google-trends-method",
+    "url": "https://support.google.com/trends/answer/4365533?hl=en",
+    "resolved_url": "https://support.google.com/trends/answer/4365533?hl=en",
+    "status": 200,
+    "sha256": "0d552b4c1e99be14eb0aa2fd623cdfa611b4606e1d7b298f52c0a45ea69747f0",
+    "bytes": 1564943,
+    "at_utc": "2026-12-09T17:47:42.967748+00:00"
+  },
+  {
+    "id": "datareportal-vn",
+    "url": "https://datareportal.com/reports/digital-2026-vietnam",
+    "resolved_url": "https://datareportal.com/reports/digital-2026-vietnam",
+    "status": 200,
+    "sha256": "394964854d3d6abc6af1363671a6b746dcbaaef06a2d0b329bfea9910f27de87",
+    "bytes": 148375,
+    "at_utc": "2026-12-09T17:47:43.520616+00:00"
+  },
+  {
+    "id": "decisionlab-index",
+    "url": "https://www.decisionlab.co/reports",
+    "error": "HTTP Error 404: Not Found",
+    "at_utc": "2026-12-09T17:48:27.795619+00:00"
+  },
+  {
+    "id": "search-bing",
+    "url": "https://www.bing.com/search?format=rss&q=Vietnam%20YouTube%20long%20form%202025%20Decision%20Lab%20Connected%20Consumer%20survey",
+    "resolved_url": "https://www.bing.com/search?format=rss&q=Vietnam%20YouTube%20long%20form%202025%20Decision%20Lab%20Connected%20Consumer%20survey",
+    "status": 200,
+    "bytes": 5764,
+    "sha256": "10fc2ab5091b32998d8ceada81d5384ddb4a68b3b1fa439f132d457a0ac5a4c9",
+    "at_utc": "2026-12-09T17:48:28.063496+00:00"
+  },
+  {
+    "id": "search-ddg",
+    "url": "https://html.duckduckgo.com/html/?q=site.thinkwithgoogle.com%20Vietnam%20YouTube%20research%20long%20form",
+    "resolved_url": "https://html.duckduckgo.com/html/?q=site.thinkwithgoogle.com%20Vietnam%20YouTube%20research%20long%20form",
+    "status": 202,
+    "bytes": 15208,
+    "sha256": "c42c57471fd590e05d272b341ffc2c05a8195cff3b62cec300f54953d9d104f3",
+    "at_utc": "2026-12-09T17:48:28.413782+00:00"
+  },
+  {
+    "id": "decisionlab-home",
+    "url": "https://www.decisionlab.co/",
+    "resolved_url": "https://www.decisionlab.co/",
+    "status": 200,
+    "bytes": 135015,
+    "sha256": "5fdcebd3d0c5f58df432094f3b65d6d0970ecf07b13b324b77b767678df9bcc5",
+    "at_utc": "2026-12-09T17:49:58.033824+00:00"
+  },
+  {
+    "id": "channel-test",
+    "url": "https://www.youtube.com/channel/UCoAQqBYg32XlSejrtQIDWCQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCoAQqBYg32XlSejrtQIDWCQ/about",
+    "status": 200,
+    "bytes": 1310824,
+    "sha256": "d0e7cd7af31924a779f6fc7278be72fd9dddf0997b4bd36126cf3c6a0b0decb4",
+    "at_utc": "2026-12-09T17:49:58.717733+00:00"
+  },
+  {
+    "id": "decisionlab-insights",
+    "url": "https://www.decisionlab.co/insights",
+    "resolved_url": "https://www.decisionlab.co/insights",
+    "status": 200,
+    "bytes": 431676,
+    "sha256": "3ddf51c037804a8635cc0ebb9594ebd5e8960597b20980dd7315e6c0e282f58b",
+    "at_utc": "2026-12-09T17:50:56.579097+00:00"
+  },
+  {
+    "id": "decisionlab-q4",
+    "url": "https://www.decisionlab.co/blog/vietnams-digital-dynamics-q4-2025",
+    "resolved_url": "https://www.decisionlab.co/blog/vietnams-digital-dynamics-q4-2025",
+    "status": 200,
+    "bytes": 90506,
+    "sha256": "a14d1ceec9af7a120948240c926566ff6ef541f7d0fa8c1e6378dfccc632f678",
+    "at_utc": "2026-12-09T17:52:00.680063+00:00"
+  },
+  {
+    "id": "decisionlab-q3",
+    "url": "https://www.decisionlab.co/blog/vietnams-digital-landscape-q3-2025",
+    "resolved_url": "https://www.decisionlab.co/blog/vietnams-digital-landscape-q3-2025",
+    "status": 200,
+    "bytes": 90560,
+    "sha256": "9bffd40deb2129347a4a6d0ba6ec24ca4c75a8e75418a9a48c102cc2394680d9",
+    "at_utc": "2026-12-09T17:52:01.137383+00:00"
+  },
+  {
+    "id": "channel-UCGFr4lrOXM9BbbDkpMVoatQ",
+    "url": "https://www.youtube.com/channel/UCGFr4lrOXM9BbbDkpMVoatQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCGFr4lrOXM9BbbDkpMVoatQ/about",
+    "status": 200,
+    "bytes": 1186427,
+    "sha256": "55f00b522e0aa185a3d819d20caff1316be268adf200eec73dba828766f21723",
+    "at_utc": "2026-12-09T17:52:02.222200+00:00"
+  },
+  {
+    "id": "channel-UCOqlLTqZ_QF67yQ-MXxqJjg",
+    "url": "https://www.youtube.com/channel/UCOqlLTqZ_QF67yQ-MXxqJjg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCOqlLTqZ_QF67yQ-MXxqJjg/about",
+    "status": 200,
+    "bytes": 2672761,
+    "sha256": "deb6c017bcd360f51c4d92fa71f46590bebbe4de755b0b5e44438a623fc569ae",
+    "at_utc": "2026-12-09T17:52:03.548245+00:00"
+  },
+  {
+    "id": "channel-UC1VAL4j9yiPQVKMtIS1yUOA",
+    "url": "https://www.youtube.com/channel/UC1VAL4j9yiPQVKMtIS1yUOA/about",
+    "resolved_url": "https://www.youtube.com/channel/UC1VAL4j9yiPQVKMtIS1yUOA/about",
+    "status": 200,
+    "bytes": 2897480,
+    "sha256": "08e29f1b43c042bda5f1555ede8d3b0c1b201ff3b83579eec79d5d6f4897c109",
+    "at_utc": "2026-12-09T17:52:04.864906+00:00"
+  },
+  {
+    "id": "channel-UCF-8rX3Rg44mnz5sPz3Mnlg",
+    "url": "https://www.youtube.com/channel/UCF-8rX3Rg44mnz5sPz3Mnlg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCF-8rX3Rg44mnz5sPz3Mnlg/about",
+    "status": 200,
+    "bytes": 1305574,
+    "sha256": "f8a17f39b682dfcdb788b0af901c95a12556a188eb4650498b89b51730ac014f",
+    "at_utc": "2026-12-09T17:52:06.044551+00:00"
+  },
+  {
+    "id": "channel-UC7u3nSmEd9dF3WMqiHYwcJw",
+    "url": "https://www.youtube.com/channel/UC7u3nSmEd9dF3WMqiHYwcJw/about",
+    "resolved_url": "https://www.youtube.com/channel/UC7u3nSmEd9dF3WMqiHYwcJw/about",
+    "status": 200,
+    "bytes": 1296248,
+    "sha256": "de7977eb179eee1cc3e06e5e4ec4c6ca1bd5eab05baf04acfb9e3dc9df0b8dfa",
+    "at_utc": "2026-12-09T17:52:06.701514+00:00"
+  },
+  {
+    "id": "channel-UCk74x5yRnognSy5AdnN4iOA",
+    "url": "https://www.youtube.com/channel/UCk74x5yRnognSy5AdnN4iOA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCk74x5yRnognSy5AdnN4iOA/about",
+    "status": 200,
+    "bytes": 1631303,
+    "sha256": "232f7bcc953e0292f2d6bff37353339149f018a08c7ed6e14842bfe0eccf6e62",
+    "at_utc": "2026-12-09T17:52:07.439325+00:00"
+  },
+  {
+    "id": "channel-UC-Bcrubp1bRwROl0Kr_IImw",
+    "url": "https://www.youtube.com/channel/UC-Bcrubp1bRwROl0Kr_IImw/about",
+    "resolved_url": "https://www.youtube.com/channel/UC-Bcrubp1bRwROl0Kr_IImw/about",
+    "status": 200,
+    "bytes": 1528418,
+    "sha256": "cfe8a4f92aec1bdc0ebe984ddbe34af2a9d9f53eeb1468786941664c220ef541",
+    "at_utc": "2026-12-09T17:52:08.287922+00:00"
+  },
+  {
+    "id": "channel-UCZnhEIF8a5Uv4GMPwT6KafQ",
+    "url": "https://www.youtube.com/channel/UCZnhEIF8a5Uv4GMPwT6KafQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCZnhEIF8a5Uv4GMPwT6KafQ/about",
+    "status": 200,
+    "bytes": 3159432,
+    "sha256": "9bf1bfc15a9d8e9bd660515afa2a04d36f5470651cec62ac85edea84519909dc",
+    "at_utc": "2026-12-09T17:52:09.521026+00:00"
+  },
+  {
+    "id": "channel-UCQ0Rm899RpYkdH3Ssyczt4w",
+    "url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w/about",
+    "resolved_url": "https://www.youtube.com/channel/UCQ0Rm899RpYkdH3Ssyczt4w/about",
+    "status": 200,
+    "bytes": 1697204,
+    "sha256": "76a3157dfc37a5ba4aab816c556f39763e84360a75281f6ecf70693237824d0a",
+    "at_utc": "2026-12-09T17:52:10.757679+00:00"
+  },
+  {
+    "id": "channel-UCR9zN1XXPpSHSFUT0v1Bdfg",
+    "url": "https://www.youtube.com/channel/UCR9zN1XXPpSHSFUT0v1Bdfg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCR9zN1XXPpSHSFUT0v1Bdfg/about",
+    "status": 200,
+    "bytes": 1734273,
+    "sha256": "b3175ed48b0bd943a0918d70fc7786cd2ecfed4407ba9673e06d09755174558f",
+    "at_utc": "2026-12-09T17:52:11.544594+00:00"
+  },
+  {
+    "id": "channel-UCeUD9-4tOwIhA3gUsCxb7vA",
+    "url": "https://www.youtube.com/channel/UCeUD9-4tOwIhA3gUsCxb7vA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCeUD9-4tOwIhA3gUsCxb7vA/about",
+    "status": 200,
+    "bytes": 1287662,
+    "sha256": "fe99a8fb0b0e38a07e62b250562bb6a966965bb814b70d64b7b40a094e4ce21a",
+    "at_utc": "2026-12-09T17:52:12.390060+00:00"
+  },
+  {
+    "id": "channel-UCqvaXJ1K3HheTPNjH-KpwXQ",
+    "url": "https://www.youtube.com/channel/UCqvaXJ1K3HheTPNjH-KpwXQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCqvaXJ1K3HheTPNjH-KpwXQ/about",
+    "status": 200,
+    "bytes": 2184254,
+    "sha256": "18cbf069569d7727941a9619a0a0d14bb8c5cb970be010d7f42742646ff01a30",
+    "at_utc": "2026-12-09T17:52:13.207476+00:00"
+  },
+  {
+    "id": "channel-UCQUnqaW8Q33siyLYhisN7HQ",
+    "url": "https://www.youtube.com/channel/UCQUnqaW8Q33siyLYhisN7HQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCQUnqaW8Q33siyLYhisN7HQ/about",
+    "status": 200,
+    "bytes": 1406349,
+    "sha256": "4414fca014769eb41804ab03ba38449ff6aab8953a71f73caaeafb71668e4922",
+    "at_utc": "2026-12-09T17:52:13.955139+00:00"
+  },
+  {
+    "id": "channel-UCY0cSBmpllqw2jZFewqRMiQ",
+    "url": "https://www.youtube.com/channel/UCY0cSBmpllqw2jZFewqRMiQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCY0cSBmpllqw2jZFewqRMiQ/about",
+    "status": 200,
+    "bytes": 1059210,
+    "sha256": "8713609ac7b36ec6972d6311aefdaba4a4bc82afca57d549b50407762dcb52cd",
+    "at_utc": "2026-12-09T17:52:14.591606+00:00"
+  },
+  {
+    "id": "channel-UCknLrEdhRCp1aegoMqRaCZg",
+    "url": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCknLrEdhRCp1aegoMqRaCZg/about",
+    "status": 200,
+    "bytes": 2871863,
+    "sha256": "347192e58cda25cca2535bbbe542cacc10a2f3b80ae3a42382af035ae2acc69f",
+    "at_utc": "2026-12-09T17:52:15.479993+00:00"
+  },
+  {
+    "id": "channel-UCsT0YIqwnpJCM-mx7-gSA4Q",
+    "url": "https://www.youtube.com/channel/UCsT0YIqwnpJCM-mx7-gSA4Q/about",
+    "resolved_url": "https://www.youtube.com/channel/UCsT0YIqwnpJCM-mx7-gSA4Q/about",
+    "status": 200,
+    "bytes": 2856681,
+    "sha256": "2700b433756fba4640d7bfd352ad5862f7b7f736b4c583e63e903adfa668f737",
+    "at_utc": "2026-12-09T17:52:16.776964+00:00"
+  },
+  {
+    "id": "channel-UCGznz4NfW5iymkvn1l40qyA",
+    "url": "https://www.youtube.com/channel/UCGznz4NfW5iymkvn1l40qyA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCGznz4NfW5iymkvn1l40qyA/about",
+    "status": 200,
+    "bytes": 1634145,
+    "sha256": "49d00915dbfb596cafcc42ed8eb88d95f8fd51bcab1647ef44f56c12e768b3b9",
+    "at_utc": "2026-12-09T17:52:17.857463+00:00"
+  },
+  {
+    "id": "channel-UCLzAxxO7HLyBUlKrVhOK3-Q",
+    "url": "https://www.youtube.com/channel/UCLzAxxO7HLyBUlKrVhOK3-Q/about",
+    "resolved_url": "https://www.youtube.com/channel/UCLzAxxO7HLyBUlKrVhOK3-Q/about",
+    "status": 200,
+    "bytes": 993718,
+    "sha256": "5511f0b87fdf535a61c91e9357848766699de5cac69c419fa8ce2d496039ccf0",
+    "at_utc": "2026-12-09T17:52:18.562185+00:00"
+  },
+  {
+    "id": "decisionlab-q4-report",
+    "url": "https://www.decisionlab.co/decision-lab-connected-consumer-q4-2025",
+    "resolved_url": "https://www.decisionlab.co/decision-lab-connected-consumer-q4-2025",
+    "status": 200,
+    "bytes": 70034,
+    "sha256": "6ba7d57f1d117bba21e193ca1b5b63a7ace5ce3ca6bbae75e051cafcf2bc69bf",
+    "at_utc": "2026-12-09T17:54:55.458722+00:00"
+  },
+  {
+    "id": "qandme-home",
+    "url": "https://qandme.net/en/",
+    "resolved_url": "https://qandme.net/en/",
+    "status": 200,
+    "bytes": 83633,
+    "sha256": "f3f40720731e4de05e8f667a4bc414e9d154b1e06446101c93fd75c59f8bdb97",
+    "at_utc": "2026-12-09T17:55:10.220306+00:00"
+  },
+  {
+    "id": "qandme-reports",
+    "url": "https://qandme.net/en/report/",
+    "resolved_url": "https://qandme.net/en/report/",
+    "status": 200,
+    "bytes": 204139,
+    "sha256": "11ba500d26cb2484ac34a57bf1ee5d4210a8b2bf8c7aea62ec10e51200b5d6cc",
+    "at_utc": "2026-12-09T17:55:27.186300+00:00"
+  },
+  {
+    "id": "qandme-video",
+    "url": "https://qandme.net/en/report/vietnamese-video-content-watching-behavior.html",
+    "resolved_url": "https://qandme.net/en/report/vietnamese-video-content-watching-behavior.html",
+    "status": 200,
+    "bytes": 64395,
+    "sha256": "384905c7b49ff93aacd03a8f204213e321cb6423c6e8d3be5df415fe10d3fc92",
+    "at_utc": "2026-12-09T17:55:47.858899+00:00"
+  },
+  {
+    "id": "channel-UCFl2fxV6u95-sx84tbsaN0Q",
+    "url": "https://www.youtube.com/channel/UCFl2fxV6u95-sx84tbsaN0Q/about",
+    "resolved_url": "https://www.youtube.com/channel/UCFl2fxV6u95-sx84tbsaN0Q/about",
+    "status": 200,
+    "bytes": 1249317,
+    "sha256": "9c7885cdefa87601a0da554dbac17e0396b7f2b759e3511bfc9bc363558d3d3c",
+    "at_utc": "2026-12-09T17:55:48.841477+00:00"
+  },
+  {
+    "id": "channel-UCUdbtFDtgp6LoHNlEP5Uafg",
+    "url": "https://www.youtube.com/channel/UCUdbtFDtgp6LoHNlEP5Uafg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCUdbtFDtgp6LoHNlEP5Uafg/about",
+    "status": 200,
+    "bytes": 1103198,
+    "sha256": "9b5b234974cadd7292afbd8b3907a98304029ef56b4343f7a2efe3181d32f077",
+    "at_utc": "2026-12-09T17:55:51.743696+00:00"
+  },
+  {
+    "id": "channel-UCiNqmz3wzh-XSCgM8EQNSTA",
+    "url": "https://www.youtube.com/channel/UCiNqmz3wzh-XSCgM8EQNSTA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCiNqmz3wzh-XSCgM8EQNSTA/about",
+    "status": 200,
+    "bytes": 1227545,
+    "sha256": "ee5979f1e330be1d810ae8d05011f0c481129312b0e23f56761cc54c00d9e594",
+    "at_utc": "2026-12-09T17:55:52.286941+00:00"
+  },
+  {
+    "id": "channel-UCWg69wpqpMMN1P05i1z2nsQ",
+    "url": "https://www.youtube.com/channel/UCWg69wpqpMMN1P05i1z2nsQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCWg69wpqpMMN1P05i1z2nsQ/about",
+    "status": 200,
+    "bytes": 1210536,
+    "sha256": "5a35de9b92f78d2a5da4011d294c93241281f6f3179895356bbb8fb2fc2f46a3",
+    "at_utc": "2026-12-09T17:55:52.816080+00:00"
+  },
+  {
+    "id": "channel-UCfGn2JDKc4faJw29XiC95PQ",
+    "url": "https://www.youtube.com/channel/UCfGn2JDKc4faJw29XiC95PQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCfGn2JDKc4faJw29XiC95PQ/about",
+    "status": 200,
+    "bytes": 3040188,
+    "sha256": "fd4c2398098514c15677389dd3722523840554bc9288dd6d4abddc7b46767ea6",
+    "at_utc": "2026-12-09T17:55:53.955870+00:00"
+  },
+  {
+    "id": "channel-UCafq56IpjLct37GO7-7kQLQ",
+    "url": "https://www.youtube.com/channel/UCafq56IpjLct37GO7-7kQLQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCafq56IpjLct37GO7-7kQLQ/about",
+    "status": 200,
+    "bytes": 1593653,
+    "sha256": "c2ef096782610afc711a94e089bdefe9425b6fe666ae5224f7d8e3c95ab6c546",
+    "at_utc": "2026-12-09T17:55:54.836443+00:00"
+  },
+  {
+    "id": "channel-UClymi1TlaRBASpiXypsXExQ",
+    "url": "https://www.youtube.com/channel/UClymi1TlaRBASpiXypsXExQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UClymi1TlaRBASpiXypsXExQ/about",
+    "status": 200,
+    "bytes": 1409274,
+    "sha256": "5aca77a117cf7ba5116bba790bb12c1c7985660c55f5d878c75f80bf87b8df1d",
+    "at_utc": "2026-12-09T17:55:55.488246+00:00"
+  },
+  {
+    "id": "channel-UCZFX6pLjhPr96Wo5tlxuJOg",
+    "url": "https://www.youtube.com/channel/UCZFX6pLjhPr96Wo5tlxuJOg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCZFX6pLjhPr96Wo5tlxuJOg/about",
+    "status": 200,
+    "bytes": 2949499,
+    "sha256": "f378f8f384e92fe09faeb6c70daf53ce680c91e58953f4c25e3fe438d59ea527",
+    "at_utc": "2026-12-09T17:55:56.799799+00:00"
+  },
+  {
+    "id": "channel-UCl6Ma_HIY4_dL9dYH0v0Nag",
+    "url": "https://www.youtube.com/channel/UCl6Ma_HIY4_dL9dYH0v0Nag/about",
+    "resolved_url": "https://www.youtube.com/channel/UCl6Ma_HIY4_dL9dYH0v0Nag/about",
+    "status": 200,
+    "bytes": 1329134,
+    "sha256": "44accecd986fd5fba28cd50a8243e4adaf2d3cdc4a5f2a6836b0220b09ee0663",
+    "at_utc": "2026-12-09T17:55:58.079402+00:00"
+  },
+  {
+    "id": "channel-UCtmaL5XPziag_xYsDZACA7Q",
+    "url": "https://www.youtube.com/channel/UCtmaL5XPziag_xYsDZACA7Q/about",
+    "resolved_url": "https://www.youtube.com/channel/UCtmaL5XPziag_xYsDZACA7Q/about",
+    "status": 200,
+    "bytes": 1332941,
+    "sha256": "b966a78facc7e7840c89af98a08d33c6d11c458932fa150f54baecc74abb7452",
+    "at_utc": "2026-12-09T17:55:58.785206+00:00"
+  },
+  {
+    "id": "channel-UCmQFN1bBhfT4H8cA_R04Isw",
+    "url": "https://www.youtube.com/channel/UCmQFN1bBhfT4H8cA_R04Isw/about",
+    "resolved_url": "https://www.youtube.com/channel/UCmQFN1bBhfT4H8cA_R04Isw/about",
+    "status": 200,
+    "bytes": 1416012,
+    "sha256": "1883169abf0a849194a616e57d4c8e7488fbe769715da1a4bc37e39e528e5839",
+    "at_utc": "2026-12-09T17:55:59.366004+00:00"
+  },
+  {
+    "id": "channel-UCtlU6OF6gRyJL5gVlb0LVzQ",
+    "url": "https://www.youtube.com/channel/UCtlU6OF6gRyJL5gVlb0LVzQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCtlU6OF6gRyJL5gVlb0LVzQ/about",
+    "status": 200,
+    "bytes": 1645390,
+    "sha256": "a71c45309c88f848cd98c2ecba08158d2c329a2e0383e3f55e5e7bd6b864e526",
+    "at_utc": "2026-12-09T17:55:59.972687+00:00"
+  },
+  {
+    "id": "channel-UCrlEWoJgdSJhX8d83mV9o6A",
+    "url": "https://www.youtube.com/channel/UCrlEWoJgdSJhX8d83mV9o6A/about",
+    "resolved_url": "https://www.youtube.com/channel/UCrlEWoJgdSJhX8d83mV9o6A/about",
+    "status": 200,
+    "bytes": 1362225,
+    "sha256": "71119c6dd9cae3d2a0cf70fc1149d69f99f492405c858506c081832e50d6ca7a",
+    "at_utc": "2026-12-09T17:56:00.632992+00:00"
+  },
+  {
+    "id": "channel-UChxPLf8zRqR2GD55KDHPrGA",
+    "url": "https://www.youtube.com/channel/UChxPLf8zRqR2GD55KDHPrGA/about",
+    "resolved_url": "https://www.youtube.com/channel/UChxPLf8zRqR2GD55KDHPrGA/about",
+    "status": 200,
+    "bytes": 1178338,
+    "sha256": "2cd0d16532394cb93c99bb1f57d65ab597d06475e846015868e5d8097f2b0db8",
+    "at_utc": "2026-12-09T17:56:01.449485+00:00"
+  },
+  {
+    "id": "channel-UCVG9JCpWzvEVDEd5aLABGmA",
+    "url": "https://www.youtube.com/channel/UCVG9JCpWzvEVDEd5aLABGmA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCVG9JCpWzvEVDEd5aLABGmA/about",
+    "status": 200,
+    "bytes": 1197668,
+    "sha256": "95810ec7cc914cab1ef5d0110981d1bf763970ddf3490d173848476b38b6a5ff",
+    "at_utc": "2026-12-09T17:56:01.996450+00:00"
+  },
+  {
+    "id": "channel-UC8BSSHuVeBKhdUUcUDjpkpA",
+    "url": "https://www.youtube.com/channel/UC8BSSHuVeBKhdUUcUDjpkpA/about",
+    "resolved_url": "https://www.youtube.com/channel/UC8BSSHuVeBKhdUUcUDjpkpA/about",
+    "status": 200,
+    "bytes": 2019820,
+    "sha256": "5b75004a24119534fda5b8568ba535c56c8e422d931cee4b4f1f5468ff6a558a",
+    "at_utc": "2026-12-09T17:56:02.725168+00:00"
+  },
+  {
+    "id": "channel-UCfU6Dd43n18xQvEUQL_CdhA",
+    "url": "https://www.youtube.com/channel/UCfU6Dd43n18xQvEUQL_CdhA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCfU6Dd43n18xQvEUQL_CdhA/about",
+    "status": 200,
+    "bytes": 2423342,
+    "sha256": "de1316645b97078f666ea39ed02b876701837efb2e95b19e548f39cbbb581f44",
+    "at_utc": "2026-12-09T17:56:03.657914+00:00"
+  },
+  {
+    "id": "channel-UCmX1Yl3IZnYF4QucJmrg0vQ",
+    "url": "https://www.youtube.com/channel/UCmX1Yl3IZnYF4QucJmrg0vQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCmX1Yl3IZnYF4QucJmrg0vQ/about",
+    "status": 200,
+    "bytes": 1412987,
+    "sha256": "7e1fa2e4dd17d01b5f771d56ea107d4ed8873a2d59d6858ca675791294aebfff",
+    "at_utc": "2026-12-09T17:56:04.428249+00:00"
+  },
+  {
+    "id": "channel-UCkWhIViGzPI5Bu8EVh3KkzQ",
+    "url": "https://www.youtube.com/channel/UCkWhIViGzPI5Bu8EVh3KkzQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCkWhIViGzPI5Bu8EVh3KkzQ/about",
+    "status": 200,
+    "bytes": 1319059,
+    "sha256": "0237bacaede976e41819fdaa52e2092e87d3378e4f2de3e3e9b8cd1ff5316847",
+    "at_utc": "2026-12-09T17:56:05.023723+00:00"
+  },
+  {
+    "id": "channel-UCyVTqtFrlNU0gkmFAVDBLGQ",
+    "url": "https://www.youtube.com/channel/UCyVTqtFrlNU0gkmFAVDBLGQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCyVTqtFrlNU0gkmFAVDBLGQ/about",
+    "status": 200,
+    "bytes": 1359004,
+    "sha256": "dec7afb707bea5f9c396a1ed48c1ea554c4e6634c98190e1cb5b467d9b3243be",
+    "at_utc": "2026-12-09T17:56:05.626375+00:00"
+  },
+  {
+    "id": "channel-UCslJCEjLRh61hFZYvDOjl_Q",
+    "url": "https://www.youtube.com/channel/UCslJCEjLRh61hFZYvDOjl_Q/about",
+    "resolved_url": "https://www.youtube.com/channel/UCslJCEjLRh61hFZYvDOjl_Q/about",
+    "status": 200,
+    "bytes": 1688649,
+    "sha256": "16d5deaea1072f4ce0d5fc833064fedbf77df177f69fbce2dda4757318b0d552",
+    "at_utc": "2026-12-09T17:56:06.672887+00:00"
+  },
+  {
+    "id": "channel-UCE4Gn00XZbpWvGUfIslT-tA",
+    "url": "https://www.youtube.com/channel/UCE4Gn00XZbpWvGUfIslT-tA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCE4Gn00XZbpWvGUfIslT-tA/about",
+    "status": 200,
+    "bytes": 2180254,
+    "sha256": "77931e8238ba8bc638127b35dab3bec19e361156b95ccf6a36ed9b4674e69e2a",
+    "at_utc": "2026-12-09T17:56:07.430025+00:00"
+  },
+  {
+    "id": "channel-UCZ4AMrDcNrfy3X6nsU8-rPg",
+    "url": "https://www.youtube.com/channel/UCZ4AMrDcNrfy3X6nsU8-rPg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCZ4AMrDcNrfy3X6nsU8-rPg/about",
+    "status": 200,
+    "bytes": 1831401,
+    "sha256": "6e807f53857d01a025f7b099553f8afb7b08823bf153bacd0fb047da188f471c",
+    "at_utc": "2026-12-09T17:56:08.268316+00:00"
+  },
+  {
+    "id": "channel-UCZjVE44LOvxPyKA-tymFoyQ",
+    "url": "https://www.youtube.com/channel/UCZjVE44LOvxPyKA-tymFoyQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCZjVE44LOvxPyKA-tymFoyQ/about",
+    "status": 200,
+    "bytes": 1437755,
+    "sha256": "7f36ec8a669c5d5151835eb6a40f685d8ba2a812d1278d7d5f65479c4a6473fc",
+    "at_utc": "2026-12-09T17:56:09.027315+00:00"
+  },
+  {
+    "id": "channel-UCYJ5QMtzbQbahCuPCulrlhw",
+    "url": "https://www.youtube.com/channel/UCYJ5QMtzbQbahCuPCulrlhw/about",
+    "resolved_url": "https://www.youtube.com/channel/UCYJ5QMtzbQbahCuPCulrlhw/about",
+    "status": 200,
+    "bytes": 1013956,
+    "sha256": "aaa04c5d923e5dfe7bbbbc6bb5ca9b34ecd7199eab8cd14cfb432af62e06652b",
+    "at_utc": "2026-12-09T17:56:09.654774+00:00"
+  },
+  {
+    "id": "channel-UC9ZRaMRtVgYRfBc-ojzzTnQ",
+    "url": "https://www.youtube.com/channel/UC9ZRaMRtVgYRfBc-ojzzTnQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UC9ZRaMRtVgYRfBc-ojzzTnQ/about",
+    "status": 200,
+    "bytes": 1282467,
+    "sha256": "651d0d07216bca35dfe843224886fad76afa261e7858fde3fb297cf702c88f25",
+    "at_utc": "2026-12-09T17:56:10.134947+00:00"
+  },
+  {
+    "id": "channel-UCZb7d_d1gbhpMBTKj2fcWpQ",
+    "url": "https://www.youtube.com/channel/UCZb7d_d1gbhpMBTKj2fcWpQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCZb7d_d1gbhpMBTKj2fcWpQ/about",
+    "status": 200,
+    "bytes": 1148548,
+    "sha256": "2c88b0edc620b5aee429788e4eff515e6fe0f075279d80d61f1fb9a8ce10ca91",
+    "at_utc": "2026-12-09T17:56:10.642700+00:00"
+  },
+  {
+    "id": "channel-UCAuABS1l0bYXb1iMhteGIpA",
+    "url": "https://www.youtube.com/channel/UCAuABS1l0bYXb1iMhteGIpA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCAuABS1l0bYXb1iMhteGIpA/about",
+    "status": 200,
+    "bytes": 1424266,
+    "sha256": "70f02e44b5cd9025fe2f6cc85152b5ffe5795c329fbe56f8889392979f7cf8c7",
+    "at_utc": "2026-12-09T17:56:11.492228+00:00"
+  },
+  {
+    "id": "channel-UCXftqsHd3KSHLm_dJkf35yQ",
+    "url": "https://www.youtube.com/channel/UCXftqsHd3KSHLm_dJkf35yQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCXftqsHd3KSHLm_dJkf35yQ/about",
+    "status": 200,
+    "bytes": 2234448,
+    "sha256": "03f50be5d80de8fb178c6c7db9892e4f83a0e6ec0525f5467050e36a02140464",
+    "at_utc": "2026-12-09T17:56:12.226406+00:00"
+  },
+  {
+    "id": "channel-UC5F2ISL06HKd58phiiQH9lQ",
+    "url": "https://www.youtube.com/channel/UC5F2ISL06HKd58phiiQH9lQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UC5F2ISL06HKd58phiiQH9lQ/about",
+    "status": 200,
+    "bytes": 1090153,
+    "sha256": "16cd1b558c47973270f573df9bf9e7ea0cd97020f5d6e838080358db50127478",
+    "at_utc": "2026-12-09T17:56:12.914480+00:00"
+  },
+  {
+    "id": "channel-UCASM0cgfkJxQ1ICmRilfHLw",
+    "url": "https://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/about",
+    "resolved_url": "https://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/about",
+    "status": 200,
+    "bytes": 1929539,
+    "sha256": "e9b09bb9b2162a76c63672d7b71f6fa046448333107d63e7f581d2c74b0ccc42",
+    "at_utc": "2026-12-09T17:56:13.494339+00:00"
+  },
+  {
+    "id": "channel-UCb72Gn5LXaLEcsOuPKGfQOg",
+    "url": "https://www.youtube.com/channel/UCb72Gn5LXaLEcsOuPKGfQOg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCb72Gn5LXaLEcsOuPKGfQOg/about",
+    "status": 200,
+    "bytes": 2236602,
+    "sha256": "5a4c74da489395023420ac9f4104a0061935643e589b12446388335334c60153",
+    "at_utc": "2026-12-09T17:56:14.256774+00:00"
+  },
+  {
+    "id": "channel-UCAuUUnT6oDeKwE6v1NGQxug",
+    "url": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug/about",
+    "resolved_url": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug/about",
+    "status": 200,
+    "bytes": 2522474,
+    "sha256": "ad00ac31e4442e037f30c1b3931fd6d6cff61249f1f49c604559ad2f68f0bc17",
+    "at_utc": "2026-12-09T17:56:15.192938+00:00"
+  },
+  {
+    "id": "channel-UCGTfkcZ87IcsE9B3IGtnXtQ",
+    "url": "https://www.youtube.com/channel/UCGTfkcZ87IcsE9B3IGtnXtQ/about",
+    "resolved_url": "https://www.youtube.com/channel/UCGTfkcZ87IcsE9B3IGtnXtQ/about",
+    "status": 200,
+    "bytes": 1408974,
+    "sha256": "06f60e568b7976bb6c4a3df55aedd887237c5826f6f5c1f069d1babc3d89fdf0",
+    "at_utc": "2026-12-09T17:56:15.932212+00:00"
+  },
+  {
+    "id": "channel-UCs8o1mdWAfefJkdBg632_tg",
+    "url": "https://www.youtube.com/channel/UCs8o1mdWAfefJkdBg632_tg/about",
+    "resolved_url": "https://www.youtube.com/channel/UCs8o1mdWAfefJkdBg632_tg/about",
+    "status": 200,
+    "bytes": 3250543,
+    "sha256": "81bd159a822d3df50dd2b02ea7fd380a71f1e56e3529fa566ae0d319d4b33660",
+    "at_utc": "2026-12-09T17:56:17.540611+00:00"
+  },
+  {
+    "id": "channel-UCigUBIf-zt_DA6xyOQtq2WA",
+    "url": "https://www.youtube.com/channel/UCigUBIf-zt_DA6xyOQtq2WA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCigUBIf-zt_DA6xyOQtq2WA/about",
+    "status": 200,
+    "bytes": 1778568,
+    "sha256": "ba6b2724cdb6dffcda4436ef92e0be0c49e246ee1d63ecc58740f4ecef39567d",
+    "at_utc": "2026-12-09T17:56:18.465059+00:00"
+  },
+  {
+    "id": "channel-UCk52qSNJjjo9ftWT4LKrsZA",
+    "url": "https://www.youtube.com/channel/UCk52qSNJjjo9ftWT4LKrsZA/about",
+    "resolved_url": "https://www.youtube.com/channel/UCk52qSNJjjo9ftWT4LKrsZA/about",
+    "status": 200,
+    "bytes": 2830141,
+    "sha256": "0dc9288bb712b31338f881d069b34cfcabf62277543b30962e873ef223d68e1b",
+    "at_utc": "2026-12-09T17:56:19.527194+00:00"
+  },
+  {
+    "id": "decisionlab-q3-report",
+    "url": "https://www.decisionlab.co/connected-consumer-q3-2025",
+    "resolved_url": "https://www.decisionlab.co/connected-consumer-q3-2025",
+    "status": 200,
+    "bytes": 69246,
+    "sha256": "20224d48a8a63e03bbfd1ddd86bff785d918078f1ae42a22e2dcda148bd7d58b",
+    "at_utc": "2026-12-09T17:56:57.090959+00:00"
+  }
+]

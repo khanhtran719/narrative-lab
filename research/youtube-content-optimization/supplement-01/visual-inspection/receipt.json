@@ -1,0 +1,54 @@
+{
+  "checked_at_utc": "2026-12-09T17:50:37.766687+00:00",
+  "status": "PASS_RENDER_AND_VISUAL_SCOPE",
+  "reviewer": "coordinator self-review",
+  "maps": [
+    {
+      "svg": "../../visualizations/attention-risk.svg",
+      "svg_sha256": "28a3059b5753dcf2bd677a60a33e9591c0131d6cdda0a717638d5cc1d1759d43",
+      "render": "attention-risk.png",
+      "render_sha256": "0dc31fdbe47ff17ebd5719f4c5381159e73996cfdd5f1a3a830f0735648dd9e9",
+      "csv_cells_matched": 24,
+      "direct_visual_inspection": "PASS at 1320x405; all columns, labels, Vietnamese glyphs and caveat visible; no text clipping observed",
+      "render_method": "Chrome headless local file screenshot, device scale 1, no remote page"
+    },
+    {
+      "svg": "../../visualizations/economic-insight.svg",
+      "svg_sha256": "3dad493e621044bec88d3a7328819678be61f9dee646e619c6a88235c4605b25",
+      "render": "economic-insight.png",
+      "render_sha256": "3fa94c0c292c28de418df1a8290882b98b301f1fa243286d4021ab85549e467d",
+      "csv_cells_matched": 24,
+      "direct_visual_inspection": "PASS at 1320x405; all columns, labels, Vietnamese glyphs and caveat visible; no text clipping observed",
+      "render_method": "Chrome headless local file screenshot, device scale 1, no remote page"
+    },
+    {
+      "svg": "../../visualizations/emotional-progression.svg",
+      "svg_sha256": "4f2c1e46f1304273d740a2884badf8e83d269d09192d6502a75e8bbde94cb85f",
+      "render": "emotional-progression.png",
+      "render_sha256": "a5053ac147aae21769e5e16fa6854c3b842004f9df999105f64bb74663bf7c0e",
+      "csv_cells_matched": 24,
+      "direct_visual_inspection": "PASS at 1320x405; all columns, labels, Vietnamese glyphs and caveat visible; no text clipping observed",
+      "render_method": "Chrome headless local file screenshot, device scale 1, no remote page"
+    },
+    {
+      "svg": "../../visualizations/information-density.svg",
+      "svg_sha256": "dac40ecf37c82ec948aedcbac696f2c7c7df932148d98668e478cb8e1c838403",
+      "render": "information-density.png",
+      "render_sha256": "a335e96af193ccdb2519cbb3c8ff63efcd28717346d71ae4a8b170ccdff7de55",
+      "csv_cells_matched": 24,
+      "direct_visual_inspection": "PASS at 1320x405; all columns, labels, Vietnamese glyphs and caveat visible; no text clipping observed",
+      "render_method": "Chrome headless local file screenshot, device scale 1, no remote page"
+    },
+    {
+      "svg": "../../visualizations/narrative-tension.svg",
+      "svg_sha256": "a1cac5fe6b3be2c5074ace9a04a5d407bb3bdcd0a3d0b15c2637a17c6340f2cb",
+      "render": "narrative-tension.png",
+      "render_sha256": "4a120958b1eca870b40a409064870d470a22041333e3da1d2fad43a4a6c36f1d",
+      "csv_cells_matched": 24,
+      "direct_visual_inspection": "PASS at 1320x405; all columns, labels, Vietnamese glyphs and caveat visible; no text clipping observed",
+      "render_method": "Chrome headless local file screenshot, device scale 1, no remote page"
+    }
+  ],
+  "initial_attempt": "Quick Look produced square thumbnails with right-side crop; not accepted as complete visual inspection. Source SVG was not changed.",
+  "scope_limit": "Interpretive baseline-v2 maps only, no observed audience emotion/tension/retention. Not responsive/mobile UI verification."
+}

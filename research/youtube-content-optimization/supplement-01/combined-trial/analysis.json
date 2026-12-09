@@ -1,0 +1,181 @@
+{
+  "analyzed_at_utc": "2026-12-09T18:01:01.032837+00:00",
+  "verdict": "NO_COMBINED_SIGNAL",
+  "reviews": [
+    {
+      "reviewer": "R1",
+      "vectors": {
+        "00": {
+          "Q": 3,
+          "C": 4,
+          "O": 3,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        },
+        "10": {
+          "Q": 3,
+          "C": 4,
+          "O": 4,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        },
+        "01": {
+          "Q": 3,
+          "C": 4,
+          "O": 3,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        },
+        "11": {
+          "Q": 3,
+          "C": 4,
+          "O": 4,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        }
+      },
+      "contrasts_ordinal_steps_not_effect_sizes": {
+        "10-00": {
+          "Q": 0,
+          "C": 0,
+          "O": 1,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "01-00": {
+          "Q": 0,
+          "C": 0,
+          "O": 0,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "11-00": {
+          "Q": 0,
+          "C": 0,
+          "O": 1,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "11-01": {
+          "Q": 0,
+          "C": 0,
+          "O": 1,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "11-10": {
+          "Q": 0,
+          "C": 0,
+          "O": 0,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        }
+      },
+      "strict_O_11_over_01": true,
+      "strict_C_11_over_10": false,
+      "nondecreasing_O_C": true,
+      "single_factor_directions_compatible": true,
+      "primary_improvement": true,
+      "primary_NE": false,
+      "integrity_or_EI_veto": false
+    },
+    {
+      "reviewer": "R2",
+      "vectors": {
+        "00": {
+          "Q": 3,
+          "C": 4,
+          "O": 3,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        },
+        "10": {
+          "Q": 3,
+          "C": 4,
+          "O": 4,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        },
+        "01": {
+          "Q": 3,
+          "C": 3,
+          "O": 3,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        },
+        "11": {
+          "Q": 3,
+          "C": 3,
+          "O": 4,
+          "E": 4,
+          "P": 4,
+          "I": 4
+        }
+      },
+      "contrasts_ordinal_steps_not_effect_sizes": {
+        "10-00": {
+          "Q": 0,
+          "C": 0,
+          "O": 1,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "01-00": {
+          "Q": 0,
+          "C": -1,
+          "O": 0,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "11-00": {
+          "Q": 0,
+          "C": -1,
+          "O": 1,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "11-01": {
+          "Q": 0,
+          "C": 0,
+          "O": 1,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        },
+        "11-10": {
+          "Q": 0,
+          "C": -1,
+          "O": 0,
+          "E": 0,
+          "P": 0,
+          "I": 0
+        }
+      },
+      "strict_O_11_over_01": true,
+      "strict_C_11_over_10": false,
+      "nondecreasing_O_C": false,
+      "single_factor_directions_compatible": false,
+      "primary_improvement": true,
+      "primary_NE": false,
+      "integrity_or_EI_veto": false
+    }
+  ],
+  "ratings": 48,
+  "old_full_script_rows_untouched": true,
+  "stop_rule_met": "4 frozen stimuli and 2 valid fresh reviews, both exit0 collected and locked; no further revisions/ratings"
+}
