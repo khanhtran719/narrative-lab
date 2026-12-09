@@ -1,6 +1,6 @@
 # Đời Thừa — Báo cáo nghiên cứu tổng hợp
 
-Study YTCO-2026-12, ngày 09/12/2026. **Bàn giao tiến độ có blocker:9 bản đã viết, independent full reviews và red-team chưa hoàn tất.** Baseline `dd20cddd392dd8181c32042ac7bf471d5da79b36`. [Commission](sources/user-commission.md), [manifest](research-manifest.md), [checkpoints](phase-checkpoints.md).
+Study YTCO-2026-12, bắt đầu09/12 và tổng hợp10/12/2026 (Asia/Ho_Chi_Minh). **Đã có9 bản và3 review toàn văn; final red-team PENDING trên bản tổng hợp này.** Baseline `dd20cddd392dd8181c32042ac7bf471d5da79b36`. [Commission](sources/user-commission.md), [manifest](research-manifest.md), [checkpoints](phase-checkpoints.md).
 
 ## Luận điểm chính và mức bằng chứng
 
@@ -22,7 +22,7 @@ Những lo ngại ban đầu là câu hỏi nghiên cứu, không phải kết l
 |Packaging|24 title,15 thumbnail text concepts,39 alignment rows|Chưa có thumbnail ảnh/click/CTR test|
 |Experiments|24 variants 001–009,4 variants 010; hai critic mỗi đợt, khóa kết quả trước unmask|Không 28 quan sát độc lập, không double-blind, không human trial|
 |Calibration|114 cặp numeric,12 market cases; split theo kênh giữ nguyên|Không predictive validity, không test–retest chính thức|
-|Full rewrite|9 bản toàn văn,3 packet frozen, self-check tiền/chronology;0/3 full critic complete|Gateway/interrupted attempts không là rating; chưa có winner hoặc whole-script uplift|
+|Full rewrite|9 bản toàn văn,3 packet frozen,3 critic hoàn tất;297 dòng điểm, đề xuấtB/B/C|Một critic/bộ, cùng họAI; không agreement hoặc measured whole-script uplift|
 |Validation thực|Protocol 36/37 và hai mẫu thu dữ liệu|NOT_RUN, không có participant hayStudio|
 
 Metadata được chụp theo ngày thu, không liên tục cập nhật trong khi thử. Video tham chiếu Đời Thừa đăng 08/12/2026,21:55,31 views ở snapshot được đọc; quá sớm/nhỏ để suy tác phẩm thất bại. CONTENT22 có 815−804=11 giây từ last caption start đến duration, không 99 giây; CONTENT28 là 34 giây. Đây không phải bằng chứng khoảng lặng. CONTENT27:15 triệu/tháng× 12 × 25=4,5 tỷ **vốn mục tiêu**, không thu nhập năm. Các đính chính giữ raw reader report và không sửa điểm C1. [07](market-research/07-deep-dive-case-studies.md), [errata](council/market-coordinator-verification.md).
@@ -57,7 +57,7 @@ Nguồn bên thứ ba được dùng dưới dạng pointer, locator và phân t
 
 13. **Điều gì không phù hợp?** Giật con số thành thu nhập, hứa bí mật làm giàu, dựng villain hoặc bi kịch không có, gán hối tiếc cho cả một nhóm, ép tốc độ/twist và bỏ cảnh yên có chức năng. Các title cần premise mới phải được ghi là đổi premise, không dùng để đóng gói sai truyện. [20](packaging-analysis/20-title-thumbnail-experiments.md).
 
-14. **Phương pháp nào đã kiểm chứng?** Chỉ kiểm hẹp trên text:008 được hai critic chọn và 010 integration giữ ưu thếO;004 cho support cơ chế agency nguyên bản. Không phương pháp nào được kiểm với người nghe/YouTube. Phần multi-method combination NOT_RUN vì chỉ một can thiệp qua gate. [25](experiments/25-experiment-synthesis.md).
+14. **Phương pháp nào đã kiểm chứng?** Chỉ kiểm hẹp trên text:008 được hai critic chọn và 010 integration giữ ưu thếO;004 cho support cơ chế agency nguyên bản. Ba review toàn văn sau đó ưu tiênB001/B002/C003 với trade-off; đây vẫn chỉ là nhận định trên chữ. Không phương pháp nào được kiểm với người nghe/YouTube. Phần multi-method combination NOT_RUN vì chỉ một can thiệp qua gate. [25](experiments/25-experiment-synthesis.md).
 
 15. **Giả thuyết nào chưa chứng minh?** Demand theo nhóm, self-relevance, causal retention, CTR uplift, audio comprehension, hiệu quả packaging-first, lợi thế model, ranking validity và production/distribution.003 transfer cũng chưa đạt gate, dùE tăng. Không đổi các ô này thànhFAIL hoặcPASS. [29](scoring-framework/29-rubric-validation-report.md).
 
@@ -75,7 +75,11 @@ Nguồn bên thứ ba được dùng dưới dạng pointer, locator và phân t
 
 Đã hoàn tất ba bộ A/B/C.001B làm rõ hạn chờ/chốt lô, C lần ngược từ lời dặn lấy đúng đôi;002B tích hợp đúng EXP010 vào C7, C mở từ giờ Lợi phải về;003B gọi rõ năm 2024, C theo hai phía của một lời nhờ. A cả ba giữ nguyên từng byte. [30](rewrites/30-rewrite-comparison-report.md) có before/after, trade-off, estimate và đối chiếu chức năng thị trường.
 
-**0/3 independent full critic hoàn tất.** Astra gặp gateway 429, một retry bị ngắt không có terminal output, Sol retry cũng gateway failure. Không có điểm hoặc preference Phase 10 được dùng. Giữ A làm working control; chưa chọn B/C. Independent red-team NOT_RUN. [31](rewrites/31-independent-blind-review.md) giữ trace, [hướng dẫn tiếp tục](resume-handoff.md) giữ phần bắt buộc còn lại. Báo cáo tổng hợp này là tiến độ có phạm vi, chưa phải acceptance cuối.
+**3/3 independent full critic hoàn tất, output khóa trước đối chiếu A/B/C.** Đề xuất **B001/B002/C003** theo brief và gói chung. 001B cho biết lý do chờ và điều kiện ngừng;002B chia chênh dự án, vốn và tiền thứ Sáu;003C cho hai phía của lời nhờ rồi trả bằng lần đợi xác nhận cuối. A/B002 hòa toàn bộ điểm/vector, A/B003 cũng hòa; C001/C002 có Narrative cao hơn nhưng không được chọn theo mục tiêu của brief. C003 được chọn dùQ và tổngC1 mô tả thấp hơn. Đây là lý do giữ phán đoán có locator bên cạnh điểm, không điều chỉnh weights để có winner.
+
+CF-01–08 không phát hiện material FAIL/HOLD trong phạm vi chính văn/oracle của mỗi critic. Xác thực trang nguồn, quy định và đại diện ngành vẫn NOT_RUN. Sáu Minor lời kể trên bản chọn được chấp nhận như trade-off, chưa sửa. FindingS03-01 chỉ ra title chung003 có thể làm hiểu2017→2024 thành9 năm; đề xuất dùng concept có sẵn *Chừa chỗ cho một cái tên*, không sửa stimuli. [Selection](rewrites/selection-and-dispositions.md), [packaging disposition](packaging-analysis/phase10-packaging-disposition.md).
+
+Ba critic yêu cầu Astra/high, actualUNKNOWN, chạy tuần tự. Bộ01 đọc bằng công cụ;02/03 nhận nguyên văn cùng input đã đóng băng trong prompt để giảm vòng đọc; đây là thay đổi delivery được ghi trước chạy, không chứng minh tương đương nhận thức. Bốn lượt trước không hoàn tất, gồm54 dòng dở của Sol, được loại khỏi tổng297. Raw scores/receipts giữ nguyên. Full-scriptO củaA/B002 cùng3, không chuyểnO3→4 của trích đoạn thành whole-script uplift. [31](rewrites/31-independent-blind-review.md). Final red-team PENDING; chưa có human acceptance.
 
 ## Điều có thể thay kết luận
 

@@ -1,0 +1,639 @@
+{
+  "rows": 297,
+  "errors": [],
+  "totals": [
+    {
+      "set": 1,
+      "condition": "B",
+      "variant_id": "V2510",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 82.5,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 1,
+      "condition": "B",
+      "variant_id": "V2510",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 67.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "B",
+      "variant_id": "V2510",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "B",
+      "variant_id": "V2510",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "4"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "variant_id": "V6138",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 92.5,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "variant_id": "V6138",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 72.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "variant_id": "V6138",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 71.25,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "variant_id": "V6138",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "3"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "variant_id": "V8702",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 80.0,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "variant_id": "V8702",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 62.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "variant_id": "V8702",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "variant_id": "V8702",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "4"
+        ],
+        [
+          "C",
+          "3"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "3"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "variant_id": "V9641",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 93.75,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "variant_id": "V9641",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 72.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "variant_id": "V9641",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 71.25,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "variant_id": "V9641",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "3"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "variant_id": "V4108",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 86.25,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "variant_id": "V4108",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "variant_id": "V4108",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "variant_id": "V4108",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "4"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "variant_id": "V7335",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 86.25,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "variant_id": "V7335",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "variant_id": "V7335",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "variant_id": "V7335",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "4"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "variant_id": "V5286",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 91.25,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "variant_id": "V5286",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 72.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "variant_id": "V5286",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 67.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "variant_id": "V5286",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "4"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "variant_id": "V3094",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 91.25,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "variant_id": "V3094",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 72.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "variant_id": "V3094",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 67.5,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "variant_id": "V3094",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "4"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "variant_id": "V6817",
+      "rubric": "narrative",
+      "assessed_weight": 100.0,
+      "weighted_sum": 97.5,
+      "C1_vector": null,
+      "NE_dimensions": []
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "variant_id": "V6817",
+      "rubric": "integrity",
+      "assessed_weight": 80.0,
+      "weighted_sum": 75.0,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "variant_id": "V6817",
+      "rubric": "youtube",
+      "assessed_weight": 80.0,
+      "weighted_sum": 71.25,
+      "C1_vector": null,
+      "NE_dimensions": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "variant_id": "V6817",
+      "rubric": "C1",
+      "assessed_weight": 6.0,
+      "weighted_sum": null,
+      "C1_vector": [
+        [
+          "Q",
+          "3"
+        ],
+        [
+          "C",
+          "4"
+        ],
+        [
+          "O",
+          "3"
+        ],
+        [
+          "E",
+          "4"
+        ],
+        [
+          "P",
+          "4"
+        ],
+        [
+          "I",
+          "4"
+        ]
+      ],
+      "NE_dimensions": []
+    }
+  ],
+  "note": "No reweighting, cross-rubric sums or C1 totals. Raw ratings preserved.",
+  "coverage_encoding_note": "Review01/03 use binary coverage; review02 uses assessed weight. Aggregation uses numeric anchors and frozen dimension weights, never sums incompatible raw coverage fields.",
+  "selection_note": "C1 vector is primary. Raw reviewer descriptive sums remain preserved but are not used as a winner rule."
+}

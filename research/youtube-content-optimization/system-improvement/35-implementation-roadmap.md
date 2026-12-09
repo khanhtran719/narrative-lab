@@ -18,4 +18,4 @@ Owner cần quyết định: bản nào thử với người nghe; có duyệt P
 Kết quả Phase10 có thể đổi lựa chọn phiên bản; roadmap vẫn chịu giới hạn25 và29. Final recommendation ghi lựa chọn dựa trên review toàn văn. Báo cáo này không cấp G5, quyền đổi production, push hoặc mở flagship mới.
 
 
-**Dependency chưa xong:** Phase10 đã có9 bản nhưng0/3 independent whole-script reviews; final red-team NOT_RUN do gateway. Đề xuất hiện tại không bị coi là đã được những lượt này xác nhận. Quyết định áp dụng và lựa chọn phiên bản vẫn PENDING.
+**Cập nhật Phase10:** ba review toàn văn đã hoàn tất, đề xuấtB001/B002/C003. A/B002 hòa điểm nhưng khác preference; C003 được chọn dùQ thấp hơn. Điều này ủng hộ ghi lợi ích/trade-off bằng locator bên cạnh score, chưa chứng minh hiệu quả của thay đổi skill. Final red-team PENDING; mọi thay đổi vẫn là đề xuất, chưa triển khai.

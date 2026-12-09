@@ -70,3 +70,7 @@ Các phương án là stimulus đề xuất, chưa có ảnh hoặc dữ liệu 
 001: T1/H1 so T2/H2 giữ góc người mua–số phận vật; T5 cần opening về shop nên đưa vào structural trial. 002: T1/H1 so T3/H2; không bỏ cảnh Duyên mất lượt tủ để làm lời giải trơn tru. 003: T1/H1 so T2/H3; hỏi người xem có nghĩ sẽ có người thắng hoặc cạch mặt không. Không chọn T8 của003 nếu vẫn giữ cả chín năm hai người.
 
 Tiêu chí chặn: hứa lợi nhuận ròng/người thắng/phá sản/đoàn tụ không có, xóa disclosure hư cấu, hoặc đưa con số không được script hỗ trợ. Thử randomize thứ tự và hỏi kỳ vọng mở trước hỏi thích; lựa chọn click giả định không thay CTR thực. Không có winner packaging đã được chứng minh.
+
+## Disposition bổ sung sau Phase10
+
+T003-1 giữ nguyên như artifact ý tưởng lịch sử nhưng không được đề xuất dùng trước khi sửa rõ mốc năm. T003-2 cần định rõ mốc nếu dùng. Xem [đính chính có phạm vi](phase10-packaging-disposition.md); finding gốc của critic chỉ xét gói chung, việc nối tới các hàng này là đối chiếu của coordinator. Không có title/click test mới.

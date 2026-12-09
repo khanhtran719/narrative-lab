@@ -1,0 +1,218 @@
+{
+  "checked_at_utc": "2026-12-09T16:58:45.411653+00:00",
+  "review_set": 3,
+  "status": "PASS_MECHANICAL_SCOPE",
+  "rows": 99,
+  "errors": [],
+  "inputs": [
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+      "lines": 9,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/V5286.md",
+      "lines": 145,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/V3094.md",
+      "lines": 145,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/V6817.md",
+      "lines": 99,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+      "lines": 23,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+      "lines": 13,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/packaging-common.md",
+      "lines": 7,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "lines": 30,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "skills/narrative-integrity-audit/SKILL.md",
+      "lines": 30,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "benchmarks/narrative-quality-rubric.md",
+      "lines": 185,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "benchmarks/script-quality-rubric.md",
+      "lines": 56,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-plan.md",
+      "lines": 26,
+      "hash_and_range_match": true
+    },
+    {
+      "path": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "lines": 11,
+      "hash_and_range_match": true
+    }
+  ],
+  "totals": [
+    {
+      "variant_id": "V5286",
+      "rubric": "narrative",
+      "weighted_sum": 91.25,
+      "assessed_weight": 100.0,
+      "NE": [],
+      "vector": null
+    },
+    {
+      "variant_id": "V3094",
+      "rubric": "narrative",
+      "weighted_sum": 91.25,
+      "assessed_weight": 100.0,
+      "NE": [],
+      "vector": null
+    },
+    {
+      "variant_id": "V6817",
+      "rubric": "narrative",
+      "weighted_sum": 97.5,
+      "assessed_weight": 100.0,
+      "NE": [],
+      "vector": null
+    },
+    {
+      "variant_id": "V5286",
+      "rubric": "integrity",
+      "weighted_sum": 72.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ],
+      "vector": null
+    },
+    {
+      "variant_id": "V3094",
+      "rubric": "integrity",
+      "weighted_sum": 72.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ],
+      "vector": null
+    },
+    {
+      "variant_id": "V6817",
+      "rubric": "integrity",
+      "weighted_sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ],
+      "vector": null
+    },
+    {
+      "variant_id": "V5286",
+      "rubric": "youtube",
+      "weighted_sum": 67.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ],
+      "vector": null
+    },
+    {
+      "variant_id": "V3094",
+      "rubric": "youtube",
+      "weighted_sum": 67.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ],
+      "vector": null
+    },
+    {
+      "variant_id": "V6817",
+      "rubric": "youtube",
+      "weighted_sum": 71.25,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ],
+      "vector": null
+    },
+    {
+      "variant_id": "V5286",
+      "rubric": "c1",
+      "weighted_sum": null,
+      "assessed_weight": 6.0,
+      "NE": [],
+      "vector": {
+        "Q": "4",
+        "C": "4",
+        "O": "3",
+        "E": "4",
+        "P": "4",
+        "I": "4"
+      }
+    },
+    {
+      "variant_id": "V3094",
+      "rubric": "c1",
+      "weighted_sum": null,
+      "assessed_weight": 6.0,
+      "NE": [],
+      "vector": {
+        "Q": "4",
+        "C": "4",
+        "O": "3",
+        "E": "4",
+        "P": "4",
+        "I": "4"
+      }
+    },
+    {
+      "variant_id": "V6817",
+      "rubric": "c1",
+      "weighted_sum": null,
+      "assessed_weight": 6.0,
+      "NE": [],
+      "vector": {
+        "Q": "3",
+        "C": "4",
+        "O": "3",
+        "E": "4",
+        "P": "4",
+        "I": "4"
+      }
+    }
+  ],
+  "preferred_conditions": [
+    "C"
+  ],
+  "material_blockers_reported_by_reviewer": [],
+  "limitations": [
+    "Coordinator check, not another independent rating.",
+    "Ranges/hash establish supplied artifact identity, not cognition.",
+    "Anchor reasoning and material claims require manual reconciliation; this check verifies dimensions, weights, arithmetic and coverage.",
+    "C1 remains a vector; raw descriptive totals are not used for selection."
+  ]
+}

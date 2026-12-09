@@ -122,3 +122,10 @@
 -36/37 và hai template hoàn tất; có concept/title/thumbnail/opening/full listening/interview/recall, consent, các mốc24h/7d/28d/evergreen, scope/denominator/traffic/missingness.
 - Ba nguồn YouTube Help đã refresh; hash bản cục bộ khớp receipt. Phiếu dữ liệu chưa điền, không participant/Studio/media/publication.
 - COMPLETE PLAN, execution NOT_RUN; không automation hoặc liên hệ người xem.
+
+## Phase10 · hoàn tất review sau khôi phục runtime
+
+- Ba critic mới hoàn tất tuần tự, khóa và kiểm297 dòng,13 input mỗi bộ. Requested Astra/high, actual UNKNOWN. Delivery01 bằng công cụ,02/03 preloaded có addendum trước chạy.
+- Đề xuấtB001/B002/C003 theo protocol. A/B002 hòa điểm; C003 cóQ thấp hơn nhưng được chọn theo góc nhìn/payoff. Không score-only winner hoặc whole-script uplift claim.
+- Không material CF/HOLD được báo trong scope.15Minor tổng,6Minor trên bản chọn được chấp nhận chưa sửa. Shared title003 có mốc mơ hồ; dùng concept khác sẵn có, mở disposition choT003-1, giữ mọi raw/stimuli.
+- Sol97423 exit1 và54 dòng dở bị loại. Các lỗi cũ không bị xóa. Final red-team PENDING trước bàn giao cuối.

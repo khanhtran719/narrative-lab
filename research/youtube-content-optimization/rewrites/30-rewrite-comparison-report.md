@@ -1,6 +1,6 @@
 # 30 — So sánh ba bộ kịch bản toàn văn
 
-**Bản bàn giao artifact; khuyến nghị phiên bản PENDING independent review.** A giữ nguyên v2; B sửa có mục tiêu; C là thử kết cấu, không mặc định tốt hơn. Ba chủ đề giữ nguyên: đường đi hàng hoàn, lịch thu/trả của một nhà thầu, hai người bạn qua chín năm. [Protocol](protocol.md) · [Phương pháp review](31-independent-blind-review.md).
+**Đã hoàn tất ba review độc lập; đề xuất B001 / B002 / C003 cho owner review. Final red-team PENDING.** A giữ nguyên v2; B sửa có mục tiêu; C là thử kết cấu, không mặc định tốt hơn. Ba chủ đề giữ nguyên: đường đi hàng hoàn, lịch thu/trả của một nhà thầu, hai người bạn qua chín năm. [Protocol](protocol.md) · [Phương pháp review](31-independent-blind-review.md).
 
 ## Bằng chứng trước viết
 
@@ -38,8 +38,10 @@ Cả ba được so theo chức năng có thể quan sát trên văn bản. Các
 
 Estimator: đơn vị cách trắng, bỏ heading/disclosure L3; chia175 đơn vị/phút, cộng10–25% thời gian nghỉ. Nếu đọc disclosure cộng riêng. Không có audio hoặc thời lượng đo. Mọi con số nhân vật là SIMULATION; số học khớp không chứng minh lương, chi phí hay quy trình ngành ngoài đời.
 
-**Quyết định tạm thời cho cả ba bộ:** giữ A làm working control; B và C là ứng viên đã viết, chưa chọn bản thắng, chưa thay script hiện hành. Mức tin cậy về artifact/hash/phép tính cao trong oracle hẹp; mức tin cậy về ưu thế toàn văn B/C **chưa đánh giá độc lập**. B002 có hỗ trợ ở trích đoạn và toàn cảnh010, không suy ra ưu thế cả kịch bản. B003 sửa mốc năm rất nhỏ nhưng tác động nghe vẫn chưa đo. C001/C002/C003 đổi nhiều yếu tố, nên không tách riêng tác dụng của hook hay cấu trúc.
+**Lựa chọn sau review:** B001, B002 và C003, theo [31](31-independent-blind-review.md) và [dispositions](selection-and-dispositions.md). B001 làm rõ lý do chờ và điểm chuyển lô. B002 được ưu tiên dù điểm hòa A, vì chia rõ loại tiền/kỳ ởL103–107. C003 làm hai cách hiểu của lời nhờ cùng hiện ra và đổi nghĩa lần gọi cuối. Các lựa chọn không thay baseline, không chứng minh audience uplift. C003 có Q thấp hơn A/B; C001/C002 có Narrative cao hơn bản được chọn. Không bản nào thắng mọi mục tiêu.
+
+Các critic không báo material CF/HOLD trong phạm vi chính văn và oracle mô phỏng; không xác thực ngành/luật ngoài hồ sơ. Sáu Minor của bản chọn được chấp nhận như trade-off, chưa sửa. Title003 có ambiguity mốc năm được loại khỏi đề xuất hiện tại bằng concept có sẵn *Chừa chỗ cho một cái tên*, giữ raw packet. Confidence về lựa chọn biên tập vừa vì mỗi bộ chỉ một critic; listener/CTR/retention vẫn UNKNOWN.
 
 **Tác động vận hành lời kể:** giữ các từ gọi loại khoản/thời điểm ở002; gọi năm trong thân lời ở003 kể cả khi không đọc heading; phân biệt người mua lô, linh kiện và giày ở001. Dossier từng tác giả nêu cả nhược điểm mới và phương án title/thumbnail bằng chữ. Đây là chuẩn bị văn bản, không chỉ đạo hình/âm thanh hay sản xuất. Packaging riêng của C chưa được so trong phép review gói chung.
 
-[31](31-independent-blind-review.md) ghi rõ ba lần thử critic đầu thất bại/chưa hoàn tất. Ba review toàn văn, chấm bằng rubric cũ/C1, lựa chọn phiên bản và independent red-team vẫn là công việc bắt buộc còn lại. Không đóng acceptance Phase10 hoặc toàn study khi các phần này chưa xong.
+[31](31-independent-blind-review.md) lưu ba review hoàn tất cùng các lượt lỗi bị loại. Full review và lựa chọn đã đủ evidence theo protocol; independent final red-team vẫn PENDING trước bàn giao cuối. Các estimator trong raw review dùng tốc độ khác; bảng ở báo cáo30 tiếp tục dùng cùng công thức175 đơn vị/phút +10–25% nghỉ cho cả chín bản, không gộp các estimate thành thời lượng đo.

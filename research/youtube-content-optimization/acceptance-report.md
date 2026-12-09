@@ -1,6 +1,6 @@
 # Acceptance — phạm vi đã làm và giới hạn còn lại
 
-**Bàn giao tiến độ; commission chưa hoàn tất vì review runtime bị chặn.** PASS dưới đây luôn gắn oracle/phạm vi; không phải human acceptance hay production admission. Không xin owner nhận thay cho phần còn thiếu.
+**Ba review toàn văn hoàn tất; final red-team PENDING trước bàn giao cuối.** PASS dưới đây luôn gắn oracle/phạm vi; không phải human acceptance hay production admission. Không xin owner nhận thay cho phần còn thiếu.
 
 |Yêu cầu|Trạng thái hiện tại|Evidence/oracle và giới hạn|
 |---|---|---|
@@ -19,15 +19,15 @@
 |Independent condition-hidden review|PASS trong scope 001–010|Fresh CLI actors, packets khác order, rawratings/locks; không double-blind, không human study|
 |Audit rubric/consistency/sensitivity/holdout|PASS descriptive audit / PARTIAL validity|26–29;114 cặp numeric;12 market case; C1EXPERIMENTAL; predictive/test–retestNOT_ESTIMABLE|
 |Ba bộA/B/C toàn văn và before/after|PASS artifact scope|9 toàn văn,3 dossier/architecture/receipt; A byte-exact;30 đã có so sánh và trade-off|
-|Financial/chronology vàindependent rewrite review|PASS self-check / BLOCKED independent|Coordinator kiểm tiền/niên đại;0/3 full critic hoàn tất, không có rating/preference|
-|Trade-off/bản sắc|PASS nghiên cứu / PENDING independent full verdict|Dossier và 30 nêu nhược điểm mới; từngB/C còn cần critic|
-|System proposal vàcost|PROVISIONAL COMPLETE|32–35;25 logs quan sát,18 có usage hoàn tất; thiếu coordinator/failed usage; USDUNKNOWN; chưa có Phase 10/red-team outcome|
+|Financial/chronology và independent rewrite review|PASS text/simulation scope|3 critic mới,297 dòng khóa; đề xuấtB/B/C; không material CF/HOLD được báo trong scope; nguồn thực/luật NOT_RUN|
+|Trade-off/bản sắc|PASS bounded text review|15Minor trong9bản/gói chung;6Minor bản chọn được chấp nhận, chưa sửa; title003 dùng concept khác đã có; human outcome UNKNOWN|
+|System proposal và cost|READY_AS_PROPOSAL / AUDIT_PENDING|32–35 đã tích hợp Phase10; usage-summary giữ mẫu số snapshot, thiếu coordinator/failed usage; USDUNKNOWN; chưa triển khai|
 |Human/real-world validation plan|PASS plan scope|36/37 +2 templates,3 officialpages refreshed/hash matched; executionNOT_RUN|
 |Không bịa analytics/khán giả|PASS document scope|CTR/impressions/AVD/APV/retention/demographics/trafficUNKNOWN; raw responses không tồn tại|
 |Bảo toàn artifact lịch sử|PASS local handoff check|1435 protectedSHA unchanged; không stage raw transcript; receipt local-handoff-verification.json|
-|20 câu hỏi/finalreports|PROVISIONAL / INCOMPLETE COMMISSION|20 câu có trả lời;9 rewrite đã tích hợp, independent verdict/red-team còn thiếu|
+|20 câu hỏi/finalreports|SYNTHESIS_READY / RED_TEAM_PENDING|20 câu,9 bản,3 full verdict đã tích hợp; còn final audit|
 |Không implementation/push/publication|PASS tới checkpoint hiện tại|Chỉstudyfolder thay đổi; production baseline nguyên; không autoG5|
-|Owner review/roadmap approval|NOT READY FOR FINAL ACCEPTANCE|Còn review bắt buộc; không suy human acceptance từ lệnh tiếp tục|
+|Owner review/roadmap approval|PENDING_OWNER / FINAL_AUDIT_PENDING|Không suy human acceptance từ lệnh tiếp tục; chưa phê duyệt triển khai|
 
 ## Các blocker không thể giải bằng thêm prompt
 
@@ -38,4 +38,4 @@ Studio và participant thật chưa có; production không nằm trong commissio
 Không gọi toàn bộ acceptance PASS. Cần đủ artifact đã được ủy quyền trong phạm vi có thể làm, phép kiểm version/link/schema/tiền và review độc lập thực; mọi PARTIAL/NOT_RUN giữ rõ; owner nhận một quyết định có điều kiện cùng evidence và các lựa chọn phiên bản. Chỉ owner có thể nhận G5/roadmap và ủy quyền hành động vòng sau.
 
 
-Blocker thực thi hiện tại: các lượt critic không lưu được kết quả do gateway hoặc phiên bị ngắt. Xem [31](rewrites/31-independent-blind-review.md). Không có tiến trình Codex đang chạy tại bàn giao này. [Phần còn lại](resume-handoff.md) gồm ba critic toàn văn, hòa giải score/choice và red-team; không cần viết lại chín bản đã khóa.
+Blocker gateway của ba full reviews đã được khắc phục trong phạm vi lượt chạy này. Ba critic đã có exit0, khóa và kiểm. Final red-team là phần bắt buộc còn lại; không có Codex critic cũ đang chạy. Những gì ngoài scope như participant, Studio và production vẫn NOT_RUN.

@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE_TEXT_REVIEW_SCOPE",
+  "full_reviews": 3,
+  "rating_rows": 297,
+  "selected_candidates": {
+    "001": "B",
+    "002": "B",
+    "003": "C"
+  },
+  "mechanical_checks": "PASS; per-review coordinator verification",
+  "critical_status": "No material CF/HOLD reported within supplied text/simulation scope",
+  "minor_findings_all_versions_and_shared_package": 15,
+  "selected_script_minor_tradeoffs_accepted_unmodified": 6,
+  "packaging_action": "Use existing alternative concept for003; preserve frozen packet and raw records",
+  "final_red_team": "PENDING",
+  "human_outcomes": "UNKNOWN",
+  "human_acceptance": "PENDING"
+}
