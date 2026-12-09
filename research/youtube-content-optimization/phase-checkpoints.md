@@ -57,3 +57,12 @@
 - Findings/evidence:001 buyer/object entry,002 cash deadline,003 friendship/two kinds of vocational value; some proposed angles require actual premise change.
 - Limits: no rendered thumbnails, click/CTR or audience preference tests; concepts do not show production quality.
 - Handoff: prospective packaging-order trial, condition-hidden review; do not choose more sensational promise merely for predicted clicks.
+
+## Phase 07 — Root causes
+
+- Objective/inputs: reconcile baseline, market, trend, forensic and packaging instead of accepting initial hypotheses.
+- Method:8layers, bounded5Whys, causal diagram with hypothetical arrows, priority by evidence/reversibility/value of information.
+- Outputs:21–23.
+- Findings/evidence: version/coverage confusion is supported; demand/production/distribution unknown; economics and agency already present; minor framing/listening issues differ by script.
+- Limits: no causal attribution to agent/model or production, no outcome dataset for Pareto, no organization motive inferred.
+- Handoff: freeze experiments001–009 before stimuli/rating;010 after evidence selection. No production change.
