@@ -30,3 +30,12 @@
 - Findings/evidence: không có numeric Trend score v2; NE không là0. Related-query contamination làm mean index không thể xếp nhu cầu ba truyện.
 - Limits: không search volume, representative demand hay concept tests; surface settings theo quan sát lúc thu, CSV không tự chứng mọi bộ lọc.
 - Handoff: giữ topic, thử angle có điều kiện; không viết lại ở phase này.
+
+## Phase 04 — Forensic audit
+
+- Objective/inputs: full three v2, own briefs/packaging, frozen narrative/YouTube rubrics.
+- Method: fresh critic full reading before prior verdict; exact hashes and line locators; coordinator checked score arithmetic and narrow financial sums.
+- Outputs:13–16, six-row weakness register, critic receipt and coordinator verification.
+- Findings/evidence:4 observed local Minor issues,2 unconfirmed probes; no observed Major/Critical. Narrative75/90/90; YouTube58.75/67.50/61.25 with80 assessed and20NE.
+- Limits: these are one critic's interpretations, not causal improvement versus v1, listener evidence or full source/industry integrity. CSV LF normalization only is disclosed.
+- Handoff: test bounded changes and protect quiet scenes, agency, open endings and money distinctions.

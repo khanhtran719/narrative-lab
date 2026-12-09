@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "actor": "coordinator artifact check",
+  "score_arithmetic": [
+    {
+      "path": "script-audits/13-script-01-forensic-audit.md",
+      "recomputed_totals_and_coverage": [
+        [
+          75.0,
+          100
+        ],
+        [
+          58.75,
+          80
+        ]
+      ]
+    },
+    {
+      "path": "script-audits/14-script-02-forensic-audit.md",
+      "recomputed_totals_and_coverage": [
+        [
+          90.0,
+          100
+        ],
+        [
+          67.5,
+          80
+        ]
+      ]
+    },
+    {
+      "path": "script-audits/15-script-03-forensic-audit.md",
+      "recomputed_totals_and_coverage": [
+        [
+          90.0,
+          100
+        ],
+        [
+          61.25,
+          80
+        ]
+      ]
+    }
+  ],
+  "financial_arithmetic_scoped": {
+    "001_incremental_receipt_VND": 100000,
+    "001_parts_offer_VND": 130000,
+    "002_friday_cash_million_VND": 2,
+    "002_closing_cash_million_VND": 232,
+    "003_partial_baskets_million_VND": [
+      5.7,
+      5.4
+    ]
+  },
+  "interpretation_limits": "003 baskets differ; do not compare savings.002 112 is project difference before tax/owner work,120 is capital,2 is earlier cash. No full factual integrity approval.",
+  "normalization": "CSV line endings normalized CRLF to LF for repository; original reviewer output hash may bind CRLF. Findings/values unchanged; input script hashes unchanged."
+}

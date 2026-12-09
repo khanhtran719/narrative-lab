@@ -1,0 +1,348 @@
+{
+  "receipt_version": "forensic-reading-1",
+  "review_id": "DT-FR-20261209-INDEPENDENT-01",
+  "status": "COMPLETE_TEXT_AUDIT_HANDOVER",
+  "review_date": "2026-12-09",
+  "started_at_utc": "2026-12-09T08:15:13Z",
+  "budget_minutes": 20,
+  "reviewer": {
+    "role": "fresh independent narrative development / economic storytelling / listening critic",
+    "execution": "Current assistant session; direct work; no subagents; generic specialized role, not installed agent",
+    "author_identity": "Prior coordinator, as supplied by commissioning user; this reviewer did not author inputs",
+    "independence_basis": "Fresh assigned reviewer context; no authoring in this session; no previous review/score/notes opened",
+    "independence_limits": "No external actor authentication, human listener, or model attestation; same project instructions and visible briefs/packaging; not double-blind",
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "high",
+    "actual_serving_model": "UNKNOWN",
+    "actual_reasoning_effort": "UNKNOWN",
+    "attestation": null
+  },
+  "inputs": [
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "line_count": 30,
+      "read_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "line_count": 42,
+      "read_ranges": [
+        [
+          1,
+          42
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "line_count": 185,
+      "read_ranges": [
+        [
+          1,
+          85
+        ],
+        [
+          86,
+          185
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-plan.md",
+      "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "line_count": 26,
+      "read_ranges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-001/final-script-v2.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+      "line_count": 101,
+      "read_ranges": [
+        [
+          1,
+          39
+        ],
+        [
+          40,
+          101
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-001/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "line_count": 11,
+      "read_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-001/packaging-v2.md",
+      "sha256": "100860cc911fb8acaebc075992f20fcec8d788e41502e73e84f763f237ffcd68",
+      "line_count": 21,
+      "read_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-002/final-script-v2.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+      "line_count": 116,
+      "read_ranges": [
+        [
+          1,
+          46
+        ],
+        [
+          47,
+          116
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-002/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "line_count": 9,
+      "read_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-002/packaging-v2.md",
+      "sha256": "1840546188d6d9b1ecf4cb2b6aba8cc37f80adb9abe5718746f763e2d667b85e",
+      "line_count": 21,
+      "read_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-003/final-script-v2.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+      "line_count": 145,
+      "read_ranges": [
+        [
+          1,
+          49
+        ],
+        [
+          50,
+          100
+        ],
+        [
+          101,
+          145
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-003/brief.md",
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "line_count": 9,
+      "read_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "full_read": true
+    },
+    {
+      "path": "projects/YT-EXP-003/packaging-v2.md",
+      "sha256": "6cfa9695e3a01aa4ddccf1d586a05314ef9709d9691822073c17e53f6ece62bb",
+      "line_count": 21,
+      "read_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "full_read": true
+    }
+  ],
+  "reading_method": "Bounded numbered ranges actually returned and read, including endings; hashes bind bytes, never substitute for reading.",
+  "tool_output_limit_disclosure": "Initial combined metadata+standards tool output carried truncation warning. Narrative rubric was subsequently reread in untruncated 1–85 and 86–185 chunks; skill, editorial standard and round-01 plan reread separately in a bounded call. Script/brief/packaging reads were untruncated. No full-read claim rests on the truncated initial call.",
+  "context_not_opened": [
+    "previous scores",
+    "previous reviews",
+    "revision notes",
+    "research/youtube-content-optimization/baseline/01-baseline-assessment.md",
+    "baseline script copies",
+    "other flagship scripts",
+    "financial-simulation files",
+    "research source packets",
+    "web",
+    "phase04/05 commission documents"
+  ],
+  "supplementary_source_reads_after_first_read": [],
+  "audience_evidence": "NONE; all retention/CTR/listener consequences unmeasured hypotheses",
+  "scoring": {
+    "narrative": "Frozen 0/25/50/75/100 anchors; interpretation, not S3 gate",
+    "youtube": "Frozen anchors; demand NE/15 and competition NE/5; denominator 80; no rescaling",
+    "integrity": "NOT_RUN beyond internal textual continuity and stated arithmetic",
+    "results": {
+      "YT-EXP-001": {
+        "narrative_total": 75.0,
+        "narrative_denominator": 100,
+        "youtube_text_total": 58.75,
+        "youtube_evaluated_weight": 80,
+        "youtube_NE_weight": 20
+      },
+      "YT-EXP-002": {
+        "narrative_total": 90.0,
+        "narrative_denominator": 100,
+        "youtube_text_total": 67.5,
+        "youtube_evaluated_weight": 80,
+        "youtube_NE_weight": 20
+      },
+      "YT-EXP-003": {
+        "narrative_total": 90.0,
+        "narrative_denominator": 100,
+        "youtube_text_total": 61.25,
+        "youtube_evaluated_weight": 80,
+        "youtube_NE_weight": 20
+      }
+    }
+  },
+  "estimator": {
+    "unit": "Python str.split whitespace units; not Vietnamese lexical words",
+    "included": "nonempty story body lines",
+    "excluded": "Markdown headings and italic L3 disclosure; disclosure counted separately",
+    "rate_units_per_minute": 175,
+    "pause_addition": [
+      0.1,
+      0.25
+    ],
+    "measured": false,
+    "counts": {
+      "YT-EXP-001": {
+        "body_units": 1946,
+        "disclosure_units": 33
+      },
+      "YT-EXP-002": {
+        "body_units": 2912,
+        "disclosure_units": 29
+      },
+      "YT-EXP-003": {
+        "body_units": 3977,
+        "disclosure_units": 32
+      }
+    }
+  },
+  "findings": {
+    "total": 6,
+    "confirmed_text_scope": 4,
+    "hypothesis_probes": 2,
+    "critical": 0,
+    "major": 0,
+    "minor": 6,
+    "material_holds": 0,
+    "confirmed_minor": 4,
+    "unconfirmed_minor_probes": 2
+  },
+  "verification": {
+    "status": "PASS_SCOPED_ARTIFACT_CHECKS_ONLY",
+    "checks": {
+      "all_13_input_hashes_match_read_snapshots": "PASS",
+      "declared_bounded_ranges_cover_every_input_line": "PASS — coverage check supports range accounting, not a substitute for actual reading",
+      "six_unique_finding_rows_and_confirmed_counts": "PASS — four observed text-scope findings; two unconfirmed listening probes",
+      "register_sha_and_both_locator_range_endpoints": "PASS",
+      "output_relative_markdown_links": "PASS",
+      "narrative_ten_rows_and_weighted_totals": "PASS",
+      "youtube_seven_scored_rows_and_80_weight_denominator": "PASS",
+      "body_and_disclosure_whitespace_recounts": "PASS",
+      "stated_internal_arithmetic": "PASS"
+    },
+    "verification_identity": "Self-check by this independent critic of its own audit artifacts; not another independent reviewer",
+    "human_listening": "NOT_RUN",
+    "market_research": "NOT_RUN",
+    "full_integrity": "NOT_RUN",
+    "production_admission": "NOT_ASSESSED",
+    "human_acceptance": "NOT_ASSESSED"
+  },
+  "writes_allowed": [
+    "script-audits/13-script-01-forensic-audit.md",
+    "script-audits/14-script-02-forensic-audit.md",
+    "script-audits/15-script-03-forensic-audit.md",
+    "script-audits/16-cross-script-weakness-analysis.md",
+    "datasets/script-weakness-register.csv",
+    "council/forensic-reading-receipt.json"
+  ],
+  "commits": false,
+  "delegation": false,
+  "completed_at_utc": "2026-12-09T08:32:12Z",
+  "completion_time_note": "Clock tool UTC observation during final receipt validation; within 20-minute budget, not a runtime/model attestation.",
+  "outputs": [
+    {
+      "path": "research/youtube-content-optimization/script-audits/13-script-01-forensic-audit.md",
+      "sha256": "d2cd4e72cc2d4e9c3b38e01eb413f83e442e64243f7d0f72d404ea1095867ef1",
+      "line_count": 116
+    },
+    {
+      "path": "research/youtube-content-optimization/script-audits/14-script-02-forensic-audit.md",
+      "sha256": "4e94961cb41576769546bb9919920391b0ea505081c4d54a6d8aff8c7f09fd74",
+      "line_count": 122
+    },
+    {
+      "path": "research/youtube-content-optimization/script-audits/15-script-03-forensic-audit.md",
+      "sha256": "2b4028a3ec8da029e7c4cf915956b4a23f19c996d1ef342431d5bda54c5db8cb",
+      "line_count": 122
+    },
+    {
+      "path": "research/youtube-content-optimization/script-audits/16-cross-script-weakness-analysis.md",
+      "sha256": "49cca537133acba92514ad56f11f0e57d0e265774925dba6183184f5ae975b55",
+      "line_count": 93
+    },
+    {
+      "path": "research/youtube-content-optimization/datasets/script-weakness-register.csv",
+      "sha256": "30572c3361ec1ba5056f1b08b9f3e104ca325fbce1696625a2c339eaccc08095",
+      "line_count": 7
+    }
+  ],
+  "workspace_observation": "Final git status also showed other untracked market/source datasets and documents appearing concurrently. This reviewer did not open, author, modify or remove them. Only the six owned output paths were written by this execution; working-tree cleanliness for other work is not claimed.",
+  "execution_scope": {
+    "scripts_edited": false,
+    "briefs_or_packaging_edited": false,
+    "runtime_or_config_changes": false,
+    "commits_or_push": false,
+    "new_agent_or_skill_installed": false,
+    "web_facts_used": false,
+    "prior_scores_or_reviews_used": false,
+    "next_work_owner": "Parent coordinator for source research, experiments and writing; no such work executed here."
+  }
+}

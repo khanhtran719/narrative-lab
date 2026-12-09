@@ -16,7 +16,7 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |01 ecosystem/audience|COMPLETE-in-scope / PARTIAL empirical coverage|02–04; 9 sources; audience segments are hypotheses; researcher checkpoint recovered after relay failure|
 |02 market|COMPLETE transcript/metadata scope; PARTIAL audiovisual and matching|209 videos/67 channels;55 watchpages;30 full exports;12 transcript timelines; no measured audience effects|
 |03 trend/angles|COMPLETE desk scope; PARTIAL demand evidence|8 dimensions;262 Trends weeks;15 angles; no demand ranking|
-|04 forensic|PENDING|Toàn v2 với locators|
+|04 forensic|COMPLETE text scope; integrity/listening PARTIAL|4 observed Minor points +2 probes; old rubrics unchanged; v2 scores separate|
 |05 attention|PENDING|Segment hypotheses|
 |06 packaging|PENDING|Promise alignment|
 |07 root causes|PENDING|Causal hypotheses, ưu tiên|
