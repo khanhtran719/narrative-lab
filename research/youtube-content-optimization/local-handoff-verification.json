@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-12-09T15:52:03.702989+00:00",
+  "status": "LOCAL_CHECKS_COMPLETE_COMMISSION_INCOMPLETE",
+  "protected_baseline_files": 1435,
+  "protected_mismatches": [],
+  "numbered_reports": 38,
+  "numbered_report_sequence_00_37_complete": true,
+  "full_script_versions": 9,
+  "A_exact_all": true,
+  "local_markdown_missing_targets": [],
+  "json_files_parsed": 68,
+  "json_errors": [],
+  "csv_files_parsed": 24,
+  "csv_row_width_errors": [],
+  "economic_chronology_scope": "rewrites/economic-chronology-self-check.json; coordinator self-review",
+  "independent_full_reviews_completed": 0,
+  "independent_red_team": "NOT_RUN",
+  "real_viewer_or_studio_validation": "NOT_RUN",
+  "limitations": [
+    "Markdown checks file targets only, not anchor resolution or live external URLs.",
+    "CSV check parses and verifies row width, not every field semantic.",
+    "Hashes establish preserved bytes, not truth or cognition.",
+    "No fabricated full-review scores; commission still incomplete."
+  ],
+  "csv_format_notes": [
+    {
+      "path": "datasets/google-trends-five-terms-2026-12-09.csv",
+      "format": "Google Trends export: category metadata line1, blank line2, six-column header line3,262 data rows",
+      "data_rows": 262,
+      "data_width": 6,
+      "validation": "PASS structured export; not a uniform table beginning at line1"
+    }
+  ]
+}

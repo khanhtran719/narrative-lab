@@ -5,3 +5,20 @@ Study YTCO-2026-12, intake 09/12/2026 Asia/Ho_Chi_Minh. [Yêu cầu](sources/use
 Corpus là YT-EXP-001–003 v2 hiện hành; điểm v1 chỉ là lịch sử. Research → controlled textual experiments → rewrites → đề xuất → owner decision. Không triển khai production, xuất bản hoặc mở vòng sáng tác khác. Mọi artifact lịch sử được bảo toàn.
 
 Nhãn: VERIFIED FACT = kiểm một phát biểu hẹp với oracle nêu rõ; OBSERVED PATTERN = mô tả mẫu; SUPPORTED HYPOTHESIS = cơ chế có hỗ trợ, chưa xác nhận nhân quả; UNVERIFIED HYPOTHESIS = cần kiểm; EXPERIMENTAL RESULT = kết quả lượt chạy thật với phạm vi. Tương ứng SOURCE/INTERPRETATION/HYPOTHESIS/VERIFIED trong repo; hư cấu luôn thêm SIMULATION. Xác nhận nguồn nói X không chứng minh X đúng ngoài phạm vi nguồn.
+
+
+## Lối đọc hồ sơ
+
+Bắt đầu từ [tóm tắt cho owner](executive-summary.md), [khuyến nghị quyết định](final-recommendation.md) và [acceptance theo phạm vi](acceptance-report.md). [Báo cáo tổng hợp](final-research-report.md) trả lời 20 câu hỏi bắt buộc. Trạng thái còn dở được ghi ngay đầu từng báo cáo; chưa có human acceptance hoặc quyền triển khai.
+
+| Phần | Hồ sơ chính |
+|---|---|
+| Corpus và thị trường | [Baseline](baseline/01-baseline-assessment.md), [30 ca đọc sâu](market-research/07-deep-dive-case-studies.md), [trend](trend-research/09-trend-compatibility-research.md) |
+| Chẩn đoán và đối chứng | [Forensic tổng hợp](script-audits/16-cross-script-weakness-analysis.md), [thí nghiệm](experiments/25-experiment-synthesis.md), [validity rubric](scoring-framework/29-rubric-validation-report.md) |
+| Ba bộ viết lại | [So sánh và khuyến nghị](rewrites/30-rewrite-comparison-report.md), [review ẩn điều kiện](rewrites/31-independent-blind-review.md) |
+| Bản 001 | [A](rewrites/script-01/A-original.md) · [B](rewrites/script-01/B-targeted.md) · [C](rewrites/script-01/C-structural.md) · [Dossier](rewrites/script-01/Dossier.md) |
+| Bản 002 | [A](rewrites/script-02/A-original.md) · [B](rewrites/script-02/B-targeted.md) · [C](rewrites/script-02/C-structural.md) · [Dossier](rewrites/script-02/Dossier.md) |
+| Bản 003 | [A](rewrites/script-03/A-original.md) · [B](rewrites/script-03/B-targeted.md) · [C](rewrites/script-03/C-structural.md) · [Dossier](rewrites/script-03/Dossier.md) |
+| Đề xuất vòng sau | [Roadmap](system-improvement/35-implementation-roadmap.md), [thử người nghe](real-world-validation/36-real-world-validation-plan.md), [sau xuất bản](real-world-validation/37-youtube-analytics-feedback-loop.md) |
+
+[Index đầy đủ](report-index.csv) có **38 báo cáo đánh số 00–37**, không tính bản raw của báo cáo 26. [Checkpoints](phase-checkpoints.md) và [manifest](research-manifest.md) ghi phạm vi thực hiện, PARTIAL và NOT_RUN. Raw transcript bên thứ ba không được tái phân phối trong hồ sơ.

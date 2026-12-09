@@ -1,0 +1,39 @@
+number,title,path
+00,Phase 00 — Repository discovery,baseline/00-repository-discovery.md
+01,Baseline assessment,baseline/01-baseline-assessment.md
+02,02 — Cơ chế YouTube và giới hạn suy luận,audience-research/02-youtube-ecosystem-research.md
+03,03 — Hành vi nghe chuyện: bằng chứng và giả thuyết,audience-research/03-audience-behavior-research.md
+04,04 — Nhóm khán giả và Jobs To Be Done,audience-research/04-audience-segmentation.md
+05,05 — Bản đồ thị trường và độ phủ,market-research/05-market-landscape.md
+06,06 — So sánh hiệu suất công khai có giới hạn,market-research/06-normalized-performance-analysis.md
+07,07 — Ba mươi hồ sơ đọc sâu và mười hai timeline,market-research/07-deep-dive-case-studies.md
+08,08 — Nhóm có ít views hơn không đồng nghĩa nội dung kém,market-research/08-underperforming-content-analysis.md
+09,09 — Trend Compatibility phải tách thành tám câu hỏi,trend-research/09-trend-compatibility-research.md
+10,10 — Nhu cầu dài hạn: tách vấn đề lặp lại khỏi lượng cầu,trend-research/10-evergreen-demand-analysis.md
+11,"11 — Bản đồ cơ hội, không phải bảng xếp hạng nhu cầu",trend-research/11-topic-opportunity-map.md
+12,12 — So sánh 15 góc tiếp cận trước khi viết lại,trend-research/12-topic-angle-experiments.md
+13,Forensic audit · YT-EXP-001 · Kiện hàng có hai địa chỉ,script-audits/13-script-01-forensic-audit.md
+14,Forensic audit · YT-EXP-002 · Hẹn trả vào thứ Sáu,script-audits/14-script-02-forensic-audit.md
+15,Forensic audit · YT-EXP-003 · Chừa chỗ cho một cái tên,script-audits/15-script-03-forensic-audit.md
+16,Đời Thừa · Đối chiếu forensic ba kịch bản v2,script-audits/16-cross-script-weakness-analysis.md
+17,17 — Attention risk là giả thuyết kiểm được,retention-analysis/17-retention-risk-research.md
+18,18 — Bản đồ ba bản v2,retention-analysis/18-retention-risk-mapping.md
+19,19 — Topic → premise → title → thumbnail → opening → narrative → payoff,packaging-analysis/19-packaging-compatibility-audit.md
+20,20 — 24 tiêu đề và 15 thumbnail concepts bằng văn bản,packaging-analysis/20-title-thumbnail-experiments.md
+21,21 — Nguyên nhân gốc: điều đã thấy và điều chưa biết,root-cause-analysis/21-root-cause-analysis.md
+22,22 — Causal mapping và các giải thích cạnh tranh,root-cause-analysis/22-causal-mapping.md
+23,23 — Ma trận ưu tiên trước thử nghiệm,root-cause-analysis/23-improvement-priority-matrix.md
+24,24 — Thiết kế khóa trước tạo stimulus và chấm,experiments/24-experiment-design.md
+25,"25 — Tổng hợp thử nghiệm: phần nhỏ có cơ sở, phần lớn còn mở",experiments/25-experiment-synthesis.md
+26,26 — Kiểm toán độc lập hệ thống chấm điểm hiện có,scoring-framework/26-existing-scoring-system-audit.md
+27,27 — Khung đánh giá ứng viên cho review thị trường,scoring-framework/27-candidate-scoring-framework.md
+28,"28 — Calibration: điểm nào nhất quán, điểm nào còn phụ thuộc cách đọc",scoring-framework/28-scoring-calibration-report.md
+29,"29 — Kiểm định rubric: đủ dùng để hỏi, chưa đủ để dự báo",scoring-framework/29-rubric-validation-report.md
+30,30 — So sánh ba bộ kịch bản toàn văn,rewrites/30-rewrite-comparison-report.md
+31,31 — Review toàn văn ẩn điều kiện,rewrites/31-independent-blind-review.md
+32,"32 — Khoảng trống của agents, skills và trách nhiệm",system-improvement/32-agents-skills-gap-analysis.md
+33,"33 — Quy trình đề xuất: evidence đúng loại, ít bước chuyển giao",system-improvement/33-workflow-redesign-proposal.md
+34,34 — Danh mục thay đổi để owner duyệt,system-improvement/34-proposed-system-changes.md
+35,35 — Roadmap để owner quyết định,system-improvement/35-implementation-roadmap.md
+36,36 — Kế hoạch kiểm chứng với người xem,real-world-validation/36-real-world-validation-plan.md
+37,37 — Vòng phản hồi sau xuất bản,real-world-validation/37-youtube-analytics-feedback-loop.md
