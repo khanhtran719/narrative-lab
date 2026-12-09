@@ -1,0 +1,14 @@
+{
+  "head": "6b1ae42e2ec33e413cd1f2972d24a191119ea3f7",
+  "tree": "d971ea4aa6938aac489f2b5a930d03253887544f",
+  "tracked_paths": 1333,
+  "tree_listing_sha256": "0d63ec734913fd466b4682cb78814575546b363ed4b8e9325aa9749deaab5d74",
+  "initial_porcelain": "",
+  "commission_sha256": "77e6f2746d63dd06d6db8af1f42e3bc96694b6d78094af974f27217b5b72a32d",
+  "protected": "All baseline tracked paths",
+  "experiment_ids": [
+    "YT-EXP-001",
+    "YT-EXP-002",
+    "YT-EXP-003"
+  ]
+}
