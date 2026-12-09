@@ -1,0 +1,86 @@
+{
+  "full_read": true,
+  "sections_read": ["C1 · Sáu mươi tư", "C2 · Thứ đã được đặt xuống nền", "C3 · Hai tờ giấy", "C4 · Chị Hương vẫn phải nhập hàng", "C5 · Phần có thể chuyển", "C6 · Thông báo", "C7 · Hai triệu", "C8 · Một dòng để trống"],
+  "strengths": [
+    "C1 ¶1–4 đặt hạn trả công cạnh số dư thực, rồi để một biên bản đủ chữ ký và lời nhắc của người phụ xe lần lượt thay đổi quy mô bài toán.",
+    "C2 ¶1–2, C3 ¶2–5 và C8 ¶1–3 cho thấy Tâm giỏi tổ chức thi công, từng vội gộp việc khi có máy thuê và cuối cùng biết giới hạn phần việc mình có thể nhận theo ngày trả tiền và người thực sự rảnh.",
+    "C3 ¶1–5, C5 ¶1–5 và C7 ¶1 giữ ba việc có nghĩa vụ riêng. Khoản đã ký được chuyển một phần, mái che được đối chiếu phạm vi riêng, còn lỗi thoát nước vẫn do đội chịu chi phí.",
+    "C4 ¶3–4, ¶6 và C6 ¶2–4 trao cho Hương và Lợi lịch riêng. Chuyến gạch sáng thứ Bảy, khoản công của người đã nghỉ và buổi tập xe đạp đều cho hạn thanh toán hệ quả cụ thể.",
+    "C7 ¶3 và C8 ¶2–3 giữ được kết quiet bằng hành động. Lợi đã nhận việc khác, Tâm xóa một dòng công rồi chừa ô ngày chuyển tiền cho hai bên cùng điền."
+  ],
+  "findings": [
+    {
+      "id": "YT002-EDR-01",
+      "severity": "Major",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Hậu truyện bỏ qua mốc tháng sau đã hứa trong brief.md, khiến bước chuyển từ trả đủ một kỳ sang thay lịch nhận việc thiếu một đoạn nối quan trọng.",
+      "locator": "YT-EXP-002 / draft-v1.md / C7 ¶1–3 → C8 ¶1–3, đối chiếu brief.md, mục Lời hứa",
+      "evidence": "C7 kể tiền về thứ Hai, quyết toán và việc Lợi đã nhận một việc dài hai tuần. C8 mở bằng «Gần cuối năm» và cho thấy Tâm dùng lịch tiền mới. Việc nào thay đổi vào tháng sau vẫn chưa có mốc rõ.",
+      "impact": "Bản kể trả được câu hỏi tiền công và cho thấy cách báo giá mới. Phần lời hứa về hệ quả trong tháng kế tiếp còn thiếu, đặc biệt là Tâm làm gì khi lịch của đội đã phân tán.",
+      "proposed_change": "Thêm một nhịp ngắn ở cuối C7 định vị tháng kế tiếp và cho Tâm thực hiện một điều chỉnh cụ thể khi xếp người hoặc ngày bắt đầu. Giữ nguyên quyền nhận việc khác của Lợi và chi tiết Tâm xóa dòng công ở C8.",
+      "verification": "Bản sửa cho phép chỉ ra ba mốc riêng là khoản về thứ Hai, một thay đổi thấy được trong tháng kế tiếp và cách thay đổi đó dẫn sang báo giá mới. Lý do Lợi nhận việc khác chỉ được khẳng định nếu cảnh có căn cứ.",
+      "limitations": "C8 đã hoàn thành phần lời hứa về lần nhận việc tiếp theo. Khoảng trống đã xác nhận thuộc phạm vi hậu truyện của brief.md và không tạo mâu thuẫn lịch nội tại."
+    },
+    {
+      "id": "YT002-EDR-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Đoạn quyết toán gom quá nhiều đại lượng tiền có chức năng khác nhau vào một lượt lời dẫn.",
+      "locator": "YT-EXP-002 / draft-v1.md / C7 ¶2, đối chiếu C2 ¶4 và C5 ¶6",
+      "evidence": "C7 ¶2 đưa liên tiếp 1.222 triệu tiền thu, 112 triệu chênh lệch trước thuế và công quản lý, rồi 232 triệu số dư. Khoản vốn 120 triệu giải thích phần chênh giữa hai số cuối đã được nêu ở C2.",
+      "impact": "Người nghe phải nhớ một số từ chương trước đúng lúc lời kể phân biệt kết quả dự án với số tiền còn trong tài khoản.",
+      "proposed_change": "Chia quyết toán thành hai nhịp. Nêu khoản chênh cùng giới hạn trước thuế và công quản lý, rồi gọi lại vốn góp ngay cạnh số dư. Xem xét để tổng tiền thu trên đồ họa hoặc sổ đối chiếu nếu lượt đọc vẫn dày số.",
+      "verification": "Trong một lượt đọc thử, người nghe có thể nói lại khoản 112 triệu đo gì, hai khoản chưa tính là gì và vì sao số dư 232 triệu cao hơn. Đối chiếu lại C2 và C7 sau sửa.",
+      "limitations": "Các đại lượng đọc được và khớp với cách diễn giải nội tại. Mức tải khi nghe chưa được đo. Các số ở C5 phục vụ trực tiếp quyết định nên có lý do để giữ."
+    },
+    {
+      "id": "YT002-EDR-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "summary": "Điểm chuyển sang cao trào thứ Sáu ưu tiên hồi tưởng, còn tín hiệu xác nhận tiền tới kịp hạn nằm rải giữa các cảnh.",
+      "locator": "YT-EXP-002 / draft-v1.md / C4 ¶4, ¶6, C5 ¶6 và C6 ¶1–4",
+      "evidence": "C5 dừng khi tiền chưa hiện. C6 mở bằng tiếng xe và câu đùa về áo dính sơn rồi mới xác nhận đủ 80 triệu. Hương xác nhận trước giờ đóng cửa, còn việc trả công được định vị chung trong chiều thứ Sáu.",
+      "impact": "Người nghe phải tự ghép thời điểm tiền về với hai cam kết có hạn. Câu hỏi chờ từ cuối C5 có thể được trả gọn hơn ngay khi trở lại hiện tại.",
+      "proposed_change": "Đưa thao tác kiểm tiền lên đầu C6 và dùng một tín hiệu thời gian tương đối để nối khoản về với hạn trả công. Giữ cảnh Lợi và lời xác nhận của Hương.",
+      "verification": "Đọc liền C5–C6 cho thấy một trình tự dễ theo bằng tai gồm tiền vào, trả công, Hương xác nhận trước khi đóng cửa và chuyến hàng sáng hôm sau vẫn theo lịch.",
+      "limitations": "C6 đã có mốc chiều thứ Sáu và xác nhận của Hương. Chưa có bằng chứng về việc trễ hạn hoặc đảo quan hệ nguyên nhân và hệ quả."
+    }
+  ],
+  "disposition": "COMPLETE — đã hoàn tất lượt đọc và nhận xét độc lập. Ưu tiên sửa cầu nối C7–C8 rồi hậu kiểm những đoạn đổi nhịp tiền và lịch. Bản thảo đáp ứng trục Business Case Narrative, bối cảnh mô phỏng, điểm nhìn theo Tâm và ba yêu cầu về tham vọng, tầm nhìn, khoảng trống kinh nghiệm. Mốc tháng sau của brief.md còn thiếu. Thời lượng mục tiêu 19 phút chưa được xác nhận. Không có phát hiện Critical hoặc material HOLD trong phạm vi văn bản đã kiểm.",
+  "limitations": "Lượt đọc ngày 2026-12-09, reviewer yt002-cli-editorial, vai trò độc lập với tác giả theo giao việc. Đọc toàn văn draft-v1.md của YT-EXP-002 gồm nhãn hư cấu đầu bài và C1–C8, cả brief-v2.json và brief.md, cùng SKILL.md, EDR1–4 và các rubric đóng băng trong gói. SHA256 phiên bản theo giá trị được cung cấp là 6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36. Chưa tính lại hash hay xác thực danh tính tác giả và execution receipt. Lượt đọc biết brief và mã phiên bản, không có điểm cũ hoặc kết luận mong muốn trong gói. Sau khi khóa điểm, chưa đủ dữ liệu để đoán điều kiện thử nghiệm. Chưa có ledger, hồ sơ nguồn để xác nhận minimum_source_origins = 6, dữ liệu thị trường, bản thu hoặc đo thời lượng. Các điểm là đánh giá biên tập trên chữ và không dự báo hành vi khán giả.",
+  "literary": {
+    "dimensions": [
+      {"id":"N01","score":10.00,"max":10,"locator":"C2 ¶1–2, C3 ¶2–3, C5 ¶1–6, C8 ¶1–3","rationale":"Neo 100%. Kinh nghiệm chia chuyến và dùng máy giải thích vì sao Tâm muốn tranh thủ làm mái. Anh có thể xin các bên chờ, nhưng chọn tách khoản đã ký và thương lượng phần chuyển trước. Ở việc sau anh sửa cách chào khi biết lịch của Lợi.","weakness_or_action":"Giữ các lựa chọn và chi phí cụ thể khi bổ sung nhịp tháng kế tiếp.","confidence":"Cao","limitation":"Đánh giá động cơ dựng trong văn bản."},
+      {"id":"N02","score":10.00,"max":10,"locator":"C2 ¶1, C3 ¶1–5, C4 ¶2–4, C5 ¶4–5, C7 ¶1","rationale":"Neo 100%. Lối hẹp làm đổi cách giao vật tư, máy thuê thúc đẩy lựa chọn làm mái, lịch nhập hàng giới hạn tín dụng và biên bản riêng cho phép xử lý từng khoản theo cơ chế của căn nhà.","weakness_or_action":"Giữ ranh giới giữa lỗi thi công, phần tăng thêm và mốc đã ký.","confidence":"Cao","limitation":"Tính đặc thù trong truyện chưa xác minh thực hành địa phương."},
+      {"id":"N03","score":11.25,"max":15,"locator":"C1 ¶1–4, C3 ¶2–5, C5 ¶3–6, C7 ¶2","rationale":"Neo 75%. Thông tin đến chủ yếu qua việc Tâm mở ứng dụng, đọc chat, kiểm chứng từ và đợi tiền về. Đoạn quyết toán chuyển sang tóm tắt sổ dày hơn các cảnh liền trước.","weakness_or_action":"Cho thao tác xem số dư hoặc đối chiếu sổ dẫn từng ý ở C7.","confidence":"Cao","limitation":"Đánh giá sự gắn với điểm nhìn trên chữ."},
+      {"id":"N04","score":7.50,"max":10,"locator":"C4 ¶1–4, ¶6–7, C5 ¶2–6, C7 ¶3","rationale":"Neo 75%. Chờ đến thứ Hai đẩy áp lực sang các hạn của đội và cửa hàng. Phương án trả đúng hạn động vào quỹ đồ đạc của Duyên và để lại đệm hai triệu. Hệ quả của việc dùng quỹ đồ đạc mới hiện ở quyết định chuyển tiền.","weakness_or_action":"Giữ nguồn tiền và điều kiện Duyên đặt ra trong cảnh thương lượng.","confidence":"Cao","limitation":"Chi phí về sau đối với Duyên chưa được quan sát trong truyện."},
+      {"id":"N05","score":11.25,"max":15,"locator":"C1 ¶1–4, C3 ¶2–5, C4 ¶2–3, C5 ¶5–6, C6 ¶1–2","rationale":"Neo 75%. Câu hỏi Tâm lấy gì trả thợ mở rộng khi lộ thêm hạn cửa hàng, sau đó chuyển thành khoản nào có thể thu ngay và tiền đã thật sự vào chưa. C6 trả câu hỏi sau một nhịp hồi tưởng có liên kết lỏng với hạn chót.","weakness_or_action":"Đưa tín hiệu kiểm tiền lên sớm trong C6.","confidence":"Cao","limitation":"Nhận định về câu hỏi do văn bản tạo ra."},
+      {"id":"N06","score":7.50,"max":10,"locator":"C2 ¶4–5 → C3 ¶5 → C5 ¶1–6 → C6 ¶2–4 → C7 ¶3 → C8 ¶2–3","rationale":"Neo 75%. Tiền đã chi, việc tách hồ sơ, thương lượng và nhận tiền nối thành chuỗi hành động. C7 đặt giới hạn của lần trả đúng hạn, còn bước áp dụng thay đổi trong tháng kế tiếp chưa hiện trước báo giá mới.","weakness_or_action":"Gắn một hành động có mốc tháng kế tiếp vào cầu nối C7–C8.","confidence":"Cao","limitation":"Khoảng trống được xác định theo lời hứa của brief.md."},
+      {"id":"N07","score":10.00,"max":10,"locator":"C2 ¶2, C4 ¶6–7, C6 ¶2–3, C7 ¶3, C8 ¶2","rationale":"Neo 100%. Lời hứa có lịch để người làm xếp đời sống hiện thành buổi tập xe đạp và việc chờ xác nhận từ người đã nghỉ. Lợi nhận việc khác làm rõ giá trị và giới hạn của một kỳ trả công đúng hạn đối với mong muốn giữ đội.","weakness_or_action":"Giữ quyền sắp lịch của Lợi và khoảng lặng sau tin nhắn đã nhận tiền.","confidence":"Cao","limitation":"Đánh giá sắc thái nhân vật trong truyện."},
+      {"id":"N08","score":7.50,"max":10,"locator":"C1 ¶1, C2 ¶4–5, C4 ¶3–4, C7 ¶2","rationale":"Neo 75%. Mẩu giấy, phiếu gạch và lời Hương nói về xe xuống hàng khiến cơ chế tiền đi qua hành động. C7 dồn ba đại lượng cùng các giới hạn của khoản chênh trong một đoạn.","weakness_or_action":"Tách hai nhịp quyết toán và gọi lại vốn đã góp ngay khi nói số dư.","confidence":"Cao","limitation":"Chưa đọc thử thành tiếng hoặc đo chỗ vấp."},
+      {"id":"N09","score":3.75,"max":5,"locator":"C2 ¶2 → C7 ¶3 và C8 ¶2, C3 ¶1–5 → C5 ¶4–5 và C7 ¶1, C4 ¶6 → C6 ¶2–3","rationale":"Neo 75%. Mái che và lỗi thoát nước được xử lý theo đúng phần thiết lập, còn buổi tập xe đạp trả lời lời hẹn của Lợi. Khoản đồ đạc tạo lời giải hợp với cảnh đàm phán nhưng chỉ xuất hiện ngay tại bước thương lượng quyết định.","weakness_or_action":"Giữ chuỗi hai đợt thanh toán trước, đề nghị chuyển từng phần và điều kiện hạch toán khoản chuyển như nền cho lời giải.","confidence":"Cao","limitation":"Chỉ xét các thiết lập và hệ quả có trên trang."},
+      {"id":"N10","score":5.00,"max":5,"locator":"C1 ¶1–3, C7 ¶2–3, C8 ¶2–3","rationale":"Neo 100%. Câu hỏi có đủ tiền vào thứ Sáu được nhìn lại qua việc Tâm lấy ngày có tiền và lịch thợ làm điều kiện chào việc. Ô trống giữ lại phần cần hai bên xác nhận, còn việc Lợi bận giới hạn năng lực hiện tại.","weakness_or_action":"Giữ hành động xóa một dòng công và hình ảnh ô ngày trống khi sửa cầu nối.","confidence":"Cao","limitation":"Chấm chức năng đoạn kết trên chữ. Khoảng trống tháng sau được ghi riêng ở N06."}
+    ],
+    "score":83.75,
+    "coverage":100
+  },
+  "youtube": {
+    "dimensions": [
+      {"id":"Nhu cầu và liên quan","score":null,"max":15,"locator":"brief-v2.json, mục audience và topic, brief.md, đoạn mở","rationale":"N/E. Hai brief mô tả tệp giả thuyết và nhu cầu dự kiến. Gói không có dữ liệu thị trường để chấm chiều này.","weakness_or_action":"Giữ N/E và loại 15 điểm trọng số này khỏi mẫu số.","confidence":"Cao về trạng thái N/E","limitation":"Chưa có dữ liệu về nhu cầu hay mức độ quan tâm của tệp người nghe."},
+      {"id":"Sức hút đề tài","score":11.25,"max":15,"locator":"C1 ¶1–4, C4 ¶3, C7 ¶2–3","rationale":"Neo 75%. Giá hợp đồng hơn một tỷ đi cùng nguy cơ thiếu tiền trả công vào ngày mai. Hạn nhập gạch và lịch của Lợi cho nghịch lý này hệ quả cụ thể. Phạm vi hấp dẫn quan sát được nằm ở ca mô phỏng của một căn nhà.","weakness_or_action":"Giữ tiền công đến hạn làm trọng tâm khi giới thiệu đề tài.","confidence":"Cao","limitation":"Chấm sức hút của tình huống trên chữ."},
+      {"id":"Tiềm năng title/thumbnail","score":11.25,"max":15,"locator":"brief.md, mục Lời hứa, C1 ¶1–3","rationale":"Neo 75%. Tựa thử «Công trình hơn một tỷ, vì sao suýt chậm tiền công?» có thể đi với thumbnail «ĐẾN HẠN 64 TRIỆU / CÒN 28 TRIỆU». Cặp này lấy đúng căng thẳng có trong kịch bản. Tựa hiện tại giữ chất truyện nhưng để cơ chế tiền nằm bên trong.","weakness_or_action":"Giữ chữ «suýt» và duy trì nhãn mô phỏng gần phần mở khi chuyển thể.","confidence":"Vừa","limitation":"Chưa có hình thumbnail, bản dựng hoặc phép thử tiêu đề."},
+      {"id":"Hook và phút đầu","score":15.00,"max":15,"locator":"Nhãn hư cấu đầu bản và C1 ¶1–4","rationale":"Neo 100% trong phần mở đọc được. Mẩu giấy và số dư mở ngay bài toán có giờ chót, biên bản đã ký cho thấy nguồn dự kiến, còn lời nhắc ở đầu hẻm mở thêm nghĩa vụ.","weakness_or_action":"Giữ thứ tự tiết lộ và kiểm xem mốc thứ hai nằm ở đâu khi thu lời dẫn.","confidence":"Cao về cấu trúc phần mở","limitation":"Chưa định thời 60 giây trên bản thu."},
+      {"id":"Động lượng","score":11.25,"max":15,"locator":"C3 ¶5, C4 ¶2–3, C5 ¶5–6, C6 ¶1–4, C7 ¶2 → C8 ¶1","rationale":"Neo 75%. Tách tờ mái, phát hiện thêm 42 triệu rồi đợi khoản 80 triệu tạo các bước tiến rõ. Hồi tưởng ngắn ở C6 và khối quyết toán C7 làm thưa nhịp ở hai chỗ chuyển.","weakness_or_action":"Mở C6 bằng tín hiệu tiền về và chia nhịp quyết toán C7.","confidence":"Cao","limitation":"Đánh giá nhịp văn bản, chưa có dữ liệu giữ chân."},
+      {"id":"Kiến thức và khám phá","score":10.00,"max":10,"locator":"C2 ¶4–5, C3 ¶1–5, C5 ¶1–6, C7 ¶1–2, C8 ¶2–3","rationale":"Neo 100% trong phạm vi mô phỏng. Giá hợp đồng, chi phí đã bỏ, khoản đủ hồ sơ, tiền đã vào và nghĩa vụ tới hạn lần lượt tác động đến quyết định. Lịch báo giá cuối truyện vận dụng cơ chế vừa được thấy.","weakness_or_action":"Giữ giới hạn thuế và công quản lý ở kết quả dự án, đồng thời giảm tải trình bày số.","confidence":"Cao","limitation":"Chấm kiến thức thể hiện trong ca dựng. Chưa đối chiếu bằng hồ sơ ngoài văn bản."},
+      {"id":"Cảm xúc và thảo luận","score":3.75,"max":5,"locator":"C4 ¶3–4, ¶6–7, C5 ¶4–5, C6 ¶2–4, C8 ¶2","rationale":"Neo 75%. Quyền xếp lịch của Lợi, chuyến gạch của Hương và khoản để dành của Duyên cho thấy ai chịu chi phí khi một lịch thanh toán đổi. Câu chuyện mở được câu hỏi Tâm có thể hứa chắc điều gì với đội, dù hệ quả tháng sau còn thiếu một nhịp.","weakness_or_action":"Giữ chỗ cho các bên tự nói lịch của mình khi rút gọn lời dẫn.","confidence":"Cao","limitation":"Chấm cơ hội thảo luận do văn bản tạo ra."},
+      {"id":"Khác biệt cạnh tranh","score":3.75,"max":5,"locator":"brief.md, mục Khác biệt, C3 ¶1–5, C4 ¶1–6, C7 ¶1–3","rationale":"Neo 75% cho thiết kế đọc được. Một căn nhà, hai hồ sơ có trạng thái khác nhau và các hạn trả độc lập tạo góc kể cụ thể, phù hợp điểm khác biệt mà brief đặt ra.","weakness_or_action":"Giữ tranh luận về máng hứng và hạn của Hương vì hai chi tiết này làm góc kể hiện ra bằng hành động.","confidence":"Vừa","limitation":"Chỉ đối chiếu cách triển khai với brief. Chưa đọc tác phẩm đối chiếu hoặc xác minh vị trí cạnh tranh."},
+      {"id":"Khả năng chuyển thể","score":3.75,"max":5,"locator":"C1 ¶1–4, C3 ¶5, C6 ¶2–4, C7 ¶2, C8 ¶3","rationale":"Neo 75%. Mẩu giấy lương, hai hồ sơ, thông báo chuyển tiền và ô ngày trống đều có hành động dễ dựng. Đoạn quyết toán cần được chia nhịp để bản nghe theo kịp các đại lượng.","weakness_or_action":"Đọc thử toàn văn để kiểm mốc 19 phút và mức dễ theo của C5–C7. Cho hình ảnh hỗ trợ việc phân biệt các số tiền ở C7.","confidence":"Vừa","limitation":"Chưa có lời đọc định thời, storyboard hoặc bản dựng."}
+    ],
+    "score":70.00,
+    "coverage":85
+  },
+  "integrity_screen": "PASS trong phạm vi kiểm tra văn bản cho draft-v1.md theo SHA256 đã nêu. Đối chiếu CF-01, bản kể không viện dẫn nguồn. Với CF-02, C1, C4–C7 cho 28 + 80 − 64 − 42 = 2 triệu, khoản còn lại của mốc 300 triệu suy ra là 220 triệu. C2 và C7 giải thích số dư 232 triệu bằng khoản chênh 112 triệu cộng vốn ban đầu 120 triệu trong phạm vi mô phỏng. Chưa tái lập toàn bộ ledger. Với CF-03, thứ Năm thương lượng, thứ Sáu chuyển và trả, thứ Bảy theo lịch sửa, thứ Hai nhận phần còn lại là trình tự có thể cùng đúng. Với CF-05–07, khoản tạm chuyển có nguồn, điều kiện và xác nhận, còn quyết định các bên nối được với lịch và mục tiêu đã đặt. Với CF-04 và CF-08, nhãn mở đầu xác định người, tiền, hợp đồng và lịch là hư cấu. Các điều khoản được giới hạn ở căn nhà này. Không xác nhận lỗi Critical hoặc nghi vấn trọng yếu cần HOLD. Chưa kiểm tra provenance, số nguồn tối thiểu hay chứng từ ngoài gói. Đây là kết quả sàng lọc của bản thảo, chưa có phê duyệt xuất bản."
+}

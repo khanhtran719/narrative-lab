@@ -1,0 +1,25 @@
+{
+  "source_origins": [
+    "Cục Thống kê",
+    "Báo Đấu thầu",
+    "Coteccons",
+    "COFICO",
+    "LACO",
+    "SBA"
+  ],
+  "coverage": [
+    {
+      "domain": "central mechanism",
+      "question": "Sáu mươi tư triệu đến hạn khi còn hai mươi tám",
+      "status": "COVERED",
+      "central": true,
+      "implication": "Causal structure and material outcomes bounded to researched mechanisms and fictional agreements",
+      "gap": "No market effect, representative rates or verified contracts in the real setting",
+      "locator": "B01–B06; hai mốc nhận riêng khoản đã ký và phần chưa thống nhất"
+    }
+  ],
+  "legal": {
+    "applicable": false,
+    "reason": "No applicable law asserted by script; fictional transaction terms scoped to story"
+  }
+}

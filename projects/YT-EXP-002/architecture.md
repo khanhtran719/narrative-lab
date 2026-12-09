@@ -1,0 +1,5 @@
+# Thiết kế · một hóa đơn đến hạn
+
+Giá hợp đồng 1.200 triệu, ứng và một đợt đã thu 600. 300 đã ký chưa nhận. 240 khi bàn giao, 60 giữ theo thỏa thuận. Vốn đầu riêng 120. Tiền đã ra 692 → còn 28. Hạn 64 công, 42 vật liệu. Nhánh nhân quả: tiền chủ nhà dự kiến chưa thể tất toán → Tâm không lôi phát sinh chưa ký vào mốc đã ký → 80 được chuyển trước từ tài khoản khác của chủ nhà, còn 220 đợi → công và vật liệu trả đủ → hoàn thành sửa và quyết toán. Gốc phát sinh cho giá cuối +22, chi phí của nó +16 trong tổng 1.110. Cuối kỳ thu hết 1.222, còn 232 gồm 120 vốn, chênh 112 trước thuế và công chủ chưa tính.
+
+Mở cạnh hai lịch hẹn, lùi về vài quyết định báo giá và lịch mua qua các vật chứng đang nằm trước mặt, rồi quay lại chiều thứ Sáu. Bàn giao không là cứu năng lực thanh khoản cho quá khứ; lần chào tiếp theo buộc phải sửa cách hứa. Tâm muốn giữ đội độc lập, nghề đủ để quản lý chất lượng, chưa đưa ngày xấu vào lịch tiền. Chủ nhà muốn giữ tiền cho điều chưa xong và xử lý phần đã rõ; thợ muốn chốt tiền và dạy con đi xe; nhà cung cấp chọn giới hạn tín dụng. G2 tự đánh giá theo brief; giữ một vấn đề và một công trình.

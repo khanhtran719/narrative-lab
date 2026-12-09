@@ -1,0 +1,114 @@
+{
+  "scale": "Literary Quality",
+  "score": 83.75,
+  "coverage": 100,
+  "recommendation_scope": "frozen draft only",
+  "draft": {
+    "version": 1,
+    "sha256": "6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36"
+  },
+  "raw_review_sha256": "d15a88053414da26b1dd62df36e82fa777cce2ecd3879fb3dd0d8bcd48f6c82b",
+  "execution_id": "01a25903-0f00-7c02-9f92-37658c4ef568",
+  "dimensions": [
+    {
+      "id": "N01",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C2 ¶1–2, C3 ¶2–3, C5 ¶1–6, C8 ¶1–3",
+      "rationale": "Neo 100%. Kinh nghiệm chia chuyến và dùng máy giải thích vì sao Tâm muốn tranh thủ làm mái. Anh có thể xin các bên chờ, nhưng chọn tách khoản đã ký và thương lượng phần chuyển trước. Ở việc sau anh sửa cách chào khi biết lịch của Lợi.",
+      "weakness_or_action": "Giữ các lựa chọn và chi phí cụ thể khi bổ sung nhịp tháng kế tiếp.",
+      "confidence": "Cao",
+      "limitation": "Đánh giá động cơ dựng trong văn bản."
+    },
+    {
+      "id": "N02",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C2 ¶1, C3 ¶1–5, C4 ¶2–4, C5 ¶4–5, C7 ¶1",
+      "rationale": "Neo 100%. Lối hẹp làm đổi cách giao vật tư, máy thuê thúc đẩy lựa chọn làm mái, lịch nhập hàng giới hạn tín dụng và biên bản riêng cho phép xử lý từng khoản theo cơ chế của căn nhà.",
+      "weakness_or_action": "Giữ ranh giới giữa lỗi thi công, phần tăng thêm và mốc đã ký.",
+      "confidence": "Cao",
+      "limitation": "Tính đặc thù trong truyện chưa xác minh thực hành địa phương."
+    },
+    {
+      "id": "N03",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C1 ¶1–4, C3 ¶2–5, C5 ¶3–6, C7 ¶2",
+      "rationale": "Neo 75%. Thông tin đến chủ yếu qua việc Tâm mở ứng dụng, đọc chat, kiểm chứng từ và đợi tiền về. Đoạn quyết toán chuyển sang tóm tắt sổ dày hơn các cảnh liền trước.",
+      "weakness_or_action": "Cho thao tác xem số dư hoặc đối chiếu sổ dẫn từng ý ở C7.",
+      "confidence": "Cao",
+      "limitation": "Đánh giá sự gắn với điểm nhìn trên chữ."
+    },
+    {
+      "id": "N04",
+      "score": 7.5,
+      "max": 10,
+      "locator": "C4 ¶1–4, ¶6–7, C5 ¶2–6, C7 ¶3",
+      "rationale": "Neo 75%. Chờ đến thứ Hai đẩy áp lực sang các hạn của đội và cửa hàng. Phương án trả đúng hạn động vào quỹ đồ đạc của Duyên và để lại đệm hai triệu. Hệ quả của việc dùng quỹ đồ đạc mới hiện ở quyết định chuyển tiền.",
+      "weakness_or_action": "Giữ nguồn tiền và điều kiện Duyên đặt ra trong cảnh thương lượng.",
+      "confidence": "Cao",
+      "limitation": "Chi phí về sau đối với Duyên chưa được quan sát trong truyện."
+    },
+    {
+      "id": "N05",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C1 ¶1–4, C3 ¶2–5, C4 ¶2–3, C5 ¶5–6, C6 ¶1–2",
+      "rationale": "Neo 75%. Câu hỏi Tâm lấy gì trả thợ mở rộng khi lộ thêm hạn cửa hàng, sau đó chuyển thành khoản nào có thể thu ngay và tiền đã thật sự vào chưa. C6 trả câu hỏi sau một nhịp hồi tưởng có liên kết lỏng với hạn chót.",
+      "weakness_or_action": "Đưa tín hiệu kiểm tiền lên sớm trong C6.",
+      "confidence": "Cao",
+      "limitation": "Nhận định về câu hỏi do văn bản tạo ra."
+    },
+    {
+      "id": "N06",
+      "score": 7.5,
+      "max": 10,
+      "locator": "C2 ¶4–5 → C3 ¶5 → C5 ¶1–6 → C6 ¶2–4 → C7 ¶3 → C8 ¶2–3",
+      "rationale": "Neo 75%. Tiền đã chi, việc tách hồ sơ, thương lượng và nhận tiền nối thành chuỗi hành động. C7 đặt giới hạn của lần trả đúng hạn, còn bước áp dụng thay đổi trong tháng kế tiếp chưa hiện trước báo giá mới.",
+      "weakness_or_action": "Gắn một hành động có mốc tháng kế tiếp vào cầu nối C7–C8.",
+      "confidence": "Cao",
+      "limitation": "Khoảng trống được xác định theo lời hứa của brief.md."
+    },
+    {
+      "id": "N07",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C2 ¶2, C4 ¶6–7, C6 ¶2–3, C7 ¶3, C8 ¶2",
+      "rationale": "Neo 100%. Lời hứa có lịch để người làm xếp đời sống hiện thành buổi tập xe đạp và việc chờ xác nhận từ người đã nghỉ. Lợi nhận việc khác làm rõ giá trị và giới hạn của một kỳ trả công đúng hạn đối với mong muốn giữ đội.",
+      "weakness_or_action": "Giữ quyền sắp lịch của Lợi và khoảng lặng sau tin nhắn đã nhận tiền.",
+      "confidence": "Cao",
+      "limitation": "Đánh giá sắc thái nhân vật trong truyện."
+    },
+    {
+      "id": "N08",
+      "score": 7.5,
+      "max": 10,
+      "locator": "C1 ¶1, C2 ¶4–5, C4 ¶3–4, C7 ¶2",
+      "rationale": "Neo 75%. Mẩu giấy, phiếu gạch và lời Hương nói về xe xuống hàng khiến cơ chế tiền đi qua hành động. C7 dồn ba đại lượng cùng các giới hạn của khoản chênh trong một đoạn.",
+      "weakness_or_action": "Tách hai nhịp quyết toán và gọi lại vốn đã góp ngay khi nói số dư.",
+      "confidence": "Cao",
+      "limitation": "Chưa đọc thử thành tiếng hoặc đo chỗ vấp."
+    },
+    {
+      "id": "N09",
+      "score": 3.75,
+      "max": 5,
+      "locator": "C2 ¶2 → C7 ¶3 và C8 ¶2, C3 ¶1–5 → C5 ¶4–5 và C7 ¶1, C4 ¶6 → C6 ¶2–3",
+      "rationale": "Neo 75%. Mái che và lỗi thoát nước được xử lý theo đúng phần thiết lập, còn buổi tập xe đạp trả lời lời hẹn của Lợi. Khoản đồ đạc tạo lời giải hợp với cảnh đàm phán nhưng chỉ xuất hiện ngay tại bước thương lượng quyết định.",
+      "weakness_or_action": "Giữ chuỗi hai đợt thanh toán trước, đề nghị chuyển từng phần và điều kiện hạch toán khoản chuyển như nền cho lời giải.",
+      "confidence": "Cao",
+      "limitation": "Chỉ xét các thiết lập và hệ quả có trên trang."
+    },
+    {
+      "id": "N10",
+      "score": 5.0,
+      "max": 5,
+      "locator": "C1 ¶1–3, C7 ¶2–3, C8 ¶2–3",
+      "rationale": "Neo 100%. Câu hỏi có đủ tiền vào thứ Sáu được nhìn lại qua việc Tâm lấy ngày có tiền và lịch thợ làm điều kiện chào việc. Ô trống giữ lại phần cần hai bên xác nhận, còn việc Lợi bận giới hạn năng lực hiện tại.",
+      "weakness_or_action": "Giữ hành động xóa một dòng công và hình ảnh ô ngày trống khi sửa cầu nối.",
+      "confidence": "Cao",
+      "limitation": "Chấm chức năng đoạn kết trên chữ. Khoảng trống tháng sau được ghi riêng ở N06."
+    }
+  ]
+}

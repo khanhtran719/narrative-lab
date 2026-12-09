@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "value": "Công trình có lãi, nhà thầu thiếu tiền trả thợ",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông của Đời Thừa, tệp giả thuyết",
+    "origin": "assumption"
+  },
+  "objective": {
+    "value": "Business Case Narrative, một công trình nhà riêng",
+    "origin": "assumption"
+  },
+  "duration_minutes": {
+    "value": 19,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Binh Duong (dia gioi 2024)",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "Ngôi ba giới hạn theo Tâm",
+    "origin": "assumption"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Sáu mươi tư triệu đến hạn khi còn hai mươi tám"
+  ],
+  "assumptions": [
+    "Cá nhân, giao dịch và công việc là mô phỏng trong bối cảnh đã chọn."
+  ],
+  "minimum_source_origins": 6
+}

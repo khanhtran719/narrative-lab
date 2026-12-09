@@ -1,0 +1,35 @@
+{
+  "task_id": "YT002-S3-01",
+  "revision": 16,
+  "state": "RUNNING",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "ddcfa68fb6a9d196b8713128656c4af684c08ba5391262ca9083e0865b74cbff"
+    },
+    "prose-brief": {
+      "version": 1,
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36"
+    },
+    "review-packet": {
+      "version": 1,
+      "sha256": "1b420b3da99284dcb232fc258537df5ada0c20723c90e77bd236641215dd3139"
+    }
+  },
+  "reserved_seconds": 450,
+  "packet_sha256": "1b420b3da99284dcb232fc258537df5ada0c20723c90e77bd236641215dd3139",
+  "full_sections": [
+    "projects/YT-EXP-002/brief-v2.json",
+    "projects/YT-EXP-002/brief.md",
+    "projects/YT-EXP-002/draft-v1.md",
+    "skills/narrative-editorial-review/SKILL.md",
+    "standards/editorial-standard-v1.0.md",
+    "benchmarks/narrative-quality-rubric.md",
+    "benchmarks/script-quality-rubric.md"
+  ]
+}

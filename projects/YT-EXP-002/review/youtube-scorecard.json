@@ -1,0 +1,104 @@
+{
+  "scale": "YouTube Content Potential",
+  "score": 70.0,
+  "coverage": 85,
+  "recommendation_scope": "frozen draft only",
+  "draft": {
+    "version": 1,
+    "sha256": "6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36"
+  },
+  "raw_review_sha256": "d15a88053414da26b1dd62df36e82fa777cce2ecd3879fb3dd0d8bcd48f6c82b",
+  "execution_id": "01a25903-0f00-7c02-9f92-37658c4ef568",
+  "dimensions": [
+    {
+      "id": "Nhu cầu và liên quan",
+      "score": null,
+      "max": 15,
+      "locator": "brief-v2.json, mục audience và topic, brief.md, đoạn mở",
+      "rationale": "N/E. Hai brief mô tả tệp giả thuyết và nhu cầu dự kiến. Gói không có dữ liệu thị trường để chấm chiều này.",
+      "weakness_or_action": "Giữ N/E và loại 15 điểm trọng số này khỏi mẫu số.",
+      "confidence": "Cao về trạng thái N/E",
+      "limitation": "Chưa có dữ liệu về nhu cầu hay mức độ quan tâm của tệp người nghe."
+    },
+    {
+      "id": "Sức hút đề tài",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C1 ¶1–4, C4 ¶3, C7 ¶2–3",
+      "rationale": "Neo 75%. Giá hợp đồng hơn một tỷ đi cùng nguy cơ thiếu tiền trả công vào ngày mai. Hạn nhập gạch và lịch của Lợi cho nghịch lý này hệ quả cụ thể. Phạm vi hấp dẫn quan sát được nằm ở ca mô phỏng của một căn nhà.",
+      "weakness_or_action": "Giữ tiền công đến hạn làm trọng tâm khi giới thiệu đề tài.",
+      "confidence": "Cao",
+      "limitation": "Chấm sức hút của tình huống trên chữ."
+    },
+    {
+      "id": "Tiềm năng title/thumbnail",
+      "score": 11.25,
+      "max": 15,
+      "locator": "brief.md, mục Lời hứa, C1 ¶1–3",
+      "rationale": "Neo 75%. Tựa thử «Công trình hơn một tỷ, vì sao suýt chậm tiền công?» có thể đi với thumbnail «ĐẾN HẠN 64 TRIỆU / CÒN 28 TRIỆU». Cặp này lấy đúng căng thẳng có trong kịch bản. Tựa hiện tại giữ chất truyện nhưng để cơ chế tiền nằm bên trong.",
+      "weakness_or_action": "Giữ chữ «suýt» và duy trì nhãn mô phỏng gần phần mở khi chuyển thể.",
+      "confidence": "Vừa",
+      "limitation": "Chưa có hình thumbnail, bản dựng hoặc phép thử tiêu đề."
+    },
+    {
+      "id": "Hook và phút đầu",
+      "score": 15.0,
+      "max": 15,
+      "locator": "Nhãn hư cấu đầu bản và C1 ¶1–4",
+      "rationale": "Neo 100% trong phần mở đọc được. Mẩu giấy và số dư mở ngay bài toán có giờ chót, biên bản đã ký cho thấy nguồn dự kiến, còn lời nhắc ở đầu hẻm mở thêm nghĩa vụ.",
+      "weakness_or_action": "Giữ thứ tự tiết lộ và kiểm xem mốc thứ hai nằm ở đâu khi thu lời dẫn.",
+      "confidence": "Cao về cấu trúc phần mở",
+      "limitation": "Chưa định thời 60 giây trên bản thu."
+    },
+    {
+      "id": "Động lượng",
+      "score": 11.25,
+      "max": 15,
+      "locator": "C3 ¶5, C4 ¶2–3, C5 ¶5–6, C6 ¶1–4, C7 ¶2 → C8 ¶1",
+      "rationale": "Neo 75%. Tách tờ mái, phát hiện thêm 42 triệu rồi đợi khoản 80 triệu tạo các bước tiến rõ. Hồi tưởng ngắn ở C6 và khối quyết toán C7 làm thưa nhịp ở hai chỗ chuyển.",
+      "weakness_or_action": "Mở C6 bằng tín hiệu tiền về và chia nhịp quyết toán C7.",
+      "confidence": "Cao",
+      "limitation": "Đánh giá nhịp văn bản, chưa có dữ liệu giữ chân."
+    },
+    {
+      "id": "Kiến thức và khám phá",
+      "score": 10.0,
+      "max": 10,
+      "locator": "C2 ¶4–5, C3 ¶1–5, C5 ¶1–6, C7 ¶1–2, C8 ¶2–3",
+      "rationale": "Neo 100% trong phạm vi mô phỏng. Giá hợp đồng, chi phí đã bỏ, khoản đủ hồ sơ, tiền đã vào và nghĩa vụ tới hạn lần lượt tác động đến quyết định. Lịch báo giá cuối truyện vận dụng cơ chế vừa được thấy.",
+      "weakness_or_action": "Giữ giới hạn thuế và công quản lý ở kết quả dự án, đồng thời giảm tải trình bày số.",
+      "confidence": "Cao",
+      "limitation": "Chấm kiến thức thể hiện trong ca dựng. Chưa đối chiếu bằng hồ sơ ngoài văn bản."
+    },
+    {
+      "id": "Cảm xúc và thảo luận",
+      "score": 3.75,
+      "max": 5,
+      "locator": "C4 ¶3–4, ¶6–7, C5 ¶4–5, C6 ¶2–4, C8 ¶2",
+      "rationale": "Neo 75%. Quyền xếp lịch của Lợi, chuyến gạch của Hương và khoản để dành của Duyên cho thấy ai chịu chi phí khi một lịch thanh toán đổi. Câu chuyện mở được câu hỏi Tâm có thể hứa chắc điều gì với đội, dù hệ quả tháng sau còn thiếu một nhịp.",
+      "weakness_or_action": "Giữ chỗ cho các bên tự nói lịch của mình khi rút gọn lời dẫn.",
+      "confidence": "Cao",
+      "limitation": "Chấm cơ hội thảo luận do văn bản tạo ra."
+    },
+    {
+      "id": "Khác biệt cạnh tranh",
+      "score": 3.75,
+      "max": 5,
+      "locator": "brief.md, mục Khác biệt, C3 ¶1–5, C4 ¶1–6, C7 ¶1–3",
+      "rationale": "Neo 75% cho thiết kế đọc được. Một căn nhà, hai hồ sơ có trạng thái khác nhau và các hạn trả độc lập tạo góc kể cụ thể, phù hợp điểm khác biệt mà brief đặt ra.",
+      "weakness_or_action": "Giữ tranh luận về máng hứng và hạn của Hương vì hai chi tiết này làm góc kể hiện ra bằng hành động.",
+      "confidence": "Vừa",
+      "limitation": "Chỉ đối chiếu cách triển khai với brief. Chưa đọc tác phẩm đối chiếu hoặc xác minh vị trí cạnh tranh."
+    },
+    {
+      "id": "Khả năng chuyển thể",
+      "score": 3.75,
+      "max": 5,
+      "locator": "C1 ¶1–4, C3 ¶5, C6 ¶2–4, C7 ¶2, C8 ¶3",
+      "rationale": "Neo 75%. Mẩu giấy lương, hai hồ sơ, thông báo chuyển tiền và ô ngày trống đều có hành động dễ dựng. Đoạn quyết toán cần được chia nhịp để bản nghe theo kịp các đại lượng.",
+      "weakness_or_action": "Đọc thử toàn văn để kiểm mốc 19 phút và mức dễ theo của C5–C7. Cho hình ảnh hỗ trợ việc phân biệt các số tiền ở C7.",
+      "confidence": "Vừa",
+      "limitation": "Chưa có lời đọc định thời, storyboard hoặc bản dựng."
+    }
+  ]
+}

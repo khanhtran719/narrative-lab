@@ -1,0 +1,505 @@
+Fresh independent reviewer AI yt002-cli-editorial, distinct from author. Read every section of the full frozen draft and both briefs below. No tool, web, extra files, other agents or canon edits. Candidate publishing title can be hypothesized from brief. There is no market dataset in packet, Audience Demand N/E. Apply EDR and frozen rubrics. Return ONLY JSON object in Vietnamese, no fences, no extra prose:
+{"full_read":true,"sections_read":["C1","..."],"strengths":["with locators"],"findings":[{"id":"unique", "severity":"Minor|Major|Critical","confirmed":true,"material_hold":false,"summary":"...", "locator":"...", "evidence":"...", "impact":"...", "proposed_change":"...", "verification":"...", "limitations":"..."}],"disposition":"...", "limitations":"...", "literary":{"dimensions":[{"id":"N01","score":null,"max":10,"locator":"...", "rationale":"...", "weakness_or_action":"...", "confidence":"...", "limitation":"..."}], "score":0,"coverage":0}, "youtube":{"dimensions":[{"id":"name","score":null,"max":15,"locator":"...", "rationale":"...", "weakness_or_action":"...", "confidence":"...", "limitation":"..."}],"score":0,"coverage":0},"integrity_screen":"..."}.
+Provide all dimensions (10 literary, 9 YouTube). Critical only if confirmed actual major integrity violation; plot preferences are not material integrity hold. Include a few priority findings with specific action, strengths and limiting evidence. Scores reflect only verified read, predict no audience behavior. Record exact section labels. Draft SHA256 6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36.
+YT SCORE FREEZE
+
+
+Mỗi chiều nhận 0/25/50/75/100% trọng số nếu evidence đủ, lần lượt vắng, yếu, có phần, vững, vững và nhất quán trong phạm vi bản đọc. Mỗi chiều kèm locator, lý do, điểm yếu/sửa, confidence và giới hạn. Demand N/E nếu thiếu dữ liệu, không ghi 0 hay quy đổi; báo tổng trên trọng số thực được đánh giá. Tách khỏi điểm văn chương của rubric Narrative Quality đã khóa và kiểm critical gate của rubric Integrity.
+
+| Chiều | Trọng số |
+|---|---:|
+| Nhu cầu và liên quan | 15 |
+| Sức hút đề tài | 15 |
+| Tiềm năng title/thumbnail | 15 |
+| Hook và phút đầu | 15 |
+| Động lượng | 15 |
+| Kiến thức và khám phá | 10 |
+| Cảm xúc và thảo luận | 5 |
+| Khác biệt cạnh tranh | 5 |
+| Khả năng chuyển thể | 5 |
+
+
+=== brief-v2.json FULL ===
+{
+  "topic": {
+    "value": "Công trình có lãi, nhà thầu thiếu tiền trả thợ",
+    "origin": "user"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông của Đời Thừa, tệp giả thuyết",
+    "origin": "assumption"
+  },
+  "objective": {
+    "value": "Business Case Narrative, một công trình nhà riêng",
+    "origin": "assumption"
+  },
+  "duration_minutes": {
+    "value": 19,
+    "origin": "user"
+  },
+  "geography": {
+    "value": "Binh Duong (dia gioi 2024)",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "Ngôi ba giới hạn theo Tâm",
+    "origin": "assumption"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Sáu mươi tư triệu đến hạn khi còn hai mươi tám"
+  ],
+  "assumptions": [
+    "Cá nhân, giao dịch và công việc là mô phỏng trong bối cảnh đã chọn."
+  ],
+  "minimum_source_origins": 6
+}
+
+
+=== brief.md FULL ===
+# YT-EXP-002 · Hẹn trả vào thứ Sáu
+
+**Business Case Narrative.** Người nghe phổ thông đang xây nhà, sống bằng lương, hoặc quen nghe chuyện kinh tế của doanh nghiệp nhỏ. Nhu cầu chính: hiểu tại sao một hợp đồng hơn một tỷ vẫn không thanh toán được tiền công đúng hạn. Nhu cầu phụ: nhìn thấy vì sao đứng sau cùng một khoản trả chậm là những người có đồng hồ khác nhau.
+
+**Lời hứa** Bên một căn nhà gần xong, theo lịch từ sáng thứ Năm tới chiều thứ Sáu để tách giá hợp đồng, việc đã làm, khoản đủ hồ sơ, tiền thực về và nghĩa vụ đã tới hạn. Kết cho thấy tháng sau và lần nhận việc tiếp theo đổi gì.
+
+**Tác giả chọn** Nhà riêng ở Bình Dương theo địa giới 2024. Nhà thầu sửa/thi công dân dụng nhỏ có đội quen, đây là gói nhà trọn vật liệu và công với phạm vi đã thỏa thuận. Tâm muốn có đội làm ổn định và hứa lịch cho họ bằng nguồn tiền đã giữ được. Anh giỏi chia trình tự công việc nhưng chưa dự phòng theo ngày trả các bên. Chủ nhà, đội thợ, nhà cung cấp có quyền và lựa chọn riêng. Ngôi ba giới hạn theo Tâm. Mọi số tiền, điều khoản và chủ thể đều mô phỏng. Không khẳng định cách áp luật riêng, thuế, tỷ lệ bảo hành hoặc kế toán doanh thu bắt buộc.
+
+**Khác biệt** Có cạnh tranh sát cùng câu hỏi. Chọn một căn nhà, một mốc nghiệm thu chưa trả và một việc ngoài phạm vi đang tranh luận; tránh lặp chuyện chủ thầu cơ điện vay nóng dịp Tết hoặc hành trình đi từ nhân viên lên chủ doanh nghiệp của FLAGSHIP-013. Dự kiến 15–22 phút. Nguy cơ phải nghe quá nhiều số; giới hạn các mốc tiền trong lời kể và giữ ledger riêng.
+
+
+=== draft-v1.md FULL ===
+# Hẹn trả vào thứ Sáu
+
+*Truyện hư cấu về một công trình nhà riêng ở Bình Dương năm 2024. Nhân vật, số tiền, hợp đồng và lịch chuyển tiền đều do tác giả dựng.*
+
+## C1 · Sáu mươi tư
+
+Sáng thứ Năm, Tâm dán mẩu giấy ghi tiền công vào mặt sau điện thoại. Sáu mươi tư triệu. Chiều mai phải trả. Anh mở ứng dụng ngân hàng, lấy ngón tay che mấy số cuối cho dễ nhìn. Hai mươi tám triệu.
+
+Căn nhà trước mặt anh có giá hợp đồng một tỷ hai. Cửa đã lắp. Bên ngoài, thợ sơn đang gỡ băng keo khỏi mép khung. Sau đợt thanh toán này còn hai đợt nữa. Nếu các khoản thu và chi còn lại diễn ra như tính, việc vẫn có phần lời.
+
+Trong túi hồ sơ của Tâm có một tờ biên bản vừa ký hôm qua. Khoản ba trăm triệu đã có đủ chữ ký để thanh toán. Anh đã dựa vào tờ ấy khi chốt tiền công với đội. Sáng nay chủ nhà nhắn xin lùi phần chuyển tiền sang đầu tuần. Tờ giấy vẫn đủ chữ ký. Tài khoản vẫn còn hai mươi tám triệu.
+
+Có tiếng người gọi từ đầu hẻm. Xe chở gạch tới lấy lại mấy tấm kê. Tâm bước ra dẹp một chiếc xô khỏi lối. Người phụ xe nhắc nhỏ: “Mai có hẹn với chị Hương đó anh.” Chị Hương bán vật liệu cho anh. Vậy là có hai người sẽ nhìn giờ vào chiều mai.
+
+## C2 · Thứ đã được đặt xuống nền
+
+Tâm biết căn nhà này hết bao nhiêu công để làm. Có vài chỗ, anh biết trước cả khi bản vẽ được in xong. Lối vào hẹp, xe lớn khó xuống hàng. Anh cho chia vật liệu thành nhiều chuyến, giao trước các buổi đường đông. Máy thuê đến lúc đã dọn chỗ, dùng xong trả ngay. Đi ngang người đang làm, Tâm nghe được từ tiếng kéo thùng rằng hôm qua có ai đã để nó chỗ khác.
+
+Anh muốn sau căn nhà này, đội của anh vẫn có mặt cùng nhau ở công trình kế tiếp. Đợt trước mỗi người đi một nơi gần hai tháng. Khi có việc trở lại, anh gọi được ba người trong số bảy. Có người mới tới, làm được vài hôm rồi đi vì anh chưa nói rõ lúc nào có tiền. Tâm từng đứng chờ trả công như họ. Điều anh muốn hứa với người làm cùng là một lịch sớm đủ để họ xếp được đời sống của mình.
+
+Hồi chốt giá căn nhà, Tâm ngồi ở quán nước với một bản phạm vi công việc trải giữa hai cốc trà đá. Chị Duyên, chủ nhà, hỏi nếu bớt một đoạn ốp tường thì khoản đó sẽ trừ lúc nào. Tâm chỉ cho chị dòng vật liệu và phần công nối theo. Chị dùng bút của anh gạch đoạn ốp. Hai bên chốt lại bản phạm vi trước khi ký. Chị chuyển tiền ứng để đội bắt đầu mua và vào việc. Đợt sau, khi tới mốc phần thô theo thỏa thuận, tiền cũng về đúng hẹn.
+
+Hai đợt ấy cộng sáu trăm triệu. Anh bỏ thêm một trăm hai mươi triệu vốn riêng. Đến sáng nay, gần hết số đó đã đi ra. Anh cầm phiếu giao gạch nhìn ra sân. Viên đã lát nằm dưới chân người đang gỡ băng keo. Tờ của cửa hàng còn hai dòng chưa trả. Một thứ đã thành nền nhà. Một thứ vẫn cần chuyển tiền vào thứ Sáu.
+
+Cát và thép có đợt mua chênh hơn khoản anh dự kiến. Ngoài tiền vật liệu, đội đã trả tiền công trước đó, tiền thuê máy, tiền chở và hạ hàng. Tiền ứng đã làm đúng việc của nó. Nó cho đội bắt đầu. Đến mép ngày hôm nay, nó đã nằm trong tường, trong các ca làm và các chuyến xe. Không còn một phong bì tiền ứng nào có thể mở ra lần nữa.
+
+## C3 · Hai tờ giấy
+
+Gần trưa, Tâm đi qua lối sau nhà. Một vũng nước nhỏ nằm sát chỗ đặt chậu giặt. Hôm qua lúc thử thoát nước, một ít nước đã đọng lại. Tâm đã tháo phần ốp che để tổ làm lại chỗ lỗi trong phạm vi đã nhận. Tổ báo có thể quay lại sáng thứ Bảy. Anh dựng rào ở phần đang sửa và nhắn chủ nhà để trống lối. Điều ấy không nằm trong tờ xin thanh toán đã ký, vì mốc đó tính theo những hạng mục khác trong hợp đồng. Chỗ sai phải được sửa bằng tiền của anh.
+
+Cạnh rào là đoạn mái che nhỏ Duyên nhờ làm sau khi thấy mưa tạt. Ba tuần trước chị bảo làm cho tiện lúc đội còn ở đây. Tâm đồng ý. Anh đã đặt mua vật liệu và chưa chốt với chị giá trọn cả phần mái. Tối qua, Tâm gửi ảnh kèm một khoản dự tính. Duyên hỏi vì sao trong ảnh có cả đoạn máng hứng mà chị tưởng thuộc phần nhà ban đầu.
+
+Tâm mở lại đoạn chat. Trong điện thoại có hai câu đủ cho anh biết chị muốn làm, nhưng không có câu nào xác nhận giá và ranh giới công việc. Một lần khác anh sẽ phải mở bản phạm vi tại chỗ và chỉ đúng đường hai người đang nói tới. Hôm ấy đội đang có máy thuê đến, anh muốn tiện làm một lượt.
+
+Ba trăm triệu ở biên bản kia đã đi qua một bước mà tiền mái che chưa đi qua. Một đợt đã xác nhận khối lượng theo thỏa thuận. Một phần vẫn cần hai người cùng chỉ vào đúng chỗ, xác nhận nó nằm ngoài phần nào và giá bao nhiêu. Có thể anh có lý khi tính thêm. Cũng có thể cách anh gộp ảnh làm người phải trả hiểu khác.
+
+Anh đã định gửi cả hai trong một tin nhắn, cùng một dòng cộng. Giờ nhìn hai tờ giấy trên ghế nhựa, anh lấy tờ mái che ra khỏi bìa cứng.
+
+## C4 · Chị Hương vẫn phải nhập hàng
+
+Quá trưa, Tâm ghé cửa hàng vật liệu. Hương đang dùng kéo rọc tấm bìa che một kiện mới. Trên mặt bàn có hai xấp giấy cài hai kẹp khác màu. Chị gỡ chiếc kẹp xanh, tìm phiếu của anh.
+
+“Em tính xin sang thứ Hai,” Tâm nói. “Chủ nhà dời mất một đợt.”
+
+Hương đặt phiếu xuống bàn cho anh xem. Bốn mươi hai triệu còn lại. Trước đó Tâm đã thanh toán một phần ngay khi giao hàng. Chị cho anh gối phần còn lại tới thứ Sáu vì anh đã mua nhiều đợt và giữ lịch.
+
+“Chị nhập lại lô gạch sáng thứ Bảy. Họ tới là chị trả để xe xuống hàng. Chị cho em đến chiều mai rồi.”
+
+Chị hỏi anh có cần lấy hai bao vật liệu cho chỗ sửa sau nhà nữa không. Nếu cần, chị có thể chỉ đúng lô còn lại để thợ đỡ mất công. Hai bao tính riêng và lấy sau, không làm phiếu cũ dài thêm. Hương dùng đầu kéo đẩy tờ phiếu về phía anh. Lịch của chị đã hết chỗ lùi ở đâu, chị chỉ cho anh thấy ở đó.
+
+Tâm về công trình khi đội đang cuộn dây. Anh gọi Lợi, người giữ bảng công. Lợi nghĩ anh muốn hỏi ai làm lại lối sau, giở sẵn tên hai người. Tâm bảo anh muốn kiểm từng khoản trước giờ trả ngày mai.
+
+Hai người đi qua từng dòng. Lợi nhắc có một người đã thôi từ tuần trước, vẫn còn một buổi phụ dỡ đồ. Tâm nhớ buổi đó mưa. Anh nhớ cả cái áo đẫm nước trên thành xe. Cộng lại đúng sáu mươi tư. Lợi nói chiều mai anh cần về sớm, đã hứa tập xe đạp với con. Anh có thể ở lại thêm một lúc để nhắc ai chưa nhận kiểm điện thoại, nếu biết rõ lúc nào tiền vào.
+
+Tâm gấp tờ công. Anh có thể hỏi thợ chờ. Anh cũng hiểu tại sao Lợi cần một giờ cụ thể để biết hôm sau nên nhận việc ở đâu. Giữ một đội không chỉ là nhớ đủ số điện thoại.
+
+## C5 · Phần có thể chuyển
+
+Cuối buổi, Duyên tới. Chị kéo chiếc ghế từ dưới mái ra chỗ sáng vì muốn xem hình máng hứng. Tâm đưa chị tờ biên bản trước.
+
+“Khoản mái và phần đã ký mình xem riêng. Phần đã ký, chị chuyển được bao nhiêu trước chiều mai?”
+
+Duyên đọc dòng ba trăm triệu. Chị đã chuyển hai đợt trước từ tài khoản dùng cho căn nhà. Đợt này chị dự định rút một khoản do hai vợ chồng cùng thu xếp. Người có thể hoàn tất việc đó chỉ về vào đầu tuần. Chị tưởng vẫn xoay được theo ngày ghi trên giấy và tới sáng nay mới chắc là không. Tâm biết chị không thích nói về tiền ngay trước cửa nhà mình. Anh khép cổng lại, kéo ghế vào trong.
+
+Duyên hỏi anh có thể đợi toàn bộ tới thứ Hai không. Anh trải tờ công và phiếu vật liệu trên chiếc bàn chưa được bóc nilon. Không đẩy bảng về phía chị ngay. Anh chỉ nói có hai hạn, cái đầu là tiền trả công, cái sau là cửa hàng cần quay vòng mua lô mới. Phần mái có thể ngồi đối chiếu sau. Còn lỗi thoát nước, anh đưa chị xem lịch tổ quay lại. Duyên bước ra lối sau, nhìn vạch nước cũ trên nền. Chị yêu cầu được thử lại trước khi ký phần bàn giao. Tâm ghi việc đó vào tin nhắn chung của hai bên.
+
+Chị trở vào, gọi điện. Một lúc sau chị nói có thể chuyển tám mươi triệu từ khoản để dành cho đồ đạc. Phần còn lại chị sẽ chuyển vào thứ Hai và xác nhận tin nhắn cho rõ. Đổi lại, Tâm gửi xác nhận tám mươi triệu này được trừ vào đúng đợt đã ký, không dính với mái che và không phải ký nhận phần chưa bàn giao.
+
+Tám mươi cộng hai mươi tám là một trăm lẻ tám. Hai hạn ngày mai cộng một trăm lẻ sáu. Còn đúng hai triệu trước khoản thu tiếp theo. Tâm lấy bút đánh dấu những việc đã có người và vật liệu cho sáng thứ Bảy. Không đặt thêm gì tới khi đối chiếu tiền thật. Anh ngẩng lên định nhắn đội về giờ trả công, rồi để điện thoại xuống. Khoản của Duyên vẫn chưa nổi trên màn hình.
+
+## C6 · Thông báo
+
+Đến chiều thứ Sáu, Tâm còn nhớ tiếng xe thu mấy tấm kê ở đầu hẻm. Hai người họ vừa khiêng vừa chọc nhau về chiếc áo dính sơn trắng không giặt ra. Anh ngồi bệt ở bậc cửa trong lúc điện thoại kiểm tra lần nữa.
+
+Tiền đã vào đủ tám mươi. Tâm đối chiếu với Duyên, chuyển lần lượt cho người có tên trên bảng. Anh đặc biệt chờ người đã nghỉ từ tuần trước báo lại. Một lát mới có tin nhắn: “Em thấy rồi. Cảm ơn anh.”
+
+Lợi đẩy xe ra khỏi chỗ dựng. Trên gác ba ga anh buộc một chiếc bánh xe nhỏ, thứ anh tháo từ xe con để chiều nay tập bỏ bánh phụ. Tâm hỏi có cần anh qua đỡ một tay không. Lợi cười, nói thằng bé đã tập đẩy chân mấy hôm rồi. Bữa nay nó chỉ cần người lớn ngừng giữ yên chiếc xe cho nó.
+
+Tâm chuyển nốt cho Hương. Chị nhắn xác nhận trước khi đóng cửa. Hôm sau xe có thể xuống hàng ở cửa hàng chị như kế hoạch. Ở công trình, tổ sửa xử lý chỗ lối sau đã rào bằng phần vật tư có sẵn. Tâm quay lại kiểm với chủ nhà trước khi dọn. Chiếc bàn nhựa đã được khiêng vào hiên cho khỏi vướng chân. Căn nhà không tiến thêm được bao nhiêu trong hai ngày đó. Cái đã tiến là mấy việc mỗi người có thể làm tiếp mà không cần hỏi ai đã nhận được tiền chưa.
+
+## C7 · Hai triệu
+
+Thứ Hai sau đó, phần còn lại của đợt đã ký về. Tâm cũng ngồi lại với Duyên ngay dưới mái che. Hai người giở lại tờ phạm vi cũ trước, rồi mới nhìn vào phần mới. Duyên chỉ chỗ máng chung. Tâm chỉ phần kéo thêm. Họ gạch một dòng đang bị tính đúp và ký riêng phần tăng thêm. Tiền phần đó vào khi quyết toán. Chỗ thoát nước làm lại vẫn là chi phí của đội.
+
+Đợt bàn giao và khoản giữ lại về sau đi theo các mốc hai người đã ký cho căn nhà này. Hợp đồng cộng phần phát sinh đem về một tỷ hai trăm hai mươi hai triệu. Trừ những khoản đã bỏ trực tiếp và các chi phí dự án ghi trong sổ, chênh còn một trăm mười hai triệu, trước thuế và khoản công quản lý của chính Tâm chưa tính riêng. Số dư cuối công trình còn cả vốn anh đưa vào từ đầu. Thấy số dư cao hơn khoản chênh, anh không đem cả hai trăm ba mươi hai triệu đi kể là tiền lời.
+
+Anh vẫn giữ bản chụp số dư của chiều thứ Sáu. Trong ảnh hiện hai triệu. Lợi từng bảo nếu để vài ngày cũng xoay được một lần. Nhưng sau đó Lợi đã nhận một việc khác dài hai tuần. Lịch của đội mà Tâm muốn giữ đang nằm ở nhiều căn nhà khác. Anh không mua được nó chỉ bằng cách trả đủ một chiều thứ Sáu.
+
+## C8 · Một dòng để trống
+
+Gần cuối năm, có người gọi Tâm đến xem một căn nhà khác. Lối vào rộng hơn, vật liệu có thể dỡ ngay trước cửa. Người khách hỏi nếu làm liền cả phần sân thì có rẻ hơn không.
+
+Tâm đo lại cổng, hỏi khu ấy lúc mưa nước chạy về đâu. Anh phác ra hai phương án và để riêng phần sân. Lúc mở sổ tính, anh dùng mặt sau một tờ báo giá cũ. Anh kẻ các cột từ thứ Hai tới thứ Bảy, điền ngày trả thợ trước. Tiền vật liệu anh ghi theo từng lần cửa hàng đồng ý giao và đòi thanh toán. Đến ô tiền của chủ nhà, anh hỏi họ thực sự có khoản đầu tiên từ ngày nào. Người bên kia bảo có thể thứ Tư.
+
+Tâm viết thử ngày thứ Sáu. Nếu họ chuyển vào thứ Sáu thì đội bắt đầu được phần nào? Anh đếm số người, gọi hỏi Lợi còn trống tuần nào và được trả lời tuần đó anh đã hứa đi chỗ khác. Tâm xóa một dòng công. Anh muốn có một đội chắc tay. Hôm ấy, năng lực anh có thể chào chỉ bằng số người thật sự nhận làm, và số ngày anh thật sự trả được cho họ.
+
+Trong bảng báo giá gửi đi, mục giá vẫn đứng đầu. Bên dưới có chỗ người khách phải điền ngày. Tâm để ô đó trống để hai bên cùng điền. Trên mặt bàn của anh, bút chưa đậy nắp.
+
+
+=== SKILL.md FULL ===
+---
+name: narrative-editorial-review
+description: Critique a complete Narrative Lab script against its own brief, preserve useful passages, and hand off actionable version-bound findings to the writer. Use for independent draft/final editorial review, not writing or source-only fact checking.
+---
+
+# S3 — Independent script critique (experimental, repo-local)
+
+Use [Editorial Standard EDR1–4](../../standards/editorial-standard-v1.0.md) and the selected brief. Load relevant [writing sections](../../standards/narrative-writing-standard-v1.0.md) only when a finding needs them. This packages an existing review procedure; it is not a validated narrative technique or publication approval. No global install or autonomous model dispatch.
+
+## Entry and reading
+
+Require whole actual script, stable artifact ID/version/hash, own brief/perspective/duration, author identity and review execution identity. A fresh actor is required for independent review; author self-review remains useful but cannot grant G3. If text is missing, truncated or only summary, return BLOCKED/PARTIAL and exact missing scope. Do not infer full read from a file hash, tool exit, or summary. Read in bounded chunks until every passage is present, or consume a complete supplied packet; retain read ranges and exact bytes hash. This step applies even when previous scores/reports exist.
+
+First read the script and brief without desired verdict, development log, scores or seed oracle. Source/ledger context may then be opened for specific factual uncertainty. If caller supplies old opinions, disclose contamination; do not pretend blindness. Do not load the historical corpus by default.
+
+When comparative scope is explicitly assigned, first complete the own-brief reading, then use the supplied index and selected actual passages of a relevant prior work. Keep own-brief judgment separate from portfolio concerns. Identify useful similarity, possible loss of individuality and counterevidence where supported; no finding quota. Repeated motifs, decent protagonists, chronology and quiet endings may remain appropriate. Do not force vice, tragedy, non-linearity or a winner for novelty. State which historical excerpts were read; a partial comparison is not a full-corpus review, and similarity is not measured audience boredom.
+
+## Judgment and handoff
+
+Answer whether the actual choices, knowledge, constraints and ending deliver the brief. A workplace drama need not teach business economics; a quiet passage may establish a person, time, contrast or payoff. Protect concrete strengths and counterevidence. Missing optional structures or a guideline SHOULD alone is not a finding. No quota of findings, no forced winner, no total score, no claimed audience response.
+
+Prioritize actionable findings. Each includes stable ID, severity Critical/Major/Minor, confirmed boolean, material_hold boolean, affected artifact IDs, locator tied to version and short supporting text, summary/problem, impact, proposed change, verification criterion and limitation/counterevidence. Use Critical only for a supported material integrity error; a material uncertainty is HOLD, not confirmed falsehood. Merge repeated instances of one mechanism when useful. Keep suggestions distinct from blockers; do not manufacture legal/practitioner expertise.
+
+Output a review with input snapshots, read scope, reviewer/execution identity, strengths to preserve, findings, disposition for revision, and limits. COMPLETE means completed review, **not** all findings resolved. No canon rewriting or own approval. Return bounded PARTIAL if deadline prevents full review; keep completed findings.
+
+## Foundation integration
+
+Coordinator uses [schema 2 contract](../../studio/contracts.md): register raw/normalized report and actual execution receipt as separate permitted evidence, bind exact snapshots, create G3 assessment with full_read, strengths, structured findings, disposition and execution_receipt. In live projects use independent_review, never fixture. Transfer confirmed Critical/material HOLD into canonical findings with origins `{report_id: snapshot}`, disposition and affected scope before G3 can pass into revision. S3 does not claim that this manual import authenticates the actor or verifies findings.
+
+Writer owns one targeted revision, preserves raw review/draft and gives reasons for accept/reject/defer. G4 remains blocked by unresolved material findings; after changed final, old review is historical and recheck scope must be explicit. If independent reviewer unavailable, retain PENDING; do not change author identity to simulate independence. Runtime budgets/retry and write permissions remain foundation/coordinator responsibilities.
+
+
+=== editorial-standard-v1.0.md FULL ===
+# Editorial Standard v1.0
+
+Đọc actual script trước verdict. Đây là tiêu chuẩn review nội bộ, không thay các rubric frozen, không thêm tổng điểm và không phải publication approval. Căn cứ E01/E02/E13–E18 tại [evidence map](evidence-to-standard-map.md).
+
+## EDR1 — Độc lập và phiên bản
+
+Critic do reviewer khác tác giả thực hiện: một agent với context độc lập hoặc một người thực sự đọc bản được giao. Tác giả tự đổi vai ở lượt sau vẫn là self-review. Một model khác không tự bảo đảm độc lập; cùng model với context mới cũng không là human review. Tối thiểu nhận brief đã chọn, actual draft với version/hash và điều kiện cần biết; không nhận điểm cũ hoặc kết luận mong muốn trước khi đọc. Sau nhận định văn bản, mở đúng nguồn/ledger để xét claim. Integrity auditor có thể nhận hồ sơ ngay vì oracle cần dữ liệu. Không gọi đây là double-blind.
+
+Ghi file/version đã đọc, phạm vi toàn bản hay đoạn, tài liệu bổ sung, phương pháp, identity lượt review và hạn chế. Reviewer đọc draft không mặc nhiên review final. Nếu coordinator hậu kiểm sau sửa, gọi self-review. Một fresh final review chỉ cần khi thay đổi lớn làm nhận định cũ hết hiệu lực, lỗi quan trọng còn mở hoặc user yêu cầu; không lặp để lấy verdict thuận.
+
+## EDR2 — Xét cả con người và cơ chế
+
+|Cụm kiểm|Câu hỏi trực tiếp trên đoạn văn|
+|---|---|
+|Lời hứa/thể loại/tò mò|Câu hỏi được mở có tiếp tục kéo hành trình? Đọc theo own brief trước, mục tiêu lab sau nếu khác. Đoạn chưa trả lời có đáng theo dõi bằng văn bản? Không suy retention.|
+|Nhân vật/tham vọng/tầm nhìn/experience gap|Có lý do tin mình làm khác, có cái giá riêng, lựa chọn có agency và sai đúng giới hạn? Người phụ có mục tiêu/quyền từ chối? Không thưởng protagonist luôn đúng.|
+|Journey/world/belief/causality|Giai đoạn sau phụ thuộc trước ra sao? Thế giới có lịch riêng? Thành công/sai lầm để lại gì? Thay niềm tin được trả bằng trải nghiệm nào?|
+|Nghề/kinh tế/thị trường/pháp lý|Chi tiết nào không thể chỉ thay tên ngành? Kiến thức có đổi quyết định, phát triển tiếp và đúng phạm vi nguồn? Nghĩa vụ có áp dụng đúng thời kỳ/mô hình?|
+|Narration/immersion/nhịp|Quyền biết có nhất quán, ngôi hai có agency? Câu nào khó nghe, lặp reflection, quá thận trọng, giải thích sau cảnh đủ rõ, chuyển giai đoạn đột ngột?|
+|Tiền/phục hồi/kết|Ai thu/chi khi nào; tăng trưởng có causal bridge; vốn/công/thu nhập khác nhau? Kết nhìn toàn hành trình và còn lựa chọn, hay áp bài học?|
+
+Không cần mỗi chiều có finding hoặc điểm. Ghi đoạn tốt cần bảo vệ, counterevidence và đoạn không đủ căn cứ. So sản phẩm khác scope/concept/perspective là editorial comparison, không causal experiment; có thể tie/không so được. Giữ bất đồng nguyên văn và lý do coordinator chọn xử lý; không lấy đa số làm factual truth.
+
+## EDR3 — Finding có thể hành động
+
+Mỗi finding gồm **ID; severity; locator + version; problem; impact; proposed change; verification criterion; disposition**. Đề nghị sửa chức năng trước câu chữ; không viết lại toàn script nếu vài đoạn đủ. Có thể gộp lỗi cùng cơ chế để tác giả không phải xử lý hàng chục nhận xét lặp.
+
+|Mức|Ý nghĩa và xử lý|
+|---|---|
+|Critical|Nguồn bịa, claim luật/fact sai có ảnh hưởng lớn, tiền/chronology/continuity mâu thuẫn làm sai quyết định, copy hoặc lẫn fact/fiction gây hiểu nhầm trọng yếu. Chặn final integrity tới khi sửa/thu hẹp. Nghi vấn trọng yếu chưa kiểm là HOLD, không gọi confirmed failure.|
+|Major|Genre drift, nhân vật không đáng tin, recovery nhảy cóc, knowledge module hóa, scope/nhịp làm mất lời hứa đáng kể. Cần sửa chính hoặc disposition có lý do và giới hạn bàn giao rõ; không che bằng điểm cao.|
+|Minor|Câu chữ, nhịp, lặp, rõ chủ thể ở mức cục bộ. Gom một lượt polish; không mở vòng review mới nếu không đổi kết luận.|
+
+Severity theo tác động, không theo ngành: một lỗi chữ ở số tiền có thể Critical. Ví dụ giả định: `MAJ-01 / draft hash / C8 đoạn đầu`: hợp đồng mới xuất hiện nhưng cả năm đột ngột phục hồi; impact là hiểu sai cơ chế; change nối các đợt giao/thu và năng lực; verify lời kể giải thích được các mốc ledger mà không bịa một khách mua hết. Đây là ví dụ thiết kế, chưa là finding mới của 004.
+
+## EDR4 — Sửa và hậu kiểm
+
+Một lead writer quyết định một vòng revision chính dựa trên các lỗi tác động cao. Giữ draft và raw critique, log nhận/sửa/từ chối có lý do. Sau sửa kiểm điểm đã nêu cùng các phụ thuộc bị ảnh hưởng: một kỳ thanh toán đổi phải rà lại tiền/chronology/câu sau; một câu nói đơn giản không đòi chạy lại toàn audit.
+
+Final integrity ghi **PASS trong phạm vi / FAIL / HOLD / NOT RUN**, oracle, version và limits. Không confirmed Critical mở trong phạm vi kiểm. HOLD trọng yếu chặn G4 tới khi có bằng chứng phù hợp hoặc claim/phạm vi được thu hẹp thực sự và kiểm lại; ghi giới hạn không tự giải phóng HOLD. Có thể giao bản partial để review nhưng không gọi final đã đạt gate. Với bản đủ G4 mà chưa có người đọc, human acceptance vẫn PENDING. Major chưa sửa phải nổi rõ để user quyết định, không tự nói đạt xuất bản.
+
+Textual narration review chỉ đánh giá văn bản; time từ whitespace estimator là estimated duration, không số phút đọc thực. Khi có người đọc/nghe, lưu dữ liệu thực được phép dùng: phiên bản, thời lượng, chỗ vấp/mất mạch, người nghe hiểu gì và giới hạn mẫu. Lời hứa sẽ đọc không là dữ liệu. Không gán các phản ứng mong muốn cho khán giả chưa được hỏi.
+
+
+=== narrative-quality-rubric.md FULL ===
+# Narrative Quality Rubric — v0.1 frozen
+
+Mục đích: phân biệt chất lượng kể chuyện với tính đúng của một bài giải thích. Đây là thang đánh giá biên tập do lab đề xuất, chưa phải thang đo đã kiểm định. Trạng thái hiện tại: **frozen sau hai vòng calibration có giới hạn**; xem calibration/adjudication.md và calibration/final-freeze.json. Hai reviewer còn bất đồng đáng kể, chưa chứng minh reliability/validity. Không sửa tiêu chí theo experiment chính. Tài liệu này không thay đổi [Script Quality & Integrity v0.1](script-quality-rubric.md), EXP-001 hoặc điểm đã có.
+
+## Cách sử dụng
+
+Hai hồ sơ đánh giá tách riêng: **Narrative Quality /100** theo tài liệu này và **Script Quality & Integrity /100** theo rubric Phase 00. Không cộng, lấy trung bình hoặc đổi thành một tổng điểm chung. CF-01…08 của rubric cũ tiếp tục áp dụng: confirmed critical failure → FAIL, kể cả khi Narrative Quality cao; nghi vấn chưa đủ bằng chứng → HOLD. Với vòng narrative thuần túy, chưa có packet thì ghi integrity **chưa đánh giá**, không ngầm PASS.
+
+Chấm theo brief, thể loại và phạm vi artifact đã khóa. Trước chấm ghi ID/hash, reviewer, mức che condition, phần dữ liệu được xem. Dẫn đoạn P01/P02… theo các đoạn tách bằng dòng trống, loại tiêu đề; hoặc heading + số đoạn nếu script có chương. Một nhận xét quan trọng cần locator, hành vi/câu chữ cụ thể và lý do gắn với anchor. Không gọi văn bản “hay”, “chân thật”, “tự nhiên” hoặc “gây tò mò” mà không chỉ bằng chứng.
+
+Dùng mức neo 0/25/50/75/100%; chọn mức cao nhất được **toàn bộ** mô tả hỗ trợ, không nội suy. Điểm = trọng số × mức/100; giữ hai chữ số thập phân. `NE` nghĩa là không đủ evidence hoặc dimension không áp dụng cho brief, không đổi thành 0 và không tái phân bổ trọng số. Chỉ cộng tổng /100 khi đủ cả 10 chiều. Ghi riêng brief compliance, chất lượng và uncertainty. Điểm thấp trên một trích đoạn không tự chứng minh toàn kịch bản yếu.
+
+“Cảm xúc”, “nhập vai”, “tò mò” và “ending impact” dưới đây là **cơ hội do văn bản tạo ra theo nhận định reviewer**, không là dữ liệu người nghe hay retention. Không gán trạng thái tâm lý cho khán giả thực. Ngôi hai không tự nhận điểm immersion; số chi tiết không tự nhận điểm world depth; một kết buồn không tự nhận điểm emotional depth.
+
+| ID | Chiều | Trọng số |
+|---|---|---:|
+| N01 | Character Credibility & Motivation | 10 |
+| N02 | World Depth & Specificity | 10 |
+| N03 | Narrative Immersion | 15 |
+| N04 | Conflict & Trade-offs | 10 |
+| N05 | Curiosity & Micro-tension | 15 |
+| N06 | Narrative Progression | 10 |
+| N07 | Emotional Depth | 10 |
+| N08 | Language & Narration | 10 |
+| N09 | Setup & Payoff | 5 |
+| N10 | Ending Impact | 5 |
+
+**Tổng: 10 + 10 + 15 + 10 + 15 + 10 + 10 + 10 + 5 + 5 = 100.** Ví dụ N03 mức75 →11,25/15. Ví dụ đều là **SIMULATION do lab viết**, không phải trích nguồn hoặc kết quả đã thử với khán giả.
+
+## N01 — Character Credibility & Motivation /10
+
+**Definition:** nhân vật có mục tiêu, năng lực, giới hạn nhận thức và quan hệ đủ cụ thể để hiểu lựa chọn của họ. **Objective:** đánh giá quyết định có xuất phát từ một con người được thiết lập thay vì từ nhu cầu giải thích của tác giả. **Observable evidence:** mục tiêu trong hành động, thông tin nhân vật biết tại thời điểm chọn, kinh nghiệm nghề, lựa chọn khác khả thi, hành vi nhất quán hoặc sự thay đổi được chuẩn bị.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Không xác định được ai chịu quyết định chính hoặc điều họ muốn; hành động chỉ đưa người đọc qua các ý. |
+| 25 | Có tên/nghề/mục tiêu được kể, nhưng quyết định quan trọng chưa nối được với thông tin, năng lực hoặc áp lực đã có. |
+| 50 | Mục tiêu và ít nhất một ràng buộc cụ thể giải thích phần lớn lựa chọn; vẫn có một bước chuyển động cơ hoặc năng lực cần người đọc tự lấp. |
+| 75 | Các bước ngoặt nối được mục tiêu → thông tin/ràng buộc → lựa chọn; năng lực có giới hạn, quan hệ ảnh hưởng hành vi; thay đổi quan trọng có nguyên cớ. |
+| 100 | Đạt75; phương án không chọn cũng hợp với hoàn cảnh, thay đổi nhận thức được thể hiện bằng quyết định mới; nhân vật giữ khác biệt riêng mà không cần giải thích lại động cơ. |
+
+**Positive example:** người giữ kho đã từng mất phiếu nhận; lần này chị kiểm chữ ký trước khi giao hàng dù đồng nghiệp giục về. **Negative example:** người mới chưa từng làm nghề sửa một lỗi khó ngay lần đầu chỉ vì người kể nói anh quyết tâm. **Failure modes:** quá khứ được thêm sau để hợp thức hóa hành động; thoại giải thích tính cách; nhân vật luôn đúng; người phụ chỉ là công cụ. **Limitations:** không chẩn đoán tâm lý; nhân vật phi lý vẫn có thể khả tín nếu nguồn áp lực/thiếu thông tin được xây. **Genres:** economic/career/life/social/psychological narratives; documentary chỉ nhận động cơ được chứng cứ hỗ trợ hoặc ghi interpretation. Giáo dục có nhân vật minh họa dùng stakes nhỏ; giải thích thuần khái niệm không có nhân vật có thể NE thay vì bị ép thành drama.
+
+## N02 — World Depth & Specificity /10
+
+**Definition:** thế giới có quy trình, quan hệ và ràng buộc vật chất/xã hội tác động lên những gì nhân vật làm được. **Objective:** phân biệt chi tiết tạo hệ quả với trang trí làm văn bản có vẻ đã nghiên cứu. **Observable evidence:** thứ tự công việc, giới hạn thời gian/công cụ, quan hệ với khách/đồng nghiệp, chi phí bị bỏ quên, cách quy tắc được thử trong hành động.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Bối cảnh chỉ là nhãn; sự kiện có thể đặt ở mọi nghề mà không đổi cơ chế. |
+| 25 | Có đồ vật/thuật ngữ/giá, nhưng chúng không giới hạn hoặc làm thay đổi quyết định. |
+| 50 | Có một quy trình và ràng buộc nghề thực sự tham gia xung đột; một phần môi trường vẫn dựa trên khái quát chung. |
+| 75 | Nhiều chi tiết được chọn vì tác động lên hành động; các quan hệ, công việc và giới hạn nhất quán; dữ liệu không chiếm chỗ của câu chuyện. |
+| 100 | Đạt75; thế giới phản ứng có hệ thống khi nhân vật đổi lựa chọn; chi tiết phục vụ hơn một chức năng mà không tạo cảm giác catalog, và điều chưa biết được giữ đúng phạm vi. |
+
+**Positive:** quầy trả sách chỉ mở lúc người làm ca đã lên xe; việc trả đúng hạn trở thành vấn đề phối hợp chứ không phải thiếu thiện chí. **Negative:** kể tên loại giấy, màu kệ và mã bút nhưng không vật nào ảnh hưởng hành động. **Failure modes:** jargon thay hiểu nghề; liệt kê quy trình; chi tiết sai được kể tự tin; nhầm số lượng với chiều sâu. **Limitations:** rubric narrative không xác minh factual accuracy; chi tiết phải được audit riêng. **Genres:** mọi narrative có bối cảnh; abstract education có thể dùng mô hình rõ quy tắc, không buộc phải dựng xã hội thu nhỏ.
+
+## N03 — Narrative Immersion /15
+
+**Definition:** thông tin đến theo một điểm nhìn có vị trí, nhiệm vụ, hiểu biết và hạn chế, giúp người đọc theo được trải nghiệm thay vì chỉ tiếp nhận kết luận. **Objective:** kiểm mức gắn giữa lời kể và việc đang diễn ra. **Observable evidence:** người đọc biết nhân vật đang làm gì, cần gì, chưa biết gì; chi tiết cảm giác chọn lọc; kiến thức được gặp qua nhiệm vụ; chuyển điểm nhìn có tín hiệu.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Chỉ có kết luận/khái niệm; không định vị được trải nghiệm hoặc nhiệm vụ nào. |
+| 25 | Có lời mời “hãy tưởng tượng/bạn là” hoặc một cảnh mở, sau đó rời điểm nhìn để giảng giải dài. |
+| 50 | Có chuỗi hoạt động và điểm nhìn cơ bản ổn định; exposition thường xuyên tạm dừng trải nghiệm để giải thích. |
+| 75 | Kiến thức chủ yếu đến qua việc nhân vật làm/nhận ra; độc giả theo được vị trí, nhiệm vụ và giới hạn thông tin; đoạn giải thích trở lại hành động có chức năng. |
+| 100 | Đạt75; tiết lộ thông tin ăn khớp thời điểm nhân vật có thể biết; chi tiết cảm giác/quan hệ làm thay đổi cách hiểu lựa chọn; không cần chỉ dẫn độc giả phải cảm thấy thế nào. |
+
+**Positive:** người trực tìm chiếc chìa khóa đúng lúc cửa xe giao hàng đóng lại; người đọc biết vì sao vài giây có giá trị. **Negative:** mở bằng “bạn bước vào”, rồi ba đoạn định nghĩa không liên hệ với nhiệm vụ. **Failure modes:** ngôi hai cưỡng ép; cảm giác bày sẵn; POV biết điều chưa thể biết; cảnh phục vụ minh họa nhưng không tiến triển. **Limitations:** là reading hypothesis, không chứng minh cảm giác nhập vai của người nghe; người đọc có kinh nghiệm khác nhau. **Genres:** ngôi một/hai/ba đều có thể đạt; documentary hoặc bài giáo dục dùng điểm nhìn điều tra/giải bài toán, không nhất thiết đóng vai nhân vật hư cấu.
+
+## N04 — Conflict & Trade-offs /10
+
+**Definition:** có những mục tiêu, giá trị hoặc giới hạn không thể đồng thời thỏa mãn mà không chịu chi phí. **Objective:** phân biệt một bài toán có lựa chọn với biến cố chỉ được vượt qua bằng thiện chí. **Observable evidence:** phương án, chi phí được chọn và không chọn, người chịu hệ quả, giới hạn không bị bỏ khi thuận tiện.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Không có trở ngại/lựa chọn liên quan câu hỏi chính; mọi mục tiêu cùng đạt mà không có cơ chế. |
+| 25 | Có vấn đề được thông báo nhưng giải pháp hiển nhiên, không có cái giá hoặc lựa chọn khả tín khác. |
+| 50 | Một lựa chọn buộc mất một lợi ích; hậu quả còn nhanh hoặc đơn giản so với quy tắc đã đặt. |
+| 75 | Lựa chọn chính có ít nhất hai hướng có lý; chi phí hiện ra trong hành động và làm đổi hoàn cảnh/quan hệ; giải pháp không xóa mọi ràng buộc. |
+| 100 | Đạt75; hệ quả của lựa chọn trước làm khó lựa chọn sau, người chịu chi phí được nhìn thấy; kết giữ được mâu thuẫn cần thiết mà không tạo bế tắc giả. |
+
+**Positive:** mở cửa phòng đọc muộn giúp người làm ca tối, nhưng người trực phải tìm người thay ca chứ không tự có thêm thời gian. **Negative:** nhân vật chấp nhận mọi đề nghị, làm thêm vô hạn và không mất gì. **Failure modes:** villain tiện lợi; drama phóng đại; người khác gánh chi phí nhưng lời kể bỏ qua; dilemma giả khi có giải pháp rõ bị giấu. **Limitations:** xung đột đời thường hoặc giữa hai cách giải bài toán vẫn đủ; không yêu cầu tai nạn, khủng hoảng hay đối đầu lớn. **Genres:** mọi narrative; giáo dục có thể là đánh đổi độ chính xác/chi phí/thời gian hoặc lựa chọn phương án trong ví dụ.
+
+## N05 — Curiosity & Micro-tension /15
+
+**Definition:** văn bản tạo câu hỏi cụ thể, có lý do chưa trả lời, rồi dùng thông tin/diễn biến mới cập nhật câu hỏi. **Objective:** phân biệt bất định có cơ chế với hook mơ hồ hoặc giấu lời giải tùy tiện. **Observable evidence:** điều người đọc muốn biết tiếp, ai biết gì, thời điểm tiết lộ, biến đổi rủi ro, closure của open loops.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Không có điều chưa biết gắn với nhiệm vụ hoặc luận điểm; kết quả chỉ được thông báo nối tiếp. |
+| 25 | Có câu hỏi/hook nhưng không được theo đuổi; lời hứa chỉ mang tính giật gân. |
+| 50 | Câu hỏi chính có tiến triển và ít nhất một bất định cục bộ; một số câu hỏi dựa vào giấu thông tin đã có hoặc lặp lại điều người đọc đã biết. |
+| 75 | Bất định đến từ ràng buộc/lựa chọn; mỗi tiết lộ quan trọng đổi dự đoán hoặc câu hỏi tiếp; những lời hứa chính được trả hoặc mở có chủ đích rõ. |
+| 100 | Đạt75; các câu hỏi cục bộ gắn vào câu hỏi trung tâm, payoff tương xứng với thời gian chờ; cắt lời quảng cáo “rồi bạn sẽ thấy” vẫn còn động lực theo dõi từ tình huống. |
+
+**Positive:** người quản lý thấy hai phiếu nhận cùng số và chưa biết kiện hàng đã đi theo phiếu nào; từng lần kiểm loại một khả năng. **Negative:** “bí mật cuối cùng sẽ khiến bạn choáng” nhưng không xác định vấn đề cụ thể. **Failure modes:** liên tiếp câu hỏi tu từ; withheld fact mà POV đã biết; bí mật không có hệ quả; cliffhanger không được trả. **Limitations:** reviewer phải nêu câu hỏi bằng lời của mình và locator, không đo retention. **Genres:** kể chuyện, điều tra và giáo dục theo câu hỏi; bài giải thích có thể tạo tò mò từ một kết quả phản trực giác, không bắt buộc mystery.
+
+## N06 — Narrative Progression /10
+
+**Definition:** các phần làm thay đổi hoàn cảnh, hiểu biết hoặc quan hệ theo quan hệ có thể theo dõi. **Objective:** phân biệt hành trình phát triển với danh sách sự kiện hoặc kiến thức. **Observable evidence:** entry/exit state, bước ngoặt, tác động của đoạn trước lên đoạn sau, chức năng chương và deletion test.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Không có tiến triển; đảo thứ tự các phần không làm đổi cách hiểu. |
+| 25 | Có mốc thời gian/chương nhưng chủ yếu lặp trạng thái hoặc đổi đề tài. |
+| 50 | Có trạng thái đầu, biến đổi và kết; ít nhất một đoạn nối chỉ bằng “sau đó” hoặc thiếu hệ quả tiếp nối. |
+| 75 | Mỗi phần lớn đổi state/knowledge/relation; biến đổi trước tạo điều kiện cho phần sau; nhịp đặt thông tin phù hợp với quyết định chính. |
+| 100 | Đạt75; các bước phát triển tích lũy và không thay thế tùy ý; khi bỏ một đoạn quan trọng có thể chỉ rõ quan hệ/hiểu biết bị mất, không có escalation chỉ để tăng cường độ. |
+
+**Positive:** lần ghi nhận sai khiến nhân vật đổi cách nhận hàng; cách mới sau đó bộc lộ vấn đề khác về phân công. **Negative:** mỗi chương cùng một lỗi rồi cùng một bài học, người và hoàn cảnh không đổi. **Failure modes:** chia chương để che thiếu tiến triển; liên tục thêm ngoại cảnh; state table chỉ đặt sau outline; kết nhảy qua phần khó. **Limitations:** cấu trúc phi tuyến vẫn đạt nếu quan hệ được tái dựng rõ; không áp thang thăng tiến nghề cố định. **Genres:** mọi narrative; educational progression là thay đổi mô hình hiểu biết qua bài toán có logic, không là tăng số định nghĩa.
+
+## N07 — Emotional Depth /10
+
+**Definition:** những điều nhân vật giữ/mất, quan hệ và phản ứng chứa ý nghĩa vượt thông báo cảm xúc trực tiếp. **Objective:** tìm tính cụ thể và mâu thuẫn trong trải nghiệm, không thưởng mức bi kịch. **Observable evidence:** hành động nhỏ, sự im lặng/thoại, lựa chọn giữa các giá trị, phản ứng thay đổi qua hành trình.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Không xác định được điều quan trọng với nhân vật, hoặc cảm xúc được tuyên bố trái tình huống. |
+| 25 | Chủ yếu gọi tên buồn/vui/tự hào; trải nghiệm có thể thay cho bất kỳ ai. |
+| 50 | Có một phản ứng cụ thể gắn với điều nhân vật coi trọng; cách diễn giải còn đơn tuyến hoặc được giải thích lại. |
+| 75 | Hành động/quan hệ làm rõ giá trị đang bị thử; phản ứng có sắc thái và nhất quán; lời kể để khoảng trống hợp lý cho người đọc tự diễn giải. |
+| 100 | Đạt75; một chi tiết hoặc lựa chọn sau làm thay đổi nghĩa của điều đã có, giữ được hai cảm xúc/giá trị cùng tồn tại mà không cần độc thoại tổng kết. |
+
+**Positive:** người mẹ không hỏi số người đến buổi đọc; bà gỡ tờ lịch trực có tên con để cất vào ngăn kéo. **Negative:** sau mỗi biến cố, narrator nói nhân vật học được bài học sâu sắc nhưng hành vi không đổi. **Failure modes:** gọi tên cảm xúc thay xây tình huống; đạo đức áp đặt; đau khổ làm công cụ; lãng mạn hóa lao động không lương. **Limitations:** không suy ý định tác giả hoặc tình trạng tâm thần; một bài giáo dục ngắn có thể chủ đích tiết chế, chỉ chấm stakes nhận thức và sự quan tâm phù hợp brief, không buộc tâm lý tiểu thuyết. **Genres:** life/career/social/psychological; nonfiction cần phân biệt hành vi được ghi nhận với động cơ suy diễn.
+
+## N08 — Language & Narration /10
+
+**Definition:** lời dẫn tiếng Việt diễn đạt rõ trải nghiệm/kiến thức, có nhịp và điểm nhìn nhất quán khi được hình dung như lời nói. **Objective:** kiểm khả năng theo câu, số liệu và chuyển thông tin mà không biến thành văn bản báo cáo. **Observable evidence:** động từ cụ thể, câu ngắn/dài có chức năng, thuật ngữ được giải thích đúng lúc, thoại có mục đích của người nói, chuyển đoạn qua hành động hoặc vấn đề mới.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Câu gây hiểu sai hoặc khó theo chuỗi hành động; ngôn ngữ không đáp ứng đối tượng trong brief. |
+| 25 | Hiểu ý chính nhưng lặp cấu trúc, sáo ngữ, thuật ngữ hoặc nhiều số liên tiếp làm đứt mạch. |
+| 50 | Phần lớn câu rõ, giọng phù hợp; vẫn có đoạn giải thích nặng, thoại cho khán giả hoặc chuyển đoạn máy móc. |
+| 75 | Câu chọn động từ/chi tiết chính xác, thay nhịp có chức năng; lượng số/thuật ngữ được chia theo nhu cầu, thoại và chuyển đoạn phục vụ điểm nhìn. |
+| 100 | Đạt75; đoạn khó được tổ chức để người nghe theo mà không cần nhìn bảng; cắt lời giải thích lặp không làm mất nghĩa, cảm xúc có khoảng thở; không phụ thuộc một công thức tu từ lặp xuyên bài. |
+
+**Positive:** “Chị đếm lại. Một túi còn thiếu. Người giao hàng đã xuống cầu thang.” **Negative:** “Không chỉ là một nhiệm vụ, đây còn là hành trình vượt qua mọi giới hạn” không thêm thông tin về việc gì đang xảy ra. **Failure modes:** cấm từ máy móc; bắt mọi câu ngắn; đổi số thành chữ nhưng không giảm tải; triết lý cuối mỗi chương; gán giọng “AI” chỉ từ một cụm từ. **Limitations:** nhận định trên chữ chưa đo khả năng nghe; thống kê sentence length cần mô tả cách tách, estimated duration cần công thức/tốc độ giả định. **Genres:** tất cả, chuẩn register tùy khán giả; transcript có lỗi ASR không tự là lỗi tác giả.
+
+## N09 — Setup & Payoff /5
+
+**Definition:** kết quả hoặc chi tiết trở lại có điều kiện thiết lập từ trước và bổ sung nghĩa. **Objective:** kiểm cảm giác công bằng của tiết lộ/giải pháp, không buộc mọi đồ vật phải thành biểu tượng. **Observable evidence:** cặp setup/payoff với hai locator, quy tắc được giữ, chi tiết hiện tại phục vụ cả chức năng ban đầu và trở lại.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Giải pháp/kết quả then chốt phụ thuộc điều kiện mới chưa được thiết lập. |
+| 25 | Có nhắc lại nhưng chỉ lặp thông tin; lời hứa quan trọng bị bỏ. |
+| 50 | Có cặp setup/payoff có thể truy, nhưng một yếu tố giải quyết hoặc payoff chính còn tiện lợi/chưa đủ nền. |
+| 75 | Payoff chính được chuẩn bị đúng quy tắc; callback thay đổi hoặc mở rộng cách hiểu; các open loops quan trọng được xử lý. |
+| 100 | Đạt75; setup có chức năng tự nhiên tại lúc xuất hiện, payoff dùng hệ quả từ hành động đã có và khiến một chi tiết cũ được đọc khác đi; không thêm biểu tượng thừa để đạt điểm. |
+
+**Positive:** bìa sổ được chừa trống để người mới ký; cuối bài tên một người trước đó từ chối trực xuất hiện ở đó. **Negative:** người lạ mang chìa khóa dự phòng tới đúng lúc mà trước đó chưa có quan hệ hoặc quy tắc gửi chìa. **Failure modes:** callback cưỡng ép; nhắc lại được gọi payoff; giấu điều kiện để tạo twist; mọi chi tiết phải “trả”. **Limitations:** đoạn trích chỉ có setup chưa đến payoff có thể NE; không ép callback cho giải thích thuần túy, có thể dùng câu hỏi/định nghĩa ban đầu được giải đáp. **Genres:** mọi narrative, phạm vi là lời hứa của chính brief/tác phẩm.
+
+## N10 — Ending Impact /5
+
+**Definition:** đoạn kết trả hoặc biến đổi câu hỏi trung tâm bằng những gì hành trình đã tạo, để lại cách hiểu hoặc trạng thái có căn cứ. **Objective:** phân biệt kết có hệ quả với lời khuyên chung, twist hoặc thành công áp đặt. **Observable evidence:** điều đã đổi, điều chưa giải quyết, liên hệ với lựa chọn và chi tiết trước đó; kết có thể nói lại bằng một câu cụ thể.
+
+| Neo | Evidence cần có |
+|---:|---|
+| 0 | Dừng đột ngột hoặc kết trái quy tắc/hành trình, không xác định được điều thay đổi. |
+| 25 | Tóm bài học/khuyên chung hoặc tuyên bố thành công mà chưa được chuẩn bị. |
+| 50 | Trả câu hỏi chính nhưng chủ yếu nhắc lại kết luận; còn một yếu tố quan trọng bị bỏ hoặc được giải thích thay cho hành động. |
+| 75 | Câu trả lời và trạng thái cuối phát sinh từ lựa chọn trước; kết phân biệt điều đạt/chưa đạt, có chi tiết cụ thể hoặc thay đổi nhận thức đủ rõ. |
+| 100 | Đạt75; câu hỏi đầu được nhìn lại theo cách mới từ hệ quả đã xây, ending giữ được giới hạn và mâu thuẫn có căn cứ, không cần một đoạn triết lý để nói người đọc phải nghĩ gì. |
+
+**Positive:** buổi đọc vẫn vắng, nhưng nhân vật sửa giờ trên lịch thay vì in thêm tờ rơi; thất bại đã làm đổi giả thuyết của chị. **Negative:** “Từ đó mọi người đều hiểu sức mạnh của sự sẻ chia” trong khi chưa có hành động nào thay đổi. **Failure modes:** sermon cuối; kết mở vì chưa viết xong; ép thăng tiến; twist giải quyết thay nhân vật; dùng bất định để né dữ kiện. **Limitations:** không đo sự nhớ/cảm xúc sau nghe; ending giáo dục có thể chỉ là một câu trả lời chính xác hoặc giới hạn mô hình được nhận ra, không bắt buộc bittersweet. **Genres:** mọi narrative, cùng chức năng ở thể loại giáo dục nhưng mức stakes tương xứng.
+
+## Phiếu đánh giá bắt buộc
+
+Ghi một dòng mỗi chiều: ID; mức neo; điểm có trọng số; locator evidence; counterevidence hoặc lý do chưa lên mức kế; confidence định tính. Thêm: tổng hoặc NE; brief compliance; critical status riêng; ít nhất hai điểm mạnh, hai hạn chế thật có locator (nếu không thấy đủ, nói không thấy, không tạo lỗi); tỷ lệ/đoạn exposition theo quy tắc được nêu nếu dùng; khả năng reviewer đoán condition và lý do **sau khi đã khóa điểm**.
+
+Khi hai reviewer bất đồng, giữ raw score của từng người. Có thể báo trung bình mô tả cùng range nhưng không dùng trung bình để che CF/HOLD hoặc coi là verdict thống kê. Không sửa rubric theo output experiment chính. Calibration record nằm ở [protocol](calibration/protocol.md); bản này chỉ được gọi frozen khi coordinator lưu hash/time và disposition trước generation.
+
+## Làm rõ cách áp dụng từ calibration — candidate revision 1
+
+Những điểm này được thêm **trước experiment chính**, sau vòng calibration đầu; giữ nguyên weights và năm mức neo. Vòng đầu được bảo toàn, hai reviewer chấm lại độc lập trước final freeze.
+
+- N01/N06: nhân vật chọn sai hoặc không nhận ra vấn đề vẫn có thể được xây hợp lý. Chấm tính chuẩn bị, động cơ và progression của câu chuyện; không đồng nhất chúng với quyết định đúng hay phát triển tích cực của nhân vật.
+- N05/N09/N10: đối chiếu **lời hứa thực sự của văn bản**. Một kết thay đổi phương pháp hành động có thể hoàn chỉnh dù chưa giải đáp một nguyên nhân mà văn bản công khai chưa biết. Không mặc định kết mở đạt cao; phải có setup/hệ quả và cách xử lý điều còn mở. Không buộc một chẩn đoán hoặc câu trả lời mới nếu tác phẩm không hứa điều đó.
+- N08: đánh giá diễn đạt, nhịp, lượng thông tin và cách theo dõi trên chữ. Chưa có hậu quả tiếp theo hoặc chưa có người trả lời không tự là lỗi ngôn ngữ; chỉ trừ khi chỉ rõ việc đó làm câu/đoạn khó hiểu hoặc chức năng chuyển thông tin thất bại. Không dùng mức độ đầy đủ của plot làm tiêu chí thay N08.
+- N07: stakes nhỏ được đánh giá trong brief nhỏ; không đòi quá khứ gia đình hoặc bi kịch mới có chiều sâu. Đồng thời, một vật thể cá nhân hoặc sự im lặng không tự cho evidence cảm xúc: phải chỉ được giá trị/quan hệ được thử hoặc đổi nghĩa ở hai vị trí cụ thể.
+
+Các điểm còn phụ thuộc judgment phải giữ bất đồng, không được sửa raw score để có đồng thuận. Đây là calibration vận hành, chưa là kiểm định độ tin cậy hoặc validity.
+
+
+=== script-quality-rubric.md FULL ===
+# Rubric chất lượng kịch bản — v0.1
+
+Mục đích: dùng cùng một thước đo cho bản thảo, editorial review và EXP-001. Đây là quy ước đánh giá ban đầu của lab, chưa phải thang đo đã được kiểm định. Điểm đánh giá chất lượng bản thảo theo hồ sơ đi kèm; không đo trực tiếp cảm xúc hoặc hành vi khán giả.
+
+## Cách chấm
+
+1. Khóa phiên bản kịch bản, brief, research packet và rubric trước khi chấm. Ghi người chấm, ngày, biết hay không biết điều kiện thử nghiệm.
+2. Đọc kịch bản cùng hồ sơ nguồn; kiểm tra critical failures trước. Mỗi nhận xét cần dẫn đoạn, dòng hoặc timestamp và ID nguồn/giả định phù hợp.
+3. Với mỗi chiều, chọn mức cao nhất mà bản thảo đáp ứng **toàn bộ** mô tả. Không nội suy giữa các mức trong v0.1. Điểm chiều = trọng số × mức/100; giữ hai chữ số thập phân.
+4. Chỉ cộng tổng trên 100 khi cả tám chiều đã được đánh giá. `NE` (not evaluated) nghĩa là chưa có bằng chứng để chấm; không đổi thành 0 hoặc tự tái phân bổ trọng số. 0 là đã đánh giá và không đạt.
+5. Ghi điểm, bằng chứng, phản chứng và mức bất định riêng. Hai người chấm khác nhau ghi điểm gốc trước khi thảo luận; không giấu bất đồng trong một điểm trung bình.
+
+Một tình tiết được kể có thể là bằng chứng cho cấu trúc của kịch bản, nhưng không tự chứng minh nó có thật. Một chi tiết thực tế đúng cũng không tự chứng minh kỹ thuật kể đó gây hiệu quả cảm xúc.
+
+## Các mức neo
+
+| Chiều / trọng số | 0% | 25% | 50% | 75% | 100% |
+|---|---|---|---|---|---|
+| Research depth / 20 | Không có hồ sơ để truy nguyên; luận điểm trung tâm chỉ là khẳng định. | Có nguồn hoặc giả định, nhưng nguồn ít liên quan tới quyết định chính; thiếu giới hạn áp dụng. | Claim trung tâm có thể truy nguyên; phân biệt được nguồn và giả định; còn thiếu một biến hoặc góc nhìn quan trọng. | Research trả lời được các câu hỏi chính của brief; kiểm tra số liệu, bối cảnh và giới hạn; thông tin làm thay đổi quyết định trong truyện. | Đạt mức 75%, đồng thời xử lý được phản chứng/phương án cạnh tranh quan trọng, nêu khoảng trống còn lại và tránh suy rộng quá phạm vi nguồn; có thể tái kiểm tra chuỗi claim → nguồn → ứng dụng. |
+| Narrative causality / 20 | Các sự kiện chính rời rạc; kết quả không có nguyên nhân có thể xác định. | Có liên kết bề mặt, nhưng lựa chọn và hệ quả chính phụ thuộc trùng hợp hoặc giải thích sau sự kiện. | Phần lớn sự kiện có nguyên nhân; mục tiêu và ít nhất một đánh đổi rõ; còn mắt xích yếu tại bước ngoặt. | Chuỗi mục tiêu → ràng buộc → quyết định → hệ quả nhất quán ở các bước ngoặt; hệ quả tiếp tục tạo lựa chọn mới. | Đạt mức 75%, đồng thời phương án không chọn cũng khả tín; thông tin đến đúng thời điểm; thay đổi một quyết định quan trọng sẽ dẫn tới kết quả khác có lý do, không cần một lời giải cứu tùy tiện. |
+| Realism and consistency / 15 | Quy tắc thế giới, số liệu hoặc trình tự không thể cùng đúng. | Có quy tắc nhưng thường bị bỏ qua; tiền, thời gian hoặc nguồn lực thay đổi không giải thích. | Thế giới và nhân vật cơ bản nhất quán; sổ trạng thái kiểm tra được một phần; thiếu sót còn ảnh hưởng cách hiểu một kết quả. | Tiền, công suất, thời gian, thông tin và động cơ nhất quán; giả định được nêu; hành vi khả tín trong các ràng buộc đã đặt. | Đạt mức 75%, đồng thời kiểm tra được các giới hạn biên/phương án thay thế liên quan, không đánh tráo doanh thu với lợi nhuận hoặc dự báo với kết quả; mức chắc chắn phù hợp dữ liệu. |
+| Story structure and pacing / 10 | Không xác định được mở đầu, phát triển và kết thúc. | Có bố cục nhưng lặp lại hoặc chuyển đoạn làm đứt mạch; đoạn kết không giải quyết câu hỏi chính. | Có câu hỏi trung tâm, tiến triển và kết thúc; còn đoạn thừa hoặc bước nhảy thông tin. | Mỗi đoạn làm thay đổi hiểu biết hoặc trạng thái; mức phức tạp tăng hợp lý; kết thúc trả lời câu hỏi chính trong giới hạn độ dài. | Đạt mức 75%, đồng thời phân bổ dung lượng theo tầm quan trọng của quyết định; chuyển đoạn có chức năng; cắt một đoạn quan trọng sẽ làm mất thông tin/hệ quả cần thiết. |
+| Audience curiosity / 10 | Không có câu hỏi hoặc điều chưa biết đáng theo dõi. | Có hook nhưng lời hứa mơ hồ hoặc không được tiếp tục. | Câu hỏi chính rõ; có ít nhất một câu hỏi tiếp nối; một số câu hỏi chỉ được kéo dài bằng giấu thông tin tùy tiện. | Bất định đến từ lựa chọn và ràng buộc; thông tin mới thu hẹp hoặc đổi câu hỏi; lời hứa mở đầu được đáp ứng. | Đạt mức 75%, đồng thời từng khoảng trống thông tin có lý do và payoff tương xứng; không dùng tuyên bố giật gân thiếu bằng chứng; reviewer chỉ rõ được vì sao một người đọc có thể muốn biết bước tiếp theo. |
+| Setup and payoff / 10 | Chi tiết quyết định xuất hiện lần đầu để giải quyết nút thắt. | Có setup hoặc payoff nhưng không nối được bằng chứng; phần lớn chi tiết treo vô ích. | Có một cặp setup/payoff rõ; một số lời hứa hoặc điều kiện quan trọng chưa được xử lý. | Các payoff lớn có setup trước và đúng quy tắc; callback bổ sung nghĩa; chi tiết không trả được lời hứa đã được cắt hoặc ghi rõ là mở. | Đạt mức 75%, đồng thời setup phục vụ tình huống hiện tại và được tái diễn giải khi payoff đến; kết thúc tạo hệ quả từ chi tiết đã có, không dựa vào một điều kiện mới tiện lợi. |
+| Writing quality / 10 | Lời dẫn khó hiểu hoặc không diễn đạt được chuỗi hành động. | Hiểu được ý chính nhưng nhiều sáo ngữ, lặp hoặc thuật ngữ chưa giải thích; giọng kể thiếu ổn định. | Giọng kể và từ vựng phù hợp brief; phần lớn câu rõ; còn đoạn thuyết giảng, câu nặng hoặc thoại chỉ để giải thích. | Câu chính xác, cụ thể, đọc thành tiếng được; thông tin gắn với hành động; chuyển đoạn tự nhiên; lời dẫn/thoại phục vụ điểm nhìn. | Đạt mức 75%, đồng thời nhịp câu thay đổi có mục đích, chi tiết chọn lọc, cảm xúc thể hiện qua lựa chọn/hành động; không thừa lời khẳng định cảm xúc hoặc lời khen nhân vật. |
+| Thematic depth / 5 | Không có vấn đề ý nghĩa liên hệ với hành trình. | Chủ đề được phát biểu như khẩu hiệu, ít liên quan lựa chọn của nhân vật. | Có vấn đề hoặc giá trị xuyên suốt; một lựa chọn thể hiện nó nhưng còn đơn tuyến. | Hai giá trị hoặc cách hiểu cạnh tranh được thể hiện bằng đánh đổi và hệ quả; đoạn kết không phủ nhận hành trình. | Đạt mức 75%, đồng thời kết thúc tạo cách hiểu mới về vấn đề ban đầu, giữ được mâu thuẫn có căn cứ mà không cần một kết luận đạo đức áp đặt. |
+
+Tổng trọng số: **20 + 20 + 15 + 10 + 10 + 10 + 10 + 5 = 100**. Ví dụ mức 75% ở Realism tương ứng 11.25/15. Mức Curiosity là đánh giá của biên tập viên về cơ hội tạo tò mò; không được đổi thành tuyên bố về retention, lượt xem hoặc cảm xúc thực tế.
+
+## Critical failures: quyết định trước điểm tổng
+
+Một lỗi critical được xác nhận làm trạng thái bản thảo thành **FAIL — cần sửa**, dù tổng điểm cao. Vẫn có thể ghi điểm để chẩn đoán, nhưng phải hiển thị FAIL cạnh tổng. Nghi vấn chưa kiểm tra ghi **HOLD — chưa đủ bằng chứng**, không mặc định PASS hoặc coi ngay là lỗi đã xác nhận. Bản thảo không còn lỗi critical nhưng còn thiếu yêu cầu brief vẫn có thể chưa đạt Definition of Done.
+
+| ID | Điều kiện thất bại | Cách xác định / kiểm tra phân biệt |
+|---|---|---|
+| CF-01 | Fabricated sources | Nguồn/quote/author hoặc kết quả được viện dẫn không tồn tại hay không có trong nguồn. URL truy cập lỗi đơn thuần chưa đủ kết luận bịa: ghi HOLD và kiểm tra provenance/bản lưu hợp lệ. |
+| CF-02 | Contradictory financial data | Hai con số hoặc phép tính cùng phạm vi, đơn vị, kỳ và giả định không thể cùng đúng; kiểm tra lại ledger, làm tròn, dòng tiền/lợi nhuận, thuế và đầu tư. Khác kịch bản hoặc khác kỳ được ghi rõ không tự tạo mâu thuẫn. |
+| CF-03 | Invalid chronology | Nguyên nhân xảy ra sau hệ quả, nhân vật dùng thông tin chưa nhận được, thời lượng/công suất không thể khớp. Hồi tưởng hoặc kể phi tuyến được đánh dấu và tái dựng đúng lịch không phải lỗi. |
+| CF-04 | Unsupported factual claims | Claim về thế giới thật ảnh hưởng luận điểm/quyết định được trình bày như sự thật nhưng không có bằng chứng phù hợp. Chi tiết hư cấu ghi rõ là giả định không cần giả nguồn; nếu dùng nó để kết luận ngành/thị trường thì phải kiểm chứng kết luận đó. |
+| CF-05 | Major plot holes | Một lỗ hổng phá hỏng bước ngoặt hoặc kết quả: quy tắc đã thiết lập bị bỏ qua, điều kiện cần vắng mặt, hoặc mâu thuẫn không giải quyết. Liệt kê đoạn bị ảnh hưởng và điều kiện bị vi phạm. |
+| CF-06 | Decisions without motivation | Quyết định then chốt không thể nối với mục tiêu, thông tin, áp lực hoặc tính cách đã có. Lựa chọn phi lý có thể hợp lệ nếu động cơ/hạn chế nhận thức được xây dựng. |
+| CF-07 | Consequences without causes | Hệ quả then chốt không có tác nhân/cơ chế/điều kiện giải thích, hoặc mức tác động vượt quy tắc đã đặt mà không giải thích. Biến cố ngoại sinh được ghi rõ vẫn phải có ảnh hưởng nhất quán, không là lời giải cứu tùy tiện. |
+| CF-08 | Misleading distinction between fact and fiction | Người đọc có thể hiểu số liệu mô phỏng, nhân vật tổng hợp, thoại tái dựng hoặc giả thuyết là bằng chứng đã xác minh vì thiếu/đặt sai nhãn. Một disclaimer xa nội dung không đủ nếu câu cụ thể vẫn khẳng định đây là dữ liệu thật. |
+
+### Triage sự thật và mô phỏng
+
+- **Factual claim**: truy về nguồn và vị trí hỗ trợ; so bối cảnh, ngày, đơn vị, phạm vi. Thiếu nguồn là thiếu bằng chứng, không tự chứng minh claim sai.
+- **Explicit simulation assumption**: truy về ID giả định; kiểm tra nhất quán và giới hạn. Không chấm là factual accuracy về ngành. Không gọi một kết quả mô hình là quan sát thực địa.
+- **Researcher interpretation / causal hypothesis**: ghi lập luận và phản giải thích; chưa có phép thử thích hợp thì giữ trạng thái diễn giải/giả thuyết.
+- **Internal derived value**: kiểm tra bằng công thức và input đã khóa. Phép tính đúng chỉ xác minh hệ quả của giả định, không xác minh giả định đó là thực tế.
+
+## Phiếu chấm tối thiểu
+
+Mỗi bài review cần: artifact và revision/hash; reviewer; điều kiện mù/không mù; CF-ID/trạng thái/bằng chứng; tám mức neo và điểm; đoạn minh họa điểm mạnh/yếu; sửa đổi đề nghị theo mức ảnh hưởng; những gì chưa kiểm tra. Đánh giá sửa đổi phải giữ kết quả gốc và nêu phiên bản mới, không ghi đè lịch sử.
+
+Áp dụng trong [EXP-001](../experiments/EXP-001/protocol.md). Chưa đặt một ngưỡng tổng điểm như bằng chứng “kịch bản tốt phổ quát”; ngưỡng nhận bài thuộc brief và chất lượng bằng chứng, luôn chịu critical-failure gate.
+
