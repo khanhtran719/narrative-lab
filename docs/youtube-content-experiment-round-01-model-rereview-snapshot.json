@@ -1,0 +1,653 @@
+{
+  "review_id": "R01-CURRENT-MODEL-REVIEW-01",
+  "date_local": "2026-12-09",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "baseline": "393ad4e66e9799cbd96546bf05666ca653dd5f0e",
+  "reviewer": {
+    "actor": "root coordinator, current chat",
+    "execution": "interactive current-model rereview",
+    "backend_model_id": "NOT_CAPTURED",
+    "independent": false,
+    "prior_context_contamination": true,
+    "foundation_dispatch": false,
+    "new_gate_assessment": false
+  },
+  "scope": "Whole final scripts plus briefs and packaging; textual narrative and YouTube-potential review only",
+  "inputs": [
+    {
+      "path": "projects/YT-EXP-001/final-script.md",
+      "sha256": "6aa026a6f4634c44262d733ee6c599db78114768ec7fcbcb1ec7de23ee81009e",
+      "lines": 71,
+      "read_scope": "FULL",
+      "observed_bounded_read_ranges": [
+        [
+          1,
+          38
+        ],
+        [
+          39,
+          71
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-001/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "lines": 11,
+      "read_scope": "FULL"
+    },
+    {
+      "path": "projects/YT-EXP-001/packaging.md",
+      "sha256": "371c5c05593f040c374943cd6663a392f07e404ea4c80dfdfa7b7168c037a058",
+      "lines": 19,
+      "read_scope": "FULL"
+    },
+    {
+      "path": "projects/YT-EXP-002/final-script.md",
+      "sha256": "22626a197978ec324c2d4d04e72c925db7ae269591baf4bdbc3d15e0919e8c32",
+      "lines": 98,
+      "read_scope": "FULL",
+      "observed_bounded_read_ranges": [
+        [
+          1,
+          42
+        ],
+        [
+          43,
+          98
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-002/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "lines": 9,
+      "read_scope": "FULL"
+    },
+    {
+      "path": "projects/YT-EXP-002/packaging.md",
+      "sha256": "e51c3c6dac281162cd57d51adbb51b6726d527a06a4d05f4945da156b4621b1c",
+      "lines": 19,
+      "read_scope": "FULL"
+    },
+    {
+      "path": "projects/YT-EXP-003/final-script.md",
+      "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0",
+      "lines": 119,
+      "read_scope": "FULL",
+      "observed_bounded_read_ranges": [
+        [
+          1,
+          45
+        ],
+        [
+          46,
+          85
+        ],
+        [
+          86,
+          119
+        ]
+      ]
+    },
+    {
+      "path": "projects/YT-EXP-003/brief.md",
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "lines": 9,
+      "read_scope": "FULL"
+    },
+    {
+      "path": "projects/YT-EXP-003/packaging.md",
+      "sha256": "0fc149dcc9f8bee9f13dd0c8ee78d459b100e239ed5991c8c2ff1e41adcf345d",
+      "lines": 19,
+      "read_scope": "FULL"
+    },
+    {
+      "path": "benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+      "lines": 185,
+      "read_scope": "Relevant full criteria read across bounded outputs; not evidence of script reading"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-plan.md",
+      "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+      "lines": 26,
+      "read_scope": "Relevant full criteria read across bounded outputs; not evidence of script reading"
+    },
+    {
+      "path": "skills/narrative-editorial-review/SKILL.md",
+      "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+      "lines": 30,
+      "read_scope": "Relevant full criteria read across bounded outputs; not evidence of script reading"
+    },
+    {
+      "path": "standards/editorial-standard-v1.0.md",
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+      "lines": 42,
+      "read_scope": "Relevant full criteria read across bounded outputs; not evidence of script reading"
+    }
+  ],
+  "historical_scorecards_consulted": [
+    {
+      "path": "projects/YT-EXP-002/review/literary-scorecard.json",
+      "sha256": "106c15f090eeb635d400b7957d74957d5f74cd82eb3e9dc136d438a3d462279b",
+      "lines": 114,
+      "read_scope": "Score totals and all dimension rationales; additional fields partly read",
+      "original_score": 83.75,
+      "coverage": 100,
+      "scored_draft": {
+        "version": 1,
+        "sha256": "6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36"
+      }
+    },
+    {
+      "path": "projects/YT-EXP-002/review/youtube-scorecard.json",
+      "sha256": "9d51a2375b325e365210cf5f9ae0e34a1304fc112d559bf0b1bca15bf9f40b17",
+      "lines": 104,
+      "read_scope": "Score totals and all dimension rationales; additional fields partly read",
+      "original_score": 70.0,
+      "coverage": 85,
+      "scored_draft": {
+        "version": 1,
+        "sha256": "6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36"
+      }
+    },
+    {
+      "path": "projects/YT-EXP-003/review/literary-scorecard.json",
+      "sha256": "d814372c4ed7c6d55e71b9119854fa7c8a607764781d876dfee1bec41313dece",
+      "lines": 114,
+      "read_scope": "Score totals and all dimension rationales; additional fields partly read",
+      "original_score": 86.25,
+      "coverage": 100,
+      "scored_draft": {
+        "version": 1,
+        "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+      }
+    },
+    {
+      "path": "projects/YT-EXP-003/review/youtube-scorecard.json",
+      "sha256": "3d1c582027120072b3b8804dfdb5443de979faa9730b17526d33f367d4a23561",
+      "lines": 104,
+      "read_scope": "Score totals and all dimension rationales; additional fields partly read",
+      "original_score": 65.0,
+      "coverage": 85,
+      "scored_draft": {
+        "version": 1,
+        "sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985"
+      }
+    }
+  ],
+  "scores": [
+    {
+      "artifact_id": "YT-EXP-001:final-script",
+      "narrative": {
+        "anchors": [
+          75,
+          75,
+          50,
+          50,
+          50,
+          50,
+          50,
+          75,
+          75,
+          75
+        ],
+        "weights": [
+          10,
+          10,
+          15,
+          10,
+          15,
+          10,
+          10,
+          10,
+          5,
+          5
+        ],
+        "score": 60.0,
+        "coverage": 100
+      },
+      "youtube": {
+        "anchors": [
+          null,
+          75,
+          75,
+          75,
+          50,
+          75,
+          50,
+          null,
+          75
+        ],
+        "weights": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          10,
+          5,
+          5,
+          5
+        ],
+        "score": 55.0,
+        "coverage": 80,
+        "ne_dimensions": [
+          "Nhu cầu và liên quan",
+          "Khác biệt cạnh tranh"
+        ]
+      }
+    },
+    {
+      "artifact_id": "YT-EXP-002:final-script",
+      "narrative": {
+        "anchors": [
+          75,
+          100,
+          75,
+          75,
+          75,
+          75,
+          75,
+          75,
+          50,
+          75
+        ],
+        "weights": [
+          10,
+          10,
+          15,
+          10,
+          15,
+          10,
+          10,
+          10,
+          5,
+          5
+        ],
+        "score": 76.25,
+        "coverage": 100
+      },
+      "youtube": {
+        "anchors": [
+          null,
+          75,
+          75,
+          100,
+          75,
+          100,
+          75,
+          null,
+          75
+        ],
+        "weights": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          10,
+          5,
+          5,
+          5
+        ],
+        "score": 66.25,
+        "coverage": 80,
+        "ne_dimensions": [
+          "Nhu cầu và liên quan",
+          "Khác biệt cạnh tranh"
+        ]
+      }
+    },
+    {
+      "artifact_id": "YT-EXP-003:final-script",
+      "narrative": {
+        "anchors": [
+          75,
+          100,
+          75,
+          100,
+          50,
+          75,
+          100,
+          75,
+          75,
+          100
+        ],
+        "weights": [
+          10,
+          10,
+          15,
+          10,
+          15,
+          10,
+          10,
+          10,
+          5,
+          5
+        ],
+        "score": 80.0,
+        "coverage": 100
+      },
+      "youtube": {
+        "anchors": [
+          null,
+          75,
+          50,
+          50,
+          50,
+          75,
+          100,
+          null,
+          75
+        ],
+        "weights": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          10,
+          5,
+          5,
+          5
+        ],
+        "score": 50.0,
+        "coverage": 80,
+        "ne_dimensions": [
+          "Nhu cầu và liên quan",
+          "Khác biệt cạnh tranh"
+        ]
+      }
+    }
+  ],
+  "precomparison_provisional_scores": {
+    "narrative": [
+      60,
+      73.75,
+      75
+    ],
+    "youtube_on_80": [
+      55,
+      63.75,
+      50
+    ]
+  },
+  "reconciliation_after_old_rationales_and_rubric_selfcheck": [
+    {
+      "dimension": "002 N02",
+      "from": 75,
+      "to": 100,
+      "reason": "Process details constrain actions systematically; explanatory language belongs to N08."
+    },
+    {
+      "dimension": "003 N02",
+      "from": 75,
+      "to": 100,
+      "reason": "Approval process, re-collection cost and shift authority show world reacting systematically."
+    },
+    {
+      "dimension": "003 N04",
+      "from": 75,
+      "to": 100,
+      "reason": "Housing advantage causes care default, then constrains new role; costs persist. Scene closure speed belongs to momentum."
+    },
+    {
+      "dimension": "002 YouTube knowledge",
+      "from": 75,
+      "to": 100,
+      "reason": "Central narrow cash-timing promise is consistently enacted; wider industry coverage is not required."
+    }
+  ],
+  "findings": [
+    {
+      "id": "R01-001-01",
+      "severity": "Major",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-001/final-script.md",
+        "sha256": "6aa026a6f4634c44262d733ee6c599db78114768ec7fcbcb1ec7de23ee81009e"
+      },
+      "line_ranges": [
+        [
+          39,
+          61
+        ],
+        [
+          65,
+          67
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-001-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-001/final-script.md",
+        "sha256": "6aa026a6f4634c44262d733ee6c599db78114768ec7fcbcb1ec7de23ee81009e"
+      },
+      "line_ranges": [
+        [
+          41,
+          41
+        ],
+        [
+          57,
+          61
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-001-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-001/final-script.md",
+        "sha256": "6aa026a6f4634c44262d733ee6c599db78114768ec7fcbcb1ec7de23ee81009e"
+      },
+      "line_ranges": [
+        [
+          71,
+          71
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-002-01",
+      "severity": "Major",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-002/final-script.md",
+        "sha256": "22626a197978ec324c2d4d04e72c925db7ae269591baf4bdbc3d15e0919e8c32"
+      },
+      "line_ranges": [
+        [
+          63,
+          69
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-002-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-002/final-script.md",
+        "sha256": "22626a197978ec324c2d4d04e72c925db7ae269591baf4bdbc3d15e0919e8c32"
+      },
+      "line_ranges": [
+        [
+          25,
+          25
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          96,
+          96
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-002-03",
+      "severity": "Minor",
+      "confirmed": false,
+      "confirmation_scope": "Density observable; listening difficulty untested",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-002/final-script.md",
+        "sha256": "22626a197978ec324c2d4d04e72c925db7ae269591baf4bdbc3d15e0919e8c32"
+      },
+      "line_ranges": [
+        [
+          69,
+          69
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-003-01",
+      "severity": "Major",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-003/final-script.md",
+        "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0"
+      },
+      "line_ranges": [
+        [
+          7,
+          39
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-003-02",
+      "severity": "Major",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-003/final-script.md",
+        "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0"
+      },
+      "line_ranges": [
+        [
+          59,
+          59
+        ],
+        [
+          75,
+          79
+        ],
+        [
+          95,
+          97
+        ],
+        [
+          103,
+          107
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    },
+    {
+      "id": "R01-003-03",
+      "severity": "Minor",
+      "confirmed": true,
+      "confirmation_scope": "Observable text/order only; audience effect and editorial severity remain judgment",
+      "material_hold": false,
+      "affected_artifact": {
+        "path": "projects/YT-EXP-003/final-script.md",
+        "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0"
+      },
+      "line_ranges": [
+        [
+          95,
+          95
+        ]
+      ],
+      "disposition": "PROPOSED_NOT_APPLIED",
+      "detail_reference": "docs/youtube-content-experiment-round-01-model-rereview.md"
+    }
+  ],
+  "verification": {
+    "all_preexisting_tracked_files_unchanged_against_baseline": true,
+    "tracked_path_count": 1395,
+    "method": "git diff --exit-code baseline -- (includes index and working tree against baseline)",
+    "arithmetic": {
+      "001_thousand_vnd": {
+        "resale_net": 100,
+        "parts_recovery": 130,
+        "parts_advantage": 30
+      },
+      "002_million_vnd": {
+        "friday_closing_cash": 2
+      }
+    },
+    "limits": [
+      "Not a full ledger/source audit",
+      "No runtime behavior changed; no artificial software tests",
+      "No audience test or actual narration timing",
+      "No new independent S3/G3 assessment"
+    ],
+    "relative_link_occurrences_checked": 12,
+    "all_recorded_input_and_output_hashes_match": true,
+    "weighted_scores_and_coverage_recomputed": true,
+    "new_files_only": [
+      "docs/youtube-content-experiment-round-01-model-rereview-scorecards.md",
+      "docs/youtube-content-experiment-round-01-model-rereview-snapshot.json",
+      "docs/youtube-content-experiment-round-01-model-rereview.md"
+    ],
+    "commit_or_push_performed": false
+  },
+  "output_documents": [
+    {
+      "path": "docs/youtube-content-experiment-round-01-model-rereview.md",
+      "sha256": "f96cb2bad77c8a23439c5a1ce9c37ec06df492bf2dc7c3757580d381120f2eec",
+      "lines": 104,
+      "read_scope": "AUTHORING_OUTPUT"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-model-rereview-scorecards.md",
+      "sha256": "020735f50c20e58fdfb45169f01eb22c112e06fef1f7fa7ac46e79b93b2ec173",
+      "lines": 92,
+      "read_scope": "AUTHORING_OUTPUT"
+    }
+  ],
+  "historical_gate_states": "Unmodified; 001 G3/G4 BLOCKED per existing status; G5 PENDING for all three; not reissued"
+}
