@@ -1,0 +1,22 @@
+{
+  "at_utc": "2026-12-09T14:41:33.044883+00:00",
+  "observed_logs": 25,
+  "status_counts": {
+    "TURN_COMPLETED": 18,
+    "NO_TERMINAL_USAGE": 3,
+    "TURN_FAILED": 4
+  },
+  "totals_of_explicit_fields": {
+    "input_tokens": 23308886,
+    "output_tokens": 654012
+  },
+  "covered_rows_per_field": {
+    "input_tokens": 18,
+    "output_tokens": 18,
+    "cached_input_tokens": 18,
+    "reasoning_output_tokens": 18
+  },
+  "cost_usd": "UNKNOWN",
+  "actual_serving_model": "UNKNOWN",
+  "limitations": "Local logs only; not billing or unique context tokens; missing and coordinator usage not estimated. No terminal usage may include interrupted or ongoing-at-snapshot logs; not automatically a live process."
+}

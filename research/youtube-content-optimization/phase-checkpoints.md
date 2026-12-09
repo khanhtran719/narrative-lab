@@ -108,3 +108,11 @@
 - Checks:3A nguyên byte,61hash tác giả khớp, protocol/packet không đổi; B002 chỉ thayC7 đúng010; B003 chỉ neo2024; số học và chronology được coordinator tự kiểm.
 - Execution:3 tác giả hoàn tất tuần tự; critic001 thử Astra, retry Astra và Sol đều không có output chấm hoàn tất. Hai lượt có exit1/gateway, một lượt mất terminal/session và không còn process.0/3 full reviews; red-team NOT_RUN. Xem31 và failed-review-attempts.json.
 - Handoff: giữ A làm control, B/C chưa chọn; khôi phục runtime rồi chạy critic mới từng bộ, khóa trước unmask; không dùng self-check thay independent approval. Phase10 và study chưa được đóng acceptance.
+
+
+## Phase 11 — Đề xuất hệ thống tạm thời
+
+- Outputs:32–35, observed CLIusage và summary theo trường; không sửa skill, workflow runtime hoặc global config.
+- Findings:ưu tiên version/coverage, promise/evidence và check tiền/listening trong S1–S4; chưa có căn cứ17agents/gates hoặc rubric replacement.
+- Checks:đường dẫn file đích hiện hữu, đề xuất có evidence/risk/validation/rollback;25logs,18cóusage; tiềnUSD/model thực UNKNOWN.
+- Limit:full-review Phase10 và final red-team chưa xong, nên đề xuất PROVISIONAL, không admission hay phê duyệt triển khai. Chi phí thiếu không quy0.
