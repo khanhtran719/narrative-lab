@@ -1,0 +1,11 @@
+Tâm biết căn nhà này hết bao nhiêu công để làm. Có vài chỗ, anh biết trước cả khi bản vẽ được in xong. Lối vào hẹp, xe lớn khó xuống hàng. Anh cho chia vật liệu thành nhiều chuyến, giao trước các buổi đường đông. Máy thuê đến lúc đã dọn chỗ, dùng xong trả ngay. Đi ngang người đang làm, Tâm nghe được từ tiếng kéo thùng rằng hôm qua có ai đã để nó chỗ khác.
+
+Anh muốn sau căn nhà này, đội của anh vẫn có mặt cùng nhau ở công trình kế tiếp. Đợt trước mỗi người đi một nơi gần hai tháng. Khi có việc trở lại, anh gọi được ba người trong số bảy. Có người mới tới, làm được vài hôm rồi đi vì anh chưa nói rõ lúc nào có tiền. Tâm từng đứng chờ trả công như họ. Điều anh muốn hứa với người làm cùng là một lịch sớm đủ để họ xếp được đời sống của mình.
+
+Hồi chốt giá căn nhà, Tâm ngồi ở quán nước với một bản phạm vi công việc trải giữa hai cốc trà đá. Chị Duyên, chủ nhà, hỏi nếu bớt một đoạn ốp tường thì khoản đó sẽ trừ lúc nào. Tâm chỉ cho chị dòng vật liệu và phần công nối theo. Chị dùng bút của anh gạch đoạn ốp. Hai bên chốt lại bản phạm vi trước khi ký. Chị chuyển tiền ứng để đội bắt đầu mua và vào việc. Đợt sau, khi tới mốc phần thô theo thỏa thuận, tiền cũng về đúng hẹn.
+
+Phần nhà Tâm nhận không gồm tủ bếp. Duyên đặt một bên khác làm. Hôm qua, khi ký biên bản ba trăm triệu, chị còn chỉ cho Tâm mấy dấu bút trên tường và hỏi đội có dọn lối trước cuối tuần được không. Bên tủ hẹn thứ Sáu nhận tiền để xếp lịch sản xuất, rồi mới chốt ngày lắp. Tâm đã gọi hai người dọn chỗ. Anh nhớ chị đứng ở đó khá lâu, đổi ý về vị trí một ngăn kéo.
+
+Hai đợt chủ nhà đã chuyển cho Tâm cộng sáu trăm triệu. Anh bỏ thêm một trăm hai mươi triệu vốn riêng. Đến sáng nay, gần hết số đó đã đi ra. Anh cầm phiếu giao gạch nhìn ra sân. Viên đã lát nằm dưới chân người đang gỡ băng keo. Tờ của cửa hàng còn hai dòng chưa trả. Một thứ đã thành nền nhà. Một thứ vẫn cần chuyển tiền vào thứ Sáu.
+
+Cát và thép có đợt mua chênh hơn khoản anh dự kiến. Ngoài tiền vật liệu, đội đã trả tiền công trước đó, tiền thuê máy, tiền chở và hạ hàng. Tâm lật lại phiếu đã trả, tìm xem có khoản nào chưa cần chi. Máy đã thuê xong. Hàng đã nhận, phần lớn đã dùng. Anh khép xấp phiếu lại; chúng giải thích được tiền đi đâu, nhưng không thêm tiền vào tài khoản.

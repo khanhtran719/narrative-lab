@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "full_read": true,
+  "range_convention": "Dòng tính từ 1, bao gồm cả hai đầu và các dòng trống.",
+  "inputs": [
+    {
+      "path": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "bytes": 2628,
+      "line_ranges": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/experiments/EXP-010/packet-1.md",
+      "sha256": "0ac0b2a92e89726b9e5a7747b61e81801aa12cacaecb30655114c73beed72482",
+      "bytes": 7041,
+      "line_ranges": [
+        [
+          1,
+          26
+        ],
+        [
+          27,
+          51
+        ]
+      ]
+    }
+  ],
+  "model_requested": "gpt-6.2-astra",
+  "reasoning_effort_requested": "high",
+  "model_actual": "UNKNOWN",
+  "reasoning_effort_actual": "UNKNOWN",
+  "review_scope": "Một lượt độc lập, tuần tự. Hai set, mỗi set hai biến thể. Chỉ chấm văn bản theo C1; Q/P cục bộ, O/E là mục tiêu, I và integrity là điều kiện bảo toàn.",
+  "outputs_sha256": {
+    "ratings.csv": "cbf6774c7f0a4fc05a8d84b622191ec24994276ff324451591d8cfdb32e52e9a",
+    "preferences.json": "3a05068b591f411e1d0e4ba8d2d80f00d2e60a07a17e021fbd385369de9f33f4",
+    "review.md": "632dcbda2ded5da2fc739b800abee7978fb1ec246d566e2b3df4b6bc688928f1"
+  },
+  "lock_manifest": "SHA256SUMS"
+}

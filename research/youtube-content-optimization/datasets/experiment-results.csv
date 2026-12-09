@@ -1,0 +1,12 @@
+experiment,control_id,reviewer_1_preference,reviewer_2_preference,same_preferred_condition,eligible_for_combination,decision,reason
+EXP-001,V16114,"V37744,V68781",V37744,NONE,False,KEEP_OR_TEST_HUMAN,Reviewers do not both prefer one same variant.
+EXP-002,V69521,V53460,V69521,NONE,False,ABLATION_INCONCLUSIVE,Reviewers do not both prefer one same variant.
+EXP-003,V91059,"V22252,V91059",V22252,NONE,False,KEEP_OR_TEST_HUMAN,Reviewers do not both prefer one same variant.
+EXP-004,V28337,V28337,V28337,original,False,MAINTAIN_MECHANISM,Both prefer original/control; no improvement over control.
+EXP-005,V73615,"V14068,V73615","V73615,V14068",NONE,False,KEEP_OR_TEST_HUMAN,Reviewers do not both prefer one same variant.
+EXP-006,V57288,V56412,"V86400,V56412",NONE,False,KEEP_OR_TEST_HUMAN,Reviewers do not both prefer one same variant.
+EXP-007,V16699,V19949,"V19949,V25529",NONE,False,KEEP_OR_TEST_HUMAN,Reviewers do not both prefer one same variant.
+EXP-008,V66003,V55934,V55934,listening-first,True,PROMISING_TEXT_ONLY,"Primary deltas [[1, 0], [1, 0]]; no decline=True; gain=True; integrity/identity guard=True."
+EXP-009,V33269,V34272,"V34272,V33269",NONE,False,EXPLORATORY_PROCESS_ONLY,Reviewers do not both prefer one same variant.
+EXP-010-T1,V92841,V61306,V61306,integration,False,PROMISING_TEXT_INTEGRATION,"Adaptation, not multi-method combination; O/E deltas [[1, 0], [1, 0]]"
+EXP-010-T2,V40217,"V77630,V40217",V77630,NONE,False,KEEP_OR_TEST_HUMAN,"Adaptation, not multi-method combination; O/E deltas [[-1, 1], [0, 1]]"

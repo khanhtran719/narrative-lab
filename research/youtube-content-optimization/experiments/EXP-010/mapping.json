@@ -1,0 +1,42 @@
+[
+  {
+    "set_id": "T1",
+    "variant_id": "V92841",
+    "condition": "original",
+    "path": "set-1-original.md",
+    "sha256": "884e106edea90777e236a0359a14c48bdcf806a042c5c5e831d0e92fce55cfad",
+    "units": 352,
+    "source": "projects/YT-EXP-002/final-script-v2.md",
+    "verbatim_control": true
+  },
+  {
+    "set_id": "T1",
+    "variant_id": "V61306",
+    "condition": "integration",
+    "path": "set-1-integration.md",
+    "sha256": "6aa2c85939cda25cdc92b46e34d5e98283f11212e5779429679d7831d46fd44a",
+    "units": 360,
+    "source": "projects/YT-EXP-002/final-script-v2.md",
+    "verbatim_control": false
+  },
+  {
+    "set_id": "T2",
+    "variant_id": "V40217",
+    "condition": "original",
+    "path": "set-2-original.md",
+    "sha256": "59f45cda9fda2977ea80abf29b4104a41fcbd2d1e5c23b4b324ab8b1d32c96dc",
+    "units": 129,
+    "source": "projects/YT-EXP-003/final-script-v2.md",
+    "verbatim_control": true
+  },
+  {
+    "set_id": "T2",
+    "variant_id": "V77630",
+    "condition": "transfer",
+    "path": "set-2-transfer.md",
+    "sha256": "35c50a8392c527878372488ecc578a62cae2fb9d0d85c78a688157d0fadfb098",
+    "units": 151,
+    "source": "projects/YT-EXP-003/final-script-v2.md",
+    "verbatim_control": false
+  }
+]

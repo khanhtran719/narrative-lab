@@ -1,6 +1,6 @@
 # 07 — Ba mươi hồ sơ đọc sâu và mười hai timeline
 
-Đọc **toàn bộ 30 caption exports**, theo receipts có SHA và ranges; không phải đã xem/nghe30 video hoàn chỉnh. [Index CSV](../datasets/content-case-index.csv) nối title/channel mới xác nhận với phân tích được làm khi chưa biết performance. Khác biệt giữa caption cuối và duration không tự chứng minh phần còn lại im lặng: nguồn22 còn99s, nguồn28 còn34s, các nguồn khác cũng có tail/gaps. Vì vậy **full audiovisual coverage PARTIAL**; không suy ending/audio/thumbnail ngoài export.
+Đọc **toàn bộ 30 caption exports**, theo receipts có SHA và ranges; không phải đã xem/nghe30 video hoàn chỉnh. [Index CSV](../datasets/content-case-index.csv) nối title/channel mới xác nhận với phân tích được làm khi chưa biết performance. Khác biệt giữa caption cuối và duration không tự chứng minh phần còn lại im lặng: nguồn22 còn11s, nguồn28 còn34s, các nguồn khác cũng có tail/gaps. Vì vậy **full audiovisual coverage PARTIAL**; không suy ending/audio/thumbnail ngoài export.
 
 ## Index nguồn và phạm vi
 
@@ -57,3 +57,7 @@ Không dùng format “15 bậc”, macro→3 chủ quán hay checklist decline 
 ## Phụ lục bắt buộc khi dùng raw reader reports
 
 [Coordinator verification và errata](../council/market-coordinator-verification.md) sửa trạng thái checkpoint, missing timeline và lỗi đơn vị trong diễn giải. Raw reports được giữ nguyên để truy vết; summary/errata này là hướng dẫn sử dụng hiện hành. Báo cáo26–29 sẽ kiểm các hạn chế C1, không tự nhận calibration chỉ vì đã có điểm.
+
+## Đính chính 09/12/2026 — kiểm chéo khi tiếp tục Phase08
+
+Câu dẫn trước đây ghi99s cho CONTENT-22 là lỗi số học của coordinator. Dữ liệu đã lưu trong `content-case-index.csv` là815s và caption cuối13:24 (=804s); khoảng tới cuối video là815−804=11s. Dòng case trong bảng và CSV vốn ghi đúng mốc/thời lượng. Đây là khoảng từ **thời điểm bắt đầu caption cuối**, không độ dài phần không có âm thanh hay chứng cứ video đã được xem đầy đủ. Không thay raw transcript, score hoặc receipt.

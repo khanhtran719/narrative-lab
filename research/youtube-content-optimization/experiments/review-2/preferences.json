@@ -1,0 +1,78 @@
+[
+  {
+    "set_id": "S004",
+    "preferred": [
+      "V28337"
+    ],
+    "decision": "prefer",
+    "reason": "Cho C, Tâm trực tiếp đổi từ định gộp sang tự tách có động cơ/trách nhiệm (L24–28); V45940 bị động hóa việc ấy (L16–20)."
+  },
+  {
+    "set_id": "S002",
+    "preferred": [
+      "V69521"
+    ],
+    "decision": "prefer",
+    "reason": "Cho E/C, người trả và chi phí chờ/xử lý giải thích lựa chọn (L53–55). V53460 mạnh ở tiền/công việc/giao (L41–43) nhưng tiêu chuẩn lợi ích ròng mờ hơn; V49664 thiên danh mục (L47–49). Không kết luận chờ tối ưu."
+  },
+  {
+    "set_id": "S001",
+    "preferred": [
+      "V37744"
+    ],
+    "decision": "prefer",
+    "reason": "Cho Q/O/I, lời hứa rõ và phân vai người kiểm/shop chọn (L84–88). V68781/V86129 cũng mạnh, gọi giá/phí cụ thể hơn (L68–80); V16114 tốn định vị, gom quyền vào kiểm (L92–96). Không dự báo hấp dẫn."
+  },
+  {
+    "set_id": "S007",
+    "preferred": [
+      "V19949",
+      "V25529"
+    ],
+    "decision": "tie",
+    "reason": "Cả hai khép hai đường hàng, đủ chi cũ/mới, giữ giới hạn lãi/giảm trả (L109–117; L133–141). V19949 gọi rõ câu hỏi bàn kiểm; V25529 gọn, kết nhìn vệt. Chưa có căn cứ P/I ép hơn kém. V16699 khép tốt nhưng câu tính cần nối chi cũ (L123)."
+  },
+  {
+    "set_id": "S006",
+    "preferred": [
+      "V86400",
+      "V56412"
+    ],
+    "decision": "tie",
+    "reason": "Lịch sử đi trước (L154–158) giảm nối ngược; vật thể đi trước (L162–166) tạo khám phá vẫn rõ. Hai lợi ích cho O/Q ngang nhau; mơ hồ kiểm L166 là chi phí I nhỏ chưa đủ quyết định trật tự nào hơn. V57288 thêm tải người/bàn (L170–174). Không mặc định tuyến tính tốt hơn."
+  },
+  {
+    "set_id": "S008",
+    "preferred": [
+      "V55934"
+    ],
+    "decision": "prefer",
+    "reason": "Cho O/E trên chữ, ba nhịp112–120–ảnh2 (L187–191) dễ tách hơn đoạn dài L197. Cả hai giữ loại tiền đúng pack; không có audio để kết luận nghe thật."
+  },
+  {
+    "set_id": "S005",
+    "preferred": [
+      "V73615",
+      "V14068"
+    ],
+    "decision": "tie",
+    "reason": "V73615 để tem/vệt mang ý nghĩa (L210); V14068 gọi rõ tiền xong nhưng việc tiếp (L214), đổi lại lặp ý. Theo Q/I hai lợi ích cân nhau, cùng giữ disclosure. Không có người nghe để phân xử rõ thực tế."
+  },
+  {
+    "set_id": "S003",
+    "preferred": [
+      "V22252"
+    ],
+    "decision": "prefer",
+    "reason": "Cho O/C, mở28, nối nghề không thay tiền và lịch cũ dẫn hẹn đội (L241–249) làm nền có nhân quả. Chấp nhận đổi mốc/câu dày. V36711 nhẹ hơn nhưng lược nối (L253–261); V91059 giàu cảnh yên nhưng nút tiền muộn (L227–237). Không chấm nhanh mặc định tốt hơn."
+  },
+  {
+    "set_id": "S009",
+    "preferred": [
+      "V34272",
+      "V33269"
+    ],
+    "decision": "tie",
+    "reason": "Cả hai thực hiện promise bằng thỏa thuận chưa là tiền về, giữ trách nhiệm (L274–318; L322–384). V34272 định vị sớm/chốt80 chưa về; V33269 cho Duyên nói chưa muốn đổi và khép Lợi về. Clarity/bản sắc là trade-off Q/P/I; không ép thua theo trung bình vì O3."
+  }
+]

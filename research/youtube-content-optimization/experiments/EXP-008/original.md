@@ -1,0 +1,3 @@
+Khi tính xong cả đợt bàn giao và khoản giữ lại theo thỏa thuận riêng của căn nhà, anh giở đúng trang sổ ấy. Sau khi trừ các chi phí dự án ghi trong sổ, anh còn chênh một trăm mười hai triệu. Đó là số trước thuế, và cũng chưa tính riêng công quản lý của anh.
+
+Lần mở ứng dụng nhìn số dư sau khi đã trả mọi khoản, anh nhớ lại mình từng bỏ một trăm hai mươi triệu vào đó từ đầu. Vốn ấy vẫn nằm trong số dư cuối cùng. Anh để riêng nó trên sổ. Trong một ảnh khác trên điện thoại, số dư sau hai lần chuyển chiều thứ Sáu chỉ còn hai triệu. Anh mở ảnh hai triệu ấy cạnh trang quyết toán. Khoản chênh cuối công trình chỉ hiện ra sau những lần thu và trả còn lại; chiều thứ Sáu, anh chưa thể chuyển nó cho ai.

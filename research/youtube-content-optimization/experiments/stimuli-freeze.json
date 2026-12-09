@@ -1,0 +1,12 @@
+{
+  "locked_at_utc": "2026-12-09T09:44:03.340083+00:00",
+  "design_sha256": "ebf8b80a616ec941b12f2393dd60b9eddd36d4639289a4cce27d7af1d04b7fee",
+  "frozen_before_ratings": true,
+  "files": {
+    "condition-mapping.json": "68ab5b96461e3d78018b1c06a15cc749a2d45322f461a8bf8a7b54d114203448",
+    "stimulus-register-001-008.json": "936aafcee30ed7d0f8e97a003666803600c6ade4dff2f9e5e2574ad6eedd51bf",
+    "review-packets/reviewer-1.md": "8afe81ff26e08d74a96fccb8595550bedeb2d599ef8a8177dcbf09701574f8b1",
+    "review-packets/reviewer-2.md": "84ba51240db436e5a5520230c3568d4642271f1d17396b1247fa5b590657722e"
+  },
+  "variant_count": 24
+}

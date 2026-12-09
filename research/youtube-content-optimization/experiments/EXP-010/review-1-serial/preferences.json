@@ -1,0 +1,19 @@
+[
+  {
+    "set_id": "T1",
+    "preferred": [
+      "V61306"
+    ],
+    "decision": "prefer",
+    "reason": "Hai bản đều giải đúng chuyện tính tiền và giữ quyền quyết định của Duyên và người thợ. V61306 cho mỗi con số một chỗ đứng trước khi đổi mốc thời gian (L15–19). V92841 có câu trừ chi phí sáng rõ (L28), nhưng phải giữ nhiều mốc trong đầu hơn ở L30. Tôi ưu tiên V61306 về O khi E và hai điều kiện bảo toàn đều vững."
+  },
+  {
+    "set_id": "T2",
+    "preferred": [
+      "V77630",
+      "V40217"
+    ],
+    "decision": "tie",
+    "reason": "V77630 nói ra vì sao hai khoản chi khác loại, hữu ích nếu người đọc định lấy hai số ra trừ (L41–43). V40217 cho theo liền mạch tay Vân ghi rồi bỏ trống dòng, với ít lần dừng để diễn giải hơn (L48–50). Một bản rõ hơn về giới hạn kinh tế, bản kia thuận hơn khi theo động tác trên chữ. Cả hai chỉ kết luận đủ điều kiện thử một tháng. Với đồng thời hai mục tiêu O và E, tôi giữ cả hai."
+  }
+]

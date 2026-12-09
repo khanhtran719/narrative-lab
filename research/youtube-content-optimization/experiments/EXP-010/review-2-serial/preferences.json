@@ -1,0 +1,18 @@
+[
+  {
+    "set_id": "T2",
+    "preferred": [
+      "V77630"
+    ],
+    "decision": "prefer",
+    "reason": "E rõ hơn khi câu về tiền chợ ngăn phép trừ giữa hai rổ chi ở dòng 20. Dòng 22 nối giới hạn tính toán với một tháng thử việc. O ngang V40217 vì lời giải thích và phần nhắc lại cũng tạo ma sát."
+  },
+  {
+    "set_id": "T1",
+    "preferred": [
+      "V61306"
+    ],
+    "decision": "prefer",
+    "reason": "O rõ hơn nhờ định vị màn hình chiều thứ Sáu và hai giao dịch ngay trước số 2 triệu ở dòng 50. Hai bản ngang nhau về E và đều giữ vai trò quyết định của Duyên, Lợi."
+  }
+]

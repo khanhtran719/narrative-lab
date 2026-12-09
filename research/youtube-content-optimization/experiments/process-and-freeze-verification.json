@@ -1,0 +1,100 @@
+{
+  "checked_at_utc": "2026-12-09T09:47:39.463791+00:00",
+  "oracle": "Exact saved bytes, sequence files and Codex CLI event order; not cognition or audience response",
+  "process_arms": [
+    {
+      "arm": "narrative-first",
+      "artifact_order": [
+        "scene.md",
+        "promise.md"
+      ],
+      "saved_hashes_match": true,
+      "first_lock_before_second_write": true,
+      "write_event_evidence": [
+        {
+          "event_line": 14,
+          "item_id": "item_7",
+          "command_sha256": "09225e75e52c913e10a1da143637f2446c2040cac6132ee6252907f6244ea880",
+          "result_sha256": "7807f847770d64dbf0d8e65c7866defd95e4f582b7bcca2ec7eb9b72d3d4ca37",
+          "mentions_scene": true,
+          "mentions_promise": false
+        },
+        {
+          "event_line": 21,
+          "item_id": "item_12",
+          "command_sha256": "adc6435829c9bc5d52318dce4cda9da3b227b1cc75c5c8b2c342ad46311f31d2",
+          "result_sha256": "faccc3d7f56d0e815a7916706e62563e91203afdba9f59a2102ac2a67b221383",
+          "mentions_scene": true,
+          "mentions_promise": true
+        }
+      ],
+      "event_log_sha256": "cad0f325d3474927b696861ad30d596e7c50120fb8d3afb91c81a9fccf670b7d",
+      "execution_usage": [
+        {
+          "input_tokens": 269652,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 8847,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6.1-sol/high",
+      "actual_serving_model": "UNKNOWN"
+    },
+    {
+      "arm": "promise-first",
+      "artifact_order": [
+        "promise.md",
+        "scene.md"
+      ],
+      "saved_hashes_match": true,
+      "first_lock_before_second_write": true,
+      "write_event_evidence": [
+        {
+          "event_line": 20,
+          "item_id": "item_11",
+          "command_sha256": "cbf4a4cc3a9bd03a43e40b7eee6e23b790de55bd85fa298a81691e3a40eb455f",
+          "result_sha256": "9f90c026794918ad1e311f3a5e276234f2cf7b56f0d3d88e244aab49f3a66ed3",
+          "mentions_scene": false,
+          "mentions_promise": true
+        },
+        {
+          "event_line": 25,
+          "item_id": "item_15",
+          "command_sha256": "670b9dd944cb9ac986414de713ebee74f80faeed4224021efbe7253fb2c060f0",
+          "result_sha256": "4c671fb9bbc58299c40bc24444d3b8d574992c6c4949afc358cdfea2a9a7a875",
+          "mentions_scene": true,
+          "mentions_promise": true
+        },
+        {
+          "event_line": 29,
+          "item_id": "item_18",
+          "command_sha256": "e2c3a1bb4e097cc050d8fb8ed1852374f294b82c724328b68c188297b4c6f498",
+          "result_sha256": "bcd6f53a7cc47ee4409132f626872e6dcde3152f7c7fabf3c162ba7f559c374b",
+          "mentions_scene": true,
+          "mentions_promise": true
+        }
+      ],
+      "event_log_sha256": "3370bc0c828f7441403bbccb1d1dde73b73f2d3d667f91e88debce291837b4e2",
+      "execution_usage": [
+        {
+          "input_tokens": 363400,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 16361,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "requested_model": "gpt-6.1-sol/high",
+      "actual_serving_model": "UNKNOWN"
+    }
+  ],
+  "frozen_packet_hashes_match": true,
+  "protected_files_checked": 1435,
+  "changed_protected_files": [],
+  "deviations": [
+    "Both author receipts call the fact packet user-provided; it was compiled by coordinator from v2.",
+    "Fact packet omitted whether Loi16:30 was Thursday or Friday. Both authors place it on Thursday. This differs from v2 Friday and is a shared input ambiguity, not evidence about process effectiveness. It is disclosed in the neutral packet before review.",
+    "Authors mention unspecified repair costs beyond2million; original later uses available materials. No new repair amount is invented; do not infer Friday insolvency."
+  ]
+}

@@ -1,0 +1,1 @@
+Hạ không nhận thông báo ở kho. Khoản hoàn đã về từ mấy ngày trước, nhưng thông báo ấy không kể hết phần việc phía sau. Trên hộp vừa đi, tem mới che gần hết địa chỉ cũ. Người nhận tiếp theo sẽ nhìn đúng cái vệt đã xem trong ảnh, rồi thử đôi giày được bán bằng lời mô tả ấy. Phần tiền của Hạ đã xong; chiếc hộp đi tiếp với một người mua biết tình trạng của nó.

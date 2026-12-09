@@ -1,0 +1,77 @@
+[
+  {
+    "set_id": "S007",
+    "preferred": [
+      "V19949"
+    ],
+    "decision": "prefer",
+    "reason": "P/I đều mạnh; V19949 đặt chi cũ/chi mới liền nhau và kết ở quyền biết người sau gọn rõ. Khác biệt O và độ gọn trong cùng bậc P/I đủ cho preference biên tập, không phải hiệu quả nghe."
+  },
+  {
+    "set_id": "S005",
+    "preferred": [
+      "V14068",
+      "V73615"
+    ],
+    "decision": "tie",
+    "reason": "V14068 tường minh ý tiền đã xong/hàng đi tiếp; V73615 để hình ảnh mang ý và định hướng gọn hơn. Mục tiêu nhận diện ý nghĩa và tránh giảng đạo không phân định một thứ tự duy nhất."
+  },
+  {
+    "set_id": "S009",
+    "preferred": [
+      "V34272"
+    ],
+    "decision": "prefer",
+    "reason": "Title và số dư mở/kết giữ chính xác tiền chưa về, vẫn giữ cái giá Duyên và lỗi Tâm. V33269 cũng hoàn tất promise nhưng nhiều vòng giải thích hơn. Chỉ preference alignment cảnh."
+  },
+  {
+    "set_id": "S006",
+    "preferred": [
+      "V56412"
+    ],
+    "decision": "prefer",
+    "reason": "Đặt hai hộp cùng khung trước lịch sử giúp định hướng, giữ câu hỏi đường bán. V57288 đổi thời gian nhiều hơn; V86400 dễ theo nhưng promise đến muộn. Không coi trật tự này luôn tốt hơn."
+  },
+  {
+    "set_id": "S008",
+    "preferred": [
+      "V55934"
+    ],
+    "decision": "prefer",
+    "reason": "Ba đoạn có nhãn chênh/vốn/số dư thứ Sáu giảm việc giữ nhiều loại tiền trong một đoạn; cơ chế hai bản đều đúng phạm vi. Chưa kiểm audio."
+  },
+  {
+    "set_id": "S001",
+    "preferred": [
+      "V37744",
+      "V68781"
+    ],
+    "decision": "tie",
+    "reason": "V37744 rõ bàn kiểm/shop và tiền/hàng; V68781 dừng tay cụ thể rồi cho quyền biết từng hộp. Cả hai Q/O/I rõ, lợi thế E của V37744 không bắt buộc thắng mục tiêu này. Hai bản còn lại cần nối thời gian/chủ thể nhiều hơn."
+  },
+  {
+    "set_id": "S003",
+    "preferred": [
+      "V22252",
+      "V91059"
+    ],
+    "decision": "tie",
+    "reason": "V22252 neo phiếu/tiền hiện tại rồi giải thích; V91059 tích lũy nghề, đội, lịch đúng rồi quay về phiếu. Cả hai nhân quả rõ, cảnh yên có chức năng; không yêu cầu tốc độ để ép chọn. V36711 gọn nhưng nối động lực/dòng tiền ít cụ thể hơn."
+  },
+  {
+    "set_id": "S004",
+    "preferred": [
+      "V28337"
+    ],
+    "decision": "prefer",
+    "reason": "Chủ thể muốn tiện máy, định gộp rồi đổi hành động hiện cụ thể. V45940 giữ đúng tách khoản nhưng bị động hóa người quyết định; preference theo C, không gọi bản kia sai sự kiện."
+  },
+  {
+    "set_id": "S002",
+    "preferred": [
+      "V53460"
+    ],
+    "decision": "prefer",
+    "reason": "Giá đổi lấy công nhận hàng và giá cao còn là cuộc hỏi gắn với hành động chờ có hạn. V69521 mạnh và rõ chi chờ hơn nhưng kết trừu tượng hơn; V49664 chủ yếu liệt kê. Chọn theo E/C kèm khả năng theo trên chữ, không lấy trung bình."
+  }
+]

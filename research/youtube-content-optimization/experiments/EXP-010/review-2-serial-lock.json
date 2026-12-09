@@ -1,0 +1,13 @@
+{
+  "locked_utc": "2026-12-09T10:18:47.795928+00:00",
+  "collected_exit_code": 0,
+  "session": 66903,
+  "before_coordinator_read": true,
+  "files": {
+    "ratings.csv": "f108ed61d6631a8034376ed107e723dcbffaa532c9c79f522e8aace79744d922",
+    "review.md": "f99ce3577549a7facd251a28af9ce72b59e6a579a01796a03817185651a6d671",
+    "SHA256SUMS": "86dc4be4bf4e45e002e43a53aafa30803e2c421d7ec3e44784d40d7614ed7819",
+    "preferences.json": "34c8863a8c60e1f7f195d3f52a200dbbdc2adde51cd0b53b4d1d0979df2880c1",
+    "receipt.json": "1e4628192a8d0f7aa3692a46b72a7df34cde70dc940befc73430f683bf4a01f1"
+  }
+}

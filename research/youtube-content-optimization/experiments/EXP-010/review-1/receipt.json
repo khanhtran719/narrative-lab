@@ -1,0 +1,77 @@
+{
+  "review_date": "2026-12-09",
+  "role": "fresh independent generic narrative/economic/listening-text critic; not author",
+  "modelrequested": "gpt-6.1-sol/high",
+  "model_requested": "gpt-6.1-sol",
+  "effort_requested": "high",
+  "model_actual": "UNKNOWN",
+  "effort_actual": "UNKNOWN",
+  "actual": "UNKNOWN",
+  "full_read": true,
+  "inputs": [
+    {
+      "path": "research/youtube-content-optimization/experiments/EXP-010/packet-1.md",
+      "sha256": "0ac0b2a92e89726b9e5a7747b61e81801aa12cacaecb30655114c73beed72482",
+      "bytes": 7041,
+      "line_count": 51,
+      "ranges": [
+        {
+          "start_line": 1,
+          "end_line": 26,
+          "inclusive": true,
+          "sha256_of_exact_line_bytes": "303605003f1956f1d673389ac4b1b2b659c73d28cb9a0846b9257f30c0907898"
+        },
+        {
+          "start_line": 27,
+          "end_line": 51,
+          "inclusive": true,
+          "sha256_of_exact_line_bytes": "13247b80360c095cbaf099cb6eae9cff54a42335419570c67059fcf2312e59c2"
+        }
+      ],
+      "full_read": true
+    },
+    {
+      "path": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "bytes": 2628,
+      "line_count": 11,
+      "ranges": [
+        {
+          "start_line": 1,
+          "end_line": 11,
+          "inclusive": true,
+          "sha256_of_exact_line_bytes": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a"
+        }
+      ],
+      "full_read": true
+    }
+  ],
+  "line_numbering": "1-based inclusive; chunk hashes retain original line terminators",
+  "input_scope": "Only the two authorized input files were read; own outputs may be read for validation.",
+  "observed_sets": {
+    "T1": [
+      "V61306",
+      "V92841"
+    ],
+    "T2": [
+      "V77630",
+      "V40217"
+    ]
+  },
+  "criterion": "Locked C1; separate vectors; O/E objectives; I and integrity guards; Q/P NE; no composite",
+  "integrity_oracle": "packet-1.md L7 and L35 SIMULATION factpacks only; PASS denotes scoped consistency, not external truth",
+  "limits": [
+    "Single independent text judgment in requested approximate eight-minute timebox; elapsed duration not instrumented.",
+    "No audio/listener testing, CTR, retention or audio recall evidence.",
+    "No mapping, protocol, other variants/outputs, historical scripts/reviews or development notes read.",
+    "No web, delegation, commit, production or runtime edits.",
+    "No original-condition inference."
+  ],
+  "output_hashes": {
+    "ratings.csv": "67fa18df04a1abd8838caf6c0506f6e19842594d77340eb01075e3b9ebc4ebe1",
+    "preferences.json": "8b1cddd7de6bcd858c47ba89a3998192acf8d10a4ab86e5467d153702467ab7f",
+    "review.md": "3f8b767e49c78b023b3d94dcf74b685f025dde829d06a5c9905c1b641a048c64"
+  },
+  "lock_manifest": "SHA256SUMS",
+  "lock_rule": "Manifest hashes all four final outputs; no edits after manifest creation. Manifest is not self-hashed."
+}

@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "label": "SIMULATION",
+  "simulation_context": {
+    "setting": "Công trình nhà riêng tại Bình Dương, năm 2024",
+    "status": "Tất cả nhân vật, tiền, lịch và thỏa thuận đều hư cấu; fact pack do người dùng cung cấp; không xác minh thị trường hay sự kiện thực."
+  },
+  "commission_date": "2026-12-09",
+  "role": "Generic narrative development specialist; sole author of this arm; no reviewer role; no newly installed role",
+  "model_requested": "gpt-6.1-sol/high",
+  "actual_serving": "UNKNOWN",
+  "read_sources": [
+    {
+      "path": "../../../../../skills/narrative-journey-writing/SKILL.md",
+      "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856",
+      "displayed_line_ranges_1_based_inclusive": [
+        [
+          1,
+          26
+        ]
+      ],
+      "whole_file_bytes_read_for_hash": true,
+      "hash_rechecked_utc": "2026-12-09T09:43:42.060245Z",
+      "initial_read_utc": null
+    },
+    {
+      "path": "../../../../../standards/narrative-writing-standard-v1.0.md",
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+      "displayed_line_ranges_1_based_inclusive": [
+        [
+          48,
+          69
+        ]
+      ],
+      "whole_file_bytes_read_for_hash": true,
+      "hash_rechecked_utc": "2026-12-09T09:43:42.060781Z",
+      "initial_read_utc": null
+    }
+  ],
+  "read_notes": [
+    "Initial source-read timestamps were not captured; null is intentional. The standards content read had a recorded observation timestamp of 2026-12-09T09:41:14.047038Z; the earlier headings scan displayed lines 48 and 58.",
+    "The S2 file was read in full; N4–N5 were read selectively, including the following blank line.",
+    "No complete scripts, packaging, reports, other arms or mapping were read. User instructions and fact pack supplied the task context. Only this arm artifacts were read back."
+  ],
+  "artifacts": [
+    {
+      "path": "promise.md",
+      "sha256": "99344e3ed63ebb0cf8cdf5109b17ce0fb67846bde4fa0c51fab598941e21ba3d",
+      "stage": 1,
+      "write_started_utc": "2026-12-09T09:41:52.409453Z",
+      "artifact_written_utc": "2026-12-09T09:41:52.409873Z",
+      "locked_utc": "2026-12-09T09:41:52.409937Z",
+      "successful_write_tool_result_chunk_id": "d0390b"
+    },
+    {
+      "path": "scene.md",
+      "sha256": "e4cc6f6c77ba1996805685c068c733a52d65d89c476303d9c1dd881d26c3371b",
+      "stage": 2,
+      "write_started_utc": "2026-12-09T09:42:45.429866Z",
+      "artifact_written_utc": "2026-12-09T09:42:45.430207Z",
+      "locked_utc": "2026-12-09T09:42:45.430255Z",
+      "successful_write_tool_result_chunk_id": "2a42a5"
+    }
+  ],
+  "sequence": {
+    "path": "sequence.jsonl",
+    "sha256_at_receipt": "c5e4a6a1d4000317857f266b150e5f6c15c119e0af96b0cc27394ce3bfe60a14",
+    "events": 2,
+    "distinct_successful_write_tool_calls": true,
+    "stage_1_lock_precedes_stage_2_write": true,
+    "stage_1_modified_after_lock": false,
+    "interpretation_limit": "Log records observable artifact persistence and hash order only; it does not establish or imply internal thought order."
+  },
+  "verification": {
+    "performed_utc": "2026-12-09T09:43:42.058262Z",
+    "kind": "Author self-check plus local deterministic artifact checks; not independent review",
+    "automated": [
+      {
+        "check": "Whitespace units using Python str.split()",
+        "result": "PASS",
+        "actual": 522,
+        "minimum": 450,
+        "maximum": 650
+      },
+      {
+        "check": "Both saved artifact SHA256 values match sequence; stage 1 lock precedes stage 2 write",
+        "result": "PASS"
+      },
+      {
+        "check": "Scene has no Markdown heading",
+        "result": "PASS"
+      },
+      {
+        "check": "Conditional cash arithmetic in million VND: 28 + 80 - 64 - 42 = 2",
+        "result": "PASS",
+        "scope": "Conditional cash remaining after the two specified Friday payments; not profit; excludes any unspecified repair cost."
+      }
+    ],
+    "author_self_checks": [
+      {
+        "check": "Third-person Vietnamese negotiation; audience promise fulfilled by the scene",
+        "result": "PASS",
+        "evidence": "Tâm asks for part of the signed tranche; Duyên calls the cabinet supplier and chooses an amount after learning of lost production priority."
+      },
+      {
+        "check": "Cash and obligations preserve the supplied timings and amounts",
+        "result": "PASS",
+        "evidence": "Thursday balance 28 million VND; Friday afternoon wages 64 and materials 42; Hương Saturday shipment payment cannot move; promised 80 before Friday afternoon and 220 Monday."
+      },
+      {
+        "check": "Roof and defect obligations remain separate from the signed 300 million VND tranche",
+        "result": "PASS",
+        "evidence": "Unpriced roof scope and possible shared-gutter overlap require later checking; team-funded drainage repair stays Saturday morning; payment does not mean acceptance of an unchecked part."
+      },
+      {
+        "check": "Duyên has her own constraint and choice; Lợi retains his personal schedule",
+        "result": "PASS",
+        "evidence": "Cabinet payment would lose production priority; installation date must be asked again with no invented date. Lợi needs to leave at 16:30 to teach his child to ride a bicycle."
+      },
+      {
+        "check": "Ending preserves an unreceived promise and no claim of paid wages or profit",
+        "result": "PASS",
+        "evidence": "Account remains 28 million VND; 80 million is conditional; 2 million is a conditional account remainder; Tâm cannot report wages paid."
+      }
+    ]
+  },
+  "deviations": [
+    {
+      "type": "Failed local command attempts before stage-1 persistence",
+      "tool_result_chunk_ids": [
+        "0e4839",
+        "21724d"
+      ],
+      "detail": "Two Python snippets failed to parse because of an escaped newline after a with statement. Parsing failed before any execution or artifact write. The successful stage-1 tool call then saved promise.md and its hash before the separate stage-2 tool call. No locked artifact was revised."
+    }
+  ],
+  "limitations": [
+    "Actual serving model and reasoning effort cannot be verified from available runtime evidence.",
+    "No web, external factual verification, delegation, independent editorial/integrity review, audience testing or retention evidence.",
+    "S2 standard downstream review/handoff steps were not performed because the explicit commission limits this task to one author and forbids delegation/reviewer work.",
+    "The SIMULATION label is carried by this receipt; scene.md intentionally contains only scene prose without title or metadata.",
+    "No commit, publication, push, global/runtime modification or writes outside the assigned ownership directory."
+  ],
+  "receipt_write_started_utc": "2026-12-09T09:43:42.060863Z"
+}

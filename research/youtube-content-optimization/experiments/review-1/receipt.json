@@ -1,0 +1,153 @@
+{
+  "schema": "independent-condition-hidden-review-receipt/v1",
+  "reviewer": "reviewer-1; fresh independent narrative/economic/listening critic; generic expert; not stimulus author",
+  "review_date": "2026-12-09",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_serving_model": "UNKNOWN",
+  "model_note": "Requested setting recorded from task; serving model/effort not independently exposed or verified.",
+  "full_read": true,
+  "inputs": [
+    {
+      "path": "../review-packets/reviewer-1.md",
+      "line_count": 384,
+      "read_ranges": [
+        [
+          1,
+          96
+        ],
+        [
+          97,
+          192
+        ],
+        [
+          193,
+          288
+        ],
+        [
+          289,
+          384
+        ]
+      ],
+      "read_method": "All four numbered chunks displayed and read in full; subsequent machine parse only checked IDs, coverage and unchanged hash. Hash did not replace reading.",
+      "sha256": "8afe81ff26e08d74a96fccb8595550bedeb2d599ef8a8177dcbf09701574f8b1",
+      "full_read": true
+    },
+    {
+      "path": "../../sources/calibration-preregistration.md",
+      "line_count": 11,
+      "read_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "read_method": "Numbered complete text displayed and read.",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "full_read": true
+    }
+  ],
+  "independence": {
+    "condition_hidden": true,
+    "condition_guesses_made": false,
+    "mapping_read": false,
+    "condition_directories_read": false,
+    "old_scripts_or_v2_read": false,
+    "prior_scores_read": false,
+    "development_notes_read": false,
+    "other_reports_or_reviewers_read": false,
+    "outside_commission_read": false,
+    "optional_skill_read": false,
+    "delegation_used": false,
+    "web_used": false,
+    "audio_or_people_tests": false,
+    "commit_or_publish": false,
+    "production_or_runtime_edits": false
+  },
+  "scope": {
+    "variant_count": 24,
+    "set_count": 9,
+    "rating_axes": [
+      "Q",
+      "C",
+      "O",
+      "E",
+      "P",
+      "I"
+    ],
+    "anchor_source": "criteria L3",
+    "Q_local_sets": [
+      "S001",
+      "S005",
+      "S006",
+      "S009"
+    ],
+    "P_local_sets": [
+      "S004",
+      "S005",
+      "S007",
+      "S009"
+    ],
+    "NE_counts": {
+      "Q": 13,
+      "C": 0,
+      "O": 0,
+      "E": 0,
+      "P": 15,
+      "I": 0
+    },
+    "preference_type": "Editorial judgment for supplied set objective; not listening effectiveness.",
+    "tie_sets": [
+      "S005",
+      "S001",
+      "S003"
+    ],
+    "integrity_counts": {
+      "PASS-in-scope": 24,
+      "HOLD": 0,
+      "FAIL": 0
+    },
+    "integrity_scope": "Excerpt versus supplied simulated fact pack only; no whole-story approval or industry verification."
+  },
+  "verification": {
+    "status": "PASS",
+    "checks": [
+      "CSV exact requested header; 24 unique packet IDs in packet order; score domain 0..4 or NE",
+      "9 preference objects with exact fields and valid within-set IDs; tie cardinality >=2",
+      "24 variant explanations and 144 per-axis reason/counterevidence notes; evidence line ranges within packet",
+      "Relative input links resolve; source hashes unchanged from initial inspection",
+      "Repeated identical excerpt S006/V57288 and S001/V16114 has identical vector",
+      "Arithmetic from simulated fact pack: 28+80-64-42=2; 80+220=300; 1222-1110=112; 120+112=232",
+      "Self-review of all supplied variants against set context; no condition inference"
+    ],
+    "not_run": [
+      "Audio/listening/people tests; CTR/retention/recall/emotion measurement",
+      "Independent second-reviewer assessment",
+      "Weight sensitivity: no composite, mean ranking or weights used; criteria L5 condition not invoked",
+      "External industry/factual verification (prohibited web and out-of-scope sources)"
+    ],
+    "limitations": [
+      "Convenience excerpts; shared story and repeated text are not independent samples.",
+      "Ordinal scores and local Q/P coverage cannot establish whole-story quality or predictive validity.",
+      "PASS-in-scope is not G5/human acceptance."
+    ]
+  },
+  "output_hashes_sha256": {
+    "ratings.csv": "13d529c89c6587bc17b52aabbb6b22b740e6bd3a0e1ce9fef6fe153fd14333f2",
+    "preferences.json": "4d0ec87b98dddc27a79af76a70ea48be58e08f3ac72291515919a070832f7ec2",
+    "review.md": "e4af530a93deff367aca66265c0b145f52bc1a7178e8d0acd718eb58501a8ef2"
+  },
+  "lock": {
+    "state": "LOCKED",
+    "algorithm": "SHA-256",
+    "manifest": "SHA256SUMS.lock",
+    "manifest_covers": [
+      "ratings.csv",
+      "preferences.json",
+      "review.md",
+      "receipt.json"
+    ],
+    "self_hash_policy": "Receipt hash is stored in external manifest; manifest digest is emitted in final tool output, avoiding recursive self-hashing.",
+    "locked_at_utc": "2026-12-09T09:56:55.405277+00:00",
+    "no_edits_after_lock": true
+  }
+}

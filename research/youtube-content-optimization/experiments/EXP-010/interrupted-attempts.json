@@ -1,0 +1,32 @@
+{
+  "recorded_at_utc": "2026-12-09T10:05:51.973572+00:00",
+  "attempts": [
+    {
+      "attempt": "parallel-review-1",
+      "status": "INTERRUPTED_BY_COORDINATOR_AT_USER_REQUEST",
+      "exit_code": 1,
+      "events": 15,
+      "turn_completed": false,
+      "log_sha256": "d28ffd1b4d6676bd822d77fc5d3ecc93559fd06447b925f5d6a0a383651efdc7",
+      "partial_artifacts": {
+        "review-1/ratings.csv": "67fa18df04a1abd8838caf6c0506f6e19842594d77340eb01075e3b9ebc4ebe1",
+        "review-1/review.md": "3f8b767e49c78b023b3d94dcf74b685f025dde829d06a5c9905c1b641a048c64",
+        "review-1/SHA256SUMS": "d228e43de7375825ff6f8a4f0661d57c44f60e11448644b34e874a48e87a20e4",
+        "review-1/preferences.json": "8b1cddd7de6bcd858c47ba89a3998192acf8d10a4ab86e5467d153702467ab7f",
+        "review-1/receipt.json": "ef0050d723b5d0d636b954df3a7ee5ce2e364556349de9d11a6ddc91003c2cf6"
+      },
+      "usable_locked_rating": false
+    },
+    {
+      "attempt": "parallel-review-2",
+      "status": "INTERRUPTED_BY_COORDINATOR_AT_USER_REQUEST",
+      "exit_code": 1,
+      "events": 18,
+      "turn_completed": false,
+      "log_sha256": "2f02cb789fb8d589a09cd0eb80c92131f3e417c50f9d8859fc94258998b8c49d",
+      "partial_artifacts": {},
+      "usable_locked_rating": false
+    }
+  ],
+  "next_action": "New fresh reviewer invocations sequentially after scoring-market exits; unchanged stimulus packets and criteria."
+}

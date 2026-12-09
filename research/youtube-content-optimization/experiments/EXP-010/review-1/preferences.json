@@ -1,0 +1,19 @@
+[
+  {
+    "set_id": "T1",
+    "preferred": [
+      "V61306"
+    ],
+    "decision": "prefer",
+    "reason": "Ưu tiên nhẹ V61306 theo O: tách trang quyết toán, vốn ban đầu và ảnh thứ Sáu thành ba nhịp có nhãn thời gian rõ hơn (L15-L19 so L28-L30). E cùng mức 4; C và guard I/integrity không phân thắng. V92841 gọn hơn nhưng L30 yêu cầu giữ nhiều mốc trong một đoạn. Đây là phán đoán cấu trúc trên chữ, chưa xác nhận lợi thế khi nghe."
+  },
+  {
+    "set_id": "T2",
+    "preferred": [
+      "V77630",
+      "V40217"
+    ],
+    "decision": "tie",
+    "reason": "V77630 rõ hơn về khác rổ chi và không thể tính dành dụm (E); V40217 ít câu giải thích chen vào tiến trình so tháng thử (O). Hai mục tiêu đổi chỗ ưu thế, chưa có căn cứ ưu tiên một mục tiêu hay bằng chứng nghe để phá hòa. Không dùng tổng điểm hoặc đếm câu giải thích để chọn thắng; cả hai qua guard trong phạm vi packet."
+  }
+]

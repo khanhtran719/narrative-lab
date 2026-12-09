@@ -1,0 +1,72 @@
+{
+  "at_utc": "2026-12-09T10:19:54.050096+00:00",
+  "multi_method_combination": "NOT_RUN",
+  "adaptation": "limited integration and transfer",
+  "results": [
+    {
+      "set_id": "T1",
+      "control": "V92841",
+      "treatment": "V61306",
+      "condition": "integration",
+      "units": [
+        352,
+        360
+      ],
+      "preferences": [
+        [
+          "V61306"
+        ],
+        [
+          "V61306"
+        ]
+      ],
+      "O_E_deltas": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "same_unique_preference": true,
+      "integrity_guard": true,
+      "decision": "PROMISING_TEXT_INTEGRATION"
+    },
+    {
+      "set_id": "T2",
+      "control": "V40217",
+      "treatment": "V77630",
+      "condition": "transfer",
+      "units": [
+        129,
+        151
+      ],
+      "preferences": [
+        [
+          "V77630",
+          "V40217"
+        ],
+        [
+          "V77630"
+        ]
+      ],
+      "O_E_deltas": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "same_unique_preference": false,
+      "integrity_guard": true,
+      "decision": "KEEP_OR_TEST_HUMAN"
+    }
+  ],
+  "two_completed_serial_reviewers": true,
+  "interrupted_attempts_excluded": true
+}

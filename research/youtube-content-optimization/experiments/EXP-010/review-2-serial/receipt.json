@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-09",
+  "experiment": "EXP-010",
+  "packet": 2,
+  "mode": "Một lượt độc lập, tuần tự, chỉ chấm văn bản.",
+  "full_read": true,
+  "model_requested": "gpt-6.2-astra",
+  "effort_requested": "high",
+  "model_actual": "UNKNOWN",
+  "effort_actual": "UNKNOWN",
+  "range_convention": "Dòng đầu và cuối đều tính, đánh số từ 1. SHA-256 tính trên byte gốc, giữ ký tự xuống dòng.",
+  "sources": [
+    {
+      "path": "research/youtube-content-optimization/experiments/EXP-010/packet-2.md",
+      "sha256": "bc05710e22bbd74e7869a83207b52589930e5af12bb4b444c8ccc39385b538ae",
+      "bytes": 7041,
+      "lines": 51,
+      "ranges": [
+        {
+          "first": 1,
+          "last": 40,
+          "sha256": "4a19fbc1ac3ab7f0e28c61813a854504f956961ecfb6e73bd477d0307b6559fa"
+        },
+        {
+          "first": 41,
+          "last": 51,
+          "sha256": "182afc035bf85b133d6f58c1e8ea5659670088f7c812c54aeb315c0a115cccb4"
+        }
+      ]
+    },
+    {
+      "path": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "bytes": 2628,
+      "lines": 11,
+      "ranges": [
+        {
+          "first": 1,
+          "last": 11,
+          "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a"
+        }
+      ]
+    }
+  ],
+  "output_sha256": {
+    "ratings.csv": "f108ed61d6631a8034376ed107e723dcbffaa532c9c79f522e8aace79744d922",
+    "preferences.json": "34c8863a8c60e1f7f195d3f52a200dbbdc2adde51cd0b53b4d1d0979df2880c1",
+    "review.md": "f99ce3577549a7facd251a28af9ce72b59e6a579a01796a03817185651a6d671"
+  },
+  "lock_manifest": "SHA256SUMS",
+  "limits": "Q/P cục bộ. Không có phép nghe, đo nhớ, CTR hoặc retention."
+}

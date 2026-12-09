@@ -1,0 +1,1 @@
+Hạ không nhận những thông báo ở kho. Khoản hoàn tiền đã nằm trong tài khoản cô từ mấy ngày trước. Trên chiếc hộp vừa đi, tem mới che gần hết địa chỉ cũ. Người nhận tiếp theo sẽ mở hộp, nhìn xuống đúng cái vệt mình đã xem trong ảnh, rồi thử một đôi giày được bán cho mình với lời mô tả ấy.

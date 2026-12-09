@@ -66,3 +66,26 @@
 - Findings/evidence: version/coverage confusion is supported; demand/production/distribution unknown; economics and agency already present; minor framing/listening issues differ by script.
 - Limits: no causal attribution to agent/model or production, no outcome dataset for Pareto, no organization motive inferred.
 - Handoff: freeze experiments001–009 before stimuli/rating;010 after evidence selection. No production change.
+
+## Phase 08 — checkpoint thực thi, chưa hoàn tất
+
+-001–008 do coordinator viết,009 có hai tác giả fresh lưu scene/promise theo thứ tự giao trước. Có24variants, hai packet384dòng, hai fresh critics khóa ratings.
+- Chỉ008 đủ promising: O3→4 ở cả hai, E/I giữ4.004ủng hộ giữ agency nguyên bản; các bộ khác tie/bất đồng,009author confounded. Không đổi tiêu chí để tạo winner.
+-010 multi-method combination NOT_RUN vì chỉ một can thiệp qua gate. Adaptation đã khóa trước tạo4stimuli để kiểm integration002 và transfer003; chưa đủ completed review.
+- Người dùng yêu cầu chỉ một Codex cùng lúc. Hai lượt010 vừa chạy đã bị ngắt/thu exit1; artifact dở được bảo toàn và loại khỏi kết quả. Audit thị trường là lượt duy nhất còn chạy tại checkpoint. Tiếp theo chạy reviewer010-1-serial rồi010-2-serial, yêu cầu gpt-6.2-astra/high; chỉ sau mỗi tiến trình kết thúc/thu kết quả mới chạy lượt khác.
+- Baseline1435file kiểm SHA vẫn nguyên. Đính chính report07: CONTENT22tail815−804=11s, không99s. Chưa có rewritesB/C và chưa commitPhase08.
+- Sources: experiments/001-009-analysis.json,ratings-lock.json,EXP-010/protocol-adaptation.md,interrupted-attempts.json; council/execution-policy-update.md.
+
+## Phase 09 — checkpoint calibration, chưa hoàn tất
+
+- Hai reviewer001–009 có85/114cặp numeric trùng;114/114chênh≤1, không độc lập thống kê. NE/coverage giữ nguyên. P vàI ceiling, kappa thấp; chưavalidity.
+- market-c1-comparison.csv có12case,11đủ6chiều; coordinator recompute rho6D/VPD0,162448 và cácphép khác khớp.28đã viết;26/27/marketnotes do research_assistant đangwrap-up. Cần sửa claim26 “v2 UNKNOWN” vì Phase04 đã cófreshv2scores (lưu raw26 trước đính chính), chỉnh link28 tới CSV/notes thực ởstudyroot, hoàn thiện29/scoring-comparison.csv sau010.
+
+## Phase 08 — bàn giao hoàn tất phần khả thi
+
+- Objectives/inputs/method: thử các điểm có locator sau nghiên cứu00–07, control v2, C1 khóa;24variants001–009 và4variants010; hai fresh critics mỗi đợt, khóa trước unmask.
+- Outputs:24,25,10experiment records, raw ratings/locks, dataset11rows (010 có2set), provenance và verification.
+- Findings:008 O3→4/EI giữ4;010 toàn cảnh002 lặp ưu tiên đó; transfer003 tie vàO giảm ở một người.004 support original agency; các phương pháp khác không đủ unique consensus.
+- Evidence:analysis001–009,EXP010/analysis, hai serial locks. Phiên22955 và66903 exit0 và được thu tuần tự. Auditmarket3228 đã exit0 trước hai lượt này. Requested Astra/high; actual UNKNOWN.
+- Limitations: multi-method combination NOT_RUN vì chỉ một phương pháp qua gate; audience/audio/CTR/retention NOT_RUN.009 author confound vàfactpack chronology ambiguity đã công bố.1435protected file nguyên SHA.
+- Handoff: B002 tích hợp008; B001/003 vàC là thử biên tập có giới hạn từ forensic, không gọi proven. Phase09 giữC1 experimental, rồi fullA/B/C độc lập.

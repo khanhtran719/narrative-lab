@@ -1,0 +1,159 @@
+{
+  "computed_at_utc": "2026-12-09T09:59:52.306637+00:00",
+  "decisions": [
+    {
+      "experiment": "EXP-001",
+      "control_id": "V16114",
+      "reviewer_1_preference": "V37744,V68781",
+      "reviewer_2_preference": "V37744",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "KEEP_OR_TEST_HUMAN",
+      "reason": "Reviewers do not both prefer one same variant."
+    },
+    {
+      "experiment": "EXP-002",
+      "control_id": "V69521",
+      "reviewer_1_preference": "V53460",
+      "reviewer_2_preference": "V69521",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "ABLATION_INCONCLUSIVE",
+      "reason": "Reviewers do not both prefer one same variant."
+    },
+    {
+      "experiment": "EXP-003",
+      "control_id": "V91059",
+      "reviewer_1_preference": "V22252,V91059",
+      "reviewer_2_preference": "V22252",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "KEEP_OR_TEST_HUMAN",
+      "reason": "Reviewers do not both prefer one same variant."
+    },
+    {
+      "experiment": "EXP-004",
+      "control_id": "V28337",
+      "reviewer_1_preference": "V28337",
+      "reviewer_2_preference": "V28337",
+      "same_preferred_condition": "original",
+      "eligible_for_combination": false,
+      "decision": "MAINTAIN_MECHANISM",
+      "reason": "Both prefer original/control; no improvement over control."
+    },
+    {
+      "experiment": "EXP-005",
+      "control_id": "V73615",
+      "reviewer_1_preference": "V14068,V73615",
+      "reviewer_2_preference": "V73615,V14068",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "KEEP_OR_TEST_HUMAN",
+      "reason": "Reviewers do not both prefer one same variant."
+    },
+    {
+      "experiment": "EXP-006",
+      "control_id": "V57288",
+      "reviewer_1_preference": "V56412",
+      "reviewer_2_preference": "V86400,V56412",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "KEEP_OR_TEST_HUMAN",
+      "reason": "Reviewers do not both prefer one same variant."
+    },
+    {
+      "experiment": "EXP-007",
+      "control_id": "V16699",
+      "reviewer_1_preference": "V19949",
+      "reviewer_2_preference": "V19949,V25529",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "KEEP_OR_TEST_HUMAN",
+      "reason": "Reviewers do not both prefer one same variant."
+    },
+    {
+      "experiment": "EXP-008",
+      "control_id": "V66003",
+      "reviewer_1_preference": "V55934",
+      "reviewer_2_preference": "V55934",
+      "same_preferred_condition": "listening-first",
+      "eligible_for_combination": true,
+      "decision": "PROMISING_TEXT_ONLY",
+      "reason": "Primary deltas [[1, 0], [1, 0]]; no decline=True; gain=True; integrity/identity guard=True."
+    },
+    {
+      "experiment": "EXP-009",
+      "control_id": "V33269",
+      "reviewer_1_preference": "V34272",
+      "reviewer_2_preference": "V34272,V33269",
+      "same_preferred_condition": "NONE",
+      "eligible_for_combination": false,
+      "decision": "EXPLORATORY_PROCESS_ONLY",
+      "reason": "Reviewers do not both prefer one same variant."
+    }
+  ],
+  "agreement": {
+    "Q": {
+      "joint_n": 11,
+      "exact_agreement": 0.7272727272727273,
+      "within_one": 1.0,
+      "MAE": 0.2727272727272727,
+      "quadratic_weighted_kappa": 0.2325581395348839,
+      "r1_mean": 3.8181818181818183,
+      "r2_mean": 3.727272727272727
+    },
+    "C": {
+      "joint_n": 24,
+      "exact_agreement": 0.7083333333333334,
+      "within_one": 1.0,
+      "MAE": 0.2916666666666667,
+      "quadratic_weighted_kappa": 0.641025641025641,
+      "r1_mean": 3.4583333333333335,
+      "r2_mean": 3.25
+    },
+    "O": {
+      "joint_n": 24,
+      "exact_agreement": 0.75,
+      "within_one": 1.0,
+      "MAE": 0.25,
+      "quadratic_weighted_kappa": 0.48571428571428577,
+      "r1_mean": 3.5833333333333335,
+      "r2_mean": 3.5833333333333335
+    },
+    "E": {
+      "joint_n": 22,
+      "exact_agreement": 0.6363636363636364,
+      "within_one": 1.0,
+      "MAE": 0.36363636363636365,
+      "quadratic_weighted_kappa": 0.6071428571428571,
+      "r1_mean": 3.6363636363636362,
+      "r2_mean": 3.272727272727273
+    },
+    "P": {
+      "joint_n": 9,
+      "exact_agreement": 0.8888888888888888,
+      "within_one": 1.0,
+      "MAE": 0.1111111111111111,
+      "quadratic_weighted_kappa": 0.0,
+      "r1_mean": 4.0,
+      "r2_mean": 3.888888888888889
+    },
+    "I": {
+      "joint_n": 24,
+      "exact_agreement": 0.8333333333333334,
+      "within_one": 1.0,
+      "MAE": 0.16666666666666666,
+      "quadratic_weighted_kappa": -0.06666666666666665,
+      "r1_mean": 3.9583333333333335,
+      "r2_mean": 3.875
+    },
+    "pooled_descriptive": {
+      "joint_n": 114,
+      "exact_agreement": 0.7456140350877193,
+      "within_one": 1.0,
+      "MAE": 0.2543859649122807,
+      "note": "Repeated axes and similar stimuli not independent; no inferential CI."
+    }
+  },
+  "rule_note": "Multi-axis primary interpreted conservatively: no decline on any primary for either reviewer; design not changed; no post-hoc weight choice."
+}

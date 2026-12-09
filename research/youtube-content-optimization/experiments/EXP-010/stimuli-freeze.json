@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-12-09T10:01:35.091111+00:00",
+  "before_review": true,
+  "files": {
+    "set-1-original.md": "884e106edea90777e236a0359a14c48bdcf806a042c5c5e831d0e92fce55cfad",
+    "packet-2.md": "bc05710e22bbd74e7869a83207b52589930e5af12bb4b444c8ccc39385b538ae",
+    "set-2-transfer.md": "35c50a8392c527878372488ecc578a62cae2fb9d0d85c78a688157d0fadfb098",
+    "set-2-original.md": "59f45cda9fda2977ea80abf29b4104a41fcbd2d1e5c23b4b324ab8b1d32c96dc",
+    "protocol-adaptation.md": "ceeb5385c4da026abe5a9519825b0ea1691718ccbd50c7b437ecec5aadb98d6f",
+    "packet-1.md": "0ac0b2a92e89726b9e5a7747b61e81801aa12cacaecb30655114c73beed72482",
+    "set-1-integration.md": "6aa2c85939cda25cdc92b46e34d5e98283f11212e5779429679d7831d46fd44a"
+  },
+  "mapping_sha": "8aedc97499a70a60ccd253302ff01c3c7326a90f97d66f8d499169bc3bbaa64e"
+}

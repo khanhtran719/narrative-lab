@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09",
+  "protected_files_checked": 1435,
+  "protected_files_changed": [],
+  "exp010_stimuli_hashes_match": true,
+  "completed_serial_reviews": [
+    22955,
+    66903
+  ],
+  "both_exit_code": 0,
+  "review_locks_match": true,
+  "multi_method_combination": "NOT_RUN",
+  "actual_model": "UNKNOWN",
+  "requested_model": "gpt-6.2-astra/high",
+  "scope": "artifact hashes, CSV calculations, review receipt ranges; no audience outcomes"
+}

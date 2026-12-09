@@ -1,0 +1,222 @@
+{
+  "created_at": "2026-12-09T09:42:26.922418+00:00",
+  "author": "coordinator",
+  "variants": [
+    {
+      "experiment": "EXP-001",
+      "condition": "original",
+      "path": "experiments/EXP-001/original.md",
+      "sha256": "2cafd75722fc69a73dd425acc5a294a5adf65fd3fd65b3df8cc039285f860997",
+      "whitespace_units": 156,
+      "control_locator": {
+        "source": "projects/YT-EXP-001/final-script-v2.md",
+        "start_line": 7,
+        "end_line": 11,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-001",
+      "condition": "economic-dilemma",
+      "path": "experiments/EXP-001/economic-dilemma.md",
+      "sha256": "0388e2da204dd3d2a75d7c364cb3851fa6129bc70b71948415b25551478bcab7",
+      "whitespace_units": 149,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-001",
+      "condition": "character-decision",
+      "path": "experiments/EXP-001/character-decision.md",
+      "sha256": "6e022f48cb7f878cb7d3a75c54eb692f07d7deb5994c4716a6cc37007f4170c4",
+      "whitespace_units": 149,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-001",
+      "condition": "consequence-first",
+      "path": "experiments/EXP-001/consequence-first.md",
+      "sha256": "a0e32a1b1ca6cd4881f3ac237a8642c99def09e11c83440f8159f8b4e9813912",
+      "whitespace_units": 155,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-002",
+      "condition": "original",
+      "path": "experiments/EXP-002/original.md",
+      "sha256": "fb99f1ed94827e1773b739fc85aaad170e0e947ac8698e97379cfb8d77fe7f2e",
+      "whitespace_units": 115,
+      "control_locator": {
+        "source": "projects/YT-EXP-001/final-script-v2.md",
+        "start_line": 71,
+        "end_line": 73,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-002",
+      "condition": "context-only-ablation",
+      "path": "experiments/EXP-002/context-only-ablation.md",
+      "sha256": "d2551e919f1bddda7269798ae458fab46589f584a08807e4b1e3bfd1b45aa38c",
+      "whitespace_units": 127,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-002",
+      "condition": "conflict-only",
+      "path": "experiments/EXP-002/conflict-only.md",
+      "sha256": "bdd40baa001c795619e9f888ab94d811faf9f78ae8a15e1334151150fd552be0",
+      "whitespace_units": 130,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-003",
+      "condition": "original",
+      "path": "experiments/EXP-003/original.md",
+      "sha256": "614ad092543f92616a119549f544449c067c234f4d94bdb178f0c2215408c7ae",
+      "whitespace_units": 501,
+      "control_locator": {
+        "source": "projects/YT-EXP-002/final-script-v2.md",
+        "start_line": 17,
+        "end_line": 27,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-003",
+      "condition": "reduced-exposition",
+      "path": "experiments/EXP-003/reduced-exposition.md",
+      "sha256": "a4cff08aa84c5a5057012db86f0da020ce2ceb79ee46bf54d856dbf353d3480f",
+      "whitespace_units": 291,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-003",
+      "condition": "causal-progression",
+      "path": "experiments/EXP-003/causal-progression.md",
+      "sha256": "79de1e387f4822227914e18c1a355b39d30e72867a958fb04e173aa7c8e26ff6",
+      "whitespace_units": 389,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-004",
+      "condition": "original",
+      "path": "experiments/EXP-004/original.md",
+      "sha256": "3a161a41d21d974ed41afee6e59a1f6310dbddc473bd6cd37d4c08cbc77be142",
+      "whitespace_units": 169,
+      "control_locator": {
+        "source": "projects/YT-EXP-002/final-script-v2.md",
+        "start_line": 35,
+        "end_line": 39,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-004",
+      "condition": "passive-ablation",
+      "path": "experiments/EXP-004/passive-ablation.md",
+      "sha256": "3c5e90d87c06ba848fb865ff9ca48b8b609f8e82c8bcbda842dda8c284952061",
+      "whitespace_units": 162,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-005",
+      "condition": "original",
+      "path": "experiments/EXP-005/original.md",
+      "sha256": "7d6b08b80426c7ecadc84d5e3f8f98c64dcd90714d9b13fd7cacfe217f422567",
+      "whitespace_units": 65,
+      "control_locator": {
+        "source": "projects/YT-EXP-001/final-script-v2.md",
+        "start_line": 101,
+        "end_line": 101,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-005",
+      "condition": "relevance",
+      "path": "experiments/EXP-005/relevance.md",
+      "sha256": "65e77b9671936f9b39cb0fea20bc70e99e56af079cd8593a60b5a5c165ef0b62",
+      "whitespace_units": 81,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-006",
+      "condition": "original",
+      "path": "experiments/EXP-006/original.md",
+      "sha256": "2cafd75722fc69a73dd425acc5a294a5adf65fd3fd65b3df8cc039285f860997",
+      "whitespace_units": 156,
+      "control_locator": {
+        "source": "projects/YT-EXP-001/final-script-v2.md",
+        "start_line": 7,
+        "end_line": 11,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-006",
+      "condition": "chronological",
+      "path": "experiments/EXP-006/chronological.md",
+      "sha256": "b1d5db9b86683e973b6200ac9a65a0908d1db95ee11ea8520225a064f6188354",
+      "whitespace_units": 154,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-006",
+      "condition": "progressive-discovery",
+      "path": "experiments/EXP-006/progressive-discovery.md",
+      "sha256": "e480686df8d3493aa9239814adda9526247f4e2a3e757ea95c435e3a876ef140",
+      "whitespace_units": 149,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-007",
+      "condition": "original",
+      "path": "experiments/EXP-007/original.md",
+      "sha256": "a91b50b5c9d981ed1264bc181ca938be0ad544085f791015c66b1eacc2a13a94",
+      "whitespace_units": 282,
+      "control_locator": {
+        "source": "projects/YT-EXP-001/final-script-v2.md",
+        "start_line": 93,
+        "end_line": 101,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-007",
+      "condition": "central-resolution",
+      "path": "experiments/EXP-007/central-resolution.md",
+      "sha256": "58c2a7987d975a092867ee5c80ffa079650d35c4eb55133e6856cfe1abb09b49",
+      "whitespace_units": 279,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-007",
+      "condition": "open-but-fulfilled",
+      "path": "experiments/EXP-007/open-but-fulfilled.md",
+      "sha256": "1d18baab15f004dac7f572e8e4849e751fb5990cacda41a53da092d0c752bfa4",
+      "whitespace_units": 254,
+      "control_locator": null
+    },
+    {
+      "experiment": "EXP-008",
+      "condition": "original",
+      "path": "experiments/EXP-008/original.md",
+      "sha256": "7238306df847cfd4dd0b2b7f0fad2ec7c7af3c53ab8da7cb35aeca7a6de2a096",
+      "whitespace_units": 157,
+      "control_locator": {
+        "source": "projects/YT-EXP-002/final-script-v2.md",
+        "start_line": 103,
+        "end_line": 105,
+        "verbatim_match": true
+      }
+    },
+    {
+      "experiment": "EXP-008",
+      "condition": "listening-first",
+      "path": "experiments/EXP-008/listening-first.md",
+      "sha256": "f8dca9d95f53320982e0d8d206d282120bbc2f90db55fafed59e8019f95aa9c1",
+      "whitespace_units": 165,
+      "control_locator": null
+    }
+  ]
+}

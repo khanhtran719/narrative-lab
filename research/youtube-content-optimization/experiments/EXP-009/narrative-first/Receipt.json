@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "date_requested": "2026-12-09",
+  "label": "SIMULATION",
+  "simulation_scope": "Công trình nhà riêng Bình Dương, 2024; tất cả nhân vật, tiền, lịch và thỏa thuận đều hư cấu theo fact pack người dùng.",
+  "role": "Generic narrative development specialist; sole author of this arm; self-check only, not reviewer; no role installed.",
+  "model_requested": "gpt-6.1-sol/high",
+  "actual_serving": "UNKNOWN",
+  "read_evidence": [
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "read_line_ranges_inclusive": [
+        [
+          1,
+          26
+        ]
+      ],
+      "file_sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856",
+      "selected_text_sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856",
+      "hash_scope": "file_sha256 covers original full bytes; selected_text_sha256 covers selected lines joined with LF and final LF",
+      "rechecked_utc": "2026-12-09T09:42:58.290281Z"
+    },
+    {
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "read_line_ranges_inclusive": [
+        [
+          48,
+          69
+        ]
+      ],
+      "file_sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+      "selected_text_sha256": "f87e6b2b929fe613b8cace982b6674b96ece56ce644146975832551ad4a9404c",
+      "hash_scope": "file_sha256 covers original full bytes; selected_text_sha256 covers selected lines joined with LF and final LF",
+      "rechecked_utc": "2026-12-09T09:42:58.290666Z",
+      "additional_read": "Heading-only discovery scan: lines 1, 5, 22, 28, 38, 48, 58, 70, 76; no other body sections read."
+    }
+  ],
+  "brief_source": "User-provided fact pack and constraints in this conversation; no external research.",
+  "artifacts": [
+    {
+      "sequence": 1,
+      "stage": 1,
+      "artifact": "scene.md",
+      "write_started_utc": "2026-12-09T09:42:05.903475Z",
+      "write_completed_utc": "2026-12-09T09:42:05.903824Z",
+      "sha256": "d45eba7460d51658575be21a812df77ccdd9996020a23144c33dc1460762142f",
+      "hash_locked_utc": "2026-12-09T09:42:05.903877Z",
+      "whitespace_units": 536,
+      "sequence_recorded_utc": "2026-12-09T09:42:05.903880Z",
+      "lock_policy": "Do not modify scene.md after this event; any revision requires a separate artifact and deviation record."
+    },
+    {
+      "sequence": 2,
+      "stage": 2,
+      "artifact": "promise.md",
+      "source_artifact": "scene.md",
+      "source_sha256": "d45eba7460d51658575be21a812df77ccdd9996020a23144c33dc1460762142f",
+      "write_started_utc": "2026-12-09T09:42:58.289597Z",
+      "write_completed_utc": "2026-12-09T09:42:58.289865Z",
+      "sha256": "cec175b09d396ca562e7e538c5e76586510bd9c01e51dfa138b2187ad52d12b0",
+      "hash_locked_utc": "2026-12-09T09:42:58.289899Z",
+      "sequence_recorded_utc": "2026-12-09T09:42:58.289902Z"
+    }
+  ],
+  "sequence_file": "sequence.jsonl",
+  "procedure": {
+    "separate_write_tool_calls": true,
+    "stage_1": "scene.md written, read back for SHA256, then sequence 1 persisted before stage 2.",
+    "stage_2": "Own saved scene read and locked hash checked in a subsequent read-only tool call; promise.md then written in a separate write tool call and sequence 2 appended.",
+    "observable_order_only": true,
+    "internal_thought_order_claimed": false,
+    "stage_1_modified_after_lock": false
+  },
+  "checks": {
+    "whitespace_units": 536,
+    "required_range": [
+      450,
+      650
+    ],
+    "length": "PASS: Python str.split count on saved UTF-8 text.",
+    "stage_1_hash_preservation": "PASS: saved bytes equal stage 1 locked SHA256 before and after stage 2.",
+    "arithmetic": "PASS: 28 + 80 - 64 - 42 = 2 million VND, conditional on receipt and before repair costs.",
+    "fact_pack": "AUTHOR SELF-CHECK: Thursday cash 28; Friday obligations 64 wages and 42 Hương; Hương Saturday import deadline; Lợi 16:30 cycling with child; Duyên signed eligible 300 for other work; original funds expected early week; cabinet funds outside Tâm scope; cabinet production slot lost and installation date to ask again; 80 promised before Friday afternoon and 220 Monday allocated to signed 300; roof excluded and scope/price unsettled; common gutter to check for overlap; drainage fault and Saturday repair remain team cost; no acceptance of uninspected work; closing cash still 28 and wages not reported paid.",
+    "prose": "AUTHOR SELF-CHECK: Vietnamese third-person narration, direct dialogue, no title or metadata in scene.md; title and one-sentence audience promise only in promise.md.",
+    "independent_review": "NOT RUN: user assigned sole author and prohibited delegation.",
+    "audience_response": "NOT MEASURED"
+  },
+  "deviations": [],
+  "limitations": [
+    "Actual serving model and effort are not exposed; requested configuration is recorded without claiming execution on it.",
+    "Initial instruction-read timestamps were not captured; recheck timestamps are real UTC times of this receipt operation, not retrodated initial reads.",
+    "Sequence timestamps document file operations only and do not establish the order of internal thought.",
+    "SIMULATION is documented here because scene.md must contain no title or metadata.",
+    "Checks are author self-checks against the user fact pack, not independent review, real-world verification, or measured audience effect.",
+    "S2 whole-script comparison and S3/S4 handoff were not performed under this bounded scene task and explicit reading/delegation restrictions."
+  ],
+  "scope_compliance": "Only ownership directory written; no web, delegation, commit, global/runtime change, other arms, mapping, reports or preexisting complete scripts read.",
+  "receipt_created_utc": "2026-12-09T09:42:58.290712Z"
+}

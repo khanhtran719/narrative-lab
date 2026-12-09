@@ -1,0 +1,151 @@
+{
+  "review_id": "review-2",
+  "date": "2026-12-09",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "role": "Fresh independent narrative/economic/listening critic; generic expert; not stimulus author",
+  "requested_model": "gpt-6.1-sol/high",
+  "actual_serving_model": "UNKNOWN",
+  "model_claim": "Requested setting is recorded as requested only; actual serving model/effort cannot be verified.",
+  "full_read": true,
+  "inputs": [
+    {
+      "path": "../review-packets/reviewer-2.md",
+      "sha256": "84ba51240db436e5a5520230c3568d4642271f1d17396b1247fa5b590657722e",
+      "line_count": 384,
+      "read_ranges_inclusive": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          290
+        ],
+        [
+          291,
+          384
+        ]
+      ],
+      "method": "All ranges displayed with explicit line numbers and consumed in full before scoring; hash was not used instead of reading."
+    },
+    {
+      "path": "../../sources/calibration-preregistration.md",
+      "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+      "line_count": 11,
+      "read_ranges_inclusive": [
+        [
+          1,
+          11
+        ]
+      ],
+      "method": "Displayed with explicit line numbers and consumed in full before scoring."
+    }
+  ],
+  "criteria": {
+    "candidate": "C1 EXPERIMENTAL",
+    "locator": "calibration-preregistration.md:L3–5",
+    "axes": [
+      "Q",
+      "C",
+      "O",
+      "E",
+      "P",
+      "I"
+    ],
+    "anchors": {
+      "0": "thiếu/mâu thuẫn",
+      "1": "rời rạc",
+      "2": "đủ theo nhưng có ma sát lớn",
+      "3": "rõ/nhất quán có ma sát nhỏ",
+      "4": "cụ thể, nhất quán và có sắc thái",
+      "NE": "không áp dụng/thiếu input; không thay bằng 0"
+    },
+    "vector_primary": true,
+    "snippet_Q_P": "Local only when supported; otherwise NE; never whole-story inference.",
+    "aggregate_scores_used": false,
+    "weight_sensitivity": "Not run because no aggregate or weighted decision was produced.",
+    "guardrails": "Factual/identity material contradictions veto; no compensation by score.",
+    "preference": "Editorial judgment for supplied set goal, not listener effectiveness; ties retained."
+  },
+  "independence": {
+    "condition_hidden": true,
+    "condition_guesses_made": false,
+    "mapping_read": false,
+    "condition_directories_read": false,
+    "old_scripts_or_v2_read": false,
+    "prior_scores_read": false,
+    "development_notes_read": false,
+    "other_reports_or_reviewers_read": false,
+    "external_commission_read": false,
+    "optional_skill_read": false,
+    "delegation_used": false,
+    "web_used": false,
+    "double_blind_claim": false,
+    "unblinding_after_scoring": false,
+    "separate_second_review_in_this_run": false
+  },
+  "scope": {
+    "simulation": true,
+    "text_only": true,
+    "audio_tests": false,
+    "people_tests": false,
+    "whole_story_approval": false,
+    "CTR_retention_recall_emotion": "UNKNOWN/NE; not inferred",
+    "industry_truth_verified": false
+  },
+  "completion": {
+    "status": "COMPLETE",
+    "variant_count": 24,
+    "set_count": 9,
+    "axis_reviews": 144,
+    "preferences": {
+      "prefer": 5,
+      "tie": 4,
+      "no-choice": 0
+    },
+    "integrity": {
+      "PASS-in-scope": 24,
+      "HOLD": 0,
+      "FAIL": 0
+    }
+  },
+  "verification": {
+    "input_hashes_match_initial_read": "PASS",
+    "csv_header_and_numeric_or_NE_domain": "PASS",
+    "packet_variant_ids_and_order_24_of_24": "PASS",
+    "unique_variant_ids": "PASS",
+    "per_axis_evidence_and_counterevidence_in_csv": "PASS",
+    "markdown_variant_sections_and_144_axis_rows": "PASS",
+    "preference_keys_ids_cardinality_9_sets": "PASS",
+    "cross_file_decision_presence": "PASS",
+    "context_arithmetic_million_VND": [
+      "28+80-64-42=2",
+      "1222-1110=112",
+      "120+112=232"
+    ],
+    "limits": "Schema/coverage/hash checks do not independently validate editorial scores or listener outcomes."
+  },
+  "artifact_sha256": {
+    "ratings.csv": "90580851bdf3d15fa31a018973b9c87a47bed1b1155bf0f0b18f858ed938ff1d",
+    "preferences.json": "cc116912eae6643d4638671b7975d689a5f0e853e0100a5134a4b79e5466fd42",
+    "review.md": "e37a6e1ba62ba31da00c5c450dfaab0b62a27bd9b9f6b1b874cfeeb2df41cd0c"
+  },
+  "lock": {
+    "status": "LOCKED",
+    "algorithm": "SHA-256",
+    "manifest": "lock-hashes.sha256",
+    "covered_outputs": [
+      "ratings.csv",
+      "preferences.json",
+      "review.md",
+      "receipt.json"
+    ],
+    "receipt_self_hash_location": "lock-hashes.sha256; no self-referential hash inside receipt",
+    "manifest_self_hash_location": "Final handover message",
+    "no_edits_after_lock": true
+  }
+}
