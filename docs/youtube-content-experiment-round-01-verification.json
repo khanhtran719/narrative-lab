@@ -1,0 +1,57 @@
+{
+  "baseline": "6b1ae42e2ec33e413cd1f2972d24a191119ea3f7",
+  "baseline_tracked_paths_verified_unchanged": 1333,
+  "project_head": "b8b1a41fb34f2eca0211499830387f0aeb515a6f",
+  "checks": {
+    "links_and_heading_anchors_checked": 56,
+    "review_packet_snapshots": "PASS 002 and 003 exact bytes",
+    "frozen_versions": "PASS all three",
+    "separate_commit_path_scope": "PASS 001–003",
+    "human_listening": "NOT RUN",
+    "audience_performance": "NOT RUN",
+    "publication": "NOT RUN"
+  },
+  "projects": {
+    "YT-EXP-001": {
+      "draft_sha256": "636319106651e123d859392f95916316119f6cef35fb0696159906652a2aaf1b",
+      "final_sha256": "6aa026a6f4634c44262d733ee6c599db78114768ec7fcbcb1ec7de23ee81009e",
+      "whitespace_units_body": 1854,
+      "ledger_replay": "PASS declared amounts only",
+      "gates": {
+        "G1": "SCOPED_MANUAL",
+        "G2": "SCOPED_MANUAL",
+        "G3": "BLOCKED",
+        "G4": "BLOCKED",
+        "G5": "PENDING",
+        "preflight_exit_code": 2,
+        "reservation_seconds": 0
+      }
+    },
+    "YT-EXP-002": {
+      "draft_sha256": "6253247478667bd86286c49f1fb4f9ebf26ff2f4a886811d597d6f31ef6ffc36",
+      "final_sha256": "22626a197978ec324c2d4d04e72c925db7ae269591baf4bdbc3d15e0919e8c32",
+      "whitespace_units_body": 2544,
+      "ledger_replay": "PASS declared amounts only",
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    },
+    "YT-EXP-003": {
+      "draft_sha256": "624935ab075a2af19616a59d8aecaa94791194c033894c9ffe7ab5479822c985",
+      "final_sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0",
+      "whitespace_units_body": 3353,
+      "ledger_replay": "PASS declared amounts only",
+      "gates": {
+        "G1": "PASS",
+        "G2": "PASS",
+        "G3": "PASS",
+        "G4": "PASS",
+        "G5": "PENDING"
+      }
+    }
+  }
+}
