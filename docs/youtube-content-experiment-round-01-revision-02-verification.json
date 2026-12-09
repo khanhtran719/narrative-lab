@@ -1,0 +1,522 @@
+{
+  "revision": "YT-ROUND01-REVISION02",
+  "date_local": "2026-12-09",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "baseline_commit": "393ad4e66e9799cbd96546bf05666ca653dd5f0e",
+  "scope": "Author revision of three full scripts under original master task; user will arrange scoring. Not completion of independent or human acceptance gates.",
+  "actor": {
+    "name": "coordinator in current chat",
+    "independent": false,
+    "backend_model_id": "NOT_CAPTURED",
+    "new_delegated_dispatch": false,
+    "new_foundation_receipt_or_gate": false
+  },
+  "master_task": {
+    "provenance": "User attachment Pasted text.txt; raw not redistributed",
+    "sha256": "77e6f2746d63dd06d6db8af1f42e3bc96694b6d78094af974f27217b5b72a32d",
+    "locators": "Sections 3, project 001–003, 6–18, 21–22 and execution boundaries; 1515-line attachment"
+  },
+  "duration_method": {
+    "units": "whitespace-separated body tokens, not linguistic words",
+    "exclude": "title, chapter headings and initial fictional framing note",
+    "assumed_units_per_minute": 175,
+    "assumed_pause_allowance": [
+      0.1,
+      0.25
+    ],
+    "measured_narration": "NOT RUN",
+    "comparison_to_v1_duration": "Not controlled; v1 used a different speed assumption"
+  },
+  "inputs": [
+    {
+      "path": "projects/YT-EXP-001/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-001/research.md",
+      "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-001/audience-research.md",
+      "sha256": "12314ec401331bcf24f4d25d0880c1e1f67016c2e9bbf8e439f2a65d6feccdfe",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-001/final-script.md",
+      "sha256": "6aa026a6f4634c44262d733ee6c599db78114768ec7fcbcb1ec7de23ee81009e",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-002/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-002/research.md",
+      "sha256": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-002/audience-research.md",
+      "sha256": "e73e12d799477b824675accec4fb589ec0efad08c5ebc3bbd619395b2705446b",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-002/final-script.md",
+      "sha256": "22626a197978ec324c2d4d04e72c925db7ae269591baf4bdbc3d15e0919e8c32",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-003/brief.md",
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-003/research.md",
+      "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-003/audience-research.md",
+      "sha256": "93d59fd62431c25de1c40dc6cfbb68872b7c0b562eb964c45d02bc08a4db6823",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-003/financial-simulation.md",
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "projects/YT-EXP-003/final-script.md",
+      "sha256": "7a51050797c73bab8e097330ec6a717c5ca12e778e76047029946dbb4d3f94c0",
+      "role": "frozen existing input; source evidence reused, not newly fetched or revalidated"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-plan.md",
+      "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-model-rereview.md",
+      "sha256": "f96cb2bad77c8a23439c5a1ce9c37ec06df492bf2dc7c3757580d381120f2eec"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-model-rereview-scorecards.md",
+      "sha256": "020735f50c20e58fdfb45169f01eb22c112e06fef1f7fa7ac46e79b93b2ec173"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-model-rereview-snapshot.json",
+      "sha256": "c25d9c6cb5adf0769a1a2e6ce17dc7fe16824cd39b55ff3d73a1b0b3a15238c5"
+    },
+    {
+      "path": "benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73"
+    },
+    {
+      "path": "benchmarks/script-quality-rubric.md",
+      "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+    }
+  ],
+  "projects": [
+    {
+      "project": "YT-EXP-001",
+      "script": {
+        "path": "projects/YT-EXP-001/final-script-v2.md",
+        "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51",
+        "lines": 101
+      },
+      "body_whitespace_units": 1946,
+      "estimated_minutes_at_175_without_pauses": 11.12,
+      "estimated_minutes_with_10_to_25_percent_pause_allowance": [
+        12.232,
+        13.9
+      ],
+      "selected_opening_units": 156,
+      "selected_opening_seconds_at_175_without_pauses": 53.486,
+      "selected_opening_exact_match": true,
+      "finding_dispositions": [
+        {
+          "id": "R01-001-01",
+          "author_disposition": "ACCEPTED_CHANGED",
+          "independent_verification": "NOT RUN"
+        },
+        {
+          "id": "R01-001-02",
+          "author_disposition": "ACCEPTED_CHANGED_WITH_LIMIT",
+          "independent_verification": "NOT RUN"
+        },
+        {
+          "id": "R01-001-03",
+          "author_disposition": "ACCEPTED_CHANGED",
+          "independent_verification": "NOT RUN"
+        }
+      ],
+      "independent_review_v2": "NOT RUN",
+      "human_scoring": "PENDING",
+      "G5": "PENDING"
+    },
+    {
+      "project": "YT-EXP-002",
+      "script": {
+        "path": "projects/YT-EXP-002/final-script-v2.md",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea",
+        "lines": 116
+      },
+      "body_whitespace_units": 2912,
+      "estimated_minutes_at_175_without_pauses": 16.64,
+      "estimated_minutes_with_10_to_25_percent_pause_allowance": [
+        18.304,
+        20.8
+      ],
+      "selected_opening_units": 161,
+      "selected_opening_seconds_at_175_without_pauses": 55.2,
+      "selected_opening_exact_match": true,
+      "finding_dispositions": [
+        {
+          "id": "R01-002-01",
+          "author_disposition": "ACCEPTED_CHANGED",
+          "independent_verification": "NOT RUN"
+        },
+        {
+          "id": "R01-002-02",
+          "author_disposition": "ACCEPTED_CHANGED_SELECTIVELY",
+          "independent_verification": "NOT RUN"
+        },
+        {
+          "id": "R01-002-03",
+          "author_disposition": "ACCEPTED_CHANGED; LISTENING_NOT_RUN",
+          "independent_verification": "NOT RUN"
+        }
+      ],
+      "independent_review_v2": "NOT RUN",
+      "human_scoring": "PENDING",
+      "G5": "PENDING"
+    },
+    {
+      "project": "YT-EXP-003",
+      "script": {
+        "path": "projects/YT-EXP-003/final-script-v2.md",
+        "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+        "lines": 145
+      },
+      "body_whitespace_units": 3977,
+      "estimated_minutes_at_175_without_pauses": 22.726,
+      "estimated_minutes_with_10_to_25_percent_pause_allowance": [
+        24.998,
+        28.407
+      ],
+      "selected_opening_units": 169,
+      "selected_opening_seconds_at_175_without_pauses": 57.943,
+      "selected_opening_exact_match": true,
+      "finding_dispositions": [
+        {
+          "id": "R01-003-01",
+          "author_disposition": "ACCEPTED_CHANGED",
+          "independent_verification": "NOT RUN"
+        },
+        {
+          "id": "R01-003-02",
+          "author_disposition": "ACCEPTED_CHANGED",
+          "independent_verification": "NOT RUN"
+        },
+        {
+          "id": "R01-003-03",
+          "author_disposition": "ACCEPTED_CHANGED",
+          "independent_verification": "NOT RUN"
+        }
+      ],
+      "independent_review_v2": "NOT RUN",
+      "human_scoring": "PENDING",
+      "G5": "PENDING"
+    }
+  ],
+  "manual_checks": {
+    "full_script_v2_read": "All 3, bounded full reads in current continuation and prior writing context",
+    "financial_cross_read": "Number passages compared with existing simulations; counts below verify declared arithmetic only",
+    "chronology_and_knowledge": "001 order status/inspection/decision/buyer; 002 Thursday/Friday/Monday/settlement with separate cabinet order; 003 2015/2017/2019/2021/2023/mid-2024/late-2024 and permission to release approved file",
+    "packaging_alignment": "All 3 v2 title tables, concepts, description and chosen opening compared with final text",
+    "details": [
+      "projects/YT-EXP-001/revision-and-integrity-v2.md",
+      "projects/YT-EXP-002/revision-and-integrity-v2.md",
+      "projects/YT-EXP-003/revision-and-integrity-v2.md"
+    ],
+    "critical_statement": "No new confirmed critical found within these self-checks. Not a factual/practitioner clearance or independent quality verdict."
+  },
+  "mechanical_checks": {
+    "package_links_checked": 34,
+    "package_files_bound": 21,
+    "package_script_copies_exact": true,
+    "opening_and_middle_excerpts_exact": true,
+    "scorecard_rows_blank": 57,
+    "rubric_content_matches_disclosed_transform": true,
+    "cash_ledger_002_steps": [
+      {
+        "event": "Ứng và đợt phần thô",
+        "computed_balance_million_vnd": 720,
+        "declared_balance": 720,
+        "match": true
+      },
+      {
+        "event": "Mua và làm tới thứ Năm, đã thanh toán",
+        "computed_balance_million_vnd": 28,
+        "declared_balance": 28,
+        "match": true
+      },
+      {
+        "event": "Các khoản đã phát sinh nhưng chưa trả",
+        "computed_balance_million_vnd": 28,
+        "declared_balance": 28,
+        "match": true
+      },
+      {
+        "event": "Thứ Sáu, chuyển một phần",
+        "computed_balance_million_vnd": 108,
+        "declared_balance": 108,
+        "match": true
+      },
+      {
+        "event": "Thứ Sáu, trả công",
+        "computed_balance_million_vnd": 44,
+        "declared_balance": 44,
+        "match": true
+      },
+      {
+        "event": "Thứ Sáu, trả cửa hàng",
+        "computed_balance_million_vnd": 2,
+        "declared_balance": 2,
+        "match": true
+      },
+      {
+        "event": "Thứ Hai",
+        "computed_balance_million_vnd": 222,
+        "declared_balance": 222,
+        "match": true
+      },
+      {
+        "event": "Hoàn thiện và bàn giao",
+        "computed_balance_million_vnd": 252,
+        "declared_balance": 252,
+        "match": true
+      },
+      {
+        "event": "Quyết toán và thanh toán bảo hành theo điều khoản dựng",
+        "computed_balance_million_vnd": 232,
+        "declared_balance": 232,
+        "match": true
+      }
+    ],
+    "cash_ledger_002_totals_million_vnd": {
+      "receipts": 1222,
+      "payments": 1110,
+      "recognized_costs": 1110,
+      "final_cash": 232
+    },
+    "errors": [],
+    "revision_relative_file_links_checked": 70,
+    "revision_relative_file_links_errors": []
+  },
+  "arithmetic_additional": {
+    "001_thousand_vnd": {
+      "repair_resale_net": 100,
+      "parts_recovery": 130,
+      "parts_advantage": 30,
+      "whole_cycle_profit": "UNKNOWN"
+    },
+    "002_million_vnd": {
+      "friday": 2,
+      "shortfall_without_80_for_both": 78,
+      "post_friday_receivable_for_signed_300": 220,
+      "margin_before_tax_owner_labor": 112,
+      "capital": 120,
+      "closing_cash": 232
+    },
+    "003_million_vnd_per_selected_month": {
+      "2017_city_before_unrecorded_costs": "5.7",
+      "2017_home_before_unrecorded_costs": "5.4",
+      "2021_before_unrecorded_costs_approx": "3.5",
+      "nine_year_accumulation": "NOT INFERRED"
+    }
+  },
+  "preservation": {
+    "protected_files_checked": 1398,
+    "baseline_git_tracked_files": 1395,
+    "additional_protected_review_files": 3,
+    "changed_or_missing": [],
+    "method": "SHA-256 compared every protected working-tree file against snapshot captured before revision; original 1395 paths also recoverable at baseline commit",
+    "snapshot_sha256": "27815eb0e02cc11a8ab738469fd400b75092e923248e0f7b5e8b09cde276baf9"
+  },
+  "reviewer_package": {
+    "directory": "docs/youtube-content-experiment-round-01-v2-human-review",
+    "zip": "docs/youtube-content-experiment-round-01-v2-human-review.zip",
+    "zip_file_count": 22,
+    "zip_integrity_and_byte_comparison": "PASS",
+    "no_author_finding_ids_dispositions_or_prior_review_files_included": true,
+    "human_test": "NOT RUN",
+    "scorecards": "BLANK",
+    "market_and_full_source_packet": "Not included; NE/NOT RUN unless reviewer obtains independent supplementary evidence",
+    "not_double_blind": true
+  },
+  "output_artifacts": [
+    {
+      "path": "projects/YT-EXP-001/final-script-v2.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "path": "projects/YT-EXP-001/openings-v2.md",
+      "sha256": "7528c0023fb481d22e78097d8acd5823765aad4cd7fc3855a29418cae2d458f7"
+    },
+    {
+      "path": "projects/YT-EXP-001/packaging-v2.md",
+      "sha256": "100860cc911fb8acaebc075992f20fcec8d788e41502e73e84f763f237ffcd68"
+    },
+    {
+      "path": "projects/YT-EXP-001/revision-and-integrity-v2.md",
+      "sha256": "28bf1ec8084cecf4752d5456f84f89dc3f641394b63be36a4b46055cc3066ad7"
+    },
+    {
+      "path": "projects/YT-EXP-002/final-script-v2.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea"
+    },
+    {
+      "path": "projects/YT-EXP-002/openings-v2.md",
+      "sha256": "e8997fccbd6047b91e2fbbf49725876ac7bda2e056f08407aaf39e63e815ce9b"
+    },
+    {
+      "path": "projects/YT-EXP-002/packaging-v2.md",
+      "sha256": "1840546188d6d9b1ecf4cb2b6aba8cc37f80adb9abe5718746f763e2d667b85e"
+    },
+    {
+      "path": "projects/YT-EXP-002/revision-and-integrity-v2.md",
+      "sha256": "7e661cbb8e8c0339d2fb325cecc9532392a1a809d1a10b151adfaadb9caadbc5"
+    },
+    {
+      "path": "projects/YT-EXP-003/final-script-v2.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126"
+    },
+    {
+      "path": "projects/YT-EXP-003/openings-v2.md",
+      "sha256": "059df867a16d2703d1a241e19062a558786bf8d71cdb6616637d800cddc2f943"
+    },
+    {
+      "path": "projects/YT-EXP-003/packaging-v2.md",
+      "sha256": "6cfa9695e3a01aa4ddccf1d586a05314ef9709d9691822073c17e53f6ece62bb"
+    },
+    {
+      "path": "projects/YT-EXP-003/revision-and-integrity-v2.md",
+      "sha256": "50e2f08da53d1e7412ead4c672d48075150211617cba9b21cb5bb01acc52dba5"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/README.md",
+      "sha256": "a87d04c231aa4f9d9cf028965a4c39e29e4319a6c5113c0537dbdaece0e05136"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/brief.md",
+      "sha256": "5a3e861987c67c4b16dd556ffcb431237eb35dd0bb76e30416f9be388a822f0a"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/excerpt.md",
+      "sha256": "3c700aeb7fe82c59fbd2accb66e4172eecbc2378f75ecc3bdcc496682e5ea2fb"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/packaging.md",
+      "sha256": "a0512c6412379e08f9ca3d03de21ec8b11b73d98f73c62b46cc033576f156195"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/scorecard.md",
+      "sha256": "3e670a77ed942e7f8cc2b4b537ec2ddee7d6fb631b9805b1d2806983d38296a1"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-001/script.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/brief.md",
+      "sha256": "e36d3ba8d9ec7e6b4869fd5ab071966cad51ec2a6d6a817763e4fdfed5f0f7b5"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/excerpt.md",
+      "sha256": "72448fd16bc2fe3ea871438a2f79197547ca7c67c2ba80b5d91ae0e1efb80515"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/packaging.md",
+      "sha256": "d32466f7e721023c5f93964adb30b68b95359cb07a0b29b613b2e2ae9648421b"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/scorecard.md",
+      "sha256": "cde78202a763ac946db97885d716b10c5d475853f940792c95bc2b8ea001c906"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-002/script.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/brief.md",
+      "sha256": "55d639a42a18e7c58b2a344b0477712e8c830a75aadcbdeba7599f2cda7a7539"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/excerpt.md",
+      "sha256": "e91dc5c39d1021dc2c55b632f7f94a0b743e81d5ca993f16e955b225d81848f6"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/financial-simulation.md",
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/packaging.md",
+      "sha256": "8fb5722b78609130ae649acbb67099ac3b023ebf0f5ef3836a80c96237595950"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/scorecard.md",
+      "sha256": "e9d035fb367a6e1af295733023c90cc6db7119ff83cc2755bb80b19aef6e686b"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/YT-EXP-003/script.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/manifest.json",
+      "sha256": "e489fec1c2e035cc2a9de3cc487e04a62591477148caef27b84b7fae6bf5abff"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/rubrics/narrative-quality-rubric.md",
+      "sha256": "aaaf3fef561a56f8c2cfe14bad5c1c027ae1c0143872fd51df48c8ac768f788d"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/rubrics/script-quality-rubric.md",
+      "sha256": "4e3f81f657206b76e5b599b740bede2b0d23942817f52d7d0d13bbbe8ec928e5"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review/rubrics/youtube-content-rubric.md",
+      "sha256": "2f829fdcdf20a1d29f70a3965fc91faf01431f071a58729a0819b84a3749ff82"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-v2-human-review.zip",
+      "sha256": "da2e1d33d2304cb0c376404f47ca154946691467923e6334295853f8e53b08f8"
+    },
+    {
+      "path": "docs/youtube-content-experiment-round-01-revision-02-handover.md",
+      "sha256": "cf382d944f2c07e1fc3d9bae649f1eecda538ec050fee038f5af23314f5fb977"
+    }
+  ],
+  "limits": [
+    "No source revalidation or new web research",
+    "No new independent S3/G3/G4 assessment; old gates do not cover v2",
+    "001 historical genre blocker remains; Foundation unchanged",
+    "No practitioner or actual listening test",
+    "No new quality scores, audience participation, CTR, retention or production claim",
+    "Git commit status recorded by repository history, not this content manifest; no push authorized"
+  ],
+  "checks_not_applicable": [
+    "Software runtime tests: prose and packaging only, no runtime behavior changed"
+  ]
+}

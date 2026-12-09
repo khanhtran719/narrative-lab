@@ -1,0 +1,107 @@
+{
+  "package": "YT Round 01 scripts v2 human review",
+  "date_local": "2026-12-09",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "human_test": "NOT RUN",
+  "scores": "BLANK",
+  "source_references": [
+    {
+      "repository_path": "benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73"
+    },
+    {
+      "repository_path": "benchmarks/script-quality-rubric.md",
+      "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+    },
+    {
+      "repository_path": "docs/youtube-content-experiment-round-01-plan.md",
+      "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61"
+    }
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a87d04c231aa4f9d9cf028965a4c39e29e4319a6c5113c0537dbdaece0e05136"
+    },
+    {
+      "path": "YT-EXP-001/brief.md",
+      "sha256": "5a3e861987c67c4b16dd556ffcb431237eb35dd0bb76e30416f9be388a822f0a"
+    },
+    {
+      "path": "YT-EXP-001/excerpt.md",
+      "sha256": "3c700aeb7fe82c59fbd2accb66e4172eecbc2378f75ecc3bdcc496682e5ea2fb"
+    },
+    {
+      "path": "YT-EXP-001/packaging.md",
+      "sha256": "a0512c6412379e08f9ca3d03de21ec8b11b73d98f73c62b46cc033576f156195"
+    },
+    {
+      "path": "YT-EXP-001/scorecard.md",
+      "sha256": "3e670a77ed942e7f8cc2b4b537ec2ddee7d6fb631b9805b1d2806983d38296a1"
+    },
+    {
+      "path": "YT-EXP-001/script.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "path": "YT-EXP-002/brief.md",
+      "sha256": "e36d3ba8d9ec7e6b4869fd5ab071966cad51ec2a6d6a817763e4fdfed5f0f7b5"
+    },
+    {
+      "path": "YT-EXP-002/excerpt.md",
+      "sha256": "72448fd16bc2fe3ea871438a2f79197547ca7c67c2ba80b5d91ae0e1efb80515"
+    },
+    {
+      "path": "YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    },
+    {
+      "path": "YT-EXP-002/packaging.md",
+      "sha256": "d32466f7e721023c5f93964adb30b68b95359cb07a0b29b613b2e2ae9648421b"
+    },
+    {
+      "path": "YT-EXP-002/scorecard.md",
+      "sha256": "cde78202a763ac946db97885d716b10c5d475853f940792c95bc2b8ea001c906"
+    },
+    {
+      "path": "YT-EXP-002/script.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea"
+    },
+    {
+      "path": "YT-EXP-003/brief.md",
+      "sha256": "55d639a42a18e7c58b2a344b0477712e8c830a75aadcbdeba7599f2cda7a7539"
+    },
+    {
+      "path": "YT-EXP-003/excerpt.md",
+      "sha256": "e91dc5c39d1021dc2c55b632f7f94a0b743e81d5ca993f16e955b225d81848f6"
+    },
+    {
+      "path": "YT-EXP-003/financial-simulation.md",
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+    },
+    {
+      "path": "YT-EXP-003/packaging.md",
+      "sha256": "8fb5722b78609130ae649acbb67099ac3b023ebf0f5ef3836a80c96237595950"
+    },
+    {
+      "path": "YT-EXP-003/scorecard.md",
+      "sha256": "e9d035fb367a6e1af295733023c90cc6db7119ff83cc2755bb80b19aef6e686b"
+    },
+    {
+      "path": "YT-EXP-003/script.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126"
+    },
+    {
+      "path": "rubrics/narrative-quality-rubric.md",
+      "sha256": "aaaf3fef561a56f8c2cfe14bad5c1c027ae1c0143872fd51df48c8ac768f788d"
+    },
+    {
+      "path": "rubrics/script-quality-rubric.md",
+      "sha256": "4e3f81f657206b76e5b599b740bede2b0d23942817f52d7d0d13bbbe8ec928e5"
+    },
+    {
+      "path": "rubrics/youtube-content-rubric.md",
+      "sha256": "2f829fdcdf20a1d29f70a3965fc91faf01431f071a58729a0819b84a3749ff82"
+    }
+  ]
+}
