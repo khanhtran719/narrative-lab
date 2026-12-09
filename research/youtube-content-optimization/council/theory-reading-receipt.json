@@ -1,0 +1,102 @@
+{
+  "assignment": "ytco-theory-retry",
+  "phase": "01 — YouTube Ecosystem & Audience Research",
+  "date": "2026-12-09",
+  "owner": "Research Assistant (this execution)",
+  "requested_model_config": "gpt-6-luna / high",
+  "actual_serving_model": "UNKNOWN — no runtime attestation available",
+  "delegation": "none",
+  "scope": [
+    "audience-research/02-youtube-ecosystem-research.md",
+    "audience-research/03-audience-behavior-research.md",
+    "audience-research/04-audience-segmentation.md",
+    "sources/theory-source-register.md",
+    "council/theory-reading-receipt.json"
+  ],
+  "commission_and_context_read": [
+    "sources/user-commission.md § PHASE 01, lines 311-392",
+    "research-manifest.md entire file",
+    "studio/core-identity.md entire file",
+    "baseline/YT-EXP-001/brief.md entire file",
+    "baseline/YT-EXP-002/brief.md entire file",
+    "baseline/YT-EXP-003/brief.md entire file"
+  ],
+  "source_scope": [
+    {
+      "id": "YT-HELP-141805",
+      "local": "/private/tmp/ytco-youtube-faq.txt",
+      "read": "entire 86-line text extraction",
+      "url": "https://support.google.com/youtube/answer/141805?hl=en"
+    },
+    {
+      "id": "YT-HELP-RETENTION",
+      "local": "/private/tmp/ytco-retention.txt",
+      "read": "entire 73-line text extraction",
+      "url": "https://support.google.com/youtube/answer/9314415?hl=en"
+    },
+    {
+      "id": "YT-HELP-CTR",
+      "local": "/private/tmp/ytco-ctr.txt",
+      "read": "entire 24-line text extraction",
+      "url": "https://support.google.com/youtube/answer/7628154?hl=en"
+    },
+    {
+      "id": "YT-HELP-AI",
+      "local": "/private/tmp/ytco-ai.txt",
+      "read": "entire 73-line text extraction",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en"
+    },
+    {
+      "id": "YT-HELP-MONETIZATION",
+      "local": "/private/tmp/ytco-monetization.txt",
+      "read": "partial; relevant metadata/policy excerpts only, not full clause-by-clause review",
+      "url": "https://support.google.com/youtube/answer/1311392?hl=en"
+    },
+    {
+      "id": "YT-GT-4365533",
+      "local": "/private/tmp/ytco-trends-method.txt",
+      "read": "entire 39-line text extraction",
+      "url": "https://support.google.com/trends/answer/4365533?hl=en"
+    },
+    {
+      "id": "YT-BLOG-REC-2021",
+      "local": "/private/tmp/ytco-recommendations.txt",
+      "read": "entire 49-line text extraction",
+      "url": "https://blog.youtube/inside-youtube/on-youtubes-recommendation-system/"
+    },
+    {
+      "id": "GRUBER-2014",
+      "local": "/private/tmp/ytco-curiosity.txt",
+      "read": "entire 281-line PMC plain-text extraction; supplementary PDF not read",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494/"
+    },
+    {
+      "id": "VAN-LAER-ETIM",
+      "local": "/private/tmp/ytco-transport-crossref.json",
+      "read": "Crossref query records and abstract only for SSRN record; published DOI full text and abstract not read",
+      "url": "https://api.crossref.org/works?query.title=The%20Extended%20Transportation-Imagery%20Model&rows=2"
+    }
+  ],
+  "research_not_performed": [
+    "No viewer interviews, survey, focus group or representative audience research.",
+    "No YouTube Studio access, channel impressions, traffic-source, CTR, AVD/APV or retention observations.",
+    "No independent validation of YouTube's internal ranking claims.",
+    "No full-text reading of the transportation meta-analysis; no quantitative effect estimate used.",
+    "No full reading of all monetization-policy clauses or supplementary material for Gruber et al."
+  ],
+  "evidence_handling": "Distinguish SOURCE, INTERPRETATION, HYPOTHESIS, VERIFIED (narrow source check), and SIMULATION where relevant. Official platform statements verify what the platform says, not universal causality. No measured audience personas or retention are claimed.",
+  "completion": "Five authorized artifacts created; no other study artifacts or manifest edited; no commit made.",
+  "execution_final_status": "FAILED_RELAY_TIMEOUT_AFTER_CHECKPOINT",
+  "coordinator_disposition": "Retained source-reading checkpoint; main reports translated/edited by coordinator, no successful-final claim.",
+  "source_files_sha256": {
+    "YT-HELP-141805": "1cfcdf489dc670466d1bb7015fd43b0a4f270c31e31aba2c4a914786d048aad9",
+    "YT-HELP-RETENTION": "70824761a88bb58444d943a8c923f7e2b6278a88fd779c50ecbdec468cd745f9",
+    "YT-HELP-CTR": "27676704106d0824a760450ce15fff0c3deef1a183eb928f7214f1ee0b674d19",
+    "YT-HELP-AI": "d53cbb6ecfa31c4d3f9e08ab0b4b086f89fd9866d5dc94565aee1533aaa7f017",
+    "YT-HELP-MONETIZATION": "58fb7f2c697473f77a2b4a6a3b777931e06c484802065d47a768df5fbc6dd406",
+    "YT-GT-4365533": "316094f62518e4ea880dc3f599dc2988216ca62fd89a823aaaff6974c87aee48",
+    "YT-BLOG-REC-2021": "89aa5daf32b5f9f41b764856184d10970160b389d531355bb7b023542b4c8dab",
+    "GRUBER-2014": "779c3892d63e065373dd99119e6ad831e1e2d1cc29646528c4fa4f8888b17711",
+    "VAN-LAER-ETIM": "46b868409009d6469db959be9e4c66cb5c0ca8bf49417e94cae45406681c5269"
+  }
+}
