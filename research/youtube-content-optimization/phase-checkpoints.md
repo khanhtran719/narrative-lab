@@ -48,3 +48,12 @@
 - Findings/evidence: shoe choice/near-payoff branch; Hương deadline and financial-type recall; early year anchors. Quiet scenes serve payoff.
 - Limits: all risk/affect bins hypothetical, no retention percent. XML parsed, visual inspection blocked by unsupported SVG viewer and browser file policy; NOT_RUN explicitly.
 - Handoff: controlled text interventions, then actual human listening; no production work.
+
+## Phase 06 — Packaging compatibility
+
+- Objective/inputs: align topic→promise→title/concept→opening→payoff, using actual v2 and observed benchmark titles.
+- Method:24 titles,15 text-only thumbnail concepts;39 rows with promise, fit and misleading-claim guardrails.
+- Outputs:19–20 and alignment CSV.
+- Findings/evidence:001 buyer/object entry,002 cash deadline,003 friendship/two kinds of vocational value; some proposed angles require actual premise change.
+- Limits: no rendered thumbnails, click/CTR or audience preference tests; concepts do not show production quality.
+- Handoff: prospective packaging-order trial, condition-hidden review; do not choose more sensational promise merely for predicted clicks.

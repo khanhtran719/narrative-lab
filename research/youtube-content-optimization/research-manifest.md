@@ -18,7 +18,7 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |03 trend/angles|COMPLETE desk scope; PARTIAL demand evidence|8 dimensions;262 Trends weeks;15 angles; no demand ranking|
 |04 forensic|COMPLETE text scope; integrity/listening PARTIAL|4 observed Minor points +2 probes; old rubrics unchanged; v2 scores separate|
 |05 attention|COMPLETE hypothesis map; visual/listening checks PARTIAL|24 segments;12 windows;5SVG maps; benchmark comparison by function|
-|06 packaging|PENDING|Promise alignment|
+|06 packaging|COMPLETE concept scope; click validation NOT_RUN|24 titles +15 text concepts;39 alignment rows; no media generated|
 |07 root causes|PENDING|Causal hypotheses, ưu tiên|
 |08 experiments|PENDING|10 thử, independent review|
 |09 scoring|PENDING|Calibration, limits|
