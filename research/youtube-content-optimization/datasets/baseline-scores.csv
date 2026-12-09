@@ -1,0 +1,67 @@
+script,version,review_type,scale,dimension,anchor,weight,weighted_score,source_from_repository_root
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N01,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N02,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N03,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N04,50,10,5.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N05,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N06,50,10,5.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N07,50,10,5.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N08,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N09,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,narrative,N10,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Demand,NE,15,NE,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Topic,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Packaging,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Opening,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Momentum,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Knowledge,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Emotion,50,5,2.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Competition,NE,5,NE,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script.md,historical_context_contaminated_coordinator,youtube,Adaptability,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N01,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N02,100,10,10.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N03,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N04,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N05,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N06,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N07,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N08,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N09,50,5,2.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,narrative,N10,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Demand,NE,15,NE,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Topic,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Packaging,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Opening,100,15,15.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Momentum,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Knowledge,100,10,10.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Emotion,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Competition,NE,5,NE,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-002,final-script.md,historical_context_contaminated_coordinator,youtube,Adaptability,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N01,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N02,100,10,10.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N03,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N04,100,10,10.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N05,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N06,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N07,100,10,10.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N08,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N09,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,narrative,N10,100,5,5.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Demand,NE,15,NE,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Topic,75,15,11.25,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Packaging,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Opening,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Momentum,50,15,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Knowledge,75,10,7.5,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Emotion,100,5,5.0,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Competition,NE,5,NE,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-003,final-script.md,historical_context_contaminated_coordinator,youtube,Adaptability,75,5,3.75,docs/youtube-content-experiment-round-01-model-rereview-snapshot.json
+YT-EXP-001,final-script-v2.md,not_evaluated_at_intake,current,Narrative total,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-001,final-script-v2.md,not_evaluated_at_intake,current,YouTube total,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-001,final-script-v2.md,not_evaluated_at_intake,current,Trend Compatibility,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-002,final-script-v2.md,not_evaluated_at_intake,current,Narrative total,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-002,final-script-v2.md,not_evaluated_at_intake,current,YouTube total,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-002,final-script-v2.md,not_evaluated_at_intake,current,Trend Compatibility,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-003,final-script-v2.md,not_evaluated_at_intake,current,Narrative total,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-003,final-script-v2.md,not_evaluated_at_intake,current,YouTube total,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found
+YT-EXP-003,final-script-v2.md,not_evaluated_at_intake,current,Trend Compatibility,UNKNOWN,UNKNOWN,UNKNOWN,No current version score found

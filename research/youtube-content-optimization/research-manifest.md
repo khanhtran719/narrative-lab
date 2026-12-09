@@ -1,0 +1,30 @@
+# Research manifest
+
+Study YTCO-2026-12 · intake09/12/2026 · baseline `dd20cddd392dd8181c32042ac7bf471d5da79b36`.
+
+## Thiết kế và giới hạn
+
+Purposive stratified convenience benchmark: mục tiêu30 kênh/120 video/30 deep dives/12 timeline; Việt Nam/quốc tế, sáu nhóm A–F, lớn/vừa/nhỏ/mới, tìm cả hiệu quả thấp/cao. Views thấp chưa là underperform; cần matched channel/age/topic/duration. Trường thiếu UNKNOWN, không0. Nguồn có ID/URL/locator/ngày truy cập; phân biệt inherited với newly retrieved. Không tái phân phối transcript bên thứ ba.
+
+Khóa protocol và candidate criteria/split trước chấm. Thử văn bản không chứng minh retention. Reviewer không đọc mapping trước khóa; không double-blind. Không đổi weights cũ. Phase10 chỉ sau kết quả thử và integrity check. Toàn bộ baseline được bảo vệ; mỗi phase commit riêng.
+
+Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn khi viết. Research Assistant phụ trách YouTube/market; Product Manager phụ trách audience/JTBD/fit; fresh editorial critic phụ trách narrative/economic/listening; fresh auditor red-team. Mười remit yêu cầu là trách nhiệm, không giả thành mười người hay credential. Model/actor thực phải theo execution; không tạo lịch sử delegation khi chưa chạy.
+
+|Phase|Trạng thái|Handoff|
+|---|---|---|
+|00 discovery/freeze|COMPLETE-in-scope|baseline/, baseline-scores.csv; full forensic read ở04|
+|01 ecosystem/audience|PENDING|Nguồn chính thức, học thuật, segments|
+|02 market|PENDING|Metadata và content coverage|
+|03 trend/angles|PENDING|Demand decomposition,15 góc|
+|04 forensic|PENDING|Toàn v2 với locators|
+|05 attention|PENDING|Segment hypotheses|
+|06 packaging|PENDING|Promise alignment|
+|07 root causes|PENDING|Causal hypotheses, ưu tiên|
+|08 experiments|PENDING|10 thử, independent review|
+|09 scoring|PENDING|Calibration, limits|
+|10 rewrites|PENDING|A/B/C sau thử|
+|11 system proposal|PENDING|Đề xuất tối thiểu, chưa áp dụng|
+|12 validation plan|PENDING|Người nghe, post-publication|
+|Final acceptance|PENDING|Owner decision|
+
+YouTube Studio, impressions, CTR, AVD/APV, returning viewers, retention, traffic sources, demographics, search volume UNKNOWN. Tiếp tục phần công khai và thiết kế thu thập; không suy số liệu từ văn bản. V2 chưa chấm. Không tự cấp G5 hoặc production admission.
