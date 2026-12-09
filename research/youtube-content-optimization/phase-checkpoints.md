@@ -129,3 +129,11 @@
 - Đề xuấtB001/B002/C003 theo protocol. A/B002 hòa điểm; C003 cóQ thấp hơn nhưng được chọn theo góc nhìn/payoff. Không score-only winner hoặc whole-script uplift claim.
 - Không material CF/HOLD được báo trong scope.15Minor tổng,6Minor trên bản chọn được chấp nhận chưa sửa. Shared title003 có mốc mơ hồ; dùng concept khác sẵn có, mở disposition choT003-1, giữ mọi raw/stimuli.
 - Sol97423 exit1 và54 dòng dở bị loại. Các lỗi cũ không bị xóa. Final red-team PENDING trước bàn giao cuối.
+
+## Final audit và bàn giao nghiên cứu
+
+- Inputs/method: checkpoint13db84a, raw reviews đã khóa, phép tính và hồ sơ thị trường. Một auditor đọc/tính lại; lượt xuất gặp lỗi UTF-8 và không tạo bộ cuối. Draft độc lập được khôi phục cơ học, sau đó một auditor completion kiểm phạm vi có giới hạn và hoàn tất. Receipt tách rõ hai lượt; không hai full audits.
+- Outputs: audit/findings/receipt/SHA256SUMS nguyên vẹn, execution/lock, đối soát RT-01–06, kiểm cuối và usage mới. Ba critic toàn văn không chạy lại.
+- Findings: thu hẹp67ID so13ID có watch; kiểm soát tiếp xúc trước trong kế hoạch nghe; sửa locator CONTENT22, duration video tham chiếu, căn cứ so A/B và quyền ưu tiên receipt hiện hành.
+- Decision: CONDITIONAL GO cho owner xem pilot nhỏ; B001/B002/C003 vẫn là ứng viên, không human acceptance. Sáu Minor lời kể chưa sửa và mọi PARTIAL/NOT_RUN giữ rõ.
+- Handoff: [đối soát](council/final-red-team-disposition.md), [kiểm cuối](final-verification.json), [acceptance](acceptance-report.md). Các checkpoint trước là lịch sử; không xóa receipt0review hoặc thất bại. Không implementation/push/publication/vòng sáng tác mới.

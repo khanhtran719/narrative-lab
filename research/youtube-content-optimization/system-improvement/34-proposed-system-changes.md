@@ -22,4 +22,4 @@ Các thay đổi bị loại hiện tại:
 Không cần dependency, backend, database, vectorstore hoặc automation để thực hiện các đề xuất nhỏ này. Nếu owner duyệt pilot, writer/reviewer hiện có đủ thực thi; công cụ quản phiên bản và phạm vi đọc. Thay đổi runtime cần một phạm vi engineering riêng, chưa được commission ủy quyền.
 
 
-**Cập nhật Phase10:** ba review toàn văn đã hoàn tất, đề xuấtB001/B002/C003. A/B002 hòa điểm nhưng khác preference; C003 được chọn dùQ thấp hơn. Điều này ủng hộ ghi lợi ích/trade-off bằng locator bên cạnh score, chưa chứng minh hiệu quả của thay đổi skill. Final red-team PENDING; mọi thay đổi vẫn là đề xuất, chưa triển khai.
+**Cập nhật Phase10:** ba review toàn văn đã hoàn tất, đề xuấtB001/B002/C003. A/B002 hòa điểm nhưng khác preference; C003 được chọn dùQ thấp hơn. Điều này ủng hộ ghi lợi ích/trade-off bằng locator bên cạnh score, chưa chứng minh hiệu quả của thay đổi skill. Final red-team đã hoàn tất; [đối soát](../council/final-red-team-disposition.md) giữ các giới hạn. Mọi thay đổi vẫn là đề xuất, chưa triển khai.

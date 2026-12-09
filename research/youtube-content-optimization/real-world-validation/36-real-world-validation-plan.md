@@ -10,6 +10,10 @@ Tuyển theo ba nhóm giả thuyết A/B/C tại [04](../audience-research/04-au
 
 ## Thứ tự thử và tránh nhiễm
 
+**Các hàng dưới đây là những phép thử có thể lựa chọn, không phải một chuỗi mà mọi người đều làm lần lượt.** Nếu primary outcome là hiểu sau lần nghe đầu, người tham gia full listening chưa được nghe opening/toàn văn, đọc trích đoạn hoặc tham gia thử concept/title của cùng truyện trước phép đo chính. Giữ cùng gói giới thiệu chuẩn và cùng giọng cho A/B; việc trình gói chuẩn trong phiên không phải một vòng thử title trước đó. Mỗi người chỉ nhận một variant của mỗi truyện trước recall chính.
+
+Dùng nhóm khác cho opening-only/concept/title nếu nguồn lực cho phép. Với ngân sách formative 12–18 người hiện được đề xuất, owner phải chọn ưu tiên và phân bổ trước khi thu; không tự tăng mẫu để chạy đủ mọi phép thử. Nếu dùng lại người sau recall chính để xem opening hoặc so concept/title, ghi đó là phản hồi **đã tiếp xúc nội dung**, không gộp vào nhóm lần đầu. Nếu chủ đích cho nghe lặp, đặt outcome “recall sau lần nghe lặp” từ trước và tách kết quả. Ghi exposure thực, variant, thứ tự và sai lệch; không suy ô UNKNOWN thành chưa tiếp xúc. Dữ liệu không đủ điều kiện lần đầu vẫn được giữ ở nhóm mô tả riêng, không xóa vì trả lời sai hoặc không thích. Đây là điều kiện thiết kế sau RT-02; chưa có người tham gia hoặc dữ liệu.
+
 |Bước|Thiết kế đề xuất|Kết quả ghi|Quyết định, giới hạn|
 |---|---|---|---|
 |Concept|Mỗi người thấy promise ngắn, mã ẩn, order xoay; có lựa chọn không xem|Chọn gì, kỳ vọng gì, hoàn cảnh sẽ xem|Đo fit tự thuật; không suy CTR hoặc quy mô cầu|

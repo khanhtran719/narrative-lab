@@ -1,6 +1,6 @@
 # 30 — So sánh ba bộ kịch bản toàn văn
 
-**Đã hoàn tất ba review độc lập; đề xuất B001 / B002 / C003 cho owner review. Final red-team PENDING.** A giữ nguyên v2; B sửa có mục tiêu; C là thử kết cấu, không mặc định tốt hơn. Ba chủ đề giữ nguyên: đường đi hàng hoàn, lịch thu/trả của một nhà thầu, hai người bạn qua chín năm. [Protocol](protocol.md) · [Phương pháp review](31-independent-blind-review.md).
+**Đã hoàn tất ba review độc lập; đề xuất B001 / B002 / C003 cho owner review. Final red-team đã hoàn tất; xem [đối soát](../council/final-red-team-disposition.md).** A giữ nguyên v2; B sửa có mục tiêu; C là thử kết cấu, không mặc định tốt hơn. Ba chủ đề giữ nguyên: đường đi hàng hoàn, lịch thu/trả của một nhà thầu, hai người bạn qua chín năm. [Protocol](protocol.md) · [Phương pháp review](31-independent-blind-review.md).
 
 ## Bằng chứng trước viết
 
@@ -44,4 +44,4 @@ Các critic không báo material CF/HOLD trong phạm vi chính văn và oracle 
 
 **Tác động vận hành lời kể:** giữ các từ gọi loại khoản/thời điểm ở002; gọi năm trong thân lời ở003 kể cả khi không đọc heading; phân biệt người mua lô, linh kiện và giày ở001. Dossier từng tác giả nêu cả nhược điểm mới và phương án title/thumbnail bằng chữ. Đây là chuẩn bị văn bản, không chỉ đạo hình/âm thanh hay sản xuất. Packaging riêng của C chưa được so trong phép review gói chung.
 
-[31](31-independent-blind-review.md) lưu ba review hoàn tất cùng các lượt lỗi bị loại. Full review và lựa chọn đã đủ evidence theo protocol; independent final red-team vẫn PENDING trước bàn giao cuối. Các estimator trong raw review dùng tốc độ khác; bảng ở báo cáo30 tiếp tục dùng cùng công thức175 đơn vị/phút +10–25% nghỉ cho cả chín bản, không gộp các estimate thành thời lượng đo.
+[31](31-independent-blind-review.md) lưu ba review hoàn tất cùng các lượt lỗi bị loại. Full review và lựa chọn đã đủ evidence theo protocol; independent final red-team đã hoàn tất cùng các finding được đối soát, giữ nguyên lựa chọn có điều kiện. Các estimator trong raw review dùng tốc độ khác; bảng ở báo cáo30 tiếp tục dùng cùng công thức175 đơn vị/phút +10–25% nghỉ cho cả chín bản, không gộp các estimate thành thời lượng đo.

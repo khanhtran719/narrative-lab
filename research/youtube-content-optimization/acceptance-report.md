@@ -1,11 +1,11 @@
 # Acceptance — phạm vi đã làm và giới hạn còn lại
 
-**Ba review toàn văn hoàn tất; final red-team PENDING trước bàn giao cuối.** PASS dưới đây luôn gắn oracle/phạm vi; không phải human acceptance hay production admission. Không xin owner nhận thay cho phần còn thiếu.
+**Bàn giao cuối: nghiên cứu khả thi, ba review toàn văn và final red-team hoàn tất. Sáu finding đã được đối soát; các PARTIAL/NOT_RUN vẫn giữ nguyên.** PASS dưới đây luôn gắn oracle/phạm vi; không phải human acceptance hay production admission. Không xin owner nhận thay cho phần còn thiếu.
 
 |Yêu cầu|Trạng thái hiện tại|Evidence/oracle và giới hạn|
 |---|---|---|
 |Xác định đúng ba script, baseline và version|PASS-in-scope|YT-EXP-001–003 v 2; freeze 1435 file và 9 phiên bản; v 1 score tách riêng|
-|Nguồn thị trường có thể truy nguyên|PASS metadata/transcript scope|209 video/67 canonicalchannels,55 watchpages; CSV có ID/locator và snapshot|
+|Nguồn thị trường có thể truy nguyên|PASS metadata/transcript scope|209 video, 67 ID kênh từ search/watch; 55 watchpage thuộc 13 ID kênh. Không xác minh cả 67 qua watchpage; CSV giữ provenance từng hàng|
 |Ít nhất 30 kênh/120 video|PASS về số lượng|67/209; convenience sample, không đại diện thị trường|
 |30 deep dives và 12 timelines|PASS caption-read scope / PARTIAL audiovisual|30 exports đã đọc;12 timeline; không xem/nghe; caption tail 22/28 có giới hạn|
 |Lớn/vừa/nhỏ/mới và nhóm hiệu quả cao/thấp tương đồng|PARTIAL|11 subscriber displays,56UNKNOWN;5 cặp same-channel còn confounded; không cohort matched đầy đủ|
@@ -21,13 +21,13 @@
 |Ba bộA/B/C toàn văn và before/after|PASS artifact scope|9 toàn văn,3 dossier/architecture/receipt; A byte-exact;30 đã có so sánh và trade-off|
 |Financial/chronology và independent rewrite review|PASS text/simulation scope|3 critic mới,297 dòng khóa; đề xuấtB/B/C; không material CF/HOLD được báo trong scope; nguồn thực/luật NOT_RUN|
 |Trade-off/bản sắc|PASS bounded text review|15Minor trong9bản/gói chung;6Minor bản chọn được chấp nhận, chưa sửa; title003 dùng concept khác đã có; human outcome UNKNOWN|
-|System proposal và cost|READY_AS_PROPOSAL / AUDIT_PENDING|32–35 đã tích hợp Phase10; usage-summary giữ mẫu số snapshot, thiếu coordinator/failed usage; USDUNKNOWN; chưa triển khai|
+|System proposal và cost|READY_AS_PROPOSAL / AUDIT_COMPLETE|32–35 đã tích hợp Phase10; usage-summary giữ mẫu số snapshot, thiếu coordinator/failed usage; USDUNKNOWN; chưa triển khai|
 |Human/real-world validation plan|PASS plan scope|36/37 +2 templates,3 officialpages refreshed/hash matched; executionNOT_RUN|
 |Không bịa analytics/khán giả|PASS document scope|CTR/impressions/AVD/APV/retention/demographics/trafficUNKNOWN; raw responses không tồn tại|
-|Bảo toàn artifact lịch sử|PASS local handoff check|1435 protectedSHA unchanged; không stage raw transcript; receipt local-handoff-verification.json|
-|20 câu hỏi/finalreports|SYNTHESIS_READY / RED_TEAM_PENDING|20 câu,9 bản,3 full verdict đã tích hợp; còn final audit|
+|Bảo toàn artifact lịch sử|PASS local handoff check|1435 protectedSHA unchanged; không stage raw transcript; [receipt cuối](final-verification.json); local-handoff-verification.json là checkpoint lịch sử trước ba review|
+|20 câu hỏi/finalreports|HANDOVER_READY / AUDIT_COMPLETE|20 câu,9 bản,3 full verdict và final audit đã tích hợp; [sáu finding](council/final-red-team-disposition.md) đã xử lý trong hồ sơ/kế hoạch|
 |Không implementation/push/publication|PASS tới checkpoint hiện tại|Chỉstudyfolder thay đổi; production baseline nguyên; không autoG5|
-|Owner review/roadmap approval|PENDING_OWNER / FINAL_AUDIT_PENDING|Không suy human acceptance từ lệnh tiếp tục; chưa phê duyệt triển khai|
+|Owner review/roadmap approval|PENDING_OWNER|Không suy human acceptance từ lệnh tiếp tục; chưa phê duyệt triển khai|
 
 ## Các blocker không thể giải bằng thêm prompt
 
@@ -38,4 +38,4 @@ Studio và participant thật chưa có; production không nằm trong commissio
 Không gọi toàn bộ acceptance PASS. Cần đủ artifact đã được ủy quyền trong phạm vi có thể làm, phép kiểm version/link/schema/tiền và review độc lập thực; mọi PARTIAL/NOT_RUN giữ rõ; owner nhận một quyết định có điều kiện cùng evidence và các lựa chọn phiên bản. Chỉ owner có thể nhận G5/roadmap và ủy quyền hành động vòng sau.
 
 
-Blocker gateway của ba full reviews đã được khắc phục trong phạm vi lượt chạy này. Ba critic đã có exit0, khóa và kiểm. Final red-team là phần bắt buộc còn lại; không có Codex critic cũ đang chạy. Những gì ngoài scope như participant, Studio và production vẫn NOT_RUN.
+Ba critic toàn văn đã hoàn tất và khóa. Final audit được thực hiện qua lượt đọc/tính lại độc lập và lượt hoàn tất có giới hạn sau lỗi xuất UTF-8; không gọi đó là hai full audits. [Audit](council/final-red-team/audit.md), [receipt](council/final-red-team/receipt.json) và [đối soát](council/final-red-team-disposition.md) phân biệt phạm vi từng lượt. Participant, Studio và production vẫn NOT_RUN. G5 và roadmap chỉ được nhận bởi owner.

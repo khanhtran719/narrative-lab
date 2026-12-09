@@ -1,6 +1,6 @@
 # Khuyến nghị quyết định
 
-**Đã tích hợp ba review toàn văn; independent red-team PENDING.** Hướng hiện tại là CONDITIONAL GO cho một pilot có giới hạn, không phê duyệt triển khai hệ thống.
+**CONDITIONAL GO cho một pilot có giới hạn sau owner review.** Ba review toàn văn và final audit đã hoàn tất; sáu finding được xử lý tại [đối soát](council/final-red-team-disposition.md). Đây là khuyến nghị, không phê duyệt triển khai hệ thống.
 
 1. Giữ đúng artifact/version/hash và coverage ở mọi quyết định dùng score. Không chuyển điểm v 1 sang v 2, không đổi UNKNOWN thành 0. Đây là việc bảo đảm quyết định đọc đúng evidence.
 2. Ưu tiên kiểm người nghe đối với đoạn tiền 002 và định hướng năm 003; giữ các chủ đề hiện hành để thử promise trước khi đổi chiến lược topic. Đo hiểu khác với thích, chọn xem khác với nghe hết.
@@ -15,4 +15,4 @@ Trade-off: cách giải thích rõ hơn có thể làm nhịp nặng, cấu trú
 [Synthesis25](experiments/25-experiment-synthesis.md), [validation29](scoring-framework/29-rubric-validation-report.md), [roadmap35](system-improvement/35-implementation-roadmap.md), [humanplan36](real-world-validation/36-real-world-validation-plan.md).
 
 
-Ba full reviews đã hoàn tất; còn final red-team trước khi đóng bàn giao nghiên cứu. Owner review roadmap là quyết định vòng sau, không thay phần phản biện còn lại.
+Phần thực thi nghiên cứu khả thi đã hoàn tất. [Audit độc lập](council/final-red-team/audit.md) giữ verdict có điều kiện; [kiểm cuối](final-verification.json) là phép kiểm cơ học của coordinator. Matching thị trường, validity, nghe thật và Studio vẫn PARTIAL/NOT_RUN. Owner review roadmap là quyết định vòng sau.

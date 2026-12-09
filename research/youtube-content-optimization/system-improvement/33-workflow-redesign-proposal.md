@@ -30,6 +30,8 @@ Bỏ check mới nếu nó không tạo quyết định hữu ích ngoài kiểm
 
 ## Snapshot usage khi bàn giao phần khả thi
 
-29 event logs được tìm thấy;21 có terminal usage. Tổng các trường được runtime báo là27.252.631 input tokens và719.463 output tokens. Đây là tổng qua nhiều request, có thể gồm context được gửi lặp; không phải token duy nhất hoặc hóa đơn. Các lượt lỗi/ngắt thiếu usage và coordinator không được ước lượng bù. [Summary có mẫu số từng trường](usage-summary.json) giữ UNKNOWN khi runtime không báo; zero chỉ hợp lệ khi chính runtime báo0. Không so hiệu quả giữa Astra và Sol từ các lượt gateway lỗi.
+31 event logs được tìm thấy;23 có terminal usage. Tổng các trường được runtime báo là34.843.766 input tokens và792.404 output tokens. Đây là tổng qua nhiều request, có thể gồm context được gửi lặp; không phải token duy nhất hoặc hóa đơn. Các lượt lỗi/ngắt thiếu usage và coordinator không được ước lượng bù. [Summary có mẫu số từng trường](usage-summary.json) giữ UNKNOWN khi runtime không báo; zero chỉ hợp lệ khi chính runtime báo0. Không so hiệu quả giữa Astra và Sol từ các lượt gateway lỗi.
 
-Ba full-script reviews đã hoàn tất. B002 được ưu tiên dù hòa điểm A, còn C003 cóQ thấp hơn vẫn được chọn vì góc nhìn/payoff. Các check cần tạo được lý do quyết định, không chỉ một điểm cao hơn. P02–P04 vẫn là đề xuất chưa thử như thay đổi hệ thống; final red-team PENDING. Không lấy ba review để chứng minh pipeline mới hiệu quả.
+Ba full-script reviews đã hoàn tất. B002 được ưu tiên dù hòa điểm A, còn C003 cóQ thấp hơn vẫn được chọn vì góc nhìn/payoff. Các check cần tạo được lý do quyết định, không chỉ một điểm cao hơn. P02–P04 vẫn là đề xuất chưa thử như thay đổi hệ thống; final red-team đã hoàn tất, xem [đối soát](../council/final-red-team-disposition.md). Không lấy ba review để chứng minh pipeline mới hiệu quả.
+
+Snapshot này bao gồm lượt audit đầu có turn.completed nhưng xuất artifact lỗi và lượt completion riêng. Trạng thái runtime hoàn tất không đồng nghĩa artifact nghiên cứu hoàn tất; xem [execution audit](../council/final-red-team-execution.json). Hai invocation cùng hoàn tất một audit, không hai lần review toàn bộ.

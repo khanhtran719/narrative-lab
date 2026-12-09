@@ -1,6 +1,6 @@
 # Đời Thừa — Báo cáo nghiên cứu tổng hợp
 
-Study YTCO-2026-12, bắt đầu09/12 và tổng hợp10/12/2026 (Asia/Ho_Chi_Minh). **Đã có9 bản và3 review toàn văn; final red-team PENDING trên bản tổng hợp này.** Baseline `dd20cddd392dd8181c32042ac7bf471d5da79b36`. [Commission](sources/user-commission.md), [manifest](research-manifest.md), [checkpoints](phase-checkpoints.md).
+Study YTCO-2026-12, bắt đầu09/12 và tổng hợp10/12/2026 (Asia/Ho_Chi_Minh). **Đã hoàn tất 9 bản, 3 review toàn văn và final red-team; bàn giao quyết định CONDITIONAL GO có giới hạn.** Baseline `dd20cddd392dd8181c32042ac7bf471d5da79b36`. [Commission](sources/user-commission.md), [manifest](research-manifest.md), [checkpoints](phase-checkpoints.md).
 
 ## Luận điểm chính và mức bằng chứng
 
@@ -15,7 +15,7 @@ Những lo ngại ban đầu là câu hỏi nghiên cứu, không phải kết l
 |Lớp|Đã thực hiện|Điều không được suy ra|
 |---|---|---|
 |Nền tảng/hành vi|Nguồn YouTube/Google chính thức, một nghiên cứu thực nghiệm được đọc, một meta-analysis chỉ có abstract|Không độc lập tái dựng thuật toán; không đủ nghiên cứu riêng về người nghe Việt|
-|Thị trường|209 video,67 kênh;55 watchpage;30 caption exports đọc toàn phần có sẵn;12 timeline|Không xem/nghe audiovisual; export đọc hết không có nghĩa toàn video đủ caption|
+|Thị trường|209 video, 67 ID kênh từ search/watch; 55 watchpage thuộc 13 ID kênh;30 caption exports đọc toàn phần có sẵn;12 timeline|Không xem/nghe audiovisual; export đọc hết không có nghĩa toàn video đủ caption|
 |Quy mô kênh và matching|11 subscriber displays;56UNKNOWN;5 cặp same-channel có đối chiếu|Không có cohort outperform/underperform đã kiểm soát đủ; không có median kênh hoàn chỉnh|
 |Trend|262 tuần index chuẩn hóa;15 angles; xét tám khái niệm fit riêng|Không search volume, không xếp nhu cầu bằng term lẫn ý định|
 |Forensic/attention|3 toàn v 2;4Minor được quan sát và 2 probe;24 segments,12 opening windows,5SVG hypotheses|Không retention thật; SVG kiểm XML nhưng visual inspection NOT_RUN|
@@ -25,7 +25,7 @@ Những lo ngại ban đầu là câu hỏi nghiên cứu, không phải kết l
 |Full rewrite|9 bản toàn văn,3 packet frozen,3 critic hoàn tất;297 dòng điểm, đề xuấtB/B/C|Một critic/bộ, cùng họAI; không agreement hoặc measured whole-script uplift|
 |Validation thực|Protocol 36/37 và hai mẫu thu dữ liệu|NOT_RUN, không có participant hayStudio|
 
-Metadata được chụp theo ngày thu, không liên tục cập nhật trong khi thử. Video tham chiếu Đời Thừa đăng 08/12/2026,21:55,31 views ở snapshot được đọc; quá sớm/nhỏ để suy tác phẩm thất bại. CONTENT22 có 815−804=11 giây từ last caption start đến duration, không 99 giây; CONTENT28 là 34 giây. Đây không phải bằng chứng khoảng lặng. CONTENT27:15 triệu/tháng× 12 × 25=4,5 tỷ **vốn mục tiêu**, không thu nhập năm. Các đính chính giữ raw reader report và không sửa điểm C1. [07](market-research/07-deep-dive-case-studies.md), [errata](council/market-coordinator-verification.md).
+Metadata được chụp theo ngày thu, không liên tục cập nhật trong khi thử. Video tham chiếu Đời Thừa đăng ngày 08/12/2026, dài 21 phút 55 giây, có 31 views ở snapshot được đọc; quá sớm/nhỏ để suy tác phẩm thất bại. CONTENT22 có 815−804=11 giây từ last caption start đến duration, không 99 giây; CONTENT28 là 34 giây. Đây không phải bằng chứng khoảng lặng. CONTENT27:15 triệu/tháng× 12 × 25=4,5 tỷ **vốn mục tiêu**, không thu nhập năm. Các đính chính giữ raw reader report và không sửa điểm C1. [07](market-research/07-deep-dive-case-studies.md), [errata](council/market-coordinator-verification.md).
 
 Nguồn bên thứ ba được dùng dưới dạng pointer, locator và phân tích; không commit raw transcript. SOURCE nóiX không xác minhX đúng ngành. Dữ kiện trong ba truyện là SIMULATION theo hồ sơ; phép tính chỉ VERIFIED với chính input và phạm vi đó. Ngành, luật, tax hoặc kết quả kinh doanh ngoài mô phỏng không được chứng thực bằng việc số học khớp.
 
@@ -79,7 +79,7 @@ Nguồn bên thứ ba được dùng dưới dạng pointer, locator và phân t
 
 CF-01–08 không phát hiện material FAIL/HOLD trong phạm vi chính văn/oracle của mỗi critic. Xác thực trang nguồn, quy định và đại diện ngành vẫn NOT_RUN. Sáu Minor lời kể trên bản chọn được chấp nhận như trade-off, chưa sửa. FindingS03-01 chỉ ra title chung003 có thể làm hiểu2017→2024 thành9 năm; đề xuất dùng concept có sẵn *Chừa chỗ cho một cái tên*, không sửa stimuli. [Selection](rewrites/selection-and-dispositions.md), [packaging disposition](packaging-analysis/phase10-packaging-disposition.md).
 
-Ba critic yêu cầu Astra/high, actualUNKNOWN, chạy tuần tự. Bộ01 đọc bằng công cụ;02/03 nhận nguyên văn cùng input đã đóng băng trong prompt để giảm vòng đọc; đây là thay đổi delivery được ghi trước chạy, không chứng minh tương đương nhận thức. Bốn lượt trước không hoàn tất, gồm54 dòng dở của Sol, được loại khỏi tổng297. Raw scores/receipts giữ nguyên. Full-scriptO củaA/B002 cùng3, không chuyểnO3→4 của trích đoạn thành whole-script uplift. [31](rewrites/31-independent-blind-review.md). Final red-team PENDING; chưa có human acceptance.
+Ba critic yêu cầu Astra/high, actualUNKNOWN, chạy tuần tự. Bộ01 đọc bằng công cụ;02/03 nhận nguyên văn cùng input đã đóng băng trong prompt để giảm vòng đọc; đây là thay đổi delivery được ghi trước chạy, không chứng minh tương đương nhận thức. Bốn lượt trước không hoàn tất, gồm54 dòng dở của Sol, được loại khỏi tổng297. Raw scores/receipts giữ nguyên. Full-scriptO củaA/B002 cùng3, không chuyểnO3→4 của trích đoạn thành whole-script uplift. [31](rewrites/31-independent-blind-review.md). Final red-team đã hoàn tất; xem [audit](council/final-red-team/audit.md) và [đối soát](council/final-red-team-disposition.md). Chưa có human acceptance.
 
 ## Điều có thể thay kết luận
 

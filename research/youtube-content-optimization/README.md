@@ -9,7 +9,7 @@ Nhãn: VERIFIED FACT = kiểm một phát biểu hẹp với oracle nêu rõ; OB
 
 ## Lối đọc hồ sơ
 
-Bắt đầu từ [tóm tắt cho owner](executive-summary.md), [khuyến nghị quyết định](final-recommendation.md) và [acceptance theo phạm vi](acceptance-report.md). [Báo cáo tổng hợp](final-research-report.md) trả lời 20 câu hỏi bắt buộc. Trạng thái còn dở được ghi ngay đầu từng báo cáo; chưa có human acceptance hoặc quyền triển khai.
+Bắt đầu từ [tóm tắt cho owner](executive-summary.md), [khuyến nghị quyết định](final-recommendation.md) và [acceptance theo phạm vi](acceptance-report.md). [Báo cáo tổng hợp](final-research-report.md) trả lời 20 câu hỏi bắt buộc. Phạm vi hoàn tất và các PARTIAL/NOT_RUN được ghi trong acceptance; chưa có human acceptance hoặc quyền triển khai.
 
 | Phần | Hồ sơ chính |
 |---|---|
@@ -22,3 +22,9 @@ Bắt đầu từ [tóm tắt cho owner](executive-summary.md), [khuyến nghị
 | Đề xuất vòng sau | [Roadmap](system-improvement/35-implementation-roadmap.md), [thử người nghe](real-world-validation/36-real-world-validation-plan.md), [sau xuất bản](real-world-validation/37-youtube-analytics-feedback-loop.md) |
 
 [Index đầy đủ](report-index.csv) có **38 báo cáo đánh số 00–37**, không tính bản raw của báo cáo 26. [Checkpoints](phase-checkpoints.md) và [manifest](research-manifest.md) ghi phạm vi thực hiện, PARTIAL và NOT_RUN. Raw transcript bên thứ ba không được tái phân phối trong hồ sơ.
+
+## Bàn giao hiện hành
+
+Phần nghiên cứu khả thi và final audit đã hoàn tất. Đọc [tóm tắt](executive-summary.md), [audit độc lập](council/final-red-team/audit.md), [đối soát sáu finding](council/final-red-team-disposition.md) và [kiểm cuối](final-verification.json). CONDITIONAL GO là khuyến nghị để owner xem roadmap, không phải G5 hoặc quyền triển khai.
+
+`local-handoff-verification.json` và `rewrites/phase10-verification.json` là receipt lịch sử trước khi đủ ba review, nên vẫn ghi0. Trạng thái hiện hành lấy từ `rewrites/phase10-review-completion.json` (3 review/297 dòng) và `final-verification.json`; không đọc receipt cũ như trạng thái hiện tại.

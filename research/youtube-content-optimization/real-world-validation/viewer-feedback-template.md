@@ -8,9 +8,15 @@ Trạng thái: NOT_RUN. Không điền ví dụ như phản hồi thật.
 - Nhóm trải nghiệm/JTBD; mức biết chủ đề; có quen kênh không: UNKNOWN
 - Script/variant/hash; order; title/thumbnail/audio revision: UNKNOWN
 - Thiết bị, hoàn cảnh nghe, gián đoạn: UNKNOWN
-- Random assignment / deviations / exposure trước: UNKNOWN
+- Random assignment / deviations: UNKNOWN
+- Loại phiên đã chọn trước: PRIMARY_FIRST_LISTEN / OPENING_ONLY / CONCEPT_TITLE_ONLY / REPEAT_EXPOSURE_DESCRIPTIVE — NOT_RUN
+- Exposure cùng truyện trước phiên: nghe opening / đọc trích đoạn / thử concept-title / nghe toàn văn / khác; variant, thứ tự và thời điểm: UNKNOWN
+- Có đủ điều kiện phân tích nghe lần đầu theo protocol đã khóa không: UNKNOWN (không mặc định chưa tiếp xúc)
+- Outcome lần đầu hay nghe lặp; lý do phân nhóm và sai lệch: UNKNOWN
 
 ## Trước nghe
+
+Các câu về lựa chọn/kỳ vọng dùng cho phiên concept/title riêng. Với PRIMARY_FIRST_LISTEN, không chạy vòng thử concept/title hoặc opening của cùng truyện trước audio; chỉ trình gói giới thiệu chuẩn đã khóa, ghi phản hồi tự phát nếu có. Không mớm loại tiền hay đáp án trước recall. Phiên nghe lặp phải ghi và phân tích riêng.
 
 1. Gần đây bạn tự chọn một nội dung tương tự trong hoàn cảnh nào?
 2. Với lời giới thiệu này, bạn nghĩ câu chuyện sẽ cho mình điều gì?

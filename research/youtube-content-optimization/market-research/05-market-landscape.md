@@ -26,3 +26,7 @@ Video [Đời Thừa tham chiếu](https://www.youtube.com/watch?v=gIJc8EReOm0) 
 ## Giới hạn và lịch sử truy cập
 
 Lượt researcher đầu không truy cập được web; báo cáo checkpoint cũ không phải kết quả hiện hành. Coordinator sau đó lấy HTML công khai qua curl được cấp quyền và transcript qua API trình duyệt hỗ trợ. Web connector vẫn trả404; một caption timeout được thay bằng nguồn24 trước đọc. Transcript/raw HTML chỉ ở thư mục tạm, không commit; dữ liệu xuất bản ở đây là metadata và diễn giải có locator. Lỗi caption, transcript thiếu câu kết và khác biệt genre hạn chế suy luận. Không có comments coding, survey hay Studio. Ngôn ngữ phụ đề của 30 nguồn là quan sát ở video, không cho phép phân loại nhân khẩu học cả kênh.
+
+## Độ phủ danh tính sau final audit
+
+[RT-01](../council/final-red-team/audit.md) thu hẹp cách đọc số 67: đây là 67 ID kênh quan sát từ search/watch, không phải 67 kênh đều được xác minh bằng watchpage. 55 watchpage thuộc 13 ID kênh; 54 ID còn lại không có watchpage trong snapshot này. Registry giữ nhãn nguồn lịch sử 11 WATCH_CANONICAL_ID / 56 PUBLIC_SEARCH_CHANNEL_ENDPOINT; hai ID trong nhóm search cũng xuất hiện trong watch snapshot. 11 subscriber displays là chỉ số khác, không dùng thay số kênh được xác minh danh tính. Raw CSV và snapshot giữ nguyên.

@@ -1,0 +1,579 @@
+{
+  "checked_at_utc": "2026-12-09T17:36:57.104660+00:00",
+  "status": "PASS_MECHANICAL_SCOPE",
+  "errors": [],
+  "baseline_commit": "dd20cddd392dd8181c32042ac7bf471d5da79b36",
+  "protected_files": 1435,
+  "A_exact": [
+    true,
+    true,
+    true
+  ],
+  "script_versions": [
+    {
+      "path": "rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+    },
+    {
+      "path": "rewrites/script-01/C-structural.md",
+      "sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119"
+    },
+    {
+      "path": "rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "path": "rewrites/script-02/C-structural.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2"
+    },
+    {
+      "path": "rewrites/script-02/A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea"
+    },
+    {
+      "path": "rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+    },
+    {
+      "path": "rewrites/script-03/A-original.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126"
+    },
+    {
+      "path": "rewrites/script-03/B-targeted.md",
+      "sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f"
+    },
+    {
+      "path": "rewrites/script-03/C-structural.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+    }
+  ],
+  "rewrite_packet_files": 21,
+  "full_review_rows": 297,
+  "aggregated_groups": 36,
+  "group_results": [
+    {
+      "set": 1,
+      "condition": "B",
+      "rubric": "narrative",
+      "sum": 82.5,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 1,
+      "condition": "B",
+      "rubric": "integrity",
+      "sum": 67.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "B",
+      "rubric": "youtube",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "B",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "rubric": "narrative",
+      "sum": 92.5,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "rubric": "integrity",
+      "sum": 72.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "rubric": "youtube",
+      "sum": 71.25,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "C",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "rubric": "narrative",
+      "sum": 80.0,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "rubric": "integrity",
+      "sum": 62.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "rubric": "youtube",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 1,
+      "condition": "A",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "rubric": "narrative",
+      "sum": 93.75,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "rubric": "integrity",
+      "sum": 72.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "rubric": "youtube",
+      "sum": 71.25,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "C",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "rubric": "narrative",
+      "sum": 86.25,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "rubric": "integrity",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "rubric": "youtube",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "A",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "rubric": "narrative",
+      "sum": 86.25,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "rubric": "integrity",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "rubric": "youtube",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 2,
+      "condition": "B",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "rubric": "narrative",
+      "sum": 91.25,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "rubric": "integrity",
+      "sum": 72.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "rubric": "youtube",
+      "sum": 67.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "A",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "rubric": "narrative",
+      "sum": 91.25,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "rubric": "integrity",
+      "sum": 72.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "rubric": "youtube",
+      "sum": 67.5,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "B",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "rubric": "narrative",
+      "sum": 97.5,
+      "assessed_weight": 100.0,
+      "NE": []
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "rubric": "integrity",
+      "sum": 75.0,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Research depth"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "rubric": "youtube",
+      "sum": 71.25,
+      "assessed_weight": 80.0,
+      "NE": [
+        "Nhu cầu và liên quan",
+        "Khác biệt cạnh tranh"
+      ]
+    },
+    {
+      "set": 3,
+      "condition": "C",
+      "rubric": "c1",
+      "sum": null,
+      "assessed_weight": 6.0,
+      "NE": []
+    }
+  ],
+  "json_files_parsed": 99,
+  "csv_files_parsed": 28,
+  "csv_data_rows": {
+    "market-c1-comparison.csv": 12,
+    "report-index.csv": 38,
+    "rewrites/review-03/ratings.csv": 99,
+    "rewrites/review-02/ratings.csv": 99,
+    "rewrites/incomplete-full-review-1-resume/ratings.csv": 54,
+    "rewrites/review-01/ratings.csv": 99,
+    "system-improvement/observed-cli-usage.csv": 31,
+    "experiments/review-2/ratings.csv": 24,
+    "experiments/EXP-010/review-2-serial/ratings.csv": 4,
+    "experiments/EXP-010/review-1-serial/ratings.csv": 4,
+    "experiments/EXP-010/review-1/ratings.csv": 4,
+    "experiments/review-1/ratings.csv": 24,
+    "datasets/baseline-scores.csv": 66,
+    "datasets/inherited-benchmark-videos.csv": 22,
+    "datasets/opening-windows.csv": 12,
+    "datasets/experiment-results.csv": 11,
+    "datasets/content-promise-alignment.csv": 39,
+    "datasets/google-trends-five-terms-2026-12-09.csv": 262,
+    "datasets/retention-risk-segments.csv": 24,
+    "datasets/trend-evidence-dataset.csv": 15,
+    "datasets/inherited-benchmark-channels.csv": 18,
+    "datasets/benchmark-videos.csv": 209,
+    "datasets/content-case-index.csv": 30,
+    "datasets/matched-performance-pairs.csv": 5,
+    "datasets/benchmark-exclusions.csv": 60,
+    "datasets/script-weakness-register.csv": 6,
+    "datasets/benchmark-channels.csv": 67,
+    "scoring-framework/scoring-comparison.csv": 378
+  },
+  "trends_format": "Metadata line1, blank line2, header line3, 262 data rows; not a uniform table from line1.",
+  "numbered_reports": 38,
+  "report_sequence_00_37_complete": true,
+  "mandatory_questions": 20,
+  "local_markdown_missing_targets": [],
+  "svg_xml_parsed": 5,
+  "svg_visual_inspection": "NOT_RUN",
+  "unexpected_raw_media_caption_files": [],
+  "arithmetic": {
+    "001_incremental_receipts_thousand_VND": 100,
+    "001_parts_incremental_receipts_thousand_VND": 130,
+    "002_Friday_cash_million_VND": 2,
+    "002_final_margin_before_tax_owner_work_million_VND": 112,
+    "002_final_cash_including_initial_capital_million_VND": 232,
+    "003_2015_to_2024_years": 9,
+    "003_2017_to_2024_years": 7,
+    "003_partial_baskets_savings_comparison": "NOT_ESTABLISHED",
+    "oracle_scope": "SIMULATION; inputs cross-read from rewrites/review-packets/set-01, set-02 and set-03/simulation-oracle.md. Not external business performance."
+  },
+  "limitations": [
+    "Coordinator mechanical verification, not independent narrative rating or proof of source truth/cognition.",
+    "Hash checks preserve bytes; CSV checks parse and compare widths, not every field semantic.",
+    "Markdown checks local file targets, not anchors or external URL freshness.",
+    "No audience listening, Studio data, source/industry authentication, production, publication, push, or owner acceptance."
+  ],
+  "input_commit_before_final_corrections": "92c5443f57554b1d47dd5596bbca77b6a8446e34",
+  "audit_input_checkpoint": "13db84a237cb30b592f3c7b10ba79cc84754d2b7",
+  "audit_locks": {
+    "final-red-team": {
+      "files": 4,
+      "sha256_lock": "21825e04dde3b5c82c182b9305364470c8213b6593522eee56943cc404bba2bc"
+    },
+    "final-red-team-attempt-01": {
+      "files": 7,
+      "sha256_lock": "333876c759afaa106f98484d379b8ee7a3092b83debc620b5f0f5ff5ec3912a2"
+    }
+  },
+  "audit_manifest_paths_relative_to": "study root",
+  "audit_manifest_entries": [
+    "council/final-red-team/audit.md",
+    "council/final-red-team/findings.json",
+    "council/final-red-team/receipt.json"
+  ],
+  "audit_inputs": {
+    "record_count": 456,
+    "archive": "92c5443f57554b1d47dd5596bbca77b6a8446e34",
+    "scope_counts": {
+      "git_archive_records": 455,
+      "external_helper_records": 1
+    },
+    "note": "Historical input hashes are checked against archived bytes before corrections. Counts are records, not unique files or proof of reading."
+  },
+  "full_review_input_hash_records": 39,
+  "C1_vectors_and_NE_reconciled": true,
+  "A_B_002_all_33_anchors_tie": true,
+  "failed_attempts_preserved": 4,
+  "excluded_partial_ratings": 54,
+  "historical_zero_review_receipts_preserved": [
+    "local-handoff-verification.json",
+    "rewrites/phase10-verification.json"
+  ],
+  "market_snapshot_reconciliation": {
+    "videos": 209,
+    "channel_ids": 67,
+    "watch_snapshots": 55,
+    "watch_channel_ids": 13,
+    "matching_video_channel_views_joins": 55,
+    "identity_status_counts": {
+      "WATCH_CANONICAL_ID": 11,
+      "PUBLIC_SEARCH_CHANNEL_ENDPOINT": 56
+    },
+    "search_tagged_ids_also_in_watch": [
+      "UCRsd_L7wBGdHLhfacuy3QVw",
+      "UCORwVnph7TK6rmyKozkV8_g"
+    ],
+    "subscriber_displays": 11,
+    "channel_ids_without_watch_snapshot": 54,
+    "source_authentication": "NOT_RUN"
+  },
+  "metadata_corrections": {
+    "CONTENT22_case_csv_row": 23,
+    "current_caption_start": "13:24",
+    "duration_seconds": 815,
+    "trailing_seconds_from_caption_start": 11,
+    "historical_locator_difference_seconds": 99,
+    "reference_duration_seconds": 1315,
+    "reference_publication_date_ICT": "2026-12-08",
+    "reference_snapshot_views": 31,
+    "caption_or_AV_reauthentication": "NOT_RUN"
+  },
+  "usage_reconciliation": {
+    "observed_logs": 31,
+    "status_counts": {
+      "TURN_COMPLETED": 23,
+      "NO_TERMINAL_USAGE": 3,
+      "TURN_FAILED": 5
+    },
+    "explicit_totals": {
+      "input_tokens": 34843766,
+      "output_tokens": 792404,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 0
+    },
+    "covered_rows_per_field": {
+      "input_tokens": 23,
+      "output_tokens": 23,
+      "cached_input_tokens": 23,
+      "reasoning_output_tokens": 23
+    },
+    "event_log_hashes_checked": 31,
+    "actual_serving_model": "UNKNOWN",
+    "cost_usd": "UNKNOWN",
+    "coordinator_and_missing_usage": "NOT_ESTIMATED"
+  },
+  "coordinator_semantic_self_review": {
+    "RT-01": "Scope wording reconciled to stored channel/watch joins. No new identity authentication.",
+    "RT-02": "Read protocol36, viewer template and roadmap35 together. First exposure and repeat exposure separated; allocation remains a proposal. EXECUTION_NOT_RUN.",
+    "RT-03": "Historical 11:56 retained with link to current 13:24. Both subtractions correct for their inputs; no audio inference.",
+    "RT-04": "21:55 relabelled duration; date and views match stored metadata.",
+    "RT-05": "Read A001 L71-73/B001 L75 and A002 L103-105/B002 L103-107. Existing deadline and sums distinguished from changed presentation; shared opening checked byte-for-byte by lines.",
+    "RT-06": "README, acceptance and resume handoff identify current completion/final verification; historical zero-review receipts preserved.",
+    "independent_review_of_revised_prose": "NOT_RUN; coordinator self-review only",
+    "stale_pending_audit_scan": "Remaining pending language is in historical checkpoints or negative phrasing, not a current unresolved audit task."
+  },
+  "git_diff_check_exit_code": 0,
+  "closeout_artifact_hashes_excluding_this_receipt": {
+    "README.md": "8f163865424af0e3e5764adf7295f8d2ac2a7fe403afb5f28ad887d2e2eb7309",
+    "acceptance-report.md": "6e2fe8691a3b80601ee58ecce47999dcd77de471d2df3e66dce4a52a9945835c",
+    "council/final-red-team-disposition.md": "4e02b3bfa7ac8783595b5943feaf13d24bf1087f30c6be4d8f1d45d0e6498657",
+    "council/market-coordinator-verification.md": "8712a579e85846ca1c25edc0bbb882d09b9451c4b584e559aeff5c59e6887a71",
+    "executive-summary.md": "eff920194cf8b3c3878fb51a272df0d53742bd2e5f7888cdb61cb4e3c2cc0a4c",
+    "final-recommendation.md": "4b1adfa43e9c5dd61aab0679fbc3b7251600f1715f84209a6976a4233df52d96",
+    "final-research-report.md": "0ee6c9a5d2fffb54a9cbe9463bb31d37491857f941ac33eff16aa7ce5c891429",
+    "market-research/05-market-landscape.md": "ae90d9eaa3f5f7932131cac8a0f5f199eb8f6613434b2cdc75b3aa7df8b83a16",
+    "market-research/07-deep-dive-case-studies.md": "a1f9bf40578aeadf6fa02e004f79a9adc17e2f4884ec43f40d1475494af882fc",
+    "phase-checkpoints.md": "cbe3e473aeb6554dbfefd364c0e3c22d919222fd6a79c4b6882810b47f1c2807",
+    "real-world-validation/36-real-world-validation-plan.md": "367e69656a135b0599363c815d5f5c095b34f94f3fdd7b89a3f11f99cae89549",
+    "real-world-validation/viewer-feedback-template.md": "489d36d3a8ae71f49f9ad8f594195c63a097cf596ebd6f0e8421d5f2b51ba68d",
+    "research-manifest.md": "0942e09c2ee6733b364dac97d91470e4a8dd2aec2154b6a4426e950c437eb288",
+    "resume-handoff.md": "4c3cd8d7f56fff2b25525a1c1927a2eb9d187224b3324a066150220c0a12bc1a",
+    "rewrites/30-rewrite-comparison-report.md": "c94d278411c6f033690081e55e40d359557c715b2c4ca8f85413a0260d88e871",
+    "rewrites/31-independent-blind-review.md": "f4098897872a1036b68e168acd952636d7afc2f970d3f418330b71f9a2ef320e",
+    "rewrites/phase10-review-completion.json": "f43c938d3aefb57762d7441bf8217cbe40ed5ae3f94e7de88e7ce8dfc3bb1c59",
+    "rewrites/selection-and-dispositions.md": "ebbadfb98315878f3601225ed2248fc01623eef937fb51b3d2efb49e39274373",
+    "system-improvement/32-agents-skills-gap-analysis.md": "4126274c2aec57069ab943fef8ac2fb4db9aabc29a94d727ae99c285ec2cb774",
+    "system-improvement/33-workflow-redesign-proposal.md": "e8c79aab08f93570c7b066795b0777c0d29f97291c9efb5ecea6e54564609fc6",
+    "system-improvement/34-proposed-system-changes.md": "ceed648f20cc71fbdb346792b7fb50d165f7dde7edd1949bcce20be5800096dc",
+    "system-improvement/35-implementation-roadmap.md": "27d34b78b74c54646ffc601e4d44bfa076542baca88a082060319bfc36b7086c",
+    "system-improvement/observed-cli-usage.csv": "1acf40ddc5bb16f209118b0c56d9a39652020a6eb7d63d4f9f4fab5e3089256c",
+    "system-improvement/usage-summary.json": "4c231b3143c325ecb6126fb0f225045c11d4738af80c78657d913a08af022845"
+  },
+  "inventory_scope": "Counts include this final JSON receipt. Its bytes are not self-hashed. Local links check file existence, not anchors or network freshness.",
+  "verification_helpers_sha256": {
+    "ytco-final-verification.py": "7658e529f73fa56440283ce70790489c7e90b95b5020636bf04de5869032e97e",
+    "ytco-closeout-checks.py": "96d9519333f53338f8451f34454588d7d2ed3c392e6407e603718fe0dd599835"
+  },
+  "owner_acceptance": "PENDING_OWNER",
+  "roadmap_execution": "NOT_RUN",
+  "push_publication_production": "NOT_RUN"
+}

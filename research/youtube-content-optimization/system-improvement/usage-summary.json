@@ -1,24 +1,24 @@
 {
-  "at_utc": "2026-12-09T17:01:48.693775+00:00",
-  "observed_logs": 29,
+  "at_utc": "2026-12-09T17:32:23.160971+00:00",
+  "observed_logs": 31,
   "status_counts": {
-    "TURN_COMPLETED": 21,
+    "TURN_COMPLETED": 23,
     "NO_TERMINAL_USAGE": 3,
     "TURN_FAILED": 5
   },
   "totals_of_explicit_fields": {
-    "input_tokens": 27252631,
-    "output_tokens": 719463,
+    "input_tokens": 34843766,
+    "output_tokens": 792404,
     "cached_input_tokens": 0,
     "reasoning_output_tokens": 0
   },
   "covered_rows_per_field": {
-    "input_tokens": 21,
-    "output_tokens": 21,
-    "cached_input_tokens": 21,
-    "reasoning_output_tokens": 21
+    "input_tokens": 23,
+    "output_tokens": 23,
+    "cached_input_tokens": 23,
+    "reasoning_output_tokens": 23
   },
   "cost_usd": "UNKNOWN",
   "actual_serving_model": "UNKNOWN",
-  "limitations": "Local logs only; not billing or unique context tokens. Missing usage and coordinator usage not estimated. UNKNOWN is not zero. This snapshot precedes final red-team."
+  "limitations": "Local logs only; not billing or unique context tokens. Missing usage and coordinator usage not estimated. UNKNOWN is not zero. Includes original final audit (turn completed but artifact emission incomplete) and separate completion invocation; two invocations complete one audit."
 }

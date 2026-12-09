@@ -1,6 +1,6 @@
 # 31 — Review toàn văn ẩn điều kiện
 
-**COMPLETE — 3/3 critic toàn văn đã hoàn tất, 297 dòng điểm đã khóa và kiểm.** Final red-team đang chờ thực hiện trên bản tổng hợp này. Đây là condition-hidden review, không double-blind, không thử nghiệm người nghe.
+**COMPLETE — 3/3 critic toàn văn đã hoàn tất, 297 dòng điểm đã khóa và kiểm.** Final red-team đã hoàn tất sau khóa; [đối soát](../council/final-red-team-disposition.md) tách audit hồ sơ khỏi lượt chấm toàn văn. Đây là condition-hidden review, không double-blind, không thử nghiệm người nghe.
 
 ## Thiết kế và thực thi
 

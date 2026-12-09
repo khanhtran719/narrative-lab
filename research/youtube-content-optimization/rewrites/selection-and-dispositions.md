@@ -4,7 +4,7 @@ Coordinator đối chiếu sau khi ba output được khóa, áp dụng [protoco
 
 | Bộ | Đề xuất | Lý do theo reviewer và đối chiếu coordinator | Điều đánh đổi / phương án khác |
 |---|---|---|---|
-| 001 | [B-targeted](script-01/B-targeted.md) · V2510 | L75 cho kết quả so định tính và hạn chuyển sang lô trước khi biết có người mua; L7–11 trả promise hai trạng thái tiền sớm. Không lỗi material trong oracle. | C có mở/kết “đúng đôi trong ảnh” giàu nghĩa và Narrative 92,50 so B82,50, nhưng hai luồng tiền đến muộn dưới gói chung. B còn đoạn môi trường xen hai phép so và câu L75 dài. |
+| 001 | [B-targeted](script-01/B-targeted.md) · V2510 | B so với A: L75 làm rõ phần thu nhỉnh hơn và điều kiện giao theo lô khi hết hạn. A đã có hạn chờ hai ngày ởL71–73; đây không phải một deadline mới. L7–11 giữ nguyên từ A, là ưu điểm chung của A/B khi đối chiếu C, không phải cải thiện do sửa B. Không lỗi material trong oracle. | C có mở/kết “đúng đôi trong ảnh” giàu nghĩa và Narrative 92,50 so B82,50, nhưng hai luồng tiền đến muộn dưới gói chung. B còn đoạn môi trường xen hai phép so và câu L75 dài. |
 | 002 | [B-targeted](script-02/B-targeted.md) · V7335 | L103–107 tách chênh112, vốn120 và ảnh số dư2 thành ba mốc; tiền/niên đại vẫn khớp. Mọi score/vector hòa A; lựa chọn dựa vào lợi ích hẹp có locator. | A gọn hơn; C có cảnh Lợi và cái giá lời hẹn mạnh hơn, Narrative cao hơn, nhưng dồn loại/kỳ tiền ở L89. Không gọi B cải thiện O toàn văn: O cùng3. |
 | 003 | [C-structural](script-03/C-structural.md) · V6817 | L5–7 lời nhờ không gửi → L33–35 và L55 cho hai cách hiểu → L89 hỏi đúng hạn và chờ xác nhận; kinh tế/quyền nghề và kết mở vẫn được giữ. | B định vị2024 sớm hơn; C theo Vân lâu trước khi trở về2015 theo Mai, L77 nhiều lượt thoại. Q của C3 thấp hơn A/B4, không có winner theo mọi chiều. |
 
@@ -21,4 +21,8 @@ Sáu Minor về lời kể trên các bản chọn chưa được sửa; việc 
 
 001: 220−120=100 so130 nghìn là thu tăng thêm, không full profit.002: thứ Sáu28+80−64−42=2; thứ Hai220; cuối kỳ1222−1110=112 trước thuế/công chủ, cộng vốn120 thành232.003: hai số dư bộ phận5,7/5,4 không xác định so sánh tiết kiệm; thông tin không gửi không thành thông tin Mai biết.
 
-Chọn script không đồng nghĩa chọn mọi title/thumbnail trong dossier. B001/B002 và C003 được đánh giá trong brief/gói chung; bản khác cùng chủ đề vẫn là phương án hợp lệ cho mục tiêu khác. Không causal attribution cho rewriteC, không đo audience uplift. Final red-team chưa chạy tại thời điểm viết disposition này.
+Chọn script không đồng nghĩa chọn mọi title/thumbnail trong dossier. B001/B002 và C003 được đánh giá trong brief/gói chung; bản khác cùng chủ đề vẫn là phương án hợp lệ cho mục tiêu khác. Không causal attribution cho rewriteC, không đo audience uplift. Final red-team đã hoàn tất; xem [đối soát](../council/final-red-team-disposition.md). Lựa chọn vẫn có điều kiện, không thêm một full-script rater.
+
+## Đính rõ căn cứ so sánh sau RT-05
+
+B001 được ưu tiên so với A theo judgment ở kết quả so định tính và điều kiện chốt lô rõ hơn tạiL75; A vốn có hạn chờ hai ngày, phần mở L7–11 là chung. A002 vốn có cả ba khoản tạiL103–105; B002 chỉ tách cách trình bày thân C7 tạiL103–107. Căn cứ lời hẹn ở mở đầu đã có nguyên văn ở A và không giải thích riêng B hơn A. Mọi điểm/vector A/B002 vẫn hòa. Các ưu điểm chung chỉ dùng khi đối chiếu với phương án có phần mở khác, không được tính là treatment uplift. Raw review và script không sửa.

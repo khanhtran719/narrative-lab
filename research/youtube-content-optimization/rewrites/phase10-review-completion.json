@@ -12,7 +12,8 @@
   "minor_findings_all_versions_and_shared_package": 15,
   "selected_script_minor_tradeoffs_accepted_unmodified": 6,
   "packaging_action": "Use existing alternative concept for003; preserve frozen packet and raw records",
-  "final_red_team": "PENDING",
+  "final_red_team": "COMPLETE_WITH_BOUNDED_RECOVERY",
   "human_outcomes": "UNKNOWN",
-  "human_acceptance": "PENDING"
+  "human_acceptance": "PENDING",
+  "final_audit_disposition": "../council/final-red-team-disposition.md"
 }

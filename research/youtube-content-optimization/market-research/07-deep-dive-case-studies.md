@@ -61,3 +61,7 @@ Không dùng format “15 bậc”, macro→3 chủ quán hay checklist decline 
 ## Đính chính 09/12/2026 — kiểm chéo khi tiếp tục Phase08
 
 Câu dẫn trước đây ghi99s cho CONTENT-22 là lỗi số học của coordinator. Dữ liệu đã lưu trong `content-case-index.csv` là815s và caption cuối13:24 (=804s); khoảng tới cuối video là815−804=11s. Dòng case trong bảng và CSV vốn ghi đúng mốc/thời lượng. Đây là khoảng từ **thời điểm bắt đầu caption cuối**, không độ dài phần không có âm thanh hay chứng cứ video đã được xem đầy đủ. Không thay raw transcript, score hoặc receipt.
+
+## Đính chính phân loại lỗi sau RT-03
+
+Câu lịch sử ở trên gọi99s là lỗi số học chưa chính xác. Ghi chú cũ ở [coordinator errata](../council/market-coordinator-verification.md) dùng11:56 (=716s), nên815−716=99 đúng với đầu vào đó. [Bảng case](../datasets/content-case-index.csv), dòng23 hiện hành, dùng13:24 (=804s), nên815−804=11. Sai khác nằm ở locator, không ở phép trừ. Ghi chú này có thẩm quyền cho cách dùng số hiện tại, giữ văn bản lịch sử để truy vết. Không mở lại caption/AV hoặc xác nhận phần cuối không có âm thanh.

@@ -18,4 +18,4 @@ Promise có thể xét sớm mà không khóa title trước toàn truyện. EXP
 Mỗi đề xuất là phạm vi cho vòng sau. Không sửa skills, production hoặc global config trong study này. Writer và reviewer phải là hai lượt thật; đổi tên vai trong một context không tạo review độc lập.
 
 
-**Cập nhật Phase10:** ba review toàn văn đã hoàn tất, đề xuấtB001/B002/C003. A/B002 hòa điểm nhưng khác preference; C003 được chọn dùQ thấp hơn. Điều này ủng hộ ghi lợi ích/trade-off bằng locator bên cạnh score, chưa chứng minh hiệu quả của thay đổi skill. Final red-team PENDING; mọi thay đổi vẫn là đề xuất, chưa triển khai.
+**Cập nhật Phase10:** ba review toàn văn đã hoàn tất, đề xuấtB001/B002/C003. A/B002 hòa điểm nhưng khác preference; C003 được chọn dùQ thấp hơn. Điều này ủng hộ ghi lợi ích/trade-off bằng locator bên cạnh score, chưa chứng minh hiệu quả của thay đổi skill. Final red-team đã hoàn tất; [đối soát](../council/final-red-team-disposition.md) giữ các giới hạn. Mọi thay đổi vẫn là đề xuất, chưa triển khai.
