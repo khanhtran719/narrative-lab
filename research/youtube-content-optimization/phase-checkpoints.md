@@ -39,3 +39,12 @@
 - Findings/evidence:4 observed local Minor issues,2 unconfirmed probes; no observed Major/Critical. Narrative75/90/90; YouTube58.75/67.50/61.25 with80 assessed and20NE.
 - Limits: these are one critic's interpretations, not causal improvement versus v1, listener evidence or full source/industry integrity. CSV LF normalization only is disclosed.
 - Handoff: test bounded changes and protect quiet scenes, agency, open endings and money distinctions.
+
+## Phase 05 — Attention mapping
+
+- Objective/inputs: locate text-based friction; full v2, forensic findings and benchmark timelines.
+- Method:24 scene bins,175 whitespace units/minute estimator plus separate10–25% pauses;4 opening windows/script.
+- Outputs:17–18, segments/opening CSVs,5SVG maps.
+- Findings/evidence: shoe choice/near-payoff branch; Hương deadline and financial-type recall; early year anchors. Quiet scenes serve payoff.
+- Limits: all risk/affect bins hypothetical, no retention percent. XML parsed, visual inspection blocked by unsupported SVG viewer and browser file policy; NOT_RUN explicitly.
+- Handoff: controlled text interventions, then actual human listening; no production work.

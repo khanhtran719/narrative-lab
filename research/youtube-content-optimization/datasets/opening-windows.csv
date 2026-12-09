@@ -1,0 +1,13 @@
+script_id,estimated_window,overlapping_lines,unit_start,unit_end,limitations
+001,0–15s,L7–7,0.0,43.75,No pauses; add disclosure separately; boundaries may cut a line
+001,15–30s,L7–9,43.75,87.5,No pauses; add disclosure separately; boundaries may cut a line
+001,30–60s,L9–15,87.5,175.0,No pauses; add disclosure separately; boundaries may cut a line
+001,60–120s,L15–21,175.0,350.0,No pauses; add disclosure separately; boundaries may cut a line
+002,0–15s,L7–9,0.0,43.75,No pauses; add disclosure separately; boundaries may cut a line
+002,15–30s,L9–9,43.75,87.5,No pauses; add disclosure separately; boundaries may cut a line
+002,30–60s,L9–13,87.5,175.0,No pauses; add disclosure separately; boundaries may cut a line
+002,60–120s,L13–19,175.0,350.0,No pauses; add disclosure separately; boundaries may cut a line
+003,0–15s,L7–7,0.0,43.75,No pauses; add disclosure separately; boundaries may cut a line
+003,15–30s,L7–9,43.75,87.5,No pauses; add disclosure separately; boundaries may cut a line
+003,30–60s,L9–15,87.5,175.0,No pauses; add disclosure separately; boundaries may cut a line
+003,60–120s,L15–19,175.0,350.0,No pauses; add disclosure separately; boundaries may cut a line

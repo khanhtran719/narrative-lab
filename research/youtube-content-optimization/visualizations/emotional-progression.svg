@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="405" viewBox="0 0 1320 405">
+<rect width="1320" height="405" fill="#faf8f2"/>
+<text x="25" y="34" font-family="Arial" font-size="24">Chuyển biến cảm xúc theo text</text>
+<text x="25" y="60" font-family="Arial" font-size="14">HYPOTHESIS • baseline v2 • ô theo cảnh, không theo độ dài • không phải retention</text>
+<text x="20" y="120" font-family="Arial" font-size="18">001</text>
+<rect x="85" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="92" y="115" font-family="Arial" font-size="13">C1 · 0.0m</text>
+<text x="92" y="137" font-family="Arial" font-size="12">tò mò</text>
+<rect x="220" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="227" y="115" font-family="Arial" font-size="13">C2 · 0.89m</text>
+<text x="227" y="137" font-family="Arial" font-size="12">hiểu dần</text>
+<rect x="355" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="362" y="115" font-family="Arial" font-size="13">C3 · 2.66m</text>
+<text x="362" y="137" font-family="Arial" font-size="12">tin cậy</text>
+<rect x="490" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="497" y="115" font-family="Arial" font-size="13">C4 · 4.14m</text>
+<text x="497" y="137" font-family="Arial" font-size="12">chờ đợi</text>
+<rect x="625" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="632" y="115" font-family="Arial" font-size="13">C5 · 5.61m</text>
+<text x="632" y="137" font-family="Arial" font-size="12">cân nhắc</text>
+<rect x="760" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="767" y="115" font-family="Arial" font-size="13">C6 · 7.59m</text>
+<text x="767" y="137" font-family="Arial" font-size="12">nhẹ đi</text>
+<rect x="895" y="95" width="125" height="60" rx="5" fill="#d8deec"/><text x="902" y="115" font-family="Arial" font-size="13">C7 · 9.51m</text>
+<text x="902" y="137" font-family="Arial" font-size="12">lắng lại</text>
+<text x="20" y="205" font-family="Arial" font-size="18">002</text>
+<rect x="85" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="92" y="200" font-family="Arial" font-size="13">C1 · 0.0m</text>
+<text x="92" y="222" font-family="Arial" font-size="12">lo</text>
+<rect x="220" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="227" y="200" font-family="Arial" font-size="13">C2 · 1.24m</text>
+<text x="227" y="222" font-family="Arial" font-size="12">thấu hiểu</text>
+<rect x="355" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="362" y="200" font-family="Arial" font-size="13">C3 · 4.1m</text>
+<text x="362" y="222" font-family="Arial" font-size="12">nhận lỗi</text>
+<rect x="490" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="497" y="200" font-family="Arial" font-size="13">C4 · 6.09m</text>
+<text x="497" y="222" font-family="Arial" font-size="12">căng</text>
+<rect x="625" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="632" y="200" font-family="Arial" font-size="13">C5 · 8.21m</text>
+<text x="632" y="222" font-family="Arial" font-size="12">cân nhắc</text>
+<text x="632" y="236" font-family="Arial" font-size="11">chờ</text>
+<rect x="760" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="767" y="200" font-family="Arial" font-size="13">C6 · 11.83m</text>
+<text x="767" y="222" font-family="Arial" font-size="12">nhẹ đi</text>
+<rect x="895" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="902" y="200" font-family="Arial" font-size="13">C7 · 13.22m</text>
+<text x="902" y="222" font-family="Arial" font-size="12">suy ngẫm</text>
+<rect x="1030" y="180" width="125" height="60" rx="5" fill="#d8deec"/><text x="1037" y="200" font-family="Arial" font-size="13">C8 · 15.23m</text>
+<text x="1037" y="222" font-family="Arial" font-size="12">mở có cơ sở</text>
+<text x="20" y="290" font-family="Arial" font-size="18">003</text>
+<rect x="85" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="92" y="285" font-family="Arial" font-size="13">C1 · 0.0m</text>
+<text x="92" y="307" font-family="Arial" font-size="12">tò mò</text>
+<text x="92" y="321" font-family="Arial" font-size="11">ấm</text>
+<rect x="220" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="227" y="285" font-family="Arial" font-size="13">C2 · 2.16m</text>
+<text x="227" y="307" font-family="Arial" font-size="12">chia xa</text>
+<rect x="355" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="362" y="285" font-family="Arial" font-size="13">C3 · 5.29m</text>
+<text x="362" y="307" font-family="Arial" font-size="12">nhận ra</text>
+<rect x="490" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="497" y="285" font-family="Arial" font-size="13">C4 · 7.52m</text>
+<text x="497" y="307" font-family="Arial" font-size="12">bất an</text>
+<text x="497" y="321" font-family="Arial" font-size="11">ấm</text>
+<rect x="625" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="632" y="285" font-family="Arial" font-size="13">C5 · 10.05m</text>
+<text x="632" y="307" font-family="Arial" font-size="12">buồn</text>
+<text x="632" y="321" font-family="Arial" font-size="11">bực</text>
+<rect x="760" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="767" y="285" font-family="Arial" font-size="13">C6 · 12.45m</text>
+<text x="767" y="307" font-family="Arial" font-size="12">thiếu</text>
+<text x="767" y="321" font-family="Arial" font-size="11">vui</text>
+<rect x="895" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="902" y="285" font-family="Arial" font-size="13">C7 · 14.19m</text>
+<text x="902" y="307" font-family="Arial" font-size="12">hối tiếc</text>
+<text x="902" y="321" font-family="Arial" font-size="11">hiểu</text>
+<rect x="1030" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="1037" y="285" font-family="Arial" font-size="13">C8 · 17.0m</text>
+<text x="1037" y="307" font-family="Arial" font-size="12">tự chủ</text>
+<text x="1037" y="321" font-family="Arial" font-size="11">còn giá</text>
+<rect x="1165" y="265" width="125" height="60" rx="5" fill="#d8deec"/><text x="1172" y="285" font-family="Arial" font-size="13">C9 · 19.74m</text>
+<text x="1172" y="307" font-family="Arial" font-size="12">ấm</text>
+<text x="1172" y="321" font-family="Arial" font-size="11">thiếu</text>
+<text x="25" y="380" font-family="Arial" font-size="13">Mốc phút giả định 175 đơn vị cách trắng/phút, chưa cộng nghỉ/disclosure. Xem CSV để đọc evidence và counterevidence.</text></svg>

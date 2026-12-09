@@ -1,0 +1,52 @@
+{
+  "maps": [
+    {
+      "path": "visualizations/attention-risk.svg",
+      "xml_parse": true,
+      "labels": [
+        "Attention risk giả thuyết",
+        "HYPOTHESIS • baseline v2 • ô theo cảnh, không theo độ dài • không phải retention"
+      ],
+      "visual_inspection": "NOT_RUN"
+    },
+    {
+      "path": "visualizations/economic-insight.svg",
+      "xml_parse": true,
+      "labels": [
+        "Cơ chế kinh tế tham gia cảnh",
+        "HYPOTHESIS • baseline v2 • ô theo cảnh, không theo độ dài • không phải retention"
+      ],
+      "visual_inspection": "NOT_RUN"
+    },
+    {
+      "path": "visualizations/emotional-progression.svg",
+      "xml_parse": true,
+      "labels": [
+        "Chuyển biến cảm xúc theo text",
+        "HYPOTHESIS • baseline v2 • ô theo cảnh, không theo độ dài • không phải retention"
+      ],
+      "visual_inspection": "NOT_RUN"
+    },
+    {
+      "path": "visualizations/information-density.svg",
+      "xml_parse": true,
+      "labels": [
+        "Mật độ thông tin theo cảnh",
+        "HYPOTHESIS • baseline v2 • ô theo cảnh, không theo độ dài • không phải retention"
+      ],
+      "visual_inspection": "NOT_RUN"
+    },
+    {
+      "path": "visualizations/narrative-tension.svg",
+      "xml_parse": true,
+      "labels": [
+        "Tension theo cảnh",
+        "HYPOTHESIS • baseline v2 • ô theo cảnh, không theo độ dài • không phải retention"
+      ],
+      "visual_inspection": "NOT_RUN"
+    }
+  ],
+  "segment_count": 24,
+  "opening_windows": 12,
+  "meaning": "editorial hypotheses; scene bins not duration-proportional; no measured audience outcomes"
+}
