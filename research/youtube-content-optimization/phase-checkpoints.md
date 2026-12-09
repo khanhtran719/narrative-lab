@@ -21,3 +21,12 @@
 - Evidence:30/30 receipt ranges cover local export and30 hashes match;1435 protected files unchanged. These checks confirm artifact provenance, not cognition or full audiovisual viewing.
 - Limits: thumbnails/audio/video NOT_RUN; caption22/28 tails incomplete;56 channels have UNKNOWN subscribers; no complete channel median, representative sampling, human response or Studio.
 - Handoff: use patterns to propose experiments, do not treat as verified retention formula; keep C1 EXPERIMENTAL.
+
+## Phase 03 — Trend và góc tiếp cận
+
+- Objective/inputs: tách tám khái niệm trend; frozen scripts, metadata/content benchmark và GT-VN-01.
+- Method: kiểm262 dòng CSV và mean=sum/262, đối chiếu intent và15 angles theo cùng bốn tiêu chí promise.
+- Outputs:09–12, trend evidence CSV, nguồn/receipt Trends.
+- Findings/evidence: không có numeric Trend score v2; NE không là0. Related-query contamination làm mean index không thể xếp nhu cầu ba truyện.
+- Limits: không search volume, representative demand hay concept tests; surface settings theo quan sát lúc thu, CSV không tự chứng mọi bộ lọc.
+- Handoff: giữ topic, thử angle có điều kiện; không viết lại ở phase này.

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "actor": "coordinator",
+  "source_id": "GT-VN-01",
+  "file": "../datasets/google-trends-five-terms-2026-12-09.csv",
+  "sha256": "aada978b88ad237136b5f9fe9f5c6e0b089176eef4c8d8eec7f1d730678b3196",
+  "settings_observed_at_collection": "Vietnam; YouTube Search; past5years; five literal search terms",
+  "settings_limit": "CSV itself embeds geography/category but not every UI filter; relies on collection observation recorded in study",
+  "rows": 262,
+  "start": "2021-12-05",
+  "end": "2026-12-06",
+  "mean_indices": [
+    9.08,
+    34.81,
+    37.46,
+    22.24,
+    1.18
+  ],
+  "related_queries": "qualitative UI observation only; no complete export",
+  "validity": "Not search volume or demand ranking; semantic contamination and potentially partial last week"
+}
