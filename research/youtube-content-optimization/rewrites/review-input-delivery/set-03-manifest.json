@@ -1,0 +1,67 @@
+[
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/brief.md",
+    "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16",
+    "lines": 9
+  },
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/V5286.md",
+    "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126",
+    "lines": 145
+  },
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/V3094.md",
+    "sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f",
+    "lines": 145
+  },
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/V6817.md",
+    "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+    "lines": 99
+  },
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/source-context.md",
+    "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588",
+    "lines": 23
+  },
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/simulation-oracle.md",
+    "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a",
+    "lines": 13
+  },
+  {
+    "path": "research/youtube-content-optimization/rewrites/review-packets/set-03/packaging-common.md",
+    "sha256": "9db8c86c33236d5b5a114baa8bb7cd9812eb7e95b0a27f02c9279d0ed5024c40",
+    "lines": 7
+  },
+  {
+    "path": "skills/narrative-editorial-review/SKILL.md",
+    "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+    "lines": 30
+  },
+  {
+    "path": "skills/narrative-integrity-audit/SKILL.md",
+    "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303",
+    "lines": 30
+  },
+  {
+    "path": "benchmarks/narrative-quality-rubric.md",
+    "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73",
+    "lines": 185
+  },
+  {
+    "path": "benchmarks/script-quality-rubric.md",
+    "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29",
+    "lines": 56
+  },
+  {
+    "path": "docs/youtube-content-experiment-round-01-plan.md",
+    "sha256": "d2f33e6b402511d04789f053a064bf8c28c9aa88043d2f4a69d36baea741ba61",
+    "lines": 26
+  },
+  {
+    "path": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+    "sha256": "d8601a8f07523d8dcfd2bfcd7f365d547ecb536f2a88dfea5f7d1bc6ddd47c2a",
+    "lines": 11
+  }
+]

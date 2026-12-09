@@ -28,6 +28,20 @@
       "model_actual": "UNKNOWN",
       "event_log_sha256": "ca313f7bc21200906bbd4ac28d9653c5c2fbf38fa850ed7956dfd1b9673399cd",
       "ratings_used": false
+    },
+    {
+      "task": "full-review-1-resume",
+      "session": 97423,
+      "exit_code": 1,
+      "status": "CONNECTION_INTERRUPTED_AFTER_PARTIAL_RATINGS",
+      "model_requested": "gpt-6.1-sol/high",
+      "model_actual": "UNKNOWN",
+      "reason": "Connection interrupted after request accepted; terminal turn.failed; quota usage UNKNOWN",
+      "event_log_sha256": "e1bc4c1fe4ac71d3981749905ba00de80c21dc67900f328cca9986a19948e460",
+      "partial_artifact": "incomplete-full-review-1-resume/ratings.csv",
+      "partial_rows": 54,
+      "partial_sha256": "5c5582269a4e9c001c66e4ceee65b0c1d98fe4460ebe1fcba7b7752270650a6e",
+      "ratings_used": false
     }
   ]
 }
