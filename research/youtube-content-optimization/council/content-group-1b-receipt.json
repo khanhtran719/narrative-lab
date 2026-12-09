@@ -1,0 +1,61 @@
+{
+  "assignment_id": "ytco-content-1b",
+  "scope": ["CONTENT-06", "CONTENT-07", "CONTENT-08", "CONTENT-09", "CONTENT-10"],
+  "preregistration_read_first": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+  "transcript_reading": "Sequential line-range reading; SHA-256 recorded separately and not used as a substitute for reading.",
+  "sources": [
+    {
+      "source_id": "CONTENT-06",
+      "video_id": "ASnl52mf8k8",
+      "sha256": "5c78d90e7ba43a6c56478ef1e715507a19e0fb9df64fcc9c32e658bdf48b4012",
+      "read_ranges": [[1, 150], [151, 300], [301, 420], [421, 540], [541, 660], [661, 858], [859, 859]],
+      "final_timestamp": "30:38",
+      "status": "FULL",
+      "status_note": "Final sentence is complete in the transcript export."
+    },
+    {
+      "source_id": "CONTENT-07",
+      "video_id": "IsT1Wy0em20",
+      "sha256": "c2b5863294918cfa806a58f2a57fe2e4e509c780e0c64d514d73d9cc589c32f9",
+      "read_ranges": [[1, 130], [131, 260], [261, 390], [391, 500], [501, 620], [621, 758], [759, 759]],
+      "final_timestamp": "25:33",
+      "status": "FULL",
+      "status_note": "759 physical lines; final sentence is complete in the transcript export."
+    },
+    {
+      "source_id": "CONTENT-08",
+      "video_id": "llS__O_o8z4",
+      "sha256": "afc4746012655117b4f53a49f5282714dc72761a8e110ab4c143d5e102cf6e9b",
+      "read_ranges": [[1, 120], [121, 240], [241, 360], [361, 480], [481, 571], [572, 572]],
+      "final_timestamp": "21:13",
+      "status": "FULL"
+    },
+    {
+      "source_id": "CONTENT-09",
+      "video_id": "lnfxFwjj3Es",
+      "sha256": "ba326c90a5f469bf8d47f048b405a1ee9df8e4a554c32465ef899ad2219fee4f",
+      "read_ranges": [[1, 130], [131, 250], [251, 370], [371, 490], [491, 610], [611, 747], [748, 748]],
+      "final_timestamp": "23:42",
+      "status": "FULL"
+    },
+    {
+      "source_id": "CONTENT-10",
+      "video_id": "UVMJtG8cmmE",
+      "sha256": "38b09fc3fd4097eaf36d472024590dcc081070f369ae297047b0a6a78ddf8b5e",
+      "read_ranges": [[1, 110], [111, 220], [221, 330], [331, 440], [441, 550], [551, 621], [622, 622]],
+      "final_timestamp": "20:43",
+      "status": "FULL",
+      "c1_vector": {"Q": 3, "C": 4, "O": 3, "E": 4, "P": 3, "I": 3}
+    }
+  ],
+  "limitations": [
+    "Transcript text only; no video viewing or audio listening.",
+    "Economic, legal, market, and event statements remain SOURCE claims and were not externally verified.",
+    "FULL denotes complete reading of the available export, not proof the export itself equals the full published video.",
+    "No inference about CTR, retention, or audience response."
+  ],
+  "deliverables": [
+    "research/youtube-content-optimization/market-research/content-group-1b.md",
+    "research/youtube-content-optimization/council/content-group-1b-receipt.json"
+  ]
+}

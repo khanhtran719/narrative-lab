@@ -10,3 +10,14 @@
 - Evidence: source registry và SHA của bản trích; actual read scope theo receipt. Lượt retry kết thúc lỗi relay sau ghi checkpoint; coordinator hoàn thiện bản tiếng Việt.
 - Limits: thiếu full text meta-analysis, load/identity studies, audience Việt và Studio. Empirical coverage PARTIAL.
 - Handoff: benchmark và trend dùng giả thuyết này để chọn đối chứng, không coi là persona đã xác thực.
+
+## Phase 02 — Market benchmark
+
+- Objective: map content formats and transferable mechanisms, including lower-view observations.
+- Inputs:15 public searches,55 watchpages,30 legally accessible caption exports; original failed retrieval checkpoint retained in log.
+- Method: purposive metadata screening, canonical channel ID reconciliation, independent content readers without performance data; frozen C1 development/holdout split. Supplemental readers completed7 unread exports and one missing timeline.
+- Outputs:05–08,209-video/67-channel CSVs,5 exploratory matched pairs,30 case index,12 timelines, provenance and coordinator errata.
+- Findings: economic constraints already drive choices in relevant stories; similar format alone does not predict views. Titles/subjects and distribution remain confounds. Some C1 anchors interpreted inconsistently.
+- Evidence:30/30 receipt ranges cover local export and30 hashes match;1435 protected files unchanged. These checks confirm artifact provenance, not cognition or full audiovisual viewing.
+- Limits: thumbnails/audio/video NOT_RUN; caption22/28 tails incomplete;56 channels have UNKNOWN subscribers; no complete channel median, representative sampling, human response or Studio.
+- Handoff: use patterns to propose experiments, do not treat as verified retention formula; keep C1 EXPERIMENTAL.

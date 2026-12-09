@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-09",
+  "actor": "coordinator; artifact checks and targeted reread, not independent reader of all30",
+  "readers": [
+    {
+      "source_id": "CONTENT-01",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 346,
+      "reader_receipt": "council/content-group-1-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-02",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 774,
+      "reader_receipt": "council/content-group-1-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-03",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 743,
+      "reader_receipt": "council/content-group-1-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-04",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 718,
+      "reader_receipt": "council/content-group-1-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-05",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 703,
+      "reader_receipt": "council/content-group-1-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-06",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 859,
+      "reader_receipt": "council/content-group-1b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-07",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 759,
+      "reader_receipt": "council/content-group-1b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-08",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 572,
+      "reader_receipt": "council/content-group-1b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-09",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 748,
+      "reader_receipt": "council/content-group-1b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-10",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 622,
+      "reader_receipt": "council/content-group-1b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-11",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 340,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-12",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 320,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-13",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 333,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-14",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 340,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-15",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 320,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-16",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 927,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-17",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 331,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-18",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 652,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-19",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 897,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-20",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 731,
+      "reader_receipt": "council/content-group-2-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-21",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 201,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-22",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 327,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-23",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 258,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-24",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 336,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-25",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 194,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-26",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 127,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-27",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 686,
+      "reader_receipt": "council/content-group-3b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-28",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 609,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-29",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 3051,
+      "reader_receipt": "council/content-group-3b-receipt.json",
+      "actual_video_viewed": false
+    },
+    {
+      "source_id": "CONTENT-30",
+      "hash_match": true,
+      "range_covers_export": true,
+      "line_count": 371,
+      "reader_receipt": "council/content-group-3-receipt.json",
+      "actual_video_viewed": false
+    }
+  ],
+  "protected_files": 1435,
+  "protected_mismatches": [],
+  "source27_arithmetic_check": "15 million VND/month *12 months *25 =4500 million VND target capital, not per-year income",
+  "raw_redistribution": "No caption exports or raw HTML staged; checked at commit",
+  "limits": "Receipt range coverage corroborates declared scope, not proof of cognition or audiovisual completeness. Source claims not fact-checked."
+}

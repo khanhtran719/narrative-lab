@@ -1,0 +1,62 @@
+{
+  "assignment": "ytco-content-3b",
+  "source_register": "/private/tmp/ytco-content-group-3.json",
+  "preregistration_read": "research/youtube-content-optimization/sources/calibration-preregistration.md",
+  "scope": "Full transcript reading for holdout CONTENT-27 and CONTENT-29. No C1 scoring or timeline construction. No earlier group analysis, score, or market-performance material consulted.",
+  "method": {
+    "read_unit": "Physical transcript-export line ranges; ranges are inclusive.",
+    "content_assessment": "Transcript only; no web research, video viewing, or audio listening.",
+    "source_claim_handling": "Economic, occupational, scientific, and medical assertions are recorded as statements made in the source, not independently verified facts.",
+    "wording_limit": "No raw transcript redistributed.",
+    "model": {
+      "requested": "gpt-6-luna/high",
+      "serving_confirmed": false
+    }
+  },
+  "sources": [
+    {
+      "source_id": "CONTENT-27",
+      "video_id": "a1xKOUSwp6E",
+      "source_url": "https://www.youtube.com/watch?v=a1xKOUSwp6E",
+      "export_filename": "youtube-a1xKOUSwp6E-f51f2d8f-e030-4233-a6a2-2fa737df3989.txt",
+      "sha256_expected": "12984cb4bb4cb278db4c6ac756c878dccfb20ddd317ff8c6767d0d490882aa9f",
+      "sha256_observed": "12984cb4bb4cb278db4c6ac756c878dccfb20ddd317ff8c6767d0d490882aa9f",
+      "line_count_expected": 686,
+      "line_count_observed": 686,
+      "read_ranges_inclusive": [[1, 250], [251, 500], [501, 686]],
+      "final_transcript_timestamp": "21:42",
+      "timeline_required": false,
+      "c1_scored": false,
+      "reading_status": "FULL"
+    },
+    {
+      "source_id": "CONTENT-29",
+      "video_id": "Gq2sjxsMTB4",
+      "source_url": "https://www.youtube.com/watch?v=Gq2sjxsMTB4",
+      "export_filename": "youtube-Gq2sjxsMTB4-58b390d4-015c-455f-b656-c9a68fa8584c.txt",
+      "sha256_expected": "2f0d2a03c64d8c570d16efbab18c114447c5b5655974835fcc42622e8e5b126d",
+      "sha256_observed": "2f0d2a03c64d8c570d16efbab18c114447c5b5655974835fcc42622e8e5b126d",
+      "line_count_expected": 3051,
+      "line_count_observed": 3051,
+      "read_ranges_inclusive": [
+        [1, 250], [251, 500], [501, 600], [601, 700], [701, 800],
+        [801, 900], [901, 1000], [1001, 1100], [1101, 1200],
+        [1201, 1300], [1301, 1400], [1401, 1500], [1501, 1600],
+        [1601, 1700], [1701, 1800], [1801, 1900], [1901, 2000],
+        [2001, 2100], [2101, 2200], [2201, 2300], [2301, 2400],
+        [2401, 2500], [2501, 2600], [2601, 2700], [2701, 2800],
+        [2801, 2900], [2901, 3051]
+      ],
+      "final_transcript_timestamp": "1:46:59",
+      "timeline_required": false,
+      "c1_scored": false,
+      "reading_status": "FULL"
+    }
+  ],
+  "deliverable": "research/youtube-content-optimization/market-research/content-group-3b.md",
+  "limitations": [
+    "The transcripts are auto-generated captions; wording, names, punctuation, and speaker segmentation may be wrong.",
+    "Listening qualities are assessed only as text affordances; prosody, actual listening experience, visuals, editing, and retention were not observed.",
+    "No claim is made that the transcripts predict audience response or performance."
+  ]
+}

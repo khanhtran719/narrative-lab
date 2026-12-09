@@ -1,0 +1,20 @@
+[
+  {
+    "video_id": "gIJc8EReOm0",
+    "transcript_sha256": "8ce54f0927cc1348549b7ea12dc0785fd344a947774b072892671ba6a4d8e2d6",
+    "local_export_basename": "youtube-gIJc8EReOm0-2d416023-0d81-4ebe-8613-afcde4f9f712.txt",
+    "read_status": "NOT_YET_FULL",
+    "origin": "documented browser exportYouTubeTranscript on watchpage",
+    "rights": "local analysis only; no transcript committed",
+    "access_date": "2026-12-09"
+  },
+  {
+    "video_id": "E98nMOJu9ww",
+    "transcript_sha256": "8c6f91432b8a42862485bbb5134c6bd7223934020d97654a54932b6418f11af1",
+    "local_export_basename": "youtube-E98nMOJu9ww-ec83b3d2-9142-49d7-9549-7aa875daada7.txt",
+    "read_status": "NOT_YET_FULL",
+    "origin": "documented browser exportYouTubeTranscript on watchpage",
+    "rights": "local analysis only; no transcript committed",
+    "access_date": "2026-12-09"
+  }
+]

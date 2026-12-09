@@ -1,0 +1,6 @@
+pair_id,lower_video_id,higher_video_id,channel_id,lower_views,higher_views,lower_age_days,higher_age_days,lower_duration_s,higher_duration_s,lower_vpd,higher_vpd,vpd_ratio_higher_lower,age_ratio,duration_ratio,status
+PAIR-01,ge90hRJDGzw,IsT1Wy0em20,UCFl2fxV6u95-sx84tbsaN0Q,67084,123016,25,23,1455,1536,2683.36,5348.52,1.993,1.087,1.056,EXPLORATORY_PAIR; relative labels only; topic and distribution confounded
+PAIR-02,lnfxFwjj3Es,llS__O_o8z4,UCFl2fxV6u95-sx84tbsaN0Q,36687,127674,19,21,1426,1275,1930.89,6079.71,3.149,1.105,1.118,EXPLORATORY_PAIR; relative labels only; topic and distribution confounded
+PAIR-03,UVMJtG8cmmE,lnfxFwjj3Es,UCFl2fxV6u95-sx84tbsaN0Q,10588,36687,16,19,1246,1426,661.75,1930.89,2.918,1.188,1.144,EXPLORATORY_PAIR; relative labels only; topic and distribution confounded
+PAIR-04,D0rfVhItnXM,3fOQMwBfH8E,UCQMyhrt92_8XM0KgZH6VnRg,291246,376864,398,489,681,693,731.77,770.68,1.053,1.229,1.018,EXPLORATORY_PAIR; relative labels only; topic and distribution confounded
+PAIR-05,BZf5GHsADtY,oZuz9AHe9JA,UCbzVRTkX3bzNZuBd9In4XyA,828868,854011,759,773,2158,1792,1092.05,1104.8,1.012,1.018,1.204,EXPLORATORY_PAIR; relative labels only; topic and distribution confounded

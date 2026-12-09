@@ -1,0 +1,20 @@
+{
+  "source_id": "CONTENT-25",
+  "video_id": "cV542dRK3uk",
+  "source_sha256": "5b434c009503031615e61b0d06f7469493e32f31caad5b6eb9621cf90b81cf87",
+  "transcript_lines": 194,
+  "read_range": "1-194",
+  "last_timestamp": "6:59",
+  "scope": "Full text export; no full audiovisual viewing or performance inference.",
+  "rubric": "Frozen C1 from calibration-preregistration; one reader.",
+  "scores": {
+    "Q": {"score": 3, "evidence": "0:00, lines 6–12: recommends trying fast-food/retail, promises Subway story.", "counterevidence": "0:18–1:07, lines 13–34: jokes delay the central experience; opening is not sustained as a question."},
+    "C": {"score": 2, "evidence": "1:48–3:49, lines 51–109: alarm problem, calls, and resolution form a causal anecdote.", "counterevidence": "4:23–5:42, lines 125–160: coworker portraits loosely connect to opening; little system-level consequence."},
+    "O": {"score": 3, "evidence": "1:48–3:49, lines 51–109: 60-second limit, code attempts, calls orient the sequence; fire story also progresses clearly.", "counterevidence": "0:18–1:07 and 4:23–5:42: asides, names, and topic shifts may burden listening."},
+    "E": {"score": "NE", "evidence": "Not applicable: comedic work reminiscence does not explain economic mechanisms.", "counterevidence": "Minimum wage appears at 5:39–5:41, lines 157–160, but is not analyzed; genre is not penalized."},
+    "P": {"score": 3, "evidence": "Work anecdotes pay off, especially alarm and fire stories at 3:43–3:49 and 6:48–6:59.", "counterevidence": "The opening claim that everyone should try retail/fast-food receives no explicit argument or conclusion."},
+    "I": {"score": 3, "evidence": "Self-deprecation and details such as forgetting SSN (3:40–3:43, lines 103–106) sustain a personal voice.", "counterevidence": "Opening joke about Subway spokesperson (0:24–0:45, lines 14–24); transcript cannot establish audiovisual context."}
+  },
+  "limitations": ["Caption fidelity not independently checked.", "No audiovisual, audience, or performance evidence.", "Single reader; no agreement estimate."],
+  "artifacts": ["research/youtube-content-optimization/market-research/content-25-timeline.md", "research/youtube-content-optimization/council/content-25-receipt.json"]
+}

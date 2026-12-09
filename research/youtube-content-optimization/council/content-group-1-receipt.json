@@ -1,0 +1,251 @@
+{
+  "assignment": "ytco-content-1",
+  "role": "Research Assistant",
+  "language": "vi",
+  "preregistration": "research/youtube-content-optimization/sources/calibration-preregistration.md (read; unchanged)",
+  "scope": "Content analysis only of supplied public transcript exports; no web; no performance metadata, prior market reports, old scores, experimental reports, or other group analyses read.",
+  "requested_model": "gpt-6-luna/high",
+  "serving_model": "UNKNOWN (no runtime attestation)",
+  "overall_status": "PARTIAL",
+  "overall_completion": "5 of 10 transcript contents fully read and analyzed; remaining five transcript contents not read. No quota-filled findings.",
+  "video_observation": "NOT_RUN; transcript-only. Visual/audio quality and actual video duration were not observed.",
+  "sources": [
+    {
+      "source_id": "CONTENT-01",
+      "video_id": "gIJc8EReOm0",
+      "source_url": "https://www.youtube.com/watch?v=gIJc8EReOm0",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-gIJc8EReOm0-2d416023-0d81-4ebe-8613-afcde4f9f712.txt",
+      "manifest_sha256": "8ce54f0927cc1348549b7ea12dc0785fd344a947774b072892671ba6a4d8e2d6",
+      "observed_sha256": "8ce54f0927cc1348549b7ea12dc0785fd344a947774b072892671ba6a4d8e2d6",
+      "sha256_match": true,
+      "file_bytes": 30014,
+      "manifest_line_count": 346,
+      "timeline_required": true,
+      "read_ranges_lines": [
+        [
+          1,
+          346
+        ]
+      ],
+      "final_transcript_timestamp": "21:47",
+      "content_read_status": "FULL",
+      "actual_completion": "FULL_READ_AND_ANALYZED",
+      "timeline_status": "TRANSCRIPT_ONLY_COMPLETE; 8 contiguous segments",
+      "C1_status": "SCORED; candidate vector with locators and counterevidence"
+    },
+    {
+      "source_id": "CONTENT-02",
+      "video_id": "E98nMOJu9ww",
+      "source_url": "https://www.youtube.com/watch?v=E98nMOJu9ww",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-E98nMOJu9ww-ec83b3d2-9142-49d7-9549-7aa875daada7.txt",
+      "manifest_sha256": "8c6f91432b8a42862485bbb5134c6bd7223934020d97654a54932b6418f11af1",
+      "observed_sha256": "8c6f91432b8a42862485bbb5134c6bd7223934020d97654a54932b6418f11af1",
+      "sha256_match": true,
+      "file_bytes": 43558,
+      "manifest_line_count": 774,
+      "timeline_required": true,
+      "read_ranges_lines": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          774
+        ]
+      ],
+      "final_transcript_timestamp": "28:09",
+      "content_read_status": "FULL",
+      "actual_completion": "FULL_READ_AND_ANALYZED",
+      "timeline_status": "TRANSCRIPT_ONLY_COMPLETE; 10 contiguous segments",
+      "C1_status": "SCORED; candidate vector with locators and counterevidence"
+    },
+    {
+      "source_id": "CONTENT-03",
+      "video_id": "UVQLXcCdhdQ",
+      "source_url": "https://www.youtube.com/watch?v=UVQLXcCdhdQ",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-UVQLXcCdhdQ-d3986d17-12b9-41bd-a4ec-a2dd48c59a1d.txt",
+      "manifest_sha256": "ee8445e64a8222e98a2b983847765af1af290e4b06a524cd2a760456cb6b6f5f",
+      "observed_sha256": "ee8445e64a8222e98a2b983847765af1af290e4b06a524cd2a760456cb6b6f5f",
+      "sha256_match": true,
+      "file_bytes": 37093,
+      "manifest_line_count": 743,
+      "timeline_required": false,
+      "read_ranges_lines": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          743
+        ]
+      ],
+      "final_transcript_timestamp": "24:01",
+      "content_read_status": "FULL",
+      "actual_completion": "FULL_READ_AND_ANALYZED",
+      "timeline_status": "NOT_REQUIRED by preregistration selection",
+      "C1_status": "NOT_REQUIRED; timeline scoring limited to four selected videos"
+    },
+    {
+      "source_id": "CONTENT-04",
+      "video_id": "ge90hRJDGzw",
+      "source_url": "https://www.youtube.com/watch?v=ge90hRJDGzw",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-ge90hRJDGzw-007c645e-a8a2-4bf1-81dd-f8aecd49104b.txt",
+      "manifest_sha256": "8ef5c4a701d6d149eec7edcb8c66f5f6bda15b7634b478f286b751cbfdea6c2b",
+      "observed_sha256": "8ef5c4a701d6d149eec7edcb8c66f5f6bda15b7634b478f286b751cbfdea6c2b",
+      "sha256_match": true,
+      "file_bytes": 39194,
+      "manifest_line_count": 718,
+      "timeline_required": true,
+      "read_ranges_lines": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          718
+        ]
+      ],
+      "final_transcript_timestamp": "24:13",
+      "content_read_status": "FULL",
+      "actual_completion": "FULL_READ_AND_ANALYZED",
+      "timeline_status": "TRANSCRIPT_ONLY_COMPLETE; 8 contiguous segments",
+      "C1_status": "SCORED; candidate vector with locators and counterevidence"
+    },
+    {
+      "source_id": "CONTENT-05",
+      "video_id": "TcWd4fi3BKs",
+      "source_url": "https://www.youtube.com/watch?v=TcWd4fi3BKs",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-TcWd4fi3BKs-7cc5641d-d7dd-4194-99fc-1dc775b6a439.txt",
+      "manifest_sha256": "4b6083eed838bec4e102ddb148de06452d5395a0a4ed33ea5becf0994cc24b90",
+      "observed_sha256": "4b6083eed838bec4e102ddb148de06452d5395a0a4ed33ea5becf0994cc24b90",
+      "sha256_match": true,
+      "file_bytes": 40719,
+      "manifest_line_count": 703,
+      "timeline_required": false,
+      "read_ranges_lines": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          703
+        ]
+      ],
+      "final_transcript_timestamp": "25:31",
+      "content_read_status": "FULL",
+      "actual_completion": "FULL_READ_AND_ANALYZED",
+      "timeline_status": "NOT_REQUIRED by preregistration selection",
+      "C1_status": "NOT_REQUIRED; timeline scoring limited to four selected videos"
+    },
+    {
+      "source_id": "CONTENT-06",
+      "video_id": "ASnl52mf8k8",
+      "source_url": "https://www.youtube.com/watch?v=ASnl52mf8k8",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-ASnl52mf8k8-ae7ef7f0-2949-44f9-a8a3-21e0ea15f8b7.txt",
+      "manifest_sha256": "5c78d90e7ba43a6c56478ef1e715507a19e0fb9df64fcc9c32e658bdf48b4012",
+      "observed_sha256": "5c78d90e7ba43a6c56478ef1e715507a19e0fb9df64fcc9c32e658bdf48b4012",
+      "sha256_match": true,
+      "file_bytes": 48642,
+      "manifest_line_count": 859,
+      "timeline_required": false,
+      "read_ranges_lines": [],
+      "final_transcript_timestamp": null,
+      "content_read_status": "PARTIAL",
+      "actual_completion": "NOT_READ; manifest metadata and exact file hash only; no transcript content read",
+      "timeline_status": "NOT_REQUIRED",
+      "C1_status": "NOT_REQUIRED by preregistration selection"
+    },
+    {
+      "source_id": "CONTENT-07",
+      "video_id": "IsT1Wy0em20",
+      "source_url": "https://www.youtube.com/watch?v=IsT1Wy0em20",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-IsT1Wy0em20-b1f7ce40-3a6a-438c-bfb5-09715410a23c.txt",
+      "manifest_sha256": "c2b5863294918cfa806a58f2a57fe2e4e509c780e0c64d514d73d9cc589c32f9",
+      "observed_sha256": "c2b5863294918cfa806a58f2a57fe2e4e509c780e0c64d514d73d9cc589c32f9",
+      "sha256_match": true,
+      "file_bytes": 40600,
+      "manifest_line_count": 759,
+      "timeline_required": false,
+      "read_ranges_lines": [],
+      "final_transcript_timestamp": null,
+      "content_read_status": "PARTIAL",
+      "actual_completion": "NOT_READ; manifest metadata and exact file hash only; no transcript content read",
+      "timeline_status": "NOT_REQUIRED",
+      "C1_status": "NOT_REQUIRED by preregistration selection"
+    },
+    {
+      "source_id": "CONTENT-08",
+      "video_id": "llS__O_o8z4",
+      "source_url": "https://www.youtube.com/watch?v=llS__O_o8z4",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-llS__O_o8z4-53d0a9ce-6779-45af-956a-8d8da29d0cf3.txt",
+      "manifest_sha256": "afc4746012655117b4f53a49f5282714dc72761a8e110ab4c143d5e102cf6e9b",
+      "observed_sha256": "afc4746012655117b4f53a49f5282714dc72761a8e110ab4c143d5e102cf6e9b",
+      "sha256_match": true,
+      "file_bytes": 33051,
+      "manifest_line_count": 572,
+      "timeline_required": false,
+      "read_ranges_lines": [],
+      "final_transcript_timestamp": null,
+      "content_read_status": "PARTIAL",
+      "actual_completion": "NOT_READ; manifest metadata and exact file hash only; no transcript content read",
+      "timeline_status": "NOT_REQUIRED",
+      "C1_status": "NOT_REQUIRED by preregistration selection"
+    },
+    {
+      "source_id": "CONTENT-09",
+      "video_id": "lnfxFwjj3Es",
+      "source_url": "https://www.youtube.com/watch?v=lnfxFwjj3Es",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-lnfxFwjj3Es-dace148c-54fc-4ebb-b9ba-5d2ee3b301e8.txt",
+      "manifest_sha256": "ba326c90a5f469bf8d47f048b405a1ee9df8e4a554c32465ef899ad2219fee4f",
+      "observed_sha256": "ba326c90a5f469bf8d47f048b405a1ee9df8e4a554c32465ef899ad2219fee4f",
+      "sha256_match": true,
+      "file_bytes": 39764,
+      "manifest_line_count": 748,
+      "timeline_required": false,
+      "read_ranges_lines": [],
+      "final_transcript_timestamp": null,
+      "content_read_status": "PARTIAL",
+      "actual_completion": "NOT_READ; manifest metadata and exact file hash only; no transcript content read",
+      "timeline_status": "NOT_REQUIRED",
+      "C1_status": "NOT_REQUIRED by preregistration selection"
+    },
+    {
+      "source_id": "CONTENT-10",
+      "video_id": "UVMJtG8cmmE",
+      "source_url": "https://www.youtube.com/watch?v=UVMJtG8cmmE",
+      "file": "/var/folders/v7/ls8ghvtn3vj10mny24fbr6800000gn/T/browser-use/exports/youtube-UVMJtG8cmmE-f5132e9e-5255-4c69-9d21-a64ac73850fa.txt",
+      "manifest_sha256": "38b09fc3fd4097eaf36d472024590dcc081070f369ae297047b0a6a78ddf8b5e",
+      "observed_sha256": "38b09fc3fd4097eaf36d472024590dcc081070f369ae297047b0a6a78ddf8b5e",
+      "sha256_match": true,
+      "file_bytes": 33088,
+      "manifest_line_count": 622,
+      "timeline_required": true,
+      "read_ranges_lines": [],
+      "final_transcript_timestamp": null,
+      "content_read_status": "PARTIAL",
+      "actual_completion": "NOT_READ; manifest metadata and exact file hash only; no transcript content read",
+      "timeline_status": "NOT_RUN; content not read",
+      "C1_status": "NOT_RUN; content not read"
+    }
+  ]
+}

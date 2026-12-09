@@ -14,7 +14,7 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |---|---|---|
 |00 discovery/freeze|COMPLETE-in-scope|baseline/, baseline-scores.csv; full forensic read ở04|
 |01 ecosystem/audience|COMPLETE-in-scope / PARTIAL empirical coverage|02–04; 9 sources; audience segments are hypotheses; researcher checkpoint recovered after relay failure|
-|02 market|PENDING|Metadata và content coverage|
+|02 market|COMPLETE transcript/metadata scope; PARTIAL audiovisual and matching|209 videos/67 channels;55 watchpages;30 full exports;12 transcript timelines; no measured audience effects|
 |03 trend/angles|PENDING|Demand decomposition,15 góc|
 |04 forensic|PENDING|Toàn v2 với locators|
 |05 attention|PENDING|Segment hypotheses|
@@ -27,4 +27,4 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |12 validation plan|PENDING|Người nghe, post-publication|
 |Final acceptance|PENDING|Owner decision|
 
-YouTube Studio, impressions, CTR, AVD/APV, returning viewers, retention, traffic sources, demographics, search volume UNKNOWN. Tiếp tục phần công khai và thiết kế thu thập; không suy số liệu từ văn bản. V2 chưa chấm. Không tự cấp G5 hoặc production admission.
+YouTube Studio, impressions, CTR, AVD/APV, returning viewers, retention, traffic sources, demographics, search volume UNKNOWN. Tiếp tục phần công khai và thiết kế thu thập; không suy số liệu từ văn bản. V2 forensic được ghi riêng ở Phase04, không thay điểm lịch sử. Không tự cấp G5 hoặc production admission.
