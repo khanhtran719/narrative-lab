@@ -39,3 +39,8 @@ Không gọi toàn bộ acceptance PASS. Cần đủ artifact đã được ủy
 
 
 Ba critic toàn văn đã hoàn tất và khóa. Final audit được thực hiện qua lượt đọc/tính lại độc lập và lượt hoàn tất có giới hạn sau lỗi xuất UTF-8; không gọi đó là hai full audits. [Audit](council/final-red-team/audit.md), [receipt](council/final-red-team/receipt.json) và [đối soát](council/final-red-team-disposition.md) phân biệt phạm vi từng lượt. Participant, Studio và production vẫn NOT_RUN. G5 và roadmap chỉ được nhận bởi owner.
+
+
+## Bổ sung ngày 10/12/2026 sau ủy quyền làm phần còn lại
+
+Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/completion-report.md). Đã kiểm trực quan năm maps, mở rộng subscriber coverage lên 66/67, bổ sung nguồn khán giả/trend và hoàn tất thử nghiệm kết hợp với kết quả **NO_COMBINED_SIGNAL**. Bốn nhóm evidence còn PARTIAL được chỉ rõ; C1 vẫn EXPERIMENTAL. Nội dung phía trên là checkpoint lịch sử, không bị sửa hồi tố; [verification bổ sung](supplement-01/verification.json) là receipt của lượt mới. Human acceptance và quyền triển khai vẫn PENDING.

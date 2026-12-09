@@ -1,0 +1,311 @@
+{
+  "checked_at_utc": "2026-12-09T18:05:42.613062+00:00",
+  "status": "PASS_MECHANICAL_SCOPE",
+  "errors": [],
+  "base_commit": "7d445ba74be20d589ca251c6c4b2a334e2350e3b",
+  "checks": {
+    "original_1435_files": {
+      "status": "PASS",
+      "oracle": {
+        "count": 1435,
+        "mismatches": [],
+        "against": "baseline/freeze.json"
+      }
+    },
+    "prior_339_study_files": {
+      "status": "PASS",
+      "oracle": {
+        "exact_files": 336,
+        "original_prefix_exact_plus_navigation": [
+          "README.md",
+          "acceptance-report.md",
+          "research-manifest.md"
+        ],
+        "mismatches": []
+      }
+    },
+    "plan_freeze": {
+      "status": "PASS",
+      "oracle": "plan hash from supplement baseline freeze"
+    },
+    "method_audit_lock": {
+      "status": "PASS",
+      "oracle": "3 files hash + collected exit0"
+    },
+    "protocol_freeze": {
+      "status": "PASS",
+      "oracle": "protocol hash locked before B writing per original receipt"
+    },
+    "stimuli_packet_freeze": {
+      "status": "PASS",
+      "oracle": {
+        "files": 9,
+        "frozen_at": "2026-12-09T17:54:34.545676+00:00"
+      }
+    },
+    "stimulus_controls_and_splice": {
+      "status": "PASS",
+      "oracle": {
+        "whitespace_units": {
+          "00": 352,
+          "10": 360,
+          "01": 352,
+          "11": 360
+        },
+        "oracle": "byte-exact controls; orthogonal paragraph splices; length limits"
+      }
+    },
+    "R1_review_lock_schema": {
+      "status": "PASS",
+      "oracle": {
+        "exit_code": 0,
+        "complete_variants": 4,
+        "tool_events": 0
+      }
+    },
+    "R2_review_lock_schema": {
+      "status": "PASS",
+      "oracle": {
+        "exit_code": 0,
+        "complete_variants": 4,
+        "tool_events": 0
+      }
+    },
+    "one_codex_at_a_time": {
+      "status": "PASS",
+      "oracle": {
+        "chronology": [
+          "2026-12-09T17:52:23.617816+00:00",
+          "2026-12-09T17:54:45.780702+00:00",
+          "2026-12-09T17:56:54.906319+00:00",
+          "2026-12-09T17:56:54.907228+00:00",
+          "2026-12-09T17:59:53.271288+00:00"
+        ],
+        "oracle": "exit0 receipts recorded before next invocation; tool execution collected each exit; packet freeze precedes R1"
+      }
+    },
+    "48_rows_match_raw": {
+      "status": "PASS",
+      "oracle": "all 4 cells ×6 dimensions ×2 reviewers match locked JSON"
+    },
+    "negative_trial_decision": {
+      "status": "PASS",
+      "oracle": "Both critics fail necessary strict C preference 11>10; all E/I flat4; no NE; protocol prescribes NO_COMBINED_SIGNAL"
+    },
+    "source_register_hashes": {
+      "status": "PASS",
+      "oracle": {
+        "records": 7,
+        "scope": "source content provenance, not independent truth of provider claims"
+      }
+    },
+    "56_channel_source_replay": {
+      "status": "PASS",
+      "oracle": {
+        "identities": 56,
+        "new_displays": 55
+      }
+    },
+    "combined_channel_coverage": {
+      "status": "PASS",
+      "oracle": {
+        "small <100K": 30,
+        "large >=1M": 17,
+        "medium 100K–<1M": 19,
+        "UNKNOWN": 1
+      }
+    },
+    "market_selection_and_ratios": {
+      "status": "PASS",
+      "oracle": {
+        "all_eligible_pairs": 11,
+        "topic_title_coherent": 2,
+        "scope": "metadata arithmetic; no causal outcome"
+      }
+    },
+    "trend_replay": {
+      "status": "PASS",
+      "oracle": {
+        "full_rows": 262,
+        "terms": 5,
+        "complete_week_rows": 261,
+        "scope": "relative index only"
+      }
+    },
+    "visual_asset_hashes": {
+      "status": "PASS",
+      "oracle": {
+        "maps": 5,
+        "scope": "Hash preservation of prior actual visual inspection; not claiming a new image review"
+      }
+    },
+    "schema_and_local_links": {
+      "status": "PASS",
+      "oracle": {
+        "json_files_excluding_verification": 32,
+        "csv_rows": {
+          "channel-coverage.csv": 67,
+          "audiovisual-case-status.csv": 30,
+          "acceptance-status.csv": 23,
+          "market-pair-results.csv": 11,
+          "trend-reanalysis.csv": 5,
+          "combined-trial/ratings.csv": 48
+        },
+        "missing": [],
+        "scope": "file targets only, not remote availability or all Markdown fragment anchors"
+      }
+    },
+    "illustrative_progress_arithmetic": {
+      "status": "PASS",
+      "oracle": {
+        "groups": 23,
+        "score": 21.0,
+        "fraction": 0.9130434782608695,
+        "not_official_master_weights": true
+      }
+    },
+    "authorized_scope_only": {
+      "status": "PASS",
+      "oracle": {
+        "tracked_changes": [
+          "research/youtube-content-optimization/README.md",
+          "research/youtube-content-optimization/acceptance-report.md",
+          "research/youtube-content-optimization/research-manifest.md",
+          "research/youtube-content-optimization/supplement-01/access-and-capabilities.json",
+          "research/youtube-content-optimization/supplement-01/audience-evidence.md",
+          "research/youtube-content-optimization/supplement-01/audiovisual-case-status.csv",
+          "research/youtube-content-optimization/supplement-01/audiovisual-limit.md",
+          "research/youtube-content-optimization/supplement-01/baseline-freeze.json",
+          "research/youtube-content-optimization/supplement-01/channel-coverage.csv",
+          "research/youtube-content-optimization/supplement-01/channel-observations-complete.json",
+          "research/youtube-content-optimization/supplement-01/channel-observations.json",
+          "research/youtube-content-optimization/supplement-01/channel-selection-extension.json",
+          "research/youtube-content-optimization/supplement-01/channel-selection.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/R1-invocation.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/R2-invocation.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/analysis.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/mapping.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/packets/R1.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/packets/R2.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/protocol-freeze.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/protocol.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/ratings.csv",
+          "research/youtube-content-optimization/supplement-01/combined-trial/report.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/review-output-schema.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/reviews/R1-lock.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/reviews/R1.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/reviews/R2-lock.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/reviews/R2.json",
+          "research/youtube-content-optimization/supplement-01/combined-trial/stimuli/V1649.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/stimuli/V5832.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/stimuli/V7061.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/stimuli/V9274.md",
+          "research/youtube-content-optimization/supplement-01/combined-trial/stimulus-packet-freeze.json",
+          "research/youtube-content-optimization/supplement-01/demand-trend-evidence.md",
+          "research/youtube-content-optimization/supplement-01/market-computation-receipt.json",
+          "research/youtube-content-optimization/supplement-01/market-pair-results.csv",
+          "research/youtube-content-optimization/supplement-01/market-pair-selection-before-views.json",
+          "research/youtube-content-optimization/supplement-01/market-supplement.md",
+          "research/youtube-content-optimization/supplement-01/market-topic-classification-before-views.json",
+          "research/youtube-content-optimization/supplement-01/method-audit-lock.json",
+          "research/youtube-content-optimization/supplement-01/method-audit/audit.md",
+          "research/youtube-content-optimization/supplement-01/method-audit/findings.json",
+          "research/youtube-content-optimization/supplement-01/method-audit/receipt.json",
+          "research/youtube-content-optimization/supplement-01/method-invocation.json",
+          "research/youtube-content-optimization/supplement-01/plan.md",
+          "research/youtube-content-optimization/supplement-01/sources/provenance-check.json",
+          "research/youtube-content-optimization/supplement-01/sources/retrieval-log.json",
+          "research/youtube-content-optimization/supplement-01/sources/source-register.json",
+          "research/youtube-content-optimization/supplement-01/trend-reanalysis-freeze.json",
+          "research/youtube-content-optimization/supplement-01/trend-reanalysis-receipt.json",
+          "research/youtube-content-optimization/supplement-01/trend-reanalysis-rule.md",
+          "research/youtube-content-optimization/supplement-01/trend-reanalysis.csv",
+          "research/youtube-content-optimization/supplement-01/usage-supplement.json",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/attention-risk.png",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/economic-insight.png",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/emotional-progression.png",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/information-density.png",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/narrative-tension.png",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/receipt.json",
+          "research/youtube-content-optimization/supplement-01/visual-inspection/review.md"
+        ],
+        "untracked_count": 4,
+        "no_runtime_or_global_config_in_git_changes": true
+      }
+    },
+    "diff_whitespace": {
+      "status": "PASS",
+      "oracle": "git diff --check against supplement baseline; includes all added tracked files, staged or unstaged"
+    }
+  },
+  "supplement_artifacts_sha256": {
+    "acceptance-status.csv": "5b8af49716723a43cc21b5838a3c56f133da78e8380ffb568ae093e2b0a93233",
+    "access-and-capabilities.json": "3ce7ea7f0a54febc0657324340844bd8a7bfb329d97b68edb1c80d7f5a80d54f",
+    "audience-evidence.md": "f128f28c3c1cf7b84e7ae0d3a5a9ef6a5da3bc5ee948de8afcbf2775f57aa31b",
+    "audiovisual-case-status.csv": "2b3462cd86a98157f4279f3c6cc4ff34a7508ec7a1c98f3a1043ec47fd64377f",
+    "audiovisual-limit.md": "c437d57a41abaa19df7d6585be36fa092e0bcc5584afd25eefaab24ed5bf5472",
+    "baseline-freeze.json": "35b7b85235d921bdbdee701b7bb195fe3572c4a4b66c7d3414dff20ea4abedfd",
+    "channel-coverage.csv": "a58d74b36852bf00fda5f1ee79411a10ebd2ae1ab198958eab6980b0124964b9",
+    "channel-observations-complete.json": "5554161330f7cb8ec8e66b532241c912f053b650379197077e207749fd7168f1",
+    "channel-observations.json": "05d96b47a7977bab56471063367c03b4084f4e386224afb44b5105964bc120c4",
+    "channel-selection-extension.json": "18355c1ece6f500964c6f4bc1533322d27fdf0bd12f87b0f45cd7bf986e8189b",
+    "channel-selection.json": "2be36aa5a6bdd4abe9b89c49370615b44c7a7f500932bff1a9696617d74f71a1",
+    "combined-trial/R1-invocation.json": "30ec815a4281519fa2679ccb2b52545d718e830d906f91c37647fb5f93cf44d6",
+    "combined-trial/R2-invocation.json": "2147e1ca31ef01938a36d4747a6c61d06592c5e2ffc754a018d87b0fbaaf2b40",
+    "combined-trial/analysis.json": "34c3778835d660ce36e3b997dfe8c79bd8f252595aaa1bca96a0b4a9f195929b",
+    "combined-trial/mapping.json": "e8fceccfb3d23cdc8d7cf4b5dbdafb9caef60d11154909dd3557a4d9d720fe31",
+    "combined-trial/packets/R1.md": "2b3ea4a7e1c4e4a591f565244a5eaeb17c4354b1027b4f323d4553731f15756e",
+    "combined-trial/packets/R2.md": "cff159f696b37ff9141d05d03a7f1cec0c798f871d2894fc6260fd193d91b2ec",
+    "combined-trial/protocol-freeze.json": "4c1ee9cee48818869366aaed8362bb4a994c4a8497794da290bae15b0ee19ee7",
+    "combined-trial/protocol.md": "571e105e7f72ee59cd2ddf571dcc77e1777cd7025060a3208a9246f623a119f8",
+    "combined-trial/ratings.csv": "ae4aa23f6d62348c98c67506be7eab42d98c9ae69b72bad24a9b3eac4665992c",
+    "combined-trial/report.md": "af2f4dadda3690356cd1b00de787e38058cc5722d81577ce3648c9c312f05c8f",
+    "combined-trial/review-output-schema.json": "3480f552f70a95aa022a807ccf7e0ec8127c6f787387e4ae64ecf988d3c1ae6c",
+    "combined-trial/reviews/R1-lock.json": "083cbe93889aacf1834e20198b63de4a0c3ae5fc2ceebe6d323e6c6f567ddd3b",
+    "combined-trial/reviews/R1.json": "1faf942d08cefc8a387b272b05f58b495d09b3dea3dd4681f25323f315d3dc9b",
+    "combined-trial/reviews/R2-lock.json": "659044029f4d56cd13451ebceb2fdafbbfe8fee6ad0eca4b7276fa343e8c76fe",
+    "combined-trial/reviews/R2.json": "4e3604aa63057251487ce72262c5b5a3b8d2c6223e595ec79a1c5dee71e88f27",
+    "combined-trial/stimuli/V1649.md": "2e22c783dd9a6f09acd1cc579270692c713f39313176c3a46251ad977f8c04ff",
+    "combined-trial/stimuli/V5832.md": "884e106edea90777e236a0359a14c48bdcf806a042c5c5e831d0e92fce55cfad",
+    "combined-trial/stimuli/V7061.md": "e80004cfebb7e0d991128ab2c28f246e173f200e88b086dfe1c2ec95e04d587b",
+    "combined-trial/stimuli/V9274.md": "6aa2c85939cda25cdc92b46e34d5e98283f11212e5779429679d7831d46fd44a",
+    "combined-trial/stimulus-packet-freeze.json": "7554b856656d30c468b3bf3e6733064db9515fc88d53418b42f902b5627dd19a",
+    "completion-report.md": "4ecd66669cef8d055bdcfee77f0ec242592cc568ee6cc8d7acc258322b6e379e",
+    "demand-trend-evidence.md": "1499645ba352ee2c86f6334969382e62ae74a328cf4f8dddee3392e6b6ff9f2c",
+    "market-computation-receipt.json": "209ae7959793f231e592c39ac647b22b35435f00415e854c2442318b30a20753",
+    "market-pair-results.csv": "59ec8a36ad216d8c4edf98acee2c70ae00bd9b7679c98a52c5d0a0bbbf6b2d07",
+    "market-pair-selection-before-views.json": "5cc69461607d587106e38404370391da9f8badec834863d03e8011c7b6f91042",
+    "market-supplement.md": "25c0b418813ecbcc361cf3a278376f8881433ba5e8b642c9e24dc02f93b0cd6d",
+    "market-topic-classification-before-views.json": "284362907a4188fc247cc4a3a44846fd57891790c13d7bd59cefb4381c998347",
+    "method-audit/audit.md": "77233d6a421a47c014c0daf475a847243ce7a524cf7655d873f1e18f29dc84e1",
+    "method-audit/findings.json": "8fb37b8da6403be90385dbe78f3fe6e407c23cf26b0e926fcf88e149e78c69cb",
+    "method-audit/receipt.json": "34b637bcb45db0d98f59c01afaf75ff8407e971f1f7aa5e4354eeb9f604b5764",
+    "method-audit-lock.json": "0c8dfe7a49fc63680c082ec548fa37e4122eba17834db63cc6a3f3adfe551db0",
+    "method-invocation.json": "e04b90d466fc2f19ff3a826b7ef019908ccac48f2a146051c8729f1d6524ad6c",
+    "navigation-appends.json": "8cc757cf7781eb9bd050cfc41716822c1d502babad4c8d0a301f54cb595a9e5e",
+    "plan.md": "1b6a137e3b2f2e95e77350b6a994158ffd620ea221504cc85e354e5003fe8324",
+    "sources/provenance-check.json": "534032ddab3ae5318339b5d3dcd9dca0d6aacf39bab34a153fd6249ec53149aa",
+    "sources/retrieval-log.json": "321a705b0c1f046483caa34fac899af879728f0d4a32e3a9f753451ff6986391",
+    "sources/source-register.json": "e79c0c7b65322a692af958b3791668c75a7b07d27adf40c8cf0deddee09f9fdb",
+    "trend-reanalysis-freeze.json": "cc090078cdefc9d28c85d615b2349bd4117b67e4831b492e7a8cbdb5deb5b7b1",
+    "trend-reanalysis-receipt.json": "66f6928a52cc7872704b7ee4326bc68d54a92bff9ff1e71180958ddd95f710af",
+    "trend-reanalysis-rule.md": "a369def8f8ff297d66007eaaeb6bb74a93f53a71a083fa76e30a99d68f326f1b",
+    "trend-reanalysis.csv": "ac06b3f47c11c76a14e1da044aaaa21fe8065488bc6edc32e7d7c5d93e779384",
+    "usage-supplement.json": "1b5efbcc3eb9332a697a4c882de20de736c2f3efc71f5af990d98462ac8f992b",
+    "visual-inspection/attention-risk.png": "0dc31fdbe47ff17ebd5719f4c5381159e73996cfdd5f1a3a830f0735648dd9e9",
+    "visual-inspection/economic-insight.png": "3fa94c0c292c28de418df1a8290882b98b301f1fa243286d4021ab85549e467d",
+    "visual-inspection/emotional-progression.png": "a5053ac147aae21769e5e16fa6854c3b842004f9df999105f64bb74663bf7c0e",
+    "visual-inspection/information-density.png": "a335e96af193ccdb2519cbb3c8ff63efcd28717346d71ae4a8b170ccdff7de55",
+    "visual-inspection/narrative-tension.png": "4a120958b1eca870b40a409064870d470a22041333e3da1d2fad43a4a6c36f1d",
+    "visual-inspection/receipt.json": "825c17cd87dcdbe247eb886a47d3412d7023c60203014c2e44a44deddb7b34e6",
+    "visual-inspection/review.md": "694f395a7012521309ccfb1d18f17aaade0146411c6979a17a837340360e4724"
+  },
+  "not_verified": [
+    "Human preference/comprehension/CTR/retention",
+    "Full audiovisual observation of30 cases",
+    "Same-intent matched causal performance",
+    "Predictive validity or same-person test-retest",
+    "Production admission/G5"
+  ],
+  "review_type": "Coordinator self-check of supplemental source/math/integration; method audit and two fresh critics are separately locked independent executions; not new full-study red-team"
+}

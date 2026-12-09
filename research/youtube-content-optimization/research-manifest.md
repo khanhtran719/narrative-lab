@@ -28,3 +28,8 @@ Council: coordinator sở hữu baseline/tích hợp/bản sắc và toàn văn 
 |Final acceptance|FINAL_AUDIT_COMPLETE / PENDING_OWNER|Three whole-script reviews and independent audit complete; six audit findings reconciled; no human/roadmap approval|
 
 YouTube Studio, impressions, CTR, AVD/APV, returning viewers, retention, traffic sources, demographics, search volume UNKNOWN. Tiếp tục phần công khai và thiết kế thu thập; không suy số liệu từ văn bản. V2 forensic được ghi riêng ở Phase04, không thay điểm lịch sử. Không tự cấp G5 hoặc production admission.
+
+
+## Bổ sung ngày 10/12/2026 sau ủy quyền làm phần còn lại
+
+Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/completion-report.md). Đã kiểm trực quan năm maps, mở rộng subscriber coverage lên 66/67, bổ sung nguồn khán giả/trend và hoàn tất thử nghiệm kết hợp với kết quả **NO_COMBINED_SIGNAL**. Bốn nhóm evidence còn PARTIAL được chỉ rõ; C1 vẫn EXPERIMENTAL. Nội dung phía trên là checkpoint lịch sử, không bị sửa hồi tố; [verification bổ sung](supplement-01/verification.json) là receipt của lượt mới. Human acceptance và quyền triển khai vẫn PENDING.

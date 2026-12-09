@@ -28,3 +28,8 @@ Bắt đầu từ [tóm tắt cho owner](executive-summary.md), [khuyến nghị
 Phần nghiên cứu khả thi và final audit đã hoàn tất. Đọc [tóm tắt](executive-summary.md), [audit độc lập](council/final-red-team/audit.md), [đối soát sáu finding](council/final-red-team-disposition.md) và [kiểm cuối](final-verification.json). CONDITIONAL GO là khuyến nghị để owner xem roadmap, không phải G5 hoặc quyền triển khai.
 
 `local-handoff-verification.json` và `rewrites/phase10-verification.json` là receipt lịch sử trước khi đủ ba review, nên vẫn ghi0. Trạng thái hiện hành lấy từ `rewrites/phase10-review-completion.json` (3 review/297 dòng) và `final-verification.json`; không đọc receipt cũ như trạng thái hiện tại.
+
+
+## Bổ sung ngày 10/12/2026 sau ủy quyền làm phần còn lại
+
+Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/completion-report.md). Đã kiểm trực quan năm maps, mở rộng subscriber coverage lên 66/67, bổ sung nguồn khán giả/trend và hoàn tất thử nghiệm kết hợp với kết quả **NO_COMBINED_SIGNAL**. Bốn nhóm evidence còn PARTIAL được chỉ rõ; C1 vẫn EXPERIMENTAL. Nội dung phía trên là checkpoint lịch sử, không bị sửa hồi tố; [verification bổ sung](supplement-01/verification.json) là receipt của lượt mới. Human acceptance và quyền triển khai vẫn PENDING.

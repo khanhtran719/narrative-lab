@@ -1,0 +1,9 @@
+{
+  "allowed_files": [
+    "README.md",
+    "research-manifest.md",
+    "acceptance-report.md"
+  ],
+  "rule": "new navigation appended; original bytes must remain exact prefix",
+  "append_sha256": "f9c2b5e3190daa9b76ad1a3634632d2fa9aaeee6110ab6b7f569c22f5d4012ca"
+}

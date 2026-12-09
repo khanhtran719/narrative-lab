@@ -1,0 +1,24 @@
+group_id,requirement_group,status_in_stated_scope,illustrative_weight,evidence,caveat
+01,Đúng corpus/baseline/version,COMPLETE,1,../baseline/01-baseline-assessment.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+02,Nguồn metadata/transcript truy nguyên,COMPLETE,1,sources/provenance-check.json,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+03,Ít nhất 30 kênh/120 video,COMPLETE,1,../datasets/benchmark-videos.csv,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+04,30 deep dives/12 timelines audiovisual,PARTIAL,0.5,audiovisual-limit.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+05,Quy mô và matched performance,PARTIAL,0.5,market-supplement.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+06,Hành vi/khán giả Việt,PARTIAL,0.5,audience-evidence.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+07,Trend/angles và demand đúng intent,PARTIAL,0.5,demand-trend-evidence.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+08,Forensic text từng script,COMPLETE,1,../script-audits/16-cross-script-weakness-analysis.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+09,Attention maps data/visual,COMPLETE,1,visual-inspection/review.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+10,Title/thumbnail concept alignment,COMPLETE,1,../datasets/content-promise-alignment.csv,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+11,Root causes bounded synthesis,COMPLETE,1,../final-research-report.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+12,Experiments có control và tổ hợp bổ sung,COMPLETE,1,combined-trial/report.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+13,Independent condition-hidden text review,COMPLETE,1,combined-trial/reviews/R2-lock.json,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+14,Rubric descriptive audit; candidate EXPERIMENTAL,COMPLETE,1,method-audit/audit.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+15,Ba bộ A/B/C toàn văn,COMPLETE,1,../rewrites/30-rewrite-comparison-report.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+16,Financial/chronology và independent full review,COMPLETE,1,../rewrites/31-independent-blind-review.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+17,Trade-off và bản sắc bounded text review,COMPLETE,1,../rewrites/30-rewrite-comparison-report.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+18,System/cost proposal chưa triển khai,COMPLETE,1,../system-improvement/35-implementation-roadmap.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+19,Human/real-world validation plan chưa thực thi,COMPLETE,1,../real-world-validation/36-real-world-validation-plan.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+20,Analytics unknown được bảo toàn,COMPLETE,1,completion-report.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+21,Bảo toàn artifact lịch sử,COMPLETE,1,verification.json,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+22,20 câu hỏi và final reports,COMPLETE,1,../final-research-report.md,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
+23,Giữ ranh giới không implementation/publish,COMPLETE,1,verification.json,Management convention only. COMPLETE in stated scope does not establish human/predictive outcomes; owner decision excluded.
