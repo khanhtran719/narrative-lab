@@ -1,0 +1,8 @@
+hypothesis_id,evidence_state,disposition,reason,required_next_input,next_owner
+H01,NOT_RUN,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Separate concept cohort,Project Owner supplies or authorizes input; analyst follows locked scope
+H02,NOT_RUN,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Separate concept cohort,Project Owner supplies or authorizes input; analyst follows locked scope
+H03,NOT_RUN,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Frozen audio/eligible listeners/raw responses per protocol,Project Owner supplies or authorizes input; analyst follows locked scope
+H04,NOT_RUN,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Frozen audio/eligible listeners/raw responses per protocol,Project Owner supplies or authorizes input; analyst follows locked scope
+H05,DEFERRED,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Separate003 protocol/cohort if commissioned,Project Owner supplies or authorizes input; analyst follows locked scope
+H06,NOT_RUN,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Frozen audio/eligible listeners/raw responses per protocol,Project Owner supplies or authorizes input; analyst follows locked scope
+H07,NOT_RUN,NEED_MORE_EVIDENCE,Readiness is not an observed audience result,Frozen audio/eligible listeners/raw responses per protocol,Project Owner supplies or authorizes input; analyst follows locked scope

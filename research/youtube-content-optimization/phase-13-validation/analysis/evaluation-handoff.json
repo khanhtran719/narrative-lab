@@ -1,0 +1,118 @@
+{
+  "contract_version": "1.0",
+  "export_status": "READINESS_ONLY_NO_PARTICIPANT_DATA",
+  "baseline": "bab083d09aef0764c7ce52268569fcd18086cdd6",
+  "records": [
+    {
+      "artifact_id": "B001",
+      "artifact_version": "master-bab083d",
+      "content_type": "fictional_Vietnamese_spoken_narrative_script",
+      "channel_reference": "Đời Thừa; master study YTCO-2026-12",
+      "audience_hypothesis": "A — tiền/hàng và quyền xử lý",
+      "script_ref": "../rewrites/script-01/B-targeted.md",
+      "script_sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+      "promise_cards": [
+        {
+          "card_id": "K41",
+          "version": "1.0",
+          "promise": "Một đôi giày đã trả lại, ai sẽ nhận nó tiếp?"
+        },
+        {
+          "card_id": "K73",
+          "version": "1.0",
+          "promise": "Giá bán cao hơn, vì sao shop vẫn có thể chọn bán lô?"
+        }
+      ],
+      "title_reference": "stimuli/concept-mapping.json",
+      "thumbnail_reference": null,
+      "experimental_condition": "CONCEPT-001 planned; not causal script comparison",
+      "textual_findings_ref": "../rewrites/selection-and-dispositions.md",
+      "textual_status": "CONDITIONAL_GO_FOR_VALIDATION",
+      "human_findings": null,
+      "human_status": "NOT_RUN",
+      "analytics_ref": null,
+      "analytics_status": "NOT_SUPPLIED",
+      "known_limitations": [
+        "AI judgment not human outcome",
+        "six selected-version Minor findings retained across three scripts",
+        "no measured platform uplift"
+      ],
+      "counterevidence": "C001 narrative score higher, different packaging trade-off"
+    },
+    {
+      "artifact_id": "B002",
+      "artifact_version": "master-bab083d",
+      "content_type": "fictional_Vietnamese_spoken_narrative_script",
+      "channel_reference": "Đời Thừa; master study YTCO-2026-12",
+      "audience_hypothesis": "B — lịch thu/trả và rủi ro tự làm",
+      "script_ref": "../rewrites/script-02/B-targeted.md",
+      "script_sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+      "promise_cards": [
+        {
+          "card_id": "K26",
+          "version": "1.0",
+          "promise": "Công trình dự kiến có lời, tiền đâu trả thợ chiều mai?"
+        },
+        {
+          "card_id": "K58",
+          "version": "1.0",
+          "promise": "Xin lùi tiền thợ hay đổi lịch tủ của chủ nhà?"
+        }
+      ],
+      "title_reference": "stimuli/concept-mapping.json",
+      "thumbnail_reference": null,
+      "experimental_condition": "R27 in planned EXP-HUMAN-001; A002=N64 control",
+      "textual_findings_ref": "../rewrites/selection-and-dispositions.md",
+      "textual_status": "CONDITIONAL_GO_FOR_VALIDATION",
+      "human_findings": null,
+      "human_status": "NOT_RUN",
+      "analytics_ref": null,
+      "analytics_status": "NOT_SUPPLIED",
+      "known_limitations": [
+        "AI judgment not human outcome",
+        "six selected-version Minor findings retained across three scripts",
+        "no measured platform uplift"
+      ],
+      "counterevidence": "A/B identical full-script scores; A more concise; EXP008 excerpt only"
+    },
+    {
+      "artifact_id": "C003",
+      "artifact_version": "master-bab083d",
+      "content_type": "fictional_Vietnamese_spoken_narrative_script",
+      "channel_reference": "Đời Thừa; master study YTCO-2026-12",
+      "audience_hypothesis": "C — nghề/nơi sống và chi phí thời gian",
+      "script_ref": "../rewrites/script-03/C-structural.md",
+      "script_sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+      "promise_cards": [
+        {
+          "card_id": "K19",
+          "version": "1.0",
+          "promise": "Hai người bạn thay đổi cách nhờ nhau khi công việc và cuộc sống đổi khác."
+        },
+        {
+          "card_id": "K82",
+          "version": "1.0",
+          "promise": "Ở lại hay về quê: ai giữ được thời gian của mình?"
+        }
+      ],
+      "title_reference": "../packaging-analysis/phase10-packaging-disposition.md",
+      "thumbnail_reference": null,
+      "experimental_condition": "CONCEPT-001 planned; not causal script comparison",
+      "textual_findings_ref": "../rewrites/selection-and-dispositions.md",
+      "textual_status": "CONDITIONAL_GO_FOR_VALIDATION",
+      "human_findings": null,
+      "human_status": "NOT_RUN",
+      "analytics_ref": null,
+      "analytics_status": "NOT_SUPPLIED",
+      "known_limitations": [
+        "AI judgment not human outcome",
+        "six selected-version Minor findings retained across three scripts",
+        "no measured platform uplift"
+      ],
+      "counterevidence": "C Q3 versus A/B Q4; title differs from frozen heading; chronology risk"
+    }
+  ],
+  "participant_level_data": "PROHIBITED in this handoff",
+  "external_repository": "owner-planned; no runtime dependency",
+  "path_base": "phase-13-validation/ even for this file under analysis/"
+}
