@@ -2,7 +2,7 @@
 
 Ngày quyết định: 10/12/2026, Asia/Ho_Chi_Minh. Baseline bàn giao Stage A: `bfcfb076ce073be9caf43928bac7281bc3511e3b`. Bản ghi này bổ sung quyết định mới sau [owner decision tại Stage A](owner-decision.md); không sửa bản đã khóa.
 
-**Cập nhật tiếp nối:** owner đã giao riêng một AI reviewer theo góc nhìn người nghe thị trường. [Báo cáo đã hoàn tất](market-listener-review/report.md); xem chỉ dẫn bổ sung ở cuối trang. Quyết định bỏ nhóm người nghe/audio và quyền lựa chọn cuối của owner giữ nguyên.
+**Cập nhật tiếp nối:** owner đã giao riêng một AI reviewer theo góc nhìn người nghe thị trường, rồi cho biên tập B002-v2. [Báo cáo AI](market-listener-review/report.md) · [Bản sửa B002-v2](editorial-revisions/B002-v2/script.md) · [Trước/sau](editorial-revisions/B002-v2/revision-note.md); xem chỉ dẫn bổ sung ở cuối trang. Quyết định bỏ nhóm người nghe/audio và quyền lựa chọn cuối của owner giữ nguyên.
 
 ## Quyết định của owner
 
@@ -59,4 +59,12 @@ Ngày 10/12/2026, sau commit `f76233c`, owner yêu cầu:
 
 Yêu cầu này thay phần “Không mở thêm vòng reviewer” ở trên bằng quyền thực hiện đúng một lượt AI review B001/B002/C003 dưới góc nhìn người nghe giả định, có tham chiếu thị trường. Không khôi phục tuyển người, audio, hai coder hoặc thử nghiệm A/B. Lượt review đã hoàn tất, exit 0; [kết quả và đối soát](market-listener-review/report.md), [raw](market-listener-review/raw-final.json), [receipt](market-listener-review/execution-receipt.json).
 
-Reviewer đề xuất thứ tự B002 → C003 → B001 cho công biên tập. Nhãn bằng chứng **AI_MARKET_LISTENER_REVIEW**, tách khỏi OWNER_EDITORIAL_JUDGMENT và audience evidence. Chưa có phản hồi lựa chọn phiên bản từ owner hoặc lệnh sửa script cụ thể; ba hàng PENDING_OWNER_REVIEW vẫn giữ nguyên. Đây không phải human validation, market winner hoặc production acceptance.
+Reviewer đề xuất thứ tự B002 → C003 → B001 cho công biên tập. Nhãn bằng chứng **AI_MARKET_LISTENER_REVIEW**, tách khỏi OWNER_EDITORIAL_JUDGMENT và audience evidence. Tại thời điểm kết thúc lượt review chưa có phản hồi lựa chọn phiên bản từ owner hoặc lệnh sửa script cụ thể; ba hàng PENDING_OWNER_REVIEW vẫn giữ nguyên. Đây không phải human validation, market winner hoặc production acceptance.
+
+## Chỉ dẫn tiếp nối — biên tập B002-v2
+
+Ngày 10/12/2026, owner nói “Oke, triển khai đi” trong ngữ cảnh đề nghị tạo B002-v2, chỉnh tập trung C2/C7 theo nhận xét reviewer, giữ bản cũ và kèm bảng trước/sau. Ủy quyền này thay trạng thái chưa giao sửa của các mục lịch sử phía trên; không phải owner đã chọn v2 hoặc nghiệm thu G5.
+
+[B002-v2](editorial-revisions/B002-v2/script.md) đã được viết tại đường dẫn mới; [so sánh và hậu kiểm](editorial-revisions/B002-v2/revision-note.md) ghi cụ thể phần rút, chức năng giữ lại, số học mô phỏng và giới hạn. Coordinator viết/tự kiểm, không có lượt review độc lập mới. Owner review 002 nay có thêm v2 để lựa chọn và vẫn PENDING_OWNER_REVIEW; chưa ghi nhận phản hồi nội dung thay owner.
+
+Chín script baseline, 38 artifact Stage A, raw review và kết quả cũ giữ nguyên. Không thay mapping hoặc payload lịch sử bằng v2. C003 rồi B001 là công việc biên tập được đề xuất sau B002; chưa sửa trong lượt này. Audio, nhóm người nghe và coder vẫn SKIPPED_BY_OWNER / NOT_RUN; không phát sinh yêu cầu mở lại chúng.
