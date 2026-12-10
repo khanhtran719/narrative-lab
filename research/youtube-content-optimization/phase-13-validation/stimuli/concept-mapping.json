@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "visibility": "COORDINATOR_ONLY; separate from participant packet",
+  "card_set_version": "1.0",
+  "cards": [
+    {
+      "card_id": "K41",
+      "version_ref": "M17",
+      "card_version": "1.0",
+      "script": {
+        "artifact_id": "B001",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-01/B-targeted.md",
+        "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+      },
+      "source_angle": "../trend-research/12-topic-angle-experiments.md | 001 · Human story",
+      "promise": "Một đôi giày đã trả lại, ai sẽ nhận nó tiếp?",
+      "format": "fictional Vietnamese spoken narrative",
+      "estimated_duration_minutes": "10–15",
+      "expected_value": "Theo một món đồ để nhận ra công việc và quyền lựa chọn phía sau thao tác trả hàng.",
+      "exposure_rule": "Never give story002 cards to EXP-HUMAN-001 before primary recall."
+    },
+    {
+      "card_id": "K73",
+      "version_ref": "M17",
+      "card_version": "1.0",
+      "script": {
+        "artifact_id": "B001",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-01/B-targeted.md",
+        "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+      },
+      "source_angle": "../trend-research/12-topic-angle-experiments.md | 001 · Economic dilemma",
+      "promise": "Giá bán cao hơn, vì sao shop vẫn có thể chọn bán lô?",
+      "format": "fictional Vietnamese spoken narrative",
+      "estimated_duration_minutes": "10–15",
+      "expected_value": "Theo một lựa chọn để hiểu vì sao giá bán cao chưa chắc là phương án đáng công hơn.",
+      "exposure_rule": "Never give story002 cards to EXP-HUMAN-001 before primary recall."
+    },
+    {
+      "card_id": "K26",
+      "version_ref": "M42",
+      "card_version": "1.0",
+      "script": {
+        "artifact_id": "B002",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-02/B-targeted.md",
+        "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+      },
+      "source_angle": "../trend-research/12-topic-angle-experiments.md | 002 · Economic dilemma",
+      "promise": "Công trình dự kiến có lời, tiền đâu trả thợ chiều mai?",
+      "format": "fictional Vietnamese spoken narrative",
+      "estimated_duration_minutes": "18–21",
+      "expected_value": "Theo hạn trả tiền để phân biệt kết quả cuối công trình với khoản đang có thể sử dụng.",
+      "exposure_rule": "Never give story002 cards to EXP-HUMAN-001 before primary recall."
+    },
+    {
+      "card_id": "K58",
+      "version_ref": "M42",
+      "card_version": "1.0",
+      "script": {
+        "artifact_id": "B002",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-02/B-targeted.md",
+        "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+      },
+      "source_angle": "../trend-research/12-topic-angle-experiments.md | 002 · Personal decision",
+      "promise": "Xin lùi tiền thợ hay đổi lịch tủ của chủ nhà?",
+      "format": "fictional Vietnamese spoken narrative",
+      "estimated_duration_minutes": "18–21",
+      "expected_value": "Theo cuộc thương lượng để thấy một lịch được giữ có thể làm thay đổi lịch của người khác.",
+      "exposure_rule": "Never give story002 cards to EXP-HUMAN-001 before primary recall."
+    },
+    {
+      "card_id": "K19",
+      "version_ref": "M83",
+      "card_version": "1.0",
+      "script": {
+        "artifact_id": "C003",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-03/C-structural.md",
+        "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+      },
+      "source_angle": "../trend-research/12-topic-angle-experiments.md | 003 · Human story",
+      "promise": "Hai người bạn thay đổi cách nhờ nhau khi công việc và cuộc sống đổi khác.",
+      "format": "fictional Vietnamese spoken narrative",
+      "estimated_duration_minutes": "23–26",
+      "expected_value": "Theo hai người bạn để nghĩ về sự công nhận, thời gian và cách nói rõ điều mình cần.",
+      "exposure_rule": "Never give story002 cards to EXP-HUMAN-001 before primary recall."
+    },
+    {
+      "card_id": "K82",
+      "version_ref": "M83",
+      "card_version": "1.0",
+      "script": {
+        "artifact_id": "C003",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-03/C-structural.md",
+        "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+      },
+      "source_angle": "../trend-research/12-topic-angle-experiments.md | 003 · Economic dilemma",
+      "promise": "Ở lại hay về quê: ai giữ được thời gian của mình?",
+      "format": "fictional Vietnamese spoken narrative",
+      "estimated_duration_minutes": "23–26",
+      "expected_value": "Theo hai con đường để nhìn những chi phí về thời gian mà tiền lương không nói hết.",
+      "exposure_rule": "Never give story002 cards to EXP-HUMAN-001 before primary recall."
+    }
+  ],
+  "selection_rationale": "2/5 angles per story; exactly6 cards, no new topic. Human/economic or personal decision; alternatives in report12 kept as untested options. No score-based winner.",
+  "title003": "Public proposal Chừa chỗ cho một cái tên; frozen C003 heading Tấm ảnh Vân gửi thay cho một lời nhờ. Cards hide both version labels; T003-1 remains HOLD."
+}

@@ -1,0 +1,1 @@
+participant_id,session_id,protocol_version,display_order,row_type,card_id,version_ref,prior_story_exposure,response_status,expectation_text,relevance_reason,expected_value_text,time_willingness,time_reason,format_preference,format_reason,choice,choice_reason,expectation_alignment,alignment_reason,raw_ref,raw_sha256,collected_at_utc
