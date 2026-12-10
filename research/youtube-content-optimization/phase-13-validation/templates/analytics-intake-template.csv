@@ -1,0 +1,1 @@
+video_id,report_id,source_file_ref,source_sha256,exported_at_utc,published_at,duration_seconds,window_start,window_end,window_timezone,window_type,upload_age_start_days,upload_age_end_days,traffic_scope,cohort_scope,metric_name,value,unit,denominator_note,availability,timestamp_seconds,packaging_version,script_version_ref,notes
