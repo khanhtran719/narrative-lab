@@ -1,6 +1,12 @@
 # Owner tự review — lộ trình hiện hành của Phase 13
 
-## Quyết định hiện hành — chọn cả ba bản v2
+## Quyết định hiện hành — nghiệm thu Phase 13, G5 chờ đọc
+
+Ngày 10/12/2026, owner [nghiệm thu Phase 13 với các giới hạn đã nêu](owner-acceptance.md) tại gói bàn giao `05ea703`: **ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM**. Phản hồi thực và phạm vi được lưu trong bản ghi tiếp nối; **G5 vẫn PENDING**, chờ owner đọc ba bản v2. Lựa chọn OWNER_SELECTED_V2 giữ nguyên, chưa có chấp nhận nội dung G5 thay owner.
+
+Các mục phía dưới lưu quyết định tại những mốc trước nghiệm thu này. Những câu chờ nghiệm thu Phase 13 mô tả trạng thái lịch sử; giới hạn bằng chứng và việc chờ owner đọc để quyết định G5 vẫn áp dụng. Dự thảo, script và các receipt cũ giữ nguyên.
+
+## Mốc trước nghiệm thu — chọn cả ba bản v2
 
 Ngày 10/12/2026, Asia/Ho_Chi_Minh. Khi được hỏi có chọn B002-v2, C003-v2 và B001-v2 làm ba bản biên tập hiện hành hay còn bản cần chỉnh, owner trả lời trực tiếp trong chat:
 

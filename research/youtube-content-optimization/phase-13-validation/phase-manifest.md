@@ -1,5 +1,11 @@
 # Phase 13 manifest — Stage A
 
+## Tiếp nối — owner nghiệm thu Phase 13, G5 chờ đọc
+
+Ngày 10/12/2026, owner [nghiệm thu Phase 13 với các giới hạn đã nêu](owner-acceptance.md) tại gói bàn giao `05ea703ab780698ee104fdf5196630e72d78934f`. Trạng thái hiện hành: **ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM / G5 PENDING**. Phạm vi được nhận là Stage A, một AI advisory review, ba revision và G4; G5 chờ owner đọc B002-v2, C003-v2 và B001-v2, không nhận thay qua quyết định này.
+
+Audience collection vẫn SKIPPED_BY_OWNER / evidence NOT_RUN, media trực tiếp NOT_RUN, analytics UNKNOWN. Chỉ thêm bản ghi quyết định và đồng bộ năm trang trạng thái/điều hướng; giữ nguyên dự thảo v1, báo cáo/receipt G4, ba bộ revision và hồ sơ đã khóa. Các mục phía dưới là snapshot theo từng mốc trước quyết định nghiệm thu; trạng thái chờ nghiệm thu Phase 13 trong đó đã được bản ghi hiện hành thay thế. Không mở phase mới hoặc thay đổi hệ thống.
+
 ## Tiếp nối — G4 ba v2 và dự thảo nghiệm thu
 
 Ngày 10/12/2026, trên baseline `eadf629`, owner giao hoàn tất đối soát G4 cho cả ba v2 và chuẩn bị bản nghiệm thu Phase 13. [G4 reconciliation](g4-reconciliation.md) ghi PASS_IN_SCOPE cho từng script đúng hash: coordinator đọc toàn bản và hậu kiểm theo S4, SELF_REVIEW. Tái sử dụng raw review của tiền nhiệm qua mapping/hash, recheck các đoạn sửa và phụ thuộc; không chạy reviewer mới, không chuyển điểm cũ thành điểm v2.

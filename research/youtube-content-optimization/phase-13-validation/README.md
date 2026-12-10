@@ -1,8 +1,10 @@
 # YTCO Phase 13 — Bounded Validation Readiness
 
+**PHASE 13 — ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM.** Ngày 10/12/2026, owner [nghiệm thu phạm vi đã điều chỉnh](owner-acceptance.md) tại gói bàn giao `05ea703`, với các giới hạn đã nêu. **G5 vẫn PENDING**, chờ owner đọc ba bản v2; quyết định nghiệm thu hồ sơ không chốt G5.
+
 **EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Ngày 10/12/2026, owner chọn cả ba bản B002-v2, C003-v2 và B001-v2 làm bản biên tập hiện hành. [Quyết định và hash từng phiên bản](owner-review.md) xác định đúng văn bản được chọn; chín baseline, Stage A và raw review giữ nguyên.
 
-**G4 PASS_IN_SCOPE cho cả ba — SELF_REVIEW.** [Đối soát G4](g4-reconciliation.md) nối review tiền nhiệm với đúng v2, giữ disposition Minor và giới hạn; [receipt](evidence/g4-reconciliation-verification.json) khóa evidence của lượt kiểm. [Bản nghiệm thu Phase 13 dự thảo v1](acceptance-draft.md) đã sẵn để owner xem; G5 và nghiệm thu vẫn PENDING, hai quyết định được tách riêng.
+**G4 PASS_IN_SCOPE cho cả ba — SELF_REVIEW.** [Đối soát G4](g4-reconciliation.md) nối review tiền nhiệm với đúng v2, giữ disposition Minor và giới hạn; [receipt](evidence/g4-reconciliation-verification.json) khóa evidence của lượt kiểm tại `05ea703`. [Bản nghiệm thu Phase 13 dự thảo v1](acceptance-draft.md) giữ nguyên để truy vết; [quyết định nghiệm thu thực](owner-acceptance.md) đã tiếp nối dự thảo, tách biệt với G5 còn PENDING.
 
 | Bản đọc mới | Phần sửa | Trước/sau và tự đối soát |
 |---|---|---|

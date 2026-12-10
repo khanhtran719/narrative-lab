@@ -1,6 +1,8 @@
 # Acceptance — Phase 13 Stage A
 
-## Trạng thái hiện hành sau đối soát G4 — 10/12/2026
+## Trạng thái hiện hành sau owner nghiệm thu — 10/12/2026
+
+**ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM.** Owner đã [nghiệm thu Phase 13 trong phạm vi đã điều chỉnh](owner-acceptance.md) tại gói bàn giao `05ea703`, giữ các giới hạn của dự thảo v1. G5 được owner để riêng, **PENDING** chờ đọc ba bản v2.
 
 **EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Owner đã trả lời “Chọn cả ba bản v2”; [bản ghi quyết định](owner-review.md) khóa lựa chọn B002-v2 tại `c498660`, C003-v2 và B001-v2 tại `4067e84` bằng hash từng script. [Bộ ba bản đọc và hồ sơ trước/sau](README.md) là điểm vào hiện hành. Các bản v2 được viết tại đường dẫn mới; chín baseline, 38 artifact Stage A và kết quả review lịch sử giữ nguyên.
 
@@ -9,12 +11,12 @@
 |Biên tập B002-v2, C003-v2, B001-v2|COMPLETE trong phạm vi chỉnh văn bản đã giao|[B002-v2](editorial-revisions/B002-v2/revision-note.md), [C003-v2](editorial-revisions/C003-v2/revision-note.md), [B001-v2](editorial-revisions/B001-v2/revision-note.md); tự hậu kiểm, không reviewer mới|
 |Final integrity của ba v2|G4 PASS_IN_SCOPE / SELF_REVIEW|[Đối soát mới đúng version/hash](g4-reconciliation.md), [receipt](evidence/g4-reconciliation-verification.json); review tiền nhiệm được tái sử dụng có giới hạn, không fresh final review|
 |Owner chọn phiên bản kịch bản|OWNER_SELECTED_V2|[Phản hồi trực tiếp và version/hash](owner-review.md): chọn B002-v2, C003-v2, B001-v2 làm bản biên tập hiện hành|
-|Nghiệm thu phạm vi Phase 13|DRAFT_AWAITING_OWNER_ACCEPTANCE|[Dự thảo v1](acceptance-draft.md) tách nhận Stage A/biên tập/G4 khỏi G5 và audience execution; chưa ghi nhận owner nghiệm thu|
+|Nghiệm thu phạm vi Phase 13|ACCEPTED_WITH_LIMITATIONS|[Quyết định thực của owner](owner-acceptance.md) nhận Stage A/AI advisory/ba revision/G4 tại `05ea703`, giữ giới hạn của [dự thảo v1](acceptance-draft.md); tách khỏi G5 và audience execution|
 |Concept/listening ngoài owner|SKIPPED_BY_OWNER / evidence NOT_RUN|Quyết định bỏ nhóm người nghe/audio/coder vẫn áp dụng; không có kết quả thực nghiệm để nâng trạng thái execution|
 |Media trực tiếp / Studio|DIRECT_MEDIA_NOT_RUN / ANALYTICS_UNKNOWN|Chưa có dữ liệu bổ sung; không chặn owner chọn bản văn bản|
-|Thay đổi hệ thống / G5|KEEP_CURRENT_SYSTEM / G5 PENDING|Chưa có nghiệm thu production hoặc bằng chứng hiệu quả khán giả|
+|Thay đổi hệ thống / G5|KEEP_CURRENT_SYSTEM / G5 PENDING|Owner xác nhận giữ hệ thống; G5 chờ owner đọc ba v2, chưa có nghiệm thu production hoặc bằng chứng hiệu quả khán giả|
 
-Các receipt của revision chỉ xác nhận kiểm cơ học và phạm vi tự đối soát đã ghi; trạng thái chờ owner trong receipt là lịch sử trước lựa chọn hiện hành. G4 được lập trong báo cáo/receipt mới, không sửa receipt cũ. Quyết định chọn bản được ghi riêng, không thay một lượt review độc lập hoặc human validation. Master research vẫn RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS tại `bab083d`. Stage A, biên tập/lựa chọn và G4 đã hoàn tất trong phạm vi được giao; audience validation chưa thực hiện, nghiệm thu Phase 13 và G5 vẫn PENDING. Có thể nghiệm thu phạm vi đã thu hẹp với giới hạn rõ, không ghi Stage B/C đã chạy.
+Các receipt của revision chỉ xác nhận kiểm cơ học và phạm vi tự đối soát đã ghi; trạng thái chờ owner trong receipt là lịch sử trước lựa chọn hiện hành. G4 được lập trong báo cáo/receipt riêng tại gói `05ea703`, không sửa receipt cũ. Quyết định chọn bản và nghiệm thu được ghi riêng, không thay một lượt review độc lập hoặc human validation. Master research vẫn RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS tại `bab083d`. Stage A, AI advisory, ba revision và G4 đã được owner nghiệm thu có giới hạn; audience validation chưa thực hiện, Stage B/C không được ghi đã chạy. Chỉ G5 còn PENDING chờ owner đọc và quyết định chấp nhận ba bản v2.
 
 ## Snapshot sau AI advisory review, trước các bản v2
 
