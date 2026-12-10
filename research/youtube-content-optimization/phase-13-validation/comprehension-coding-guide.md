@@ -1,0 +1,36 @@
+# Coding guide — EXP-HUMAN-001 v1.0
+
+Khóa trước collection. Chỉ dùng cho ba khoản tiền của câu chuyện002, không phải rubric chất lượng hoặc toolkit. [Oracle SIMULATION](../rewrites/script-02/Dossier.md), bảng Tự đối chiếu; [ledger](../../../projects/YT-EXP-002/financial-simulation.md); A002 C7 L103–105 / B002 C7 L103–107. Không yêu cầu người nghe nhắc ledger1222/1110/232 vốn không được đọc đầy đủ trong truyện.
+
+## Target và bốn category
+
+Đơn vị là **người × khoản × stage**. Primary dùng duy nhất R00. Cued C112/C120/C002 áp dụng cùng oracle nhưng báo riêng. Có thể nhận diện khoản không gọi đúng con số nếu mô tả duy nhất đủ rõ; mục tiêu là loại/kỳ, không thi đọc thuộc số. Nếu không xác định được khoản nào thì không đoán.
+
+| Target | CORRECT | PARTIALLY_CORRECT | MATERIAL_MISUNDERSTANDING |
+|---|---|---|---|
+|112triệu|Chênh thu–chi của dự án sau quyết toán/các khoản cuối, trước thuế và chưa tính riêng công quản lý của Tâm; không có sẵn để chi chiều thứSáu|Nhớ đúng chênh cuối công trình nhưng thiếu một/both giới hạn thuế/công; hoặc nêu đúng loại nhưng thiếu kỳ, không khẳng định sai vật chất|Gọi lãi ròng sau mọi chi phí, tiền có sẵn thứSáu, doanh thu toàn hợp đồng, hoặc gộp vốn vào lãi|
+|120triệu|Vốn riêng bỏ vào từ đầu, còn là vốn trong số dư cuối, không cộng làm chênh/lãi mới|Nói vốn ban đầu nhưng chưa phân biệt với phần chênh/số dư cuối; không khẳng định sai|Gọi lãi, doanh thu, tiền khách mới trả hoặc vốn chỉ xuất hiện vào cuối kỳ|
+|2triệu|Tiền còn khả dụng trong tài khoản chiều thứSáu sau trả thợ và Hương, trước khoản thu sau đó; không kết quả cuối công trình|Nhớ số dư thứSáu nhưng không nói sau hai khoản trả hoặc trước thu tiếp; hoặc đúng số dư tạm thời nhưng thiếu mốc|Gọi tổng lãi cuối công trình, tiền còn trước trả thợ/Hương, hoặc cộng với số dư cuối như cùng thời điểm|
+
+**NOT_RECALLED**: R00 đã được hỏi/ghi trọn, người nói “không nhớ” hoặc có câu trả lời nhưng không đề cập/nhận diện được target đó. Đây không chứng minh họ không hiểu nếu được gợi. SKIPPED/NOT_ASKED/TECHNICAL_MISSING/WITHDRAWN hoặc mất raw không nhận category; để blank và báo missing. Với target xuất hiện không rõ và cần suy đoán, đánh UNRESOLVED, giữ câu thật và categoryblank; không ép PARTIAL.
+
+Quy tắc ưu tiên: một khẳng định sai vật chất không được bù bằng câu đúng khác trong cùng R00; nếu người nghe tự sửa **trước lock**, dùng câu cuối đã giải thích rõ và lưu cả lỗi/tự sửa. Nếu chỉ mâu thuẫn chưa giải quyết, MATERIAL_MISUNDERSTANDING. Sai con số nhỏ nhưng nhận đúng loại/kỳ và không lẫn target → PARTIALLY_CORRECT; ghi numerical slip riêng trongreason. Không yêu cầu các từ giống nguyên văn. Lời khen/chê truyện không ảnh hưởngcoding.
+
+## Ví dụ huấn luyện coder — SIMULATION, không participant data
+
+- “Khoản dư khi quyết toán là trước thuế, chưa kể công quản lý; đến khi các khoản cuối xong mới có” →112 CORRECT dù không nhắc số.
+- “112 là lời cuối công trình” →112 PARTIALLY_CORRECT (giới hạn chưa nêu).
+- “112 là tiền lời ròng anh có sẵn để trả thứSáu” →112 MATERIAL_MISUNDERSTANDING.
+- “120 là vốn anh đem vào từ đầu, nằm trong số cuối chứ không phải lời mới” →120 CORRECT.
+- “120 là vốn ban đầu” →120 PARTIALLY_CORRECT.
+- “2triệu còn sau trả thợ và cửa hàng chiều thứSáu, đợi tiền về sau” →2 CORRECT.
+- “Chỉ còn2triệu lãi khi xong nhà” →2 MATERIAL_MISUNDERSTANDING.
+- R00 kể lịch thợ nhưng không khoản tiền nào →cả3 NOT_RECALLED; R00 không hỏi vì lỗi máy →cả3 missing, không code.
+
+## Coding lock và bất đồng
+
+Coder1/2 độc lập đọc bản R00 đã khử nhận dạng, không audioID/mapping, không C-cues hoặc đánh giá cảm xúc trước khi code primary. Mỗi coder điền36ô nếu12R00 đủ, evidence nguyên văn và raw rowlocator; missing vẫn có trạng thái. Giữ hai bản trước khi so. Đây là đề xuất cho người thực hiện StageB/C, chưa có coder outcomes.
+
+Hai coder đối chiếu bất đồng bằng oracle/câu thật; ghi originalcategories và bản adjudicated riêng. Nếu không hòa giải được, giữ UNRESOLVED và báo độ nhạy cho hai cách hợp lý; không cho coordinator chọn cách giúp B. Báo số ô đồng ý/số ô hai coder cùng mã hóa, số bất đồng theo target, không gọi validity từ agreement. Không dùngAI tạo câu trả lời hay tự đóng vai hai humancoders. Nếu thiếu coder2, báo limitation và giữ verdict INCONCLUSIVE cho intervention.
+
+Primary bịgợi/lộ đápán trước lock: giữ raw với deviation, không dùng như R00 sạch. Saucues người sửa hiểu biết không được hồi tố. Raw/derived consistency phải đối chiếu bằng responseID và hash, không sửa raw cho khớp bảng.

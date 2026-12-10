@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "status": "PLANNED_NOT_ASSIGNED",
+  "visibility": "COORDINATOR_ONLY",
+  "algorithm": "one uniform shuffle of 6 N64 + 6 R27 with Python secrets.SystemRandom, no seed recorded",
+  "created_on": "2026-12-10",
+  "slots": [
+    {
+      "slot_id": "01",
+      "opaque_audio_id": "N64"
+    },
+    {
+      "slot_id": "02",
+      "opaque_audio_id": "N64"
+    },
+    {
+      "slot_id": "03",
+      "opaque_audio_id": "R27"
+    },
+    {
+      "slot_id": "04",
+      "opaque_audio_id": "N64"
+    },
+    {
+      "slot_id": "05",
+      "opaque_audio_id": "R27"
+    },
+    {
+      "slot_id": "06",
+      "opaque_audio_id": "N64"
+    },
+    {
+      "slot_id": "07",
+      "opaque_audio_id": "R27"
+    },
+    {
+      "slot_id": "08",
+      "opaque_audio_id": "R27"
+    },
+    {
+      "slot_id": "09",
+      "opaque_audio_id": "N64"
+    },
+    {
+      "slot_id": "10",
+      "opaque_audio_id": "R27"
+    },
+    {
+      "slot_id": "11",
+      "opaque_audio_id": "R27"
+    },
+    {
+      "slot_id": "12",
+      "opaque_audio_id": "N64"
+    }
+  ],
+  "participants_assigned": 0,
+  "reorder_after_outcome": "PROHIBITED"
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "EXP-HUMAN-001",
+  "manifest_version": "1.0",
+  "visibility": "COORDINATOR_ONLY; do not give mapping to participants/coders",
+  "delivery_status": "SPEC_READY_AUDIO_BLOCKED",
+  "scripts": [
+    {
+      "opaque_audio_id": "N64",
+      "script": {
+        "artifact_id": "A002",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-02/A-original.md",
+        "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea"
+      },
+      "script_status": "FROZEN",
+      "audio_status": "BLOCKED_NOT_SUPPLIED",
+      "audio_path": null,
+      "audio_sha256": null,
+      "duration_seconds": null,
+      "voice_id": null,
+      "engine_version": null,
+      "configuration": null,
+      "target_rate_units_per_minute": 175,
+      "actual_rate": null,
+      "gain_or_loudness": null,
+      "pause_rule": null,
+      "music": "NONE_REQUIRED",
+      "packaging": "same neutral M42 screen; opaque file name",
+      "disclosure": "read frozen script disclosure verbatim",
+      "fidelity_checker": null,
+      "fidelity_check_status": "NOT_RUN",
+      "c7_time_map": null,
+      "deviations": []
+    },
+    {
+      "opaque_audio_id": "R27",
+      "script": {
+        "artifact_id": "B002",
+        "version": "master-bab083d",
+        "path": "../rewrites/script-02/B-targeted.md",
+        "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+      },
+      "script_status": "FROZEN",
+      "audio_status": "BLOCKED_NOT_SUPPLIED",
+      "audio_path": null,
+      "audio_sha256": null,
+      "duration_seconds": null,
+      "voice_id": null,
+      "engine_version": null,
+      "configuration": null,
+      "target_rate_units_per_minute": 175,
+      "actual_rate": null,
+      "gain_or_loudness": null,
+      "pause_rule": null,
+      "music": "NONE_REQUIRED",
+      "packaging": "same neutral M42 screen; opaque file name",
+      "disclosure": "read frozen script disclosure verbatim",
+      "fidelity_checker": null,
+      "fidelity_check_status": "NOT_RUN",
+      "c7_time_map": null,
+      "deviations": []
+    }
+  ],
+  "audio_collection_lock": "NOT_OPEN",
+  "actual_duration_unit": "seconds",
+  "duration_estimates": "A18.30–20.80min; B18.35–20.86min excluding spoken disclosure; text estimates only, Dossier002 duration table",
+  "audio_ready_rule": "Both hash/duration/config/fidelity complete; no unexplained unequal delivery; sign off before collection, not retroactively."
+}
