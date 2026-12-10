@@ -1,5 +1,7 @@
 # Acceptance — Phase 13 Stage A
 
+**Bổ sung sau owner-only amendment:** theo yêu cầu mới, [một AI market-listener review](market-listener-review/report.md) đã COMPLETE, có raw output và exit 0. Đây là tư vấn biên tập, không khôi phục audience collection. Thứ tự B002 → C003 → B001 là ưu tiên có điều kiện của reviewer; owner selection còn PENDING, chưa sửa script hoặc xác minh lợi ích với khán giả. [Verification riêng](market-listener-review/verification.json) giữ kiểm tra lượt này tách khỏi các receipt cũ.
+
 **Cập nhật phạm vi sau bàn giao `bfcfb07`: OWNER_ONLY_REVIEW.** Theo [quyết định mới của owner](owner-review.md), bỏ thử nghe theo nhóm và bước review ngoài. Audio, participant, consent collection và coder không còn là blocker của lộ trình owner trực tiếp review văn bản. EXP-HUMAN-001 có disposition SKIPPED_BY_OWNER, evidence execution vẫn NOT_RUN. Owner review các kịch bản PENDING_OWNER_REVIEW; chưa có kết quả khán giả hoặc nghiệm thu toàn Phase 13. Phần dưới giữ báo cáo readiness tại thời điểm bàn giao; các “Next action” yêu cầu tuyển người/audio đã được lộ trình mới thay thế.
 
 **READY_FOR_OWNER_VALIDATION — hoàn tất Stage A trong phạm vi hồ sơ.** Independent review đã thực hiện, hai Major F01–F02 được coordinator xử lý và tự đối soát trước khóa thiết kế v1.1. Raw reviewer verdict PARTIAL_VALIDATION_READINESS giữ nguyên; chưa có independent re-review cho bản sửa. Master research đã chốt riêng tại bab083d. Stage B/C chưa chạy, production không thay đổi; owner acceptance Phase13 PENDING.

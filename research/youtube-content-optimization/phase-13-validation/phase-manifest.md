@@ -1,5 +1,11 @@
 # Phase 13 manifest — Stage A
 
+## Tiếp nối — một AI market-listener review
+
+Sau `f76233c`, owner giao đúng một reviewer đánh giá theo góc nhìn người nghe thị trường. [Báo cáo](market-listener-review/report.md) và [raw output](market-listener-review/raw-final.json) đã hoàn tất qua một fresh ephemeral CLI mang chỉ dẫn `product_manager`, task `ytco13_market_listener_review`; exit 0 được thu trước khi tích hợp. Requested Sol/medium, actual model/effort UNKNOWN. Không có reviewer thứ hai, subdelegation, audio, participant hoặc sửa kịch bản.
+
+[Input freeze](market-listener-review/input-freeze.json) khóa ba script và bốn tài liệu context; không cấp điểm chấm/review cũ. Một trang publisher công khai được kiểm giới hạn, không mở rộng corpus thị trường. [Receipt](market-listener-review/execution-receipt.json) giữ telemetry thực, không suy billing; [verification](market-listener-review/verification.json) ghi schema, locator bounds, read scope, hashes và bảo toàn lịch sử. Thứ tự ưu tiên B002 → C003 → B001 thuộc AI_MARKET_LISTENER_REVIEW, không thay owner judgment hoặc audience NOT_RUN.
+
 ## Quyết định tiếp nối — owner tự review
 
 Sau bàn giao Stage A tại `bfcfb076ce073be9caf43928bac7281bc3511e3b`, owner yêu cầu bỏ bước nhờ người nghe audio và review vì tự mình làm review. [Owner review](owner-review.md) lưu nguyên chỉ dẫn, thay đổi phạm vi và ba quyết định biên tập còn chờ. Chế độ hiện hành OWNER_ONLY_REVIEW; audio, tuyển người và coder không còn là gate. Audience collection SKIPPED_BY_OWNER / evidence NOT_RUN; không đổi thành kết quả thành công hoặc thất bại. Không thêm lượt reviewer, không sửa script, không tự ghi phản hồi owner.

@@ -1,5 +1,7 @@
 # Khuyến nghị cuối — Stage A
 
+**Bổ sung AI advisory review theo yêu cầu owner:** [reviewer duy nhất](market-listener-review/report.md) đề xuất ưu tiên B002, rồi C003, rồi B001 cho lượt biên tập tiếp. B002 có câu hỏi tiếp tục rõ; C003 có giá trị quan hệ nhưng cần định hướng thời gian; B001 cần giữ mạch đôi giày qua các đoạn giải thích. Đây là đánh giá văn bản có điều kiện, không ưu thế đo được trên thị trường. Chưa triển khai các đề nghị sửa; owner vẫn quyết định phạm vi revision. Không mở lại yêu cầu audio hoặc người nghe.
+
 **Lộ trình hiện hành sau quyết định owner: đọc và review văn bản trực tiếp.** Bỏ bước nhờ người nghe audio và review ngoài; dùng [trang owner review](owner-review.md) để chọn bản hoặc chỉ rõ đoạn muốn sửa. Không yêu cầu tạo audio, tuyển 12 người, cohort concept hoặc hai coder để tiếp tục. Kết quả sau này được ghi là owner editorial judgment, không audience validation. Khuyến nghị thử nghe 12/18 người ở phần dưới là lịch sử Stage A và không còn là bước tiếp theo bắt buộc. Review nội dung thực tế đang PENDING_OWNER_REVIEW; hệ thống giữ nguyên.
 
 Trạng thái bàn giao **READY_FOR_OWNER_VALIDATION**. Protocol/coding/analysis/dictionary listening v1.1 đã xử lý hai finding của review; kiểm sau sửa là self-verification, không independent re-review. Audio/participant/Studio còn thiếu và được giữ là điều kiện mở execution.

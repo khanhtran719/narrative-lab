@@ -2,6 +2,8 @@
 
 Ngày quyết định: 10/12/2026, Asia/Ho_Chi_Minh. Baseline bàn giao Stage A: `bfcfb076ce073be9caf43928bac7281bc3511e3b`. Bản ghi này bổ sung quyết định mới sau [owner decision tại Stage A](owner-decision.md); không sửa bản đã khóa.
 
+**Cập nhật tiếp nối:** owner đã giao riêng một AI reviewer theo góc nhìn người nghe thị trường. [Báo cáo đã hoàn tất](market-listener-review/report.md); xem chỉ dẫn bổ sung ở cuối trang. Quyết định bỏ nhóm người nghe/audio và quyền lựa chọn cuối của owner giữ nguyên.
+
 ## Quyết định của owner
 
 > Skip qua bước nhờ người nghe audio và review đi. Ở đây có mình tôi làm việc review đó thôi.
@@ -48,3 +50,13 @@ Owner chỉ cần gửi mã truyện, bản muốn giữ hoặc đoạn muốn s
 Coordinator sẽ append phản hồi thực cùng phiên bản được xem, tách nguyên ý owner khỏi diễn giải/đề xuất xử lý. Không điền phản hồi owner vào participant CSV, không tính tỷ lệ hiểu/nhớ hoặc uplift từ một owner. Nếu owner giao sửa, tạo revision mới có phạm vi theo feedback; giữ nguyên chín baseline, raw review và receipts. Lệnh đổi cách review này chưa chỉ định sửa nội dung kịch bản nào.
 
 Master research vẫn **RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS** tại `bab083d`. Readiness Stage A vẫn đã bàn giao; audience validation không được nâng thành COMPLETED. Hệ thống hiện hành giữ nguyên trong khi chờ quyết định biên tập cụ thể.
+
+## Chỉ dẫn tiếp nối — một AI reviewer tư vấn
+
+Ngày 10/12/2026, sau commit `f76233c`, owner yêu cầu:
+
+> Giao cho 1 reviewer đóng vai trò người nghe thị hiếu trên trị trường đánh giá đi.
+
+Yêu cầu này thay phần “Không mở thêm vòng reviewer” ở trên bằng quyền thực hiện đúng một lượt AI review B001/B002/C003 dưới góc nhìn người nghe giả định, có tham chiếu thị trường. Không khôi phục tuyển người, audio, hai coder hoặc thử nghiệm A/B. Lượt review đã hoàn tất, exit 0; [kết quả và đối soát](market-listener-review/report.md), [raw](market-listener-review/raw-final.json), [receipt](market-listener-review/execution-receipt.json).
+
+Reviewer đề xuất thứ tự B002 → C003 → B001 cho công biên tập. Nhãn bằng chứng **AI_MARKET_LISTENER_REVIEW**, tách khỏi OWNER_EDITORIAL_JUDGMENT và audience evidence. Chưa có phản hồi lựa chọn phiên bản từ owner hoặc lệnh sửa script cụ thể; ba hàng PENDING_OWNER_REVIEW vẫn giữ nguyên. Đây không phải human validation, market winner hoặc production acceptance.

@@ -2,6 +2,8 @@
 
 Ngày 10/12/2026. **Lộ trình hiện hành: [owner trực tiếp review kịch bản](owner-review.md).** Owner đã bỏ bước nhờ người nghe audio và review ngoài; audio, tuyển người và hai coder không còn là điều kiện để đi tiếp. Review nội dung của owner đang PENDING_OWNER_REVIEW; thử nghiệm người nghe giữ NOT_RUN, disposition SKIPPED_BY_OWNER.
 
+**Bổ sung theo yêu cầu mới: [một AI reviewer theo góc nhìn người nghe thị trường](market-listener-review/report.md) đã hoàn tất.** Reviewer ưu tiên B002 → C003 → B001 cho công biên tập, có điều kiện theo nhóm người nghe giả định. Đây là tư vấn AI từ văn bản và bối cảnh thị trường, không audience validation hoặc lựa chọn thay owner. Chỉ riêng lượt review này được mở; không yêu cầu audio/participant và chưa sửa script.
+
 [Acceptance](acceptance-report.md) · [Review độc lập đã có](independent-review.md) · [Manifest](phase-manifest.md). [START-HERE cũ](owner-handoff/START-HERE.md) là hướng dẫn Stage A đã khóa, được quyết định owner-only thay thế ở phần yêu cầu thu dữ liệu.
 
 **READY_FOR_OWNER_VALIDATION — Stage A.** Giữ master đã chốt tại `bab083d`; intake `6322ea4`. Gói này chuẩn bị feedback cho những câu chuyện hiện có, không xây toolkit Evaluation. Chưa có participant/audio/Studio outcome; Stage B/C chưa mở, production giữ nguyên. Review độc lập phát hiện hai Major đã được coordinator xử lý trước freeze v1.1; raw verdict và giới hạn re-review giữ trong acceptance. Không dùng số file làm tỷ lệ nghiệm thu.
