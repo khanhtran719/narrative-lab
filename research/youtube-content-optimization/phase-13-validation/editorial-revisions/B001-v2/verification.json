@@ -1,0 +1,204 @@
+{
+  "artifact": "B001-v2",
+  "checked_at": "2026-12-10T22:20:15.534714+07:00",
+  "baseline_head": "c49866044f0478658b6d90f483cf1d29d444d8d6",
+  "actor": "current coordinator and author session",
+  "independence": "SELF_REVIEW",
+  "paths_relative_to": "this directory",
+  "checks": [
+    {
+      "check": "frozen_artifacts_unchanged",
+      "status": "PASS",
+      "evidence": {
+        "scripts": {
+          "count": 9,
+          "mismatches": []
+        },
+        "references": {
+          "count": 33,
+          "mismatches": []
+        },
+        "commission": {
+          "count": 1,
+          "mismatches": []
+        },
+        "stage_a": {
+          "count": 38,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "check": "prior_review_and_B002_v2_preserved",
+      "status": "PASS",
+      "evidence": {
+        "market_review": {
+          "files_checked": 10,
+          "mismatches": []
+        },
+        "B002-v2": {
+          "files_checked": 3,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "check": "targeted_edit_boundaries",
+      "status": "PASS",
+      "evidence": {
+        "changed_section": [
+          "## C5 · Giá cao hơn"
+        ],
+        "old_passage": "L61-L73",
+        "new_passage": "L61-L67",
+        "outside_passage_byte_identical": true,
+        "source_lines": 101,
+        "revision_lines": 95
+      }
+    },
+    {
+      "check": "fictional_arithmetic_and_money_scope",
+      "status": "PASS",
+      "evidence": {
+        "oracle": "../../../rewrites/script-01/A-original.md",
+        "calculations": [
+          {
+            "expression": "220 - 120",
+            "observed": "100",
+            "expected": "100",
+            "unit": "thousand VND/machine after projected incremental cost, conditional on sale"
+          },
+          {
+            "expression": "130 - 100",
+            "observed": "30",
+            "expected": "30",
+            "unit": "thousand VND/machine difference between alternatives"
+          }
+        ],
+        "limits": "Values manually mapped from fictional A001 L63-L69 and checked against final wording. No separate ledger exists. Return freight is already paid and shared, not recovered profit.",
+        "meaning": "Internal consistency, not observed real-world prices or income."
+      }
+    },
+    {
+      "check": "text_metrics_and_version_binding",
+      "status": "PASS",
+      "evidence": {
+        "source_body_units": 1976,
+        "revision_body_units": 1849,
+        "reduction_percent": 6.4271255060728745,
+        "method": "Whitespace-separated units; exclude headings, blank lines and disclosure",
+        "estimated_minutes_with_pauses": [
+          11.622285714285715,
+          13.207142857142857
+        ],
+        "assumption": "175 units/minute plus 10-25% pauses; not measured audio",
+        "source_sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+        "revision_sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53"
+      }
+    },
+    {
+      "check": "local_links",
+      "status": "PASS",
+      "evidence": {
+        "links_checked": 72,
+        "errors": []
+      }
+    },
+    {
+      "check": "authorized_file_scope_and_whitespace",
+      "status": "PASS",
+      "evidence": {
+        "unexpected_paths": [],
+        "tracked_changed": [
+          "research/youtube-content-optimization/phase-13-validation/README.md",
+          "research/youtube-content-optimization/phase-13-validation/owner-review.md"
+        ],
+        "new_files": [
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2/revision-note.md",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2/script.md",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/B001-v2/verification.json",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/revision-note.md",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/script.md",
+          "research/youtube-content-optimization/phase-13-validation/editorial-revisions/C003-v2/verification.json"
+        ],
+        "git_diff_check_exit": 0,
+        "git_diff_check_output": "",
+        "trailing_whitespace": []
+      }
+    }
+  ],
+  "summary": {
+    "PASS": 7,
+    "FAIL": 0
+  },
+  "snapshots": [
+    {
+      "path": "../../../rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+    },
+    {
+      "path": "script.md",
+      "sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53"
+    },
+    {
+      "path": "revision-note.md",
+      "sha256": "846a458dd164acae04293c42ee9e1a2a7eac7da44d94084e32564c70d6b3d47f"
+    },
+    {
+      "path": "../../../../../projects/YT-EXP-001/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132"
+    },
+    {
+      "path": "../../../rewrites/script-01/Dossier.md",
+      "sha256": "a06e7e12b024893281271c5c5d1f6c08c43a18896ccc26a2b00f67474efe60f7"
+    },
+    {
+      "path": "../../../rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "path": "../../market-listener-review/report.md",
+      "sha256": "724bb91e6a5b27045a05df1b53d022c7cf98b5bf9aeba46fba4f3c32ec387a04"
+    },
+    {
+      "path": "../../market-listener-review/raw-final.json",
+      "sha256": "0af70025c9d8ba756100316b7a2694addd54f2f1653e97f3d8056e946492cd03"
+    },
+    {
+      "path": "../../validation-baseline.json",
+      "sha256": "152a91390619ba128fdb08255dd39380a1ada2fdaa534754b8cf55c6dce4906a"
+    },
+    {
+      "path": "../../evidence/readiness-freeze.json",
+      "sha256": "570266ffb5bfc91bf7bd522a20f9adc854dc3eefa47ac78f62469046c830bb2e"
+    },
+    {
+      "path": "../../README.md",
+      "sha256": "cd332f57eef1891097a4ca372073492c8ae3bb1ba669a3cdc712b845fa7afbe0"
+    },
+    {
+      "path": "../../owner-review.md",
+      "sha256": "1cbc3b70efcd99da8a49d84b900fc52a1e6bb3cacbf35b56b96eba4d65909e47"
+    }
+  ],
+  "semantic_review": {
+    "report": "revision-note.md",
+    "full_read_ranges": {
+      "source": "L1-L101",
+      "revision": "L1-L95; reread final L63 after clarification of offer and estimates"
+    },
+    "method": "Author reread of complete story plus disclosed targeted dependency checks; not an independent review."
+  },
+  "independent_review_of_v2": "NOT_RUN",
+  "owner_acceptance": "PENDING_OWNER_REVIEW",
+  "G5": "PENDING",
+  "audience_experiment": {
+    "disposition": "SKIPPED_BY_OWNER",
+    "evidence": "NOT_RUN"
+  },
+  "limits": [
+    "Mechanical checks do not establish literary improvement, comprehension, CTR or retention.",
+    "No new rubric scores, audio, recruitment, production changes or publication.",
+    "No software behavior changes; runtime test suites are not applicable."
+  ]
+}

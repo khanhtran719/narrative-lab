@@ -2,7 +2,7 @@
 
 Ngày quyết định: 10/12/2026, Asia/Ho_Chi_Minh. Baseline bàn giao Stage A: `bfcfb076ce073be9caf43928bac7281bc3511e3b`. Bản ghi này bổ sung quyết định mới sau [owner decision tại Stage A](owner-decision.md); không sửa bản đã khóa.
 
-**Cập nhật tiếp nối:** owner đã giao riêng một AI reviewer theo góc nhìn người nghe thị trường, rồi cho biên tập B002-v2. [Báo cáo AI](market-listener-review/report.md) · [Bản sửa B002-v2](editorial-revisions/B002-v2/script.md) · [Trước/sau](editorial-revisions/B002-v2/revision-note.md); xem chỉ dẫn bổ sung ở cuối trang. Quyết định bỏ nhóm người nghe/audio và quyền lựa chọn cuối của owner giữ nguyên.
+**Cập nhật tiếp nối:** owner đã giao riêng một AI reviewer theo góc nhìn người nghe thị trường, rồi cho biên tập lần lượt B002-v2, C003-v2 và B001-v2. [Báo cáo AI](market-listener-review/report.md) · [Bộ ba bản sửa và hồ sơ trước/sau](README.md); xem chỉ dẫn bổ sung ở cuối trang. Quyết định bỏ nhóm người nghe/audio và quyền lựa chọn cuối của owner giữ nguyên.
 
 ## Quyết định của owner
 
@@ -68,3 +68,11 @@ Ngày 10/12/2026, owner nói “Oke, triển khai đi” trong ngữ cảnh đ�
 [B002-v2](editorial-revisions/B002-v2/script.md) đã được viết tại đường dẫn mới; [so sánh và hậu kiểm](editorial-revisions/B002-v2/revision-note.md) ghi cụ thể phần rút, chức năng giữ lại, số học mô phỏng và giới hạn. Coordinator viết/tự kiểm, không có lượt review độc lập mới. Owner review 002 nay có thêm v2 để lựa chọn và vẫn PENDING_OWNER_REVIEW; chưa ghi nhận phản hồi nội dung thay owner.
 
 Chín script baseline, 38 artifact Stage A, raw review và kết quả cũ giữ nguyên. Không thay mapping hoặc payload lịch sử bằng v2. C003 rồi B001 là công việc biên tập được đề xuất sau B002; chưa sửa trong lượt này. Audio, nhóm người nghe và coder vẫn SKIPPED_BY_OWNER / NOT_RUN; không phát sinh yêu cầu mở lại chúng.
+
+## Chỉ dẫn tiếp nối — C003-v2 và B001-v2
+
+Ngày 10/12/2026, sau bàn giao B002-v2 ở `c498660`, owner nói “Oke, triển khai tiếp di” khi được đề xuất làm C003-v2 rồi B001-v2 và bàn giao cả ba bản. Đây là lệnh tiếp tục biên tập, chưa phải phản hồi về chất lượng hoặc lựa chọn bản cuối.
+
+Đã tạo [C003-v2](editorial-revisions/C003-v2/script.md) và [B001-v2](editorial-revisions/B001-v2/script.md) ở đường dẫn mới, theo thứ tự trên. [Hồ sơ C003-v2](editorial-revisions/C003-v2/revision-note.md) và [hồ sơ B001-v2](editorial-revisions/B001-v2/revision-note.md) ghi phạm vi sửa, trước/sau, đánh đổi, đối soát và giới hạn. Coordinator viết/tự kiểm, không mở thêm lượt reviewer. B002-v2 ở `c498660` giữ nguyên.
+
+Ba truyện đều có bản mới để owner chọn; ba hàng PENDING_OWNER_REVIEW phía trên vẫn đúng. Không tự điền lựa chọn, điểm hoặc G5; không diễn giải số chữ giảm thành hiệu quả thị trường. Master research giữ trạng thái đã chốt tại `bab083d`. Thử nghiệm người nghe vẫn SKIPPED_BY_OWNER / NOT_RUN; không có audio, publish, push hoặc thay đổi production.
