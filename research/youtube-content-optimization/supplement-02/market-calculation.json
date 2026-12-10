@@ -1,0 +1,45 @@
+{
+  "calculated_at_utc": "2026-12-10T01:36:46.641690+00:00",
+  "topic_lock_sha256": "6cca116bfe36e3f1a63a30196a5b589f90e8ee57b769f37c7f416234485d2505",
+  "metadata_locator": "ytInitialPlayerResponse.videoDetails.{videoId,channelId,title,author,viewCount,lengthSeconds}; microformat.playerMicroformatRenderer.publishDate",
+  "formula": "age_days = local snapshot calendar date minus local publish calendar date, both Asia/Saigon; VPD = public views / age_days; VPD ratio = higher VPD / lower VPD",
+  "selected_videos": 11,
+  "candidate_within_channel_pairs": 31,
+  "eligible_pairs": [
+    {
+      "channel": "Chuyện Lợi",
+      "video_a": "UVQLXcCdhdQ",
+      "video_b": "E98nMOJu9ww",
+      "age_a": 28,
+      "age_b": 33,
+      "age_difference_days": 5,
+      "age_ratio": 1.1785714285714286,
+      "duration_ratio": 1.169432918395574,
+      "eligible": true,
+      "exclusions": "",
+      "higher_vpd_video": "E98nMOJu9ww",
+      "vpd_ratio_high_low": 2.4305401991542106
+    },
+    {
+      "channel": "Company Man",
+      "video_a": "mrG4vD37Rqo",
+      "video_b": "w4q6i-8fvHI",
+      "age_a": 70,
+      "age_b": 84,
+      "age_difference_days": 14,
+      "age_ratio": 1.2,
+      "duration_ratio": 1.0133928571428572,
+      "eligible": true,
+      "exclusions": "",
+      "higher_vpd_video": "mrG4vD37Rqo",
+      "vpd_ratio_high_low": 1.4368681128779646
+    }
+  ],
+  "excluded_pairs": 29,
+  "nonexclusive_exclusion_counts": {
+    "age_under_7": 2,
+    "age_ratio_over_1.25": 29,
+    "age_difference_over_30": 23
+  },
+  "limit": "SOURCE public counters, VERIFIED arithmetic only. Coherent promised topics are not verified content/audience intent; pairs not independent, not causal."
+}

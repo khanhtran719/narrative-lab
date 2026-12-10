@@ -33,3 +33,8 @@ YouTube Studio, impressions, CTR, AVD/APV, returning viewers, retention, traffic
 ## Bổ sung ngày 10/12/2026 sau ủy quyền làm phần còn lại
 
 Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/completion-report.md). Đã kiểm trực quan năm maps, mở rộng subscriber coverage lên 66/67, bổ sung nguồn khán giả/trend và hoàn tất thử nghiệm kết hợp với kết quả **NO_COMBINED_SIGNAL**. Bốn nhóm evidence còn PARTIAL được chỉ rõ; C1 vẫn EXPERIMENTAL. Nội dung phía trên là checkpoint lịch sử, không bị sửa hồi tố; [verification bổ sung](supplement-01/verification.json) là receipt của lượt mới. Human acceptance và quyền triển khai vẫn PENDING.
+
+
+## Supplement 02 — hoàn tất thực thi có giới hạn, 10/12/2026
+
+Ủy quyền tiếp tục sau36afe79. [Plan](supplement-02/plan.md), [kết quả](supplement-02/completion-report.md), [verification](supplement-02/verification.json). Hoàn tất3 catalogs/11 watchpages/31 pair checks,3 nguồn theo vấn đề, một independent packet-only scope review và đối chiếu7 findings. Không rerate hoặc sửa artifact cũ; baseline400 file study được khóa, chỉ3 append navigation. Master bàn giao có điều kiện, không100% acceptance; B/B/C và C1EXPERIMENTAL giữ nguyên. Không production/push, owner decisionPENDING.

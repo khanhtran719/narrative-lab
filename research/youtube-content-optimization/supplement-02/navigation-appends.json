@@ -1,0 +1,20 @@
+{
+  "README.md": {
+    "original_bytes": 4687,
+    "original_sha256": "e633aa09a4209692f16cee528a2d7e8d8263f5f282ff9e73f3aa713959da2348",
+    "append_sha256": "4d7a24bf7d72a12ee21d56f698bfb389ba04407aed8a69e01fbabca9261d3d6b",
+    "result_sha256": "20c9bcf4927bc6870d0a449defb6e6d9d95a883fc180bf954768d5119edd06ea"
+  },
+  "research-manifest.md": {
+    "original_bytes": 4550,
+    "original_sha256": "9f926a7fb0a409665f9cb6d723f1174ac27d7129537438c014bd2bafb7cd9efa",
+    "append_sha256": "94125a6a641d1980ee74092a1fba32feb6937f944a179c0bba662dd40583d73d",
+    "result_sha256": "41e5a89f7f2a507376e20dc8cc33e2205550555ebbbf6aa33a2f1f836c795c90"
+  },
+  "acceptance-report.md": {
+    "original_bytes": 6606,
+    "original_sha256": "4801b20284309ec7971a9e5e4e01928da456f8bcfb2ebcdbc3fbb3a111373ca5",
+    "append_sha256": "1428e47130d02fedcd7218f7eeb56485c33116c86eac067b1b501e5324f7b137",
+    "result_sha256": "40d3f1cc01c0dd93ff868bd3183ae17405ce0921a3eeb2bb5c67c03f0e74cb31"
+  }
+}

@@ -44,3 +44,8 @@ Ba critic toàn văn đã hoàn tất và khóa. Final audit được thực hi�
 ## Bổ sung ngày 10/12/2026 sau ủy quyền làm phần còn lại
 
 Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/completion-report.md). Đã kiểm trực quan năm maps, mở rộng subscriber coverage lên 66/67, bổ sung nguồn khán giả/trend và hoàn tất thử nghiệm kết hợp với kết quả **NO_COMBINED_SIGNAL**. Bốn nhóm evidence còn PARTIAL được chỉ rõ; C1 vẫn EXPERIMENTAL. Nội dung phía trên là checkpoint lịch sử, không bị sửa hồi tố; [verification bổ sung](supplement-01/verification.json) là receipt của lượt mới. Human acceptance và quyền triển khai vẫn PENDING.
+
+
+## Đối chiếu Supplement 02 — 10/12/2026
+
+[Bàn giao](supplement-02/completion-report.md), [clause reconciliation](supplement-02/clause-reconciliation.md), [receipt](supplement-02/verification.json). Thêm2 cặp phù hợp bộ lọc (một cặp là snapshot mới của cặp cũ),3 nguồn vấn đề và7 findings của review phạm vi. Phần30 deep dives/12 timelines đạt trong phạm vi caption; audiovisual0/30NOT_RUN là giới hạn claim nghe/xem, không gate bắt buộc mới. Validation plan đạt phạm vi kế hoạch; participant/Studio outcomeNOT_RUN. Audience/demand/performance cònPARTIAL; không đổi lịch sử91,3% hoặc tự kết luận toàn bộPASS. Owner acceptance/roadmap approval vẫnPENDING. Nội dung trước mục này giữ nguyên để truy vết.

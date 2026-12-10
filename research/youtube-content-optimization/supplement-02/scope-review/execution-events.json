@@ -1,0 +1,31 @@
+[
+  {
+    "type": "thread.started",
+    "thread_id": "01a25d95-3e3e-7022-920a-3cf4ec9eedb5"
+  },
+  {
+    "type": "turn.started"
+  },
+  {
+    "type": "item.completed",
+    "item_type": "reasoning"
+  },
+  {
+    "type": "item.completed",
+    "item_type": "reasoning"
+  },
+  {
+    "type": "item.completed",
+    "item_type": "agent_message"
+  },
+  {
+    "type": "turn.completed",
+    "usage": {
+      "input_tokens": 39836,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8518,
+      "reasoning_output_tokens": 0
+    }
+  }
+]

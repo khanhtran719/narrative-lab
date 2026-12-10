@@ -1,0 +1,26 @@
+{
+  "scope": "One additional Codex invocation; does not include coordinator activity, previous supplements, billing or total program usage",
+  "invocation_count": 1,
+  "execution": "session89651 exit0 collected before any further Codex; no additional Codex started",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "usage": {
+    "input_tokens": 39836,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8518,
+    "reasoning_output_tokens": 0
+  },
+  "cost_usd": "UNKNOWN",
+  "review_scope": "Business analyst instructions, fresh packet-only review of requirements; no source or script ratings review",
+  "verification_actor": "Coordinator self-review; no second independent audit of supplement sources/calculations",
+  "local_recoverable_errors": [
+    "Temporary analysis helper had a literal-newline SyntaxError before execution; corrected, successful run produced market tables.",
+    "Initial lookup used datasets/content-provenance.json; file absent. Discovered and read actual sources/content-provenance.json.",
+    "Temporary verification helper had the same literal-newline SyntaxError before execution; corrected before running checks.",
+    "First verification completed13 PASS/2 FAIL: F06 ID only implicit in range heading, and forward link to not-yet-written receipt. Explicit disposition added; first receipt preserved; checks rerun after artifacts exist."
+  ],
+  "boundaries": "No parallel Codex, recruitment, messages to external parties, new scripts, production, global configuration, push or publication."
+}

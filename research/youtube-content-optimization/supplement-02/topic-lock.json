@@ -1,0 +1,13 @@
+{
+  "locked_at_utc": "2026-12-10T01:36:03.789681+00:00",
+  "files_sha256": {
+    "plan.md": "f7b28e37607b7822d6e8083bc8bcdb039b6a9a40819ddcd46104fa9b3f0ae92b",
+    "selection-before-views.json": "5351a7daa6b2967f11d59293d2bc295c64e3ab4dea501dbddd51b1913a2e26a9",
+    "catalog-titles-before-views.json": "2a3950dffc490f13753297b64db744250b0ea9cb3b6ca2f62b8eb19120c7ed15",
+    "watch-content-before-analysis.json": "9883a55cde194645637ac8b6e12630b670db656b54a76d3ac386c66e2178fcc0"
+  },
+  "watch_count": 11,
+  "selection_changed": false,
+  "views_analysis_started": false,
+  "raw_descriptions": "Not redistributed. Original public HTML/player JSON remain outside Git; bounded Vietnamese paraphrases replace previously uncommitted full descriptions."
+}

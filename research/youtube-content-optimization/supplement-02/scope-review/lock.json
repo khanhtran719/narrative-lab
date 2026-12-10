@@ -1,0 +1,34 @@
+{
+  "collected_at_utc": "2026-12-10T01:36:03.777659+00:00",
+  "exit_code": 0,
+  "schema_validation": "PASS recursive required keys and types",
+  "files_sha256": {
+    "schema.json": "29a2272eb49df257bcb72d36edbe6b78c61ffdf77a0621c4afe2ca451b6d5891",
+    "final.json": "168affba995be9755031bd32506033fd59cf8288f73a1b77c3107d9153772a4e",
+    "execution-events.json": "77784408ffa07da43c01e93dfd4d9d3c30af40a5ae3c22e9dab8bc99b673baa1"
+  },
+  "external_prompt_sha256": "31e4c09ae03766b4376a9495e5d94150209341b1b8f845c431d689cc3165e85b",
+  "packet_sha256": "32b46f1c7a43039a54f736792b6292b11384d1849fde9aa0c5141621f34af7a2",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "usage": {
+    "input_tokens": 39836,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8518,
+    "reasoning_output_tokens": 0
+  },
+  "tool_items": [
+    "reasoning",
+    "reasoning",
+    "agent_message"
+  ],
+  "scope": "Independent packet-only requirements review; no raw-source verification, script rerating or acceptance approval",
+  "external_execution_logs_sha256": {
+    "events.jsonl": "ed3bfc4d1ae814ee15cd35381c52ac4e557afa922fba140192c01b1686961228",
+    "stderr.log": "770beaf5884c2bdb83b9fd4c2e9cdaf6c1fedc986a4cbbc0590ff31e7dc8a8b4"
+  },
+  "log_storage": "Full event/stderr logs preserved outside Git in original invocation directory; metadata-only event digest delivered."
+}

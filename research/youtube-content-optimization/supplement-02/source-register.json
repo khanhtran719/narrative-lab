@@ -1,0 +1,81 @@
+{
+  "created_at_utc": "2026-12-10T01:40:33.086649+00:00",
+  "thematic_documents": 3,
+  "public_retrieval_objects": 4,
+  "sources": [
+    {
+      "source_id": "S2-D01",
+      "retrieval": {
+        "id": "s2-nrf-returns",
+        "url": "https://nrf.com/research/2024-consumer-returns-retail-industry",
+        "resolved_url": "https://nrf.com/research/2024-consumer-returns-retail-industry",
+        "status": 200,
+        "bytes": 226690,
+        "sha256": "5985967ca93b2b1b586837ab4dc01162dc4ce8d3509e102385840496f3405b49",
+        "at_utc": "2026-12-10T01:33:25.757692+00:00"
+      },
+      "text_sha256": "1813e1a0b293ac31189af7d0fe8a42bb6c19dbd92f1a27e08d6d500daaaef501",
+      "locator": "Title/date and introduction/key findings; extracted text lines107–116",
+      "reading_scope": "Landing content only; no full report/methodology",
+      "limit": "Industry/provider-sponsored research, geography and sample not independently established from landing; no Vietnam or story-demand extrapolation",
+      "evidence_type": "SOURCE; not external verification of source truth"
+    },
+    {
+      "source_id": "S2-D02",
+      "retrieval": {
+        "id": "s2-nso-construction",
+        "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/12/bao-cao-xu-huong-san-xuat-kinh-doanh-nganh-cong-nghiep-che-bien-che-tao-va-xay-dung-quy-iv-nam-2023-du-bao-quy-i-nam-2024/",
+        "resolved_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/12/bao-cao-xu-huong-san-xuat-kinh-doanh-nganh-cong-nghiep-che-bien-che-tao-va-xay-dung-quy-iv-nam-2023-du-bao-quy-i-nam-2024/",
+        "status": 200,
+        "bytes": 156274,
+        "sha256": "d46341509b20da3c2ba2035c8f78960b25cc221fabd41b09879b3c07e8750272",
+        "at_utc": "2026-12-10T01:33:26.929176+00:00"
+      },
+      "text_sha256": "51c55e4949d1a41b64ff317b573e96a600bb56cf6a91528e1e87b474364edd6d",
+      "locator": "Intro line56; PartII lines199–308 and footnotes12–26 lines330–359; recommendation26.4% at line299",
+      "reading_scope": "Complete construction text section and footnotes plus sample introduction",
+      "limit": "Q4/2023 business survey; item denominator/weighting not separately provided; recommendations not late-payment prevalence",
+      "evidence_type": "SOURCE; not external verification of source truth"
+    },
+    {
+      "source_id": "S2-D03",
+      "retrieval": {
+        "id": "s2-unfpa-migration",
+        "url": "https://vietnam.unfpa.org/en/publications/2015-national-internal-migration-survey-major-findings",
+        "resolved_url": "https://vietnam.unfpa.org/en/publications/2015-national-internal-migration-survey-major-findings",
+        "status": 200,
+        "bytes": 43247,
+        "sha256": "3c510f3fb0c1a35738698828b37add01059825b5086e4e9abb7f57276185ca1a",
+        "at_utc": "2026-12-10T01:33:27.485271+00:00"
+      },
+      "text_sha256": "610b479926a585db08099927333ad3f961d13d0fb1e3aefd2a5e190338df137f",
+      "locator": "Landing publication/date; PDF printed16–23 and64–67 (physical pages31–38 and79–82)",
+      "reading_scope": "Methods and relevant migration reasons pages, not full report",
+      "limit": "2015/2016 adults15–59; chapter4 unweighted; no story preference; denominator/table anomalies flagged",
+      "evidence_type": "SOURCE; not external verification of source truth",
+      "pdf_retrieval": {
+        "id": "s2-unfpa-migration-pdf",
+        "url": "https://vietnam.unfpa.org/sites/default/files/pub-pdf/PD_Migration%20Booklet_ENG_printed%20in%202016.pdf",
+        "resolved_url": "https://vietnam.unfpa.org/sites/default/files/pub-pdf/PD_Migration%20Booklet_ENG_printed%20in%202016.pdf",
+        "status": 200,
+        "bytes": 10854504,
+        "sha256": "9314b3639ceb407290988188b38b3fab5246532d31fbe3f7d2b8cd1f6def3413",
+        "at_utc": "2026-12-10T01:36:18.415293+00:00"
+      },
+      "pdf_text_sha256": "6e8ae8281f2e34a1c7c11f7bed8a0e662a1e821147e7aace8a3d616091124e1d",
+      "rendered_pages_inspected": [
+        35,
+        81
+      ],
+      "rendered_page_sha256": {
+        "s2-method-page35.png": "44c06123188b99f069dd60c9ac25d24188d0858582e2356f1a9d6380ffc058da",
+        "s2-table-page81.png": "169c63c06440e25a125602ce3d84de7b99d47ec820f6e6c2b8af423e5dfc502f"
+      },
+      "publication_date_on_landing": "2016-12-30",
+      "fieldwork": "2015-12-01 to 2016-01-20",
+      "unweighted_statement_locator": "printed23 / PDF38, continuation of section1.2.11"
+    }
+  ],
+  "raw_storage": "Original public HTML/text/PDF and page images outside Git; bounded analysis and hashes only delivered",
+  "web_connector": "Attempt to open NRF source via web__run in this continuation returned HTTP404 route_not_found. Direct public publisher fetch used; no Google browser-origin action or form/paywall bypass."
+}

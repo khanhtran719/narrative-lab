@@ -1,0 +1,163 @@
+{
+  "checked_at_utc": "2026-12-10T01:43:07.631689+00:00",
+  "baseline_commit": "36afe798dd9f8befd3ba1ee37d98f412458ce7b8",
+  "actor": "Coordinator self-review, no independent source/calculation audit",
+  "checks": [
+    {
+      "check": "original_baseline",
+      "status": "PASS",
+      "oracle": "All 1435 archived SHA256 values versus current files",
+      "detail": {
+        "protected_files_unchanged": 1435
+      }
+    },
+    {
+      "check": "400_study_files",
+      "status": "PASS",
+      "oracle": "Baseline36afe79 Git blobs and freeze SHA, three documented append hashes",
+      "detail": {
+        "exact_files": 397,
+        "prefix_exact_navigation_files": 3
+      }
+    },
+    {
+      "check": "scope",
+      "status": "PASS",
+      "oracle": "Full baseline diff including staged changes plus all untracked paths",
+      "detail": {
+        "allowed_paths_only": true,
+        "changed_or_untracked_file_count": 29
+      }
+    },
+    {
+      "check": "protocol_hash",
+      "status": "PASS",
+      "oracle": "Freeze and topic-lock SHA256, selection timestamp precedes first watch retrieval",
+      "detail": true
+    },
+    {
+      "check": "selection_and_topic_locks",
+      "status": "PASS",
+      "oracle": "SHA256 and timestamps of plan, catalog, selection and topic metadata",
+      "detail": {
+        "selection_before_first_watch": true,
+        "topic_lock_before_ratios": true
+      }
+    },
+    {
+      "check": "retrieval_log",
+      "status": "PASS",
+      "oracle": "All 17 expected unique source IDs and locally saved bytes, no shared-log loss detected",
+      "detail": {
+        "catalogs": 3,
+        "watchpages": 11,
+        "topic_landings": 3,
+        "missing_expected_records": 0
+      }
+    },
+    {
+      "check": "catalog_and_selection",
+      "status": "PASS",
+      "oracle": "Resolve all 79 title/ID locators in saved catalog JSON; selected rows count 3/8/0",
+      "detail": {
+        "s2-catalog-chuyenloi": 19,
+        "s2-catalog-companyman": 30,
+        "s2-catalog-odd1sout": 30
+      }
+    },
+    {
+      "check": "watch_metadata",
+      "status": "PASS",
+      "oracle": "Independent parse of original watch HTML, canonical identity, timestamp timezone, integers and description hashes",
+      "detail": {
+        "metadata_rows_reextracted_from_html": 11,
+        "full_descriptions_in_delivered_file": false
+      }
+    },
+    {
+      "check": "all_matching_arithmetic",
+      "status": "PASS",
+      "oracle": "Independent all-pair enumeration using exact rational thresholds 5/4 and6/5",
+      "detail": {
+        "all_pairs_replayed": 31,
+        "eligible": 2,
+        "excluded": 29,
+        "ratios": [
+          2.4305401991542106,
+          1.4368681128779646
+        ],
+        "oracle": "Exact Fraction thresholds and rational VPD from original HTML inputs"
+      }
+    },
+    {
+      "check": "topic_source_locators",
+      "status": "PASS",
+      "oracle": "Saved text/PDF hashes, source paragraph and page content plus arithmetic; not external truth validation",
+      "detail": {
+        "3_thematic_sources_hashed": true,
+        "nso_response_rate_rounds_to_94_6": true,
+        "unfpa_chapter4_unweighted_checked": true,
+        "source_table_anomalies": "Flagged, not repaired or treated as validated denominators"
+      }
+    },
+    {
+      "check": "scope_review",
+      "status": "PASS",
+      "oracle": "Locked raw final JSON schema and file hashes, exit0 receipt, all7 finding IDs reconciled",
+      "detail": {
+        "independent_findings": 7,
+        "schema": "PASS",
+        "invocations": 1,
+        "actual_serving_model": "UNKNOWN",
+        "scope": "packet-only"
+      }
+    },
+    {
+      "check": "prior_content_inventory",
+      "status": "PASS",
+      "oracle": "Existing index/provenance counts and per-case analysis/receipt paths, not reperforming historic verification",
+      "detail": {
+        "inherited_reading_receipts": 30,
+        "timeline_index": 12,
+        "new_AV_observations": 0,
+        "independent_rereading": "NOT_RUN"
+      }
+    },
+    {
+      "check": "relative_links",
+      "status": "PASS",
+      "oracle": "Resolve every local Markdown link in authored Supplement02 documents",
+      "detail": {
+        "new_authored_markdown_local_links": 42,
+        "packet_exclusion": "Preserved excerpt fixture, not navigation document"
+      }
+    },
+    {
+      "check": "artifact_hygiene",
+      "status": "PASS",
+      "oracle": "JSON parse, CSV newline and row checks, no raw publisher/media payloads",
+      "detail": {
+        "json": "parseable",
+        "csv": "LF",
+        "raw_media_or_transcript_files": "NONE",
+        "source_description_distribution": "Paraphrases and hashes only"
+      }
+    },
+    {
+      "check": "whitespace",
+      "status": "PASS",
+      "oracle": "git diff baseline --check (includes staged+unstaged)",
+      "detail": "Full tracked baseline diff passed; staged check repeated before commit."
+    }
+  ],
+  "pass_count": 15,
+  "fail_count": 0,
+  "empirical_gaps_not_converted_to_pass": [
+    "Audience/story preference and listening comprehension",
+    "CTR/impressions/retention and exposure-adjusted causal effects",
+    "Direct audiovisual observations",
+    "Intent-specific demand and current trend",
+    "Owner acceptance/roadmap approval"
+  ],
+  "scope": "Mechanical, source-locator, targeted reading and bounded scope checks only; not predictive validity or complete master acceptance"
+}

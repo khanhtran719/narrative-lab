@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-12-10T01:38:01.746136+00:00",
+  "channel_count": 67,
+  "unique_channel_ids": 67,
+  "video_count": 209,
+  "unique_video_ids": 209,
+  "channel_groups_provisional_nonexclusive": {
+    "A": 6,
+    "F": 38,
+    "B": 26,
+    "E": 21,
+    "D": 8,
+    "C": 7,
+    "UNCLASSIFIED": 1
+  },
+  "video_groups_provisional_nonexclusive": {
+    "A": 30,
+    "F": 72,
+    "B": 63,
+    "E": 60,
+    "D": 66,
+    "C": 21,
+    "UNCLASSIFIED": 1
+  },
+  "subscriber_scale_snapshot_counts": {
+    "small <100K": 30,
+    "large >=1M": 17,
+    "medium 100K–<1M": 19,
+    "UNKNOWN": 1
+  },
+  "content_exports": 30,
+  "caption_languages": {
+    "Language: vi": 16,
+    "Language: en": 10,
+    "Language: en-US": 4
+  },
+  "reading_status": {
+    "FULL_EXPORT_REPORTED": 30
+  },
+  "timeline_required": 12,
+  "timeline_ids": [
+    "CONTENT-01",
+    "CONTENT-02",
+    "CONTENT-04",
+    "CONTENT-10",
+    "CONTENT-11",
+    "CONTENT-14",
+    "CONTENT-16",
+    "CONTENT-18",
+    "CONTENT-21",
+    "CONTENT-24",
+    "CONTENT-25",
+    "CONTENT-28"
+  ],
+  "video_viewing": {
+    "NOT_RUN": 30
+  },
+  "scope": "Mechanical inventory plus reuse of locked prior reading receipts/errata. Not new independent full reading or verification of every content label."
+}

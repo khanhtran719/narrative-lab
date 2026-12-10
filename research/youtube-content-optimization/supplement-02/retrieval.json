@@ -1,0 +1,158 @@
+{
+  "records": [
+    {
+      "id": "s2-catalog-chuyenloi",
+      "url": "https://www.youtube.com/channel/UCFl2fxV6u95-sx84tbsaN0Q/videos",
+      "resolved_url": "https://www.youtube.com/channel/UCFl2fxV6u95-sx84tbsaN0Q/videos",
+      "status": 200,
+      "bytes": 1250507,
+      "sha256": "3bdec90d598beca4e79a4002c28781813c211cdcb5a261a68856e793f9d2e7cb",
+      "at_utc": "2026-12-10T01:32:24.620846+00:00"
+    },
+    {
+      "id": "s2-catalog-companyman",
+      "url": "https://www.youtube.com/channel/UCQMyhrt92_8XM0KgZH6VnRg/videos",
+      "resolved_url": "https://www.youtube.com/channel/UCQMyhrt92_8XM0KgZH6VnRg/videos",
+      "status": 200,
+      "bytes": 1399976,
+      "sha256": "ba948faadb3cbbce8119a98b945bb8b77ab1978ebe496ed17618b57e2b80e1bf",
+      "at_utc": "2026-12-10T01:32:25.337219+00:00"
+    },
+    {
+      "id": "s2-catalog-odd1sout",
+      "url": "https://www.youtube.com/channel/UCo8bcnLyZH8tBIH9V1mLgqQ/videos",
+      "resolved_url": "https://www.youtube.com/channel/UCo8bcnLyZH8tBIH9V1mLgqQ/videos",
+      "status": 200,
+      "bytes": 1405521,
+      "sha256": "5750470cda46c09a36d80ba0780a7f8a79a0f3e5a35ce7ceec586fa7df22ca22",
+      "at_utc": "2026-12-10T01:32:26.026175+00:00"
+    },
+    {
+      "id": "s2-nrf-returns",
+      "url": "https://nrf.com/research/2024-consumer-returns-retail-industry",
+      "resolved_url": "https://nrf.com/research/2024-consumer-returns-retail-industry",
+      "status": 200,
+      "bytes": 226690,
+      "sha256": "5985967ca93b2b1b586837ab4dc01162dc4ce8d3509e102385840496f3405b49",
+      "at_utc": "2026-12-10T01:33:25.757692+00:00"
+    },
+    {
+      "id": "s2-nso-construction",
+      "url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/12/bao-cao-xu-huong-san-xuat-kinh-doanh-nganh-cong-nghiep-che-bien-che-tao-va-xay-dung-quy-iv-nam-2023-du-bao-quy-i-nam-2024/",
+      "resolved_url": "https://www.nso.gov.vn/du-lieu-va-so-lieu-thong-ke/2023/12/bao-cao-xu-huong-san-xuat-kinh-doanh-nganh-cong-nghiep-che-bien-che-tao-va-xay-dung-quy-iv-nam-2023-du-bao-quy-i-nam-2024/",
+      "status": 200,
+      "bytes": 156274,
+      "sha256": "d46341509b20da3c2ba2035c8f78960b25cc221fabd41b09879b3c07e8750272",
+      "at_utc": "2026-12-10T01:33:26.929176+00:00"
+    },
+    {
+      "id": "s2-unfpa-migration",
+      "url": "https://vietnam.unfpa.org/en/publications/2015-national-internal-migration-survey-major-findings",
+      "resolved_url": "https://vietnam.unfpa.org/en/publications/2015-national-internal-migration-survey-major-findings",
+      "status": 200,
+      "bytes": 43247,
+      "sha256": "3c510f3fb0c1a35738698828b37add01059825b5086e4e9abb7f57276185ca1a",
+      "at_utc": "2026-12-10T01:33:27.485271+00:00"
+    },
+    {
+      "id": "s2-watch--KVH2WjNbXA",
+      "url": "https://www.youtube.com/watch?v=-KVH2WjNbXA",
+      "resolved_url": "https://www.youtube.com/watch?v=-KVH2WjNbXA",
+      "status": 200,
+      "bytes": 1466410,
+      "sha256": "a6a0617579167aa8842b84fc3ed31d0a95b7b88e779bdaa213e1b2babc2297c2",
+      "at_utc": "2026-12-10T01:33:47.719703+00:00"
+    },
+    {
+      "id": "s2-watch-UVQLXcCdhdQ",
+      "url": "https://www.youtube.com/watch?v=UVQLXcCdhdQ",
+      "resolved_url": "https://www.youtube.com/watch?v=UVQLXcCdhdQ",
+      "status": 200,
+      "bytes": 1496775,
+      "sha256": "9fde2feac0b79e923c8a69ee59dfb39207077fbffdda6792097036e3cdbe1658",
+      "at_utc": "2026-12-10T01:33:48.593086+00:00"
+    },
+    {
+      "id": "s2-watch-E98nMOJu9ww",
+      "url": "https://www.youtube.com/watch?v=E98nMOJu9ww",
+      "resolved_url": "https://www.youtube.com/watch?v=E98nMOJu9ww",
+      "status": 200,
+      "bytes": 1484310,
+      "sha256": "3bd86ddcd20c9bfd90b70bb70dcedd88f5111fe2ca19f9354b281a42875ca04c",
+      "at_utc": "2026-12-10T01:33:49.431981+00:00"
+    },
+    {
+      "id": "s2-watch-BnHcTLwUGT8",
+      "url": "https://www.youtube.com/watch?v=BnHcTLwUGT8",
+      "resolved_url": "https://www.youtube.com/watch?v=BnHcTLwUGT8",
+      "status": 200,
+      "bytes": 2158973,
+      "sha256": "87f254a3c0dbc01fd476f7e9d833c32478a252995a25bb679babfecef1f5dd7b",
+      "at_utc": "2026-12-10T01:33:50.394152+00:00"
+    },
+    {
+      "id": "s2-watch-aOqhEifbBBU",
+      "url": "https://www.youtube.com/watch?v=aOqhEifbBBU",
+      "resolved_url": "https://www.youtube.com/watch?v=aOqhEifbBBU",
+      "status": 200,
+      "bytes": 2171792,
+      "sha256": "eaeeea67775a6017e42101f62276ac58302b7a89229ba16a16256cad95256fcd",
+      "at_utc": "2026-12-10T01:33:51.400120+00:00"
+    },
+    {
+      "id": "s2-watch-P6bN1WjZVSQ",
+      "url": "https://www.youtube.com/watch?v=P6bN1WjZVSQ",
+      "resolved_url": "https://www.youtube.com/watch?v=P6bN1WjZVSQ",
+      "status": 200,
+      "bytes": 2189588,
+      "sha256": "c55811934659e8148e5bb576028bc771b2c1cec5d7f8d82c45a556bfb5c0bed3",
+      "at_utc": "2026-12-10T01:33:52.279354+00:00"
+    },
+    {
+      "id": "s2-watch-mrG4vD37Rqo",
+      "url": "https://www.youtube.com/watch?v=mrG4vD37Rqo",
+      "resolved_url": "https://www.youtube.com/watch?v=mrG4vD37Rqo",
+      "status": 200,
+      "bytes": 2179161,
+      "sha256": "62911c75ad8df775565669c4f0d14c9e6198465eb0776d6465634553573213b4",
+      "at_utc": "2026-12-10T01:33:53.214838+00:00"
+    },
+    {
+      "id": "s2-watch-w4q6i-8fvHI",
+      "url": "https://www.youtube.com/watch?v=w4q6i-8fvHI",
+      "resolved_url": "https://www.youtube.com/watch?v=w4q6i-8fvHI",
+      "status": 200,
+      "bytes": 2153021,
+      "sha256": "b362d412044362ce873205aea2dfb42a45b0ef3934a3079951df1ca4723c954d",
+      "at_utc": "2026-12-10T01:33:54.291080+00:00"
+    },
+    {
+      "id": "s2-watch-2A-4AY-cesQ",
+      "url": "https://www.youtube.com/watch?v=2A-4AY-cesQ",
+      "resolved_url": "https://www.youtube.com/watch?v=2A-4AY-cesQ",
+      "status": 200,
+      "bytes": 2232624,
+      "sha256": "580ac38ac5af8e4a554a1628b12fd5f8b9fd8b92a2a6b75afc70c38d91c20e02",
+      "at_utc": "2026-12-10T01:33:55.117849+00:00"
+    },
+    {
+      "id": "s2-watch-1xewaEz28xM",
+      "url": "https://www.youtube.com/watch?v=1xewaEz28xM",
+      "resolved_url": "https://www.youtube.com/watch?v=1xewaEz28xM",
+      "status": 200,
+      "bytes": 2155331,
+      "sha256": "945930fb6e0835356eeb6806bc2bf9f6a482c0e29b943077fe40b31d5a29bd71",
+      "at_utc": "2026-12-10T01:33:55.988844+00:00"
+    },
+    {
+      "id": "s2-watch-WKK5c5FDSoc",
+      "url": "https://www.youtube.com/watch?v=WKK5c5FDSoc",
+      "resolved_url": "https://www.youtube.com/watch?v=WKK5c5FDSoc",
+      "status": 200,
+      "bytes": 2115625,
+      "sha256": "883d45054da0c25087b2d5fb6a34e4b1df2a65279b4fed4345aa949aa92e353b",
+      "at_utc": "2026-12-10T01:33:56.901821+00:00"
+    }
+  ],
+  "audit": "17 expected records present: 3 catalogs + 3 topic landings + 11 watchpages; unique IDs, stored-byte hashes match. No missing record detected in shared log."
+}

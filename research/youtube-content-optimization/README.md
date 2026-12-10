@@ -33,3 +33,8 @@ Phần nghiên cứu khả thi và final audit đã hoàn tất. Đọc [tóm t�
 ## Bổ sung ngày 10/12/2026 sau ủy quyền làm phần còn lại
 
 Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/completion-report.md). Đã kiểm trực quan năm maps, mở rộng subscriber coverage lên 66/67, bổ sung nguồn khán giả/trend và hoàn tất thử nghiệm kết hợp với kết quả **NO_COMBINED_SIGNAL**. Bốn nhóm evidence còn PARTIAL được chỉ rõ; C1 vẫn EXPERIMENTAL. Nội dung phía trên là checkpoint lịch sử, không bị sửa hồi tố; [verification bổ sung](supplement-01/verification.json) là receipt của lượt mới. Human acceptance và quyền triển khai vẫn PENDING.
+
+
+## Supplement 02 — đối sánh và đối chiếu commission (10/12/2026)
+
+[Bàn giao Supplement 02](supplement-02/completion-report.md): chọn11 watchpages từ79 tiêu đề,2 cặp đủ bộ lọc; bổ sung3 nguồn theo vấn đề và review độc lập phạm vi. [Đối chiếu clause](supplement-02/clause-reconciliation.md) tách yêu cầu nghiên cứu khỏi outcome/owner acceptance. Không cập nhật phần trăm bằng đổi nhãn; evidence audience/demand/performance cònPARTIAL.

@@ -1,0 +1,146 @@
+{
+  "verdict": "Có thể kết thúc phần bổ sung có giới hạn khi đạt stop rule và bàn giao trung thực các gap. Packet chưa đủ căn cứ xác nhận toàn bộ nghiên cứu đạt acceptance. Bốn gap cần tách theo clause: có thiếu bằng chứng thực sự, có phần chưa thể kiểm, và có điều kiện do coordinator đặt cao hơn commission. Không cần chứng minh causal effect, retention hay hoàn tất thử nghiệm người thật mới được đóng mọi phần nghiên cứu.",
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "CAO",
+      "locator": "MASTER §2.1, §2.2, §2.4; HANDOVER bảng S02 và mục “Bốn gap” khoản 1; ACCEPTANCE CSV row 05; BOUNDED PLAN câu hỏi 1–3",
+      "finding": "Gap thị trường còn hợp lý ở độ tương đồng và giới hạn so sánh, nhưng “same-intent causal cohort” và “đủ video mỗi kênh” không phải ngưỡng acceptance được commission quy định. Commission yêu cầu nhóm outperform/underperform tương đồng trong khả năng dữ liệu cho phép và công khai nhiễu; không yêu cầu chứng minh quan hệ nhân quả. Coverage subscriber 66/67 cũng không tự chứng minh đã đủ mọi loại kênh hoặc nhóm A–F.",
+      "evidence_boundary": "Packet chỉ cung cấp mô tả 11 cặp, hai cặp gần chủ đề và độ phủ quy mô; chưa có dataset để kiểm selection, matching, phân nhóm hoặc kết quả.",
+      "action": "Thực hiện phép bổ sung danh mục theo giới hạn đã ủy quyền; báo số video/cặp đủ và thiếu theo từng tiêu chí. Dùng kết quả để cập nhật giới hạn của phân tích hiện có; không nới bộ lọc, đổi kênh hoặc tìm causal effect để đóng gap."
+    },
+    {
+      "id": "F02",
+      "severity": "CAO",
+      "locator": "MASTER §1.2, §1.3, PHASE 12 đoạn “Nếu có thể”, §15 bullet “Có kế hoạch kiểm chứng với người xem thực tế”; HANDOVER bảng S03 và mục “Bốn gap” khoản 2; ACCEPTANCE CSV rows 06, 19",
+      "finding": "Survey sử dụng nền tảng chưa xác nhận audience–story fit. Tuy nhiên, dữ liệu trực tiếp từ người xem ba truyện không phải điều kiện bắt buộc phổ quát để hoàn thành nghiên cứu: thử nghiệm người thật trước sản xuất được đặt dưới điều kiện “nếu có thể”. Phần bắt buộc là nghiên cứu hành vi, phân khúc đủ chiều và JTBD; packet chưa cho phép kiểm phần này.",
+      "evidence_boundary": "Không đọc sáu tài liệu survey, research hành vi, segmentation hoặc kế hoạch 36/37. Chỉ có lời bàn giao về phạm vi của chúng.",
+      "action": "Đối chiếu tài liệu hiện có với các câu hỏi §1.2 và tám chiều cùng JTBD ở §1.3. Giữ audience fit chưa được kiểm chứng; ghi thử nghiệm người thật là việc có điều kiện, không tự tuyển người hoặc biến nó thành gate mới."
+    },
+    {
+      "id": "F03",
+      "severity": "CAO",
+      "locator": "MASTER §3.1–§3.4; HANDOVER bảng S04 và mục “Bốn gap” khoản 3; ACCEPTANCE CSV row 07; BOUNDED PLAN câu hỏi 4",
+      "finding": "Khoảng thiếu demand đúng intent vẫn có ý nghĩa, nhưng query export, related queries và một cấu hình geo/surface cụ thể là một đường thu thập bằng chứng, không phải bộ điều kiện duy nhất của commission. Bằng chứng vấn đề kinh tế phổ biến cũng chưa chứng minh nhu cầu nghe truyện. Ngược lại, chưa xác nhận đang trend không làm chủ đề evergreen mặc nhiên không đạt.",
+      "evidence_boundary": "Không có chuỗi dữ liệu, query packet, opportunity map hoặc bảng so sánh các angle để kiểm. Replay 262 tuần được nêu trong bàn giao chưa xác nhận tính phù hợp của truy vấn.",
+      "action": "Dùng tối đa sáu tài liệu/kênh nguồn theo kế hoạch để bổ sung mức liên quan của ba vấn đề. Tách kết luận về vấn đề đời sống, nhu cầu nội dung và xu hướng ngắn hạn; giữ phần không suy ra được là PARTIAL hoặc chưa xác định."
+    },
+    {
+      "id": "F04",
+      "severity": "CAO",
+      "locator": "MASTER §2.1 bullet “30 video được phân tích chuyên sâu về nội dung”, bullet “12 video được phân tích timeline và cấu trúc kể chuyện”, §2.3 câu cuối; HANDOVER bảng S05; ACCEPTANCE CSV row 04",
+      "finding": "Row 04 đã gộp yêu cầu thành “30 deep dives/12 timelines audiovisual”, rộng hơn câu chữ commission. Không có clause bắt buộc nghe/xem trực tiếp đủ 30 video. Thiếu 30/30 quan sát audiovisual trực tiếp không tự chứng minh 30 phân tích nội dung và 12 timeline đều thiếu; transcript hợp pháp có thể hỗ trợ phần nội dung và cấu trúc. Các nhận định về âm thanh, hình ảnh hoặc nhịp dựng vẫn thiếu căn cứ nếu chưa quan sát phương tiện tương ứng.",
+      "evidence_boundary": "0/30 first-hand là trạng thái do coordinator báo. Chưa đọc các deep dive, timeline, transcript hoặc claim cụ thể nên chưa thể kết luận chất lượng hay độ đủ của chúng.",
+      "action": "Tách kiểm đếm nội dung/timeline khỏi kiểm chứng claim audiovisual ngay trong acceptance hiện có. Chỉ bổ sung quan sát trực tiếp cho claim cần nghe/xem; nếu chưa có khả năng thì giữ giới hạn đó, không mặc định phát sinh yêu cầu xem đủ 30 case."
+    },
+    {
+      "id": "F05",
+      "severity": "CAO",
+      "locator": "MASTER §15, §16 đoạn cuối; HANDOVER câu mở đầu và bảng S01–S07; BOUNDED PLAN mục “Câu hỏi và stop rule”, khoản 5",
+      "finding": "Hoàn tất công việc khả thi trong một phiên hoặc một kế hoạch có stop rule khác với hoàn tất acceptance của chương trình. Đồng thời, thiếu outcome sau sản xuất không tự khiến mọi deliverable nghiên cứu chưa hoàn thành. Chỉ những yêu cầu bắt buộc thực sự còn thiếu mới ngăn tuyên bố hoàn thành toàn bộ.",
+      "evidence_boundary": "Bổ sung 02 mới là kế hoạch được ủy quyền; packet chưa chứa kết quả thực thi. Các trạng thái COMPLETE của bổ sung trước là khai báo của coordinator.",
+      "action": "Đóng phần bổ sung khi thực thi hết phạm vi hoặc chạm stop rule, ghi kết quả và blocker. Giữ PARTIAL/BLOCKED cho clause bắt buộc chưa đạt; dùng “đã hoàn tất phần bổ sung trong giới hạn” thay cho “master hoàn thành” nếu chưa đủ bằng chứng."
+    },
+    {
+      "id": "F06",
+      "severity": "TRUNG_BÌNH",
+      "locator": "HANDOVER mục “Tiến độ theo cùng quy ước đã báo”; ACCEPTANCE CSV header, rows 01–23; MASTER §15",
+      "finding": "91,3% đúng về phép tính theo quy ước COMPLETE=1 và PARTIAL=0,5, nhưng không phải tỷ lệ acceptance chính thức. Commission không phê duyệt 23 nhóm, trọng số bằng nhau hoặc cách tính PARTIAL một nửa. Nhóm quản lý cũng có thể gộp nhiều clause nên tỷ lệ này không đo trực tiếp độ hoàn thành yêu cầu.",
+      "evidence_boundary": "Kiểm được phép tính và trạng thái ghi trong CSV của packet; không xác nhận được bằng chứng đằng sau 19 nhóm COMPLETE. Mức 84,8% trước đó chưa đủ dữ liệu để tái tính.",
+      "action": "Giữ nguyên lịch sử 84,8% và 91,3% cùng chú thích phương pháp. Báo hiện trạng bằng số nhóm và clause còn thiếu; không nâng tỷ lệ chỉ bằng đổi nhãn hoặc đổi mẫu số."
+    },
+    {
+      "id": "F07",
+      "severity": "CAO",
+      "locator": "MASTER PHASE 12, §17; HANDOVER mục “Điều kết quả mới làm thay đổi” và đoạn “Human/Studio validation”; ACCEPTANCE CSV rows 18, 19, 23; BOUNDED PLAN đoạn “Ủy quyền”",
+      "finding": "Kế hoạch validation có thể đáp ứng một yêu cầu nghiên cứu mà chưa có outcome người thật. CONDITIONAL GO trong bàn giao vẫn là khuyến nghị để Project Owner xem xét; không phải chấp thuận bản cuối hoặc quyền triển khai production. “G5” không được định nghĩa trong các trích đoạn commission nên không thể đối chiếu như một acceptance gate chính thức.",
+      "evidence_boundary": "Không có quyết định của Project Owner, kết quả participant study hoặc production validation trong packet.",
+      "action": "Bàn giao khuyến nghị kèm giả thuyết còn mở và phạm vi có thể nâng cấp. Giữ Owner decision PENDING; chỉ triển khai roadmap sau review/phê duyệt theo §17, không gắn approval đó vào tỷ lệ nghiên cứu."
+    }
+  ],
+  "gap_mapping": [
+    {
+      "gap": "Thị trường — quy mô và thành phần mẫu",
+      "mandatory_requirement": "Tối thiểu 30 kênh/120 video; gồm Việt Nam/quốc tế, lớn/vừa/nhỏ, kênh mới có video vượt trội và nội dung tương tự hiệu quả thấp; bao phủ nhóm A–F. Thiếu mẫu do truy cập/thời gian phải báo đúng.",
+      "locator": "MASTER §2.1–§2.2; HANDOVER bảng S02; ACCEPTANCE CSV rows 03, 05",
+      "current_evidence_scope": "CSV báo đạt số lượng; bàn giao báo coverage quy mô 66/67. Chưa có bảng chứng minh từng thành phần mẫu.",
+      "status": "CHƯA THỂ KIỂM đầy đủ; số lượng được coordinator báo COMPLETE",
+      "remaining_action": "Đối chiếu các nhãn mẫu hiện có với từng thành phần bắt buộc; ghi rõ phần thiếu. Không coi một subscriber display thiếu là blocker mặc định.",
+      "condition_or_dependency": "KinhTeQuanPho chỉ phải nghiên cứu nếu truy cập và xác minh đúng kênh được; Bổ sung 02 không tự chứng minh toàn bộ thành phần mẫu."
+    },
+    {
+      "gap": "Thị trường — chuẩn hóa và nhóm so sánh",
+      "mandatory_requirement": "Nghiên cứu các cách chuẩn hóa được liệt kê; xây nhóm outperform/underperform tương đồng trong khả năng dữ liệu cho phép; ghi nhiễu và giới hạn.",
+      "locator": "MASTER §2.4; HANDOVER bảng S02, mục “Bốn gap” khoản 1; BOUNDED PLAN câu hỏi 1–3",
+      "current_evidence_scope": "Bàn giao nêu 11 cặp replay, hai cặp gần chủ đề theo title; chưa xác nhận cùng intent từ nội dung.",
+      "status": "PARTIAL theo bàn giao; kế hoạch bổ sung CHƯA CÓ KẾT QUẢ",
+      "remaining_action": "Thu danh mục trang đầu ba kênh, phân loại trước khi tính ratios, chọn tối đa 12 video/kênh và giữ mọi cặp đạt bộ lọc đã khóa. Báo cả trường hợp không đủ cặp.",
+      "condition_or_dependency": "Tối đa 36 watchpages; dừng kênh nếu catalog đầu thiếu hai video phù hợp. Cùng intent theo title là provisional; không có yêu cầu chứng minh causal effect."
+    },
+    {
+      "gap": "Audience — hành vi xem storytelling",
+      "mandatory_requirement": "Nghiên cứu các định dạng và trả lời các câu hỏi về click, động cơ xem, duy trì chú ý, nhịp chậm và giá trị nhận được.",
+      "locator": "MASTER §1.2; HANDOVER bảng S03; ACCEPTANCE CSV row 06",
+      "current_evidence_scope": "Sáu tài liệu được mô tả chủ yếu hỗ trợ bối cảnh sử dụng nền tảng và khác biệt thế hệ; chưa có nội dung đối chiếu từng câu hỏi.",
+      "status": "PARTIAL về audience–story evidence; độ đủ của §1.2 CHƯA THỂ KIỂM",
+      "remaining_action": "Kiểm các câu trả lời và nguồn trong research hiện có; bổ sung đúng câu hỏi còn thiếu hoặc đánh dấu giới hạn. Không dùng ad reach hay tỷ lệ sử dụng nền tảng làm bằng chứng động cơ nghe ba truyện.",
+      "condition_or_dependency": "Không bắt buộc phát sinh participant study để thay thế mọi nghiên cứu hành vi."
+    },
+    {
+      "gap": "Audience — segmentation và JTBD",
+      "mandatory_requirement": "Phân khúc theo tám chiều đã nêu và xác định JTBD cho từng nhóm.",
+      "locator": "MASTER §1.3; HANDOVER bảng S03 và mục “Bốn gap” khoản 2; ACCEPTANCE CSV row 06",
+      "current_evidence_scope": "Packet không chứa segmentation hoặc JTBD; chưa biết phần nào có nguồn, phần nào là giả thuyết.",
+      "status": "CHƯA THỂ KIỂM",
+      "remaining_action": "Đối chiếu segmentation hiện có với tám chiều/JTBD; phân biệt nhóm khán giả giả thuyết với nhóm đã được xác thực.",
+      "condition_or_dependency": "Khảo sát nền tảng không tự xác nhận phân khúc của Đời Thừa; chưa xác thực không đồng nghĩa chưa xây dựng deliverable."
+    },
+    {
+      "gap": "Audience — kiểm chứng người thật",
+      "mandatory_requirement": "Có kế hoạch kiểm chứng thực tế và quy trình phân tích; thu phản hồi trước sản xuất nếu có thể.",
+      "locator": "MASTER PHASE 12, §15 bullet “Có kế hoạch kiểm chứng với người xem thực tế”; ACCEPTANCE CSV row 19; BOUNDED PLAN đoạn “Ủy quyền”",
+      "current_evidence_scope": "Coordinator báo đã có kế hoạch 36/37; chưa có phản hồi, preference hay outcome nghe của người thật.",
+      "status": "KẾ HOẠCH được báo COMPLETE, chưa kiểm tài liệu; thực thi CHƯA CHẠY",
+      "remaining_action": "Kiểm độ đủ của kế hoạch hiện có đối với metrics, mốc quan sát, giới hạn mẫu nhỏ và các phép thử đề xuất. Giữ outcome thực tế ở trạng thái chưa biết.",
+      "condition_or_dependency": "Participant recruitment bị loại khỏi Bổ sung 02; thử nghiệm người thật và analytics phụ thuộc khả năng thực thi, sản phẩm và dữ liệu."
+    },
+    {
+      "gap": "Demand — khái niệm trend và nhu cầu đời sống",
+      "mandatory_requirement": "Phân tích riêng tám chiều Trend Compatibility; nghiên cứu các giả thuyết chủ đề và tìm thêm từ dữ liệu; không hạ evergreen chỉ vì không viral.",
+      "locator": "MASTER §3.1–§3.2; HANDOVER bảng S04; BOUNDED PLAN câu hỏi 4",
+      "current_evidence_scope": "Bàn giao nêu replay 262 tuần nhưng thiếu xác nhận intent; Bổ sung 02 mới đề xuất nghiên cứu nguồn sát ba vấn đề.",
+      "status": "PARTIAL theo bàn giao; độ đủ của từng chiều CHƯA THỂ KIỂM",
+      "remaining_action": "Bổ sung nguồn công khai sát ba vấn đề trong giới hạn sáu tài liệu/kênh nguồn; ghi rõ nguồn hỗ trợ chiều nào và không hỗ trợ suy luận nào. Tái dùng nguồn phù hợp trước.",
+      "condition_or_dependency": "Không lách origin denial, form hoặc paywall. Không bắt buộc truy cập được một công cụ cụ thể; danh sách chủ đề §3.2 là giả thuyết, không phải danh sách trend đã xác nhận."
+    },
+    {
+      "gap": "Demand — ba kịch bản và topic angles",
+      "mandatory_requirement": "Trả lời tám câu hỏi cho từng kịch bản; có ít nhất năm angle/kịch bản thuộc các loại đã nêu, so sánh bằng bằng chứng thị trường và tiêu chí nhất quán.",
+      "locator": "MASTER §3.3–§3.4; ACCEPTANCE CSV row 07; HANDOVER mục “Bốn gap” khoản 3",
+      "current_evidence_scope": "Packet không chứa câu trả lời theo kịch bản hoặc bảng angle. Chưa xác nhận được mức liên kết giữa bằng chứng và từng kết luận.",
+      "status": "CHƯA THỂ KIỂM; demand đúng intent vẫn PARTIAL theo bàn giao",
+      "remaining_action": "Đối chiếu nguồn mới với câu hỏi và angle hiện có; chỉ cập nhật kết luận mà bằng chứng làm thay đổi. Giữ giả thuyết về nhu cầu nghe truyện khi chưa có căn cứ đủ sát.",
+      "condition_or_dependency": "Không mở lại full-script ratings hoặc viết lại toàn bộ kịch bản; nguồn về vấn đề kinh tế không tự chứng minh nhu cầu nội dung."
+    },
+    {
+      "gap": "Audiovisual — 30 deep dives và 12 timelines",
+      "mandatory_requirement": "Có 30 phân tích nội dung chuyên sâu và 12 phân tích timeline/cấu trúc; chỉ phân tích transcript có nguồn truy cập hợp lệ.",
+      "locator": "MASTER §2.1, §2.3 câu cuối; HANDOVER bảng S05; ACCEPTANCE CSV row 04",
+      "current_evidence_scope": "Coordinator báo giữ 12 timeline chữ và 0/30 nghe/xem trực tiếp; không có nội dung phân tích để đánh giá.",
+      "status": "ĐỘ ĐỦ CỦA CLAUSE CHƯA THỂ KIỂM; không suy tự động từ 0/30",
+      "remaining_action": "Kiểm số lượng, nội dung và căn cứ của deep dives/timelines hiện có. Tách rõ phần cấu trúc được transcript hỗ trợ và phần phụ thuộc nghe/xem.",
+      "condition_or_dependency": "Không có yêu cầu nguyên văn phải nghe/xem đủ 30 video. Chỉ lập phần bổ sung thực sự cần để đáp ứng claim hoặc clause còn thiếu."
+    },
+    {
+      "gap": "Audiovisual — căn cứ cho nhận định cảm quan",
+      "mandatory_requirement": "Không tự đánh dấu PASS khi thiếu bằng chứng; chỉ thu thập/phân tích trường có thể xác minh.",
+      "locator": "MASTER §2.3, §15 hai câu cuối; HANDOVER bảng S05 và mục “Bốn gap” khoản 4",
+      "current_evidence_scope": "Theo bàn giao, chưa có quan sát trực tiếp âm thanh/hình ảnh cho 30 case; capability hiện có không hỗ trợ audio observation.",
+      "status": "PARTIAL về thực chứng audiovisual; BLOCKED nếu claim cần phương tiện hiện chưa truy cập được",
+      "remaining_action": "Giữ nhận định chưa được quan sát dưới dạng giả thuyết hoặc giới hạn. Khi có reviewer/capability phù hợp, quan sát đúng phiên bản và khoảng cần thiết, ghi locator cho claim tương ứng.",
+      "condition_or_dependency": "Việc nghe/xem bổ sung là công việc phụ thuộc capability và phạm vi được giao; caption không chứng minh âm sắc, diễn xuất, âm nhạc hoặc dựng hình."
+    }
+  ],
+  "progress_reporting": "91,3% không chính thức. Cách báo phù hợp: “Theo quy ước quản lý đã dùng, coordinator ghi 19/23 nhóm COMPLETE trong phạm vi nêu và 4/23 PARTIAL; quy đổi minh họa cho kết quả 91,3%. Đây không phải tỷ lệ acceptance của commission và chưa được review này xác nhận từ raw evidence.” Có thể ghi thêm 19/23 = 82,6% nhóm được báo COMPLETE, cũng chỉ là thống kê nhóm. Giữ lịch sử 84,8% → 91,3% cùng phương pháp và thời điểm; không tính lại lịch sử để tạo cảm giác tiến bộ. Bổ sung 02 chưa có kết quả nên chưa tạo mức tiến độ mới. Cập nhật manifest/acceptance hiện có theo clause, không cần report mới hoặc rerating.",
+  "owner_gate": "Tách ba việc: hoàn tất thực thi phần nghiên cứu có giới hạn; đáp ứng acceptance nghiên cứu theo §15; và Project Owner review/phê duyệt roadmap theo §17. Có thể đóng phần bổ sung với các gap minh bạch, nhưng không tuyên bố toàn bộ nghiên cứu hoàn thành nếu clause bắt buộc còn thiếu. Kế hoạch validation có thể hoàn thành trước khi có outcome người thật; thiếu outcome này không tự trở thành điều kiện nghiên cứu mới. CONDITIONAL GO hiện là khuyến nghị được bàn giao, Owner decision vẫn PENDING. Approval roadmap cũng không tự xác nhận chất lượng sản phẩm hoặc kết quả sau phát hành.",
+  "limits": "Chỉ review packet; không dùng tools, không đọc file được dẫn, raw evidence, nguồn bên ngoài hoặc kết quả Bổ sung 02. Locator chỉ tới section/row có trong đầu vào. Không xác nhận nguồn, hashes, protocol execution, ratings hay 19 trạng thái COMPLETE. Không đánh giá lại điểm kịch bản, không cấp approval và không kết luận thay cho toàn bộ các phase chưa được trích."}
