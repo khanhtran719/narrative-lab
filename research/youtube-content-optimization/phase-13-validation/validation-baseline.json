@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "phase": "YTCO-13-A",
+  "frozen_on": "2026-12-10",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "research_baseline": "bab083d09aef0764c7ce52268569fcd18086cdd6",
+  "intake_head": "6322ea428bcb1b6d4ec1214171e5be053890409e",
+  "intake_tree": "2845d4e6c40d4a4e59a09e1edfd31d4554e253e8",
+  "intake_branch": "main",
+  "intake_worktree": "CLEAN before creating phase-13-validation",
+  "research_acceptance": "RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS",
+  "head_difference": "6322ea4 records owner acceptance only: 4 files, 45 insertions; no script change",
+  "paths_relative_to": "phase-13-validation/",
+  "scripts": [
+    {
+      "artifact_id": "A001",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "artifact_id": "B001",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+    },
+    {
+      "artifact_id": "C001",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-01/C-structural.md",
+      "sha256": "ef4d505b4306781507f0dd2edb84f05509e21e37bb94a40097828602eb079119"
+    },
+    {
+      "artifact_id": "A002",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-02/A-original.md",
+      "sha256": "6d02ea15e096a433fae1fb6edacb21851f41b802efc6a4ac0766ffaf8f75c4ea"
+    },
+    {
+      "artifact_id": "B002",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+    },
+    {
+      "artifact_id": "C002",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-02/C-structural.md",
+      "sha256": "71d723f06e8d0a729032fbe96e0a7985f9d2ade4ece08c17460085c60d3475a2"
+    },
+    {
+      "artifact_id": "A003",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-03/A-original.md",
+      "sha256": "6b8a36ba0c444edad18baf4f8672922652b0fe82f3e5ff5db46fbc432fe41126"
+    },
+    {
+      "artifact_id": "B003",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-03/B-targeted.md",
+      "sha256": "adccffc62265e4a86548258c30e8f9c3668641df11429f2027723cbdad1dce5f"
+    },
+    {
+      "artifact_id": "C003",
+      "version": "master-bab083d",
+      "path": "../rewrites/script-03/C-structural.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+    }
+  ],
+  "reference_artifacts": [
+    {
+      "path": "../sources/user-commission.md",
+      "sha256": "af4b881c52f7ec6a5bdbf693f97f34bc95b50fbf467a5e8408509aba850a895e"
+    },
+    {
+      "path": "../README.md",
+      "sha256": "a0f6e7327338c5c88b59a8e518e0ab7ab9ff03d0d6bbb5f74d16e806a91020b9"
+    },
+    {
+      "path": "../research-manifest.md",
+      "sha256": "226dd1cbb9ecd346edac272fbe7c123a614e2d68630a416aa2649bf92691d93e"
+    },
+    {
+      "path": "../acceptance-report.md",
+      "sha256": "28a72725a62a8355c0a16869deb1c46afdbf47efa7d8652989e6b6b6c967fe16"
+    },
+    {
+      "path": "../final-research-report.md",
+      "sha256": "0ee6c9a5d2fffb54a9cbe9463bb31d37491857f941ac33eff16aa7ce5c891429"
+    },
+    {
+      "path": "../final-recommendation.md",
+      "sha256": "4b1adfa43e9c5dd61aab0679fbc3b7251600f1715f84209a6976a4233df52d96"
+    },
+    {
+      "path": "../supplement-01/completion-report.md",
+      "sha256": "4ecd66669cef8d055bdcfee77f0ec242592cc568ee6cc8d7acc258322b6e379e"
+    },
+    {
+      "path": "../supplement-02/completion-report.md",
+      "sha256": "296dd93efdfd2371f87e83205c0c03b684821a2f494f180302f7b1a69219b68f"
+    },
+    {
+      "path": "../supplement-02/clause-reconciliation.md",
+      "sha256": "78c9a4968e4b76cea731b3fab6d23d59e59b79d6d26a00cc9fb0fc5ed2d5f8bf"
+    },
+    {
+      "path": "../rewrites/selection-and-dispositions.md",
+      "sha256": "ebbadfb98315878f3601225ed2248fc01623eef937fb51b3d2efb49e39274373"
+    },
+    {
+      "path": "../rewrites/31-independent-blind-review.md",
+      "sha256": "f4098897872a1036b68e168acd952636d7afc2f970d3f418330b71f9a2ef320e"
+    },
+    {
+      "path": "../system-improvement/34-proposed-system-changes.md",
+      "sha256": "ceed648f20cc71fbdb346792b7fb50d165f7dde7edd1949bcce20be5800096dc"
+    },
+    {
+      "path": "../real-world-validation/36-real-world-validation-plan.md",
+      "sha256": "367e69656a135b0599363c815d5f5c095b34f94f3fdd7b89a3f11f99cae89549"
+    },
+    {
+      "path": "../real-world-validation/37-youtube-analytics-feedback-loop.md",
+      "sha256": "c9d71b779b9f5c14d2197a378c8f898c8c1d65e5f8c61f8c2d55f842a001b8e0"
+    },
+    {
+      "path": "../owner-decision.md",
+      "sha256": "c56b8b8dbc7ba5548f694f4792b6fe6aadad83bf980c99fa724d255fc74e2ac9"
+    },
+    {
+      "path": "../rewrites/protocol.md",
+      "sha256": "e9763ec1f2d89f6cbe127d279190b500dd5cee765452b6b4846cceeb7847563e"
+    },
+    {
+      "path": "../rewrites/protocol-freeze.json",
+      "sha256": "9fa373018ce75b293d67090956875e157261787d13c2aace35904ada9a05c583"
+    },
+    {
+      "path": "../rewrites/script-02/Dossier.md",
+      "sha256": "6abb0a45dd91a2b93f2b3d706fd8327783ff931ad774dc6ce51a9544dae8af7e"
+    },
+    {
+      "path": "../experiments/EXP-008/record.md",
+      "sha256": "a5fb7b188be6ba58a195d2c52679a0e4045505401e1070c9a6bb2db09dce823b"
+    },
+    {
+      "path": "../experiments/EXP-010/record.md",
+      "sha256": "c33c01fab6338fcfb0cca6232369ff482f7b12a2e5fc73a8b58cdeb09fc0c6f9"
+    },
+    {
+      "path": "../supplement-01/combined-trial/protocol.md",
+      "sha256": "571e105e7f72ee59cd2ddf571dcc77e1777cd7025060a3208a9246f623a119f8"
+    },
+    {
+      "path": "../supplement-01/combined-trial/report.md",
+      "sha256": "af2f4dadda3690356cd1b00de787e38058cc5722d81577ce3648c9c312f05c8f"
+    },
+    {
+      "path": "../audience-research/04-audience-segmentation.md",
+      "sha256": "fb44895de63bed85fb40596310495597d9a910725eb0c38636def3fd25b22cc6"
+    },
+    {
+      "path": "../trend-research/12-topic-angle-experiments.md",
+      "sha256": "6e8e97f9f2ca25f96190bd290dfd54bc25c5ed0512873567baa3fa5b1642d7da"
+    },
+    {
+      "path": "../real-world-validation/viewer-feedback-template.md",
+      "sha256": "489d36d3a8ae71f49f9ad8f594195c63a097cf596ebd6f0e8421d5f2b51ba68d"
+    },
+    {
+      "path": "../real-world-validation/post-publication-review-template.md",
+      "sha256": "c58ab25a3956dbf69c3e883779848c00b2dd6e4132300e552ebbdced2d429c95"
+    },
+    {
+      "path": "../scoring-framework/27-candidate-scoring-framework.md",
+      "sha256": "34c14de9d9e45db5a776992688f96d2e1f2699fe825e773be6c4dffd7fd42e84"
+    },
+    {
+      "path": "../../../benchmarks/script-quality-rubric.md",
+      "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+    },
+    {
+      "path": "../../../benchmarks/narrative-quality-rubric.md",
+      "sha256": "d41560636dbd6554d8d08fb2fe187c7262934593646b61f768b29df03cc15d73"
+    },
+    {
+      "path": "../../../projects/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    }
+  ],
+  "phase_commission": {
+    "path": "sources/phase-13-commission.md",
+    "sha256": "0a7269b1e72cc941731b8d5e45f956cbb6092865ca2e8e645b97f4bfcee85372"
+  },
+  "hash_meaning": "SHA-256 pins bytes, not source truth, human acceptance or efficacy."
+}
