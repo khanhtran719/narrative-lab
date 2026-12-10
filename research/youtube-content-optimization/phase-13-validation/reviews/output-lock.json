@@ -1,0 +1,12 @@
+{
+  "scope": "original independent readiness review before reconciliation",
+  "raw_final_sha256": "31c8d8f406fe2976e45589dcc8476c56a3b933580c7f7a8a84a32cb0e15e31dd",
+  "execution_receipt_sha256": "172f25aa810c3b6a28a2c2bc46cb6ff3e262615f924cb9c4c1be8c2b5b95ed0e",
+  "input_freeze_sha256": "e7d059416dcdeccedc98aa6da6456578ed7af2b4352b1a2f32729ef45e8f19d5",
+  "raw_verdict": "PARTIAL_VALIDATION_READINESS",
+  "findings": [
+    "F01",
+    "F02"
+  ],
+  "preservation": "Do not rewrite raw output to match final coordinator disposition."
+}

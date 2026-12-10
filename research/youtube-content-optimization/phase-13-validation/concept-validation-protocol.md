@@ -8,7 +8,7 @@ Nếu owner có đủ 18 người:12 listening +6 concept độc lập; mặc đ
 
 Sáu slotconcept 01–06 dùng sáu cyclic orders: K41,K26,K19,K73,K58,K82; xoay sang trái 0/1/2/3/4/5 vị trí tương ứng. Không cho hai promise của cùng truyện đứng cạnh nhau. Order rotation giảm vị trí đầu, không loại bỏcarryover hoặc là randomized causal test. Ghi order thực. Facilitator không tóm tắt card bằng lời dẫn khác.
 
-Từng card, hỏi Q1–Q5 rồi mới chuyển card; không feedback đúng/sai. Cuối cùng hiển thị cả 6 card ở order cũ, chọn **tối đa một hoặc NONE**, khôngép chọn một card/truyện. Có thể dùngpaper, không cầnapp.
+Từng card, hỏi Q1–Q5 rồi mới chuyển card; không feedback đúng/sai. Cuối cùng hiển thị cả 6 card ở order cũ, chọn **tối đa một hoặc NONE**, không ép chọn một card/truyện. Có thể dùngpaper, không cầnapp.
 
 - Q1: Theo bạn, nội dung này sẽ kể về điều gì? Điều gì bạn nghĩ sẽ xảy ra hoặc được giải thích?
 - Q2: Điều gì khiến bạn muốn hoặc không muốn xem? Có liên quan tới một tình huống của bạn không? Không cần kể chi tiết riêng tư.

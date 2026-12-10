@@ -1,0 +1,14 @@
+{
+  "role": "business_analyst",
+  "task": "ytco13_readiness_review",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "started_at_utc": "2026-12-10T02:49:05.520695+00:00",
+  "prompt_sha256": "20501987e5d462f9e518f1fa637918c1306448a8f8fa6c48536db846d8355fc6",
+  "schema_sha256": "e7a699e4580dd14a8d4d166b7e176d2e35026205c5c4766da908681d57561d91",
+  "input_freeze_sha256": "e7d059416dcdeccedc98aa6da6456578ed7af2b4352b1a2f32729ef45e8f19d5",
+  "mode": "fresh ephemeral CLI; review-only",
+  "previous_active_codex_invocations": 0
+}

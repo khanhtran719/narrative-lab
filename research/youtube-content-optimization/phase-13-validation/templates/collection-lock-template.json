@@ -3,7 +3,7 @@
   "status": "TEMPLATE_NOT_LOCKED",
   "experiment_id": "EXP-HUMAN-001",
   "run_id": null,
-  "protocol_version": "1.0",
+  "protocol_version": "1.1",
   "protocol_manifest_sha256": null,
   "audio_manifest_sha256": null,
   "allocation_schedule_sha256": null,
@@ -22,5 +22,8 @@
   "audio_fidelity_receipt_ref": null,
   "owner_input_authorization_ref": null,
   "locked_at_utc": null,
-  "rule": "Fill and freeze before first participant; no response rows exist in this template."
+  "rule": "Fill and freeze before first participant; no response rows exist in this template.",
+  "coding_version": "1.1",
+  "analysis_version": "1.1",
+  "dictionary_version": "1.1"
 }

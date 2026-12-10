@@ -1,0 +1,115 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scope",
+    "verdict",
+    "readiness_blockers",
+    "findings",
+    "checks",
+    "limits",
+    "recommendation"
+  ],
+  "properties": {
+    "scope": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "READY_FOR_OWNER_VALIDATION",
+        "PARTIAL_VALIDATION_READINESS",
+        "BLOCKED_EXTERNAL_INPUT"
+      ]
+    },
+    "readiness_blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "severity",
+          "locator",
+          "finding",
+          "consequence",
+          "remedy",
+          "blocks_readiness"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "Critical",
+              "Major",
+              "Minor",
+              "Note"
+            ]
+          },
+          "locator": {
+            "type": "string"
+          },
+          "finding": {
+            "type": "string"
+          },
+          "consequence": {
+            "type": "string"
+          },
+          "remedy": {
+            "type": "string"
+          },
+          "blocks_readiness": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "status",
+          "evidence"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PASS",
+              "PARTIAL",
+              "FAIL",
+              "NOT_RUN"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "recommendation": {
+      "type": "string"
+    }
+  }
+}

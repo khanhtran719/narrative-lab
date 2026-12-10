@@ -1,4 +1,6 @@
-# EXP-HUMAN-001 — v1.0
+# EXP-HUMAN-001 — v1.1
+
+Revision trước collection sau review F01–F02: coding/dictionary/analysis v1.1 tách lỗi nhắc số khỏi hiểu loại/kỳ và khóa mẫu số theo target. Không có participant hoặc outcomes ở thời điểm sửa. Baseline scripts, allocation và audio specification giữ nguyên; tạo readiness freeze mới, không sửa packet review cũ.
 
 **PROTOCOL_READY; COLLECTION_NOT_OPEN; EXECUTION_NOT_RUN.** H03/H04: B002 có giúp người nghe tự nhớ đúng bản chất và thời điểm 112/120/2 triệu, đồng thời giữ tự nhiên/cảm xúc không? Can thiệp chỉ ở C7, A L103–105 so B L103–107. [Baseline](../validation-baseline.json), [allocation](../allocation-plan.md), [coding](../comprehension-coding-guide.md), [analysis](../listening-analysis-plan.md).
 

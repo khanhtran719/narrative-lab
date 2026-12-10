@@ -4,7 +4,7 @@
 
 | Input | Trạng thái | Ai cung cấp / dạng cần | Khi đủ thì cho phép |
 |---|---|---|---|
-|A002/B002 audio|NOT_SUPPLIED|Owner/producer được ủy quyền: hai file toàn văn theo specification; voice/config/hash/duration/fidelity vàtime map|Chuẩn bị collection lock cho 002; không tự chứng minh comparable chỉ từ cùng voice|
+|A002/B002 audio|NOT_SUPPLIED|Owner/producer được ủy quyền: hai file toàn văn theo specification; voice/config/hash/duration/fidelity và time map|Chuẩn bị collection lock cho 002; không tự chứng minh comparable chỉ từ cùng voice|
 |Participant 002|NOT_RECRUITED|Owner tổ chức 12 người đủ screening, mỗi người một bản; không gửi danh tính vàoGit|Stage B sau consent và run lock; không là market sample|
 |Facilitator/coders|NOT_ASSIGNED|Người vận hành, hai coder độc lập trước đối chiếu; biết/bị che condition phải khai báo|Thu và mã hóa có truy vết; thiếu coder 2 giữINCONCLUSIVE về intervention|
 |Consent, kho lưu, lịch|NOT_LOCKED|Owner chỉ định consent notes/recording/quotes, nơi lưu, quyền đọc, ngày kết thúc, ngày xóa raw và kênh rút bằng mã|Mở collection; chưa chốt thì không thu|

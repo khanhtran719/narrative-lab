@@ -14,6 +14,6 @@ Trạng thái: NOT_RUN_DIRECT_MEDIA. Template không phải finding. Video gIJc 
 | Observation ID | Layer | Start–end timestamp | Caption Index / script locator nếu có | Quan sát trực tiếp | Diễn giải/giả thuyết | Phản chứng/cách giải thích khác | Scope/confidence | Next check |
 |---|---|---|---|---|---|---|---|---|
 
-Layer dùng đúng phạm vi video này: opening; voice-over; narrative continuity; economic explanation; visual–narration alignment; listening difficulty; ending. Không điền tất cả bằng phỏng đoán để đủ coverage. Ví dụ phân biệt: nhịp ngắt nghe được là observation; “khán giả bỏ đi vìngắt” làhypothesis cần evidence khác. Caption-only chỉ nói chữ/chronology, không xác nhận giọng/nhạc/dựng/hình.
+Layer dùng đúng phạm vi video này: opening; voice-over; narrative continuity; economic explanation; visual–narration alignment; listening difficulty; ending. Không điền tất cả bằng phỏng đoán để đủ coverage. Ví dụ phân biệt: nhịp ngắt nghe được là observation; “khán giả bỏ đi vì ngắt” là hypothesis cần evidence khác. Caption-only chỉ nói chữ/chronology, không xác nhận giọng/nhạc/dựng/hình.
 
 Kết luận phải nêu coverage thực và dữ liệu thiếu; đây là template cho một video, không bộ chấm điểm video hay framework sản phẩm. Nếu chưa thể nghe/xem trực tiếp thì không dùng nhận xét AV vào analysis.

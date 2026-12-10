@@ -1,0 +1,111 @@
+{
+  "scope": "Review readiness độc lập, chỉ đọc, cho YTCO Phase 13 Stage A tại HEAD 95eee209739c3c261d89ec8974e06278e3a6773f. Đã đọc 43 artifact trong input-freeze.json và các tham chiếu baseline liên quan; không chấm lại kịch bản.",
+  "verdict": "PARTIAL_VALIDATION_READINESS",
+  "readiness_blockers": [
+    "F01: Coding primary phạt sai lệch con số dù đã nhận đúng loại/kỳ và xác định rõ target, chưa nhất quán với construct đã công bố.",
+    "F02: Mẫu số primary chưa nhất quán khi R00 hợp lệ nhưng một target còn UNRESOLVED."
+  ],
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "Major",
+      "locator": "research/youtube-content-optimization/phase-13-validation/comprehension-coding-guide.md:7,17; listening-analysis-plan.md:21",
+      "finding": "L7 cho phép nhận diện khoản không gọi đúng con số và xác định mục tiêu là loại/kỳ. Tuy nhiên, L17 bắt buộc PARTIALLY_CORRECT khi sai con số nhỏ dù đúng loại/kỳ và không lẫn target. Vì vậy, cùng một lời giải thích kinh tế có thể được CORRECT khi bỏ số, nhưng bị hạ mã khi thêm số gần đúng.",
+      "consequence": "CORRECT đang chịu ảnh hưởng của độ chính xác nhớ số ngoài construct đã công bố. Chênh lệch này có thể quyết định ngưỡng hai người trong quy tắc SUPPORTS_LOCAL_INTERVENTION.",
+      "remedy": "Đồng nhất quy tắc: nếu target được nhận diện rõ và nội dung đáp ứng tiêu chí loại/kỳ, ghi numerical slip riêng mà không tự hạ category. Giữ MATERIAL_MISUNDERSTANDING khi sai số làm lẫn target hoặc thay đổi ý nghĩa kinh tế. Bổ sung ví dụ ranh giới và khóa lại trước collection.",
+      "blocks_readiness": true
+    },
+    {
+      "id": "F02",
+      "severity": "Major",
+      "locator": "research/youtube-content-optimization/phase-13-validation/templates/data-dictionary.md:21,23; comprehension-coding-guide.md:15,34; listening-analysis-plan.md:11,21",
+      "finding": "Dictionary định nghĩa denominator theo R00 ANSWERED/EXPLICIT_NO_RECALL hợp lệ và yêu cầu mỗi người đúng một category. Đồng thời, coding cho phép target UNRESOLVED có category trống; analysis yêu cầu bốn category cộng đúng số usable. Với một target chưa phân xử trong R00 hợp lệ, các quy tắc này không thể đồng thời được thỏa mãn theo định nghĩa hiện tại.",
+      "consequence": "Analyst phải tự quyết định có loại target khỏi mẫu số hay không, làm thay đổi tỷ lệ, số usable và cách áp dụng điều kiện đủ sáu người mỗi nhánh.",
+      "remedy": "Định nghĩa riêng theo từng target: số R00 hợp lệ, số đã mã hóa, số UNRESOLVED và số missing; khóa đẳng thức đối soát cùng mẫu số báo tỷ lệ. Nêu rõ UNRESOLVED ảnh hưởng điều kiện usable và sensitivity thế nào; không ép category hoặc dùng sensitivity để vượt gate còn bất đồng.",
+      "blocks_readiness": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Baseline integrity",
+      "status": "PASS",
+      "evidence": "43/43 hash trong input-freeze khớp; 43/43 mục script/reference/commission trong validation-baseline khớp. Không có thay đổi ngoài Phase13 so với intake 6322ea4. Baseline→intake đúng bốn file, 45 dòng thêm; intake tree khớp."
+    },
+    {
+      "name": "Treatment và financial oracle",
+      "status": "PASS",
+      "evidence": "Diff trực tiếp A002/B002 chỉ thay C7 L103–105 thành L103–107. Ledger/Dossier khớp: 28+80−64−42=2; 300−80=220; 1222−1110=112; 120+112=232 triệu VND. Đây chỉ là kiểm SIMULATION."
+    },
+    {
+      "name": "Protocol freeze và collection lock",
+      "status": "PASS",
+      "evidence": "validation-plan tách readiness freeze sau reconciliation khỏi collection lock trước phiên đầu. Template khóa còn TEMPLATE_NOT_LOCKED; audio/hash/fidelity, consent, người vận hành và lịch phải đủ trước collection. Placeholder review pending là checkpoint dự kiến."
+    },
+    {
+      "name": "Eligibility",
+      "status": "PASS",
+      "evidence": "Screening xác định consent, 18+, tiếng Việt, nhóm B, khả năng nghe và exposure. UNKNOWN không được đổi thành NO; concept có tiêu chí/cohort riêng. Không yêu cầu dữ liệu cá nhân không cần thiết."
+    },
+    {
+      "name": "Allocation và concealment",
+      "status": "PASS",
+      "evidence": "Schedule có 12 slot duy nhất, 6 N64/6 R27. Cấp slot kế tiếp sau screening; không tái cấp khi rút/dừng; mapping dành coordinator. Thiết kế yêu cầu khai báo nếu facilitator biết condition, không gọi double-blind."
+    },
+    {
+      "name": "Contamination và primary/cued separation",
+      "status": "PASS",
+      "evidence": "Protocol cấm concept/script/caption/đáp án hoặc nghe bản khác trước primary; khóa R00 trước cues. Exposure/replay/cue trước lock tách khỏi first-listen. Cued tốt hơn khi free recall không nhớ chỉ là phục hồi sau gợi ý."
+    },
+    {
+      "name": "Missing data và các tình huống dừng",
+      "status": "PARTIAL",
+      "evidence": "Bỏ R00 hoặc mất raw là missing; R00 được hỏi nhưng không nhớ khoản nào là NOT_RECALLED. Dừng tự nguyện trước C7 vẫn giữ R00 hợp lệ trong mẫu chính và ghi thời điểm; withdrawal theo consent, không replacement. Audio/order không xác nhận được dẫn INCONCLUSIVE. Trường hợp UNRESOLVED còn vướng F02."
+    },
+    {
+      "name": "Raw/derived consistency — thiết kế",
+      "status": "PASS",
+      "evidence": "Đã kiểm trực tiếp JSON và header CSV: bảy CSV template chỉ có header. Có raw references/hash/locators, response status, session ordering và coding/adjudication riêng. Quy tắc cấm hồi tố raw từ cues; chưa có dữ liệu thực để đối soát."
+    },
+    {
+      "name": "Coding và giới hạn construct",
+      "status": "PARTIAL",
+      "evidence": "Oracle áp dụng cho cả A/B, không đòi nhớ tổng ledger không được đọc; phân biệt nhớ tự do với hiểu sau gợi. Có hai coder, lưu bất đồng và sensitivity; agreement không được coi là validity. F01/F02 cần sửa trước freeze cuối."
+    },
+    {
+      "name": "Concept cards",
+      "status": "PASS",
+      "evidence": "Đọc sáu card và đối chiếu B001/B002/C003 cùng mapping: premise phù hợp, disclosure hư cấu và thời lượng ước tính rõ, không lộ điểm/recommendation. Có NONE; sáu cyclic orders không đặt hai promise cùng truyện cạnh nhau. Giới hạn duration/carryover được công bố."
+    },
+    {
+      "name": "Negative findings và quyết định",
+      "status": "PASS",
+      "evidence": "B kém hơn có thể dẫn KEEP_ORIGINAL hoặc TARGETED_REVISION_REQUIRED; chỉ cued tốt hoặc thiếu mẫu dẫn INCONCLUSIVE. Không tăng n theo outcome. n=12 và các ngưỡng là lựa chọn thực dụng của coordinator, không power calculation hoặc causal superiority."
+    },
+    {
+      "name": "Counterevidence và generalization",
+      "status": "PASS",
+      "evidence": "Đối chiếu selection, review31, EXP008/010 và báo cáo supplement: giữ A/B002 hòa điểm, A gọn hơn, trade-off C003 và NO_COMBINED_SIGNAL. Không thấy chuyển AI/text evidence thành human outcome hay uplift nền tảng."
+    },
+    {
+      "name": "Existing product và Studio",
+      "status": "PASS",
+      "evidence": "content-case-index xác định gIJc8EReOm0 là CONTENT-01 về homestay. Phase13 tách rõ video này khỏi A002/B002; media trực tiếp NOT_RUN, Studio NOT_SUPPLIED. Không dùng snapshot views cũ để chẩn đoán script."
+    },
+    {
+      "name": "Owner handoff và external Evaluation contract",
+      "status": "PASS",
+      "evidence": "START-HERE/required-inputs phân biệt readiness với quyền mở collection. Payload ba artifact có script hash đúng, human findings null/NOT_RUN và analytics null/NOT_SUPPLIED; không có participant data. Contract cấm chuyển IDs, raw quotes riêng tư, consent và mapping liên hệ."
+    },
+    {
+      "name": "Listening, audio fidelity và Studio execution",
+      "status": "NOT_RUN",
+      "evidence": "Không có participant outcomes, audio để nghe/kiểm fidelity hoặc Studio export. Review này không tuyển người, tạo media, browse hay thực hiện human validation."
+    }
+  ],
+  "limits": [
+    "Đây là kiểm độc lập thiết kế và tính nhất quán artifact; không xác nhận kết quả người nghe hoặc acceptance của owner.",
+    "Không đọc toàn master corpus, transcript nguồn, toàn bộ raw ratings hay tái chứng nhận các kết luận lịch sử. Chỉ đọc baseline references cần kiểm các claim liên quan.",
+    "Primary R00 gộp khả năng truy hồi, hiểu và mức nội dung đã nghe; người dừng trước C7 chưa tiếp xúc đủ treatment. Completion subset chỉ có giá trị bổ sung theo kế hoạch.",
+    "Audio, participant/coders, consent/storage/calendar và media/Studio còn thiếu là điều kiện cho execution; tự chúng không chặn hoàn tất hồ sơ Stage A."
+  ],
+  "recommendation": "Hoàn tất hai sửa đổi giới hạn F01–F02 trong Stage A, đối soát lại coding/dictionary/analysis rồi tạo readiness freeze sau reconciliation. Khi đó có thể bàn giao để owner xem xét readiness; không cần thêm trial có statistical power. Giữ execution NOT_RUN, hệ thống hiện hành và ranh giới Stage B/C; human acceptance và production thuộc owner."}

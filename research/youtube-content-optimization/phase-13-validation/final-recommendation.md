@@ -4,6 +4,6 @@
 
 Khi nguồn lực cho phép,12 người cho EXP-HUMAN-001 và sáu người khác tùy chọn cho concept. Không power claim; không outcome-driven tăng sample. Chỉ tiếp tục Stage B tương ứng sau đủ input/quyền và collection lock; Stage C theo data thực, không tuyên bố audiencevalidation từ hồ sơ.
 
-B001/B002/C003 vẫn conditional candidates, A giữ đối chứng. Kết quả có thể là giữ A002, sửa đúng đoạn hoặc chưa đủ bằng chứng. Những trade-off sáuMinor, C003 Q3 và SUP-EXP-01 NO_COMBINED_SIGNAL vẫn giữ. C1 EXPERIMENTAL, không thayrubric. Media/Studio thiếu thì giữ UNKNOWN/caption-only.
+B001/B002/C003 vẫn conditional candidates, A giữ đối chứng. Kết quả có thể là giữ A002, sửa đúng đoạn hoặc chưa đủ bằng chứng. Những trade-off sáuMinor, C003 Q3 và SUP-EXP-01 NO_COMBINED_SIGNAL vẫn giữ. C1 EXPERIMENTAL, không thay rubric. Media/Studio thiếu thì giữ UNKNOWN/caption-only.
 
 [Owner start](owner-handoff/START-HERE.md) chỉ các việc cụ thể; [acceptance](acceptance-report.md) tách readiness/execution, [review](independent-review.md) giới hạn mức kiểm độc lập. Không tiếp tục production, tuyển người, tạo audio, xuất bản, push hoặc G5 trong commission này.

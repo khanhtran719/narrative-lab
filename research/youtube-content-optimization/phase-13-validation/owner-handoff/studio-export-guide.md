@@ -15,10 +15,10 @@ Video đích: [gIJc 8 EReOm 0](https://youtu.be/gIJc8EReOm0). Không yêu cầu 
 | Metric | Đơn vị và mẫu số/phạm vi cần giữ | Nếu thiếu |
 |---|---|---|
 |Impressions|count do Studio tính, video/window/traffic scope|UNKNOWN, không suy từ views|
-|Impression CTR|%, mẫu số impressions được tính; numerator views từ các impressions tương ứng nếu report cung cấp|Giữ CTR báo cáo, không lấy totalviews/impressions|
-|Views|lượt xem, window/cohort và nguồn report|Không nhầm uniqueviewers|
+|Impression CTR|%, mẫu số impressions được tính; numerator views từ các impressions tương ứng nếu report cung cấp|Giữ CTR báo cáo, không lấy total views/impressions|
+|Views|lượt xem, window/cohort và nguồn report|Không nhầm unique viewers|
 |Watch time|hours, cùng window/scope|Không cộng cửa sổ chồng|
-|AVD/APV|seconds hoặc minutes / %, đúng đơn vị export và cohort|Không suy APV từ AVD kháccohort|
+|AVD/APV|seconds hoặc minutes / %, đúng đơn vị export và cohort|Không suy APV từ AVD khác cohort|
 |Audience retention|% theo timestamp giây; source report và cohort, bản plot/table gốc|Không suy số người duy nhất nếu report không có|
 |First 30 s retention|% tại 30 giây nếu report cho; ghi chính xác timestamp|Không interpolate thành measured nếu không có điểm 30 s|
 |Traffic sources|nhãn và counts/rates theo taxonomy export|Không chia retention theo source khi chỉ có retention tổng|

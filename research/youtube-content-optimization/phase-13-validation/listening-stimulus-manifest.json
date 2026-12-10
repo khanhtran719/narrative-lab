@@ -65,5 +65,6 @@
   "audio_collection_lock": "NOT_OPEN",
   "actual_duration_unit": "seconds",
   "duration_estimates": "A18.30–20.80min; B18.35–20.86min excluding spoken disclosure; text estimates only, Dossier002 duration table",
-  "audio_ready_rule": "Both hash/duration/config/fidelity complete; no unexplained unequal delivery; sign off before collection, not retroactively."
+  "audio_ready_rule": "Both hash/duration/config/fidelity complete; no unexplained unequal delivery; sign off before collection, not retroactively.",
+  "protocol_version": "1.1"
 }

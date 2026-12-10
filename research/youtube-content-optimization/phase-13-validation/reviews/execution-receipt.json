@@ -1,0 +1,36 @@
+{
+  "role": "business_analyst",
+  "task": "ytco13_readiness_review",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "high",
+  "actual_model": "UNKNOWN",
+  "actual_effort": "UNKNOWN",
+  "started_at_utc": "2026-12-10T02:49:05.520695+00:00",
+  "prompt_sha256": "20501987e5d462f9e518f1fa637918c1306448a8f8fa6c48536db846d8355fc6",
+  "schema_sha256": "e7a699e4580dd14a8d4d166b7e176d2e35026205c5c4766da908681d57561d91",
+  "input_freeze_sha256": "e7d059416dcdeccedc98aa6da6456578ed7af2b4352b1a2f32729ef45e8f19d5",
+  "mode": "fresh ephemeral CLI; review-only",
+  "previous_active_codex_invocations": 0,
+  "exit_code": 0,
+  "completed_at_utc": "2026-12-10T02:52:40.643785+00:00",
+  "execution_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a25dda-bc2b-70f1-9354-2e13e579ce97"
+    },
+    {
+      "type": "turn.started"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 1532119,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 23914,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "raw_final_sha256": "31c8d8f406fe2976e45589dcc8476c56a3b933580c7f7a8a84a32cb0e15e31dd"
+}
