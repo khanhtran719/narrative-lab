@@ -1,6 +1,6 @@
 # YTCO Phase 13 — Bounded Validation Readiness
 
-**Đã có đủ ba bản biên tập theo ủy quyền của owner; PENDING_OWNER_REVIEW.** Đây là revision mới để owner lựa chọn; chín baseline, Stage A và raw review giữ nguyên.
+**EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Ngày 10/12/2026, owner chọn cả ba bản B002-v2, C003-v2 và B001-v2 làm bản biên tập hiện hành. [Quyết định và hash từng phiên bản](owner-review.md) xác định đúng văn bản được chọn; chín baseline, Stage A và raw review giữ nguyên.
 
 | Bản đọc mới | Phần sửa | Trước/sau và tự đối soát |
 |---|---|---|
@@ -8,9 +8,9 @@
 |[C003-v2 — Tấm ảnh Vân gửi thay cho một lời nhờ](editorial-revisions/C003-v2/script.md)|Neo hai tối năm 2023 và chuyển về đời Mai; rút hai đoạn thao tác nghề|[Hồ sơ C003-v2](editorial-revisions/C003-v2/revision-note.md)|
 |[B001-v2 — Kiện hàng có hai địa chỉ](editorial-revisions/B001-v2/script.md)|Thu gọn nhánh máy xay và giới hạn môi trường tại C5|[Hồ sơ B001-v2](editorial-revisions/B001-v2/revision-note.md)|
 
-Bước tiếp theo là owner chọn bản muốn giữ hoặc gửi đoạn cần chỉnh cho từng truyện. Chưa có quyết định chọn phiên bản cuối, kết quả khán giả hoặc production acceptance.
+Lựa chọn phiên bản đã hoàn tất; dùng ba bản trên khi tham chiếu kịch bản biên tập hiện hành. Hồ sơ trước/sau và receipt giữ nguyên trạng thái tại lúc bàn giao, trước khi owner chọn bản. Chưa có kết quả khán giả hoặc production acceptance; G5 vẫn PENDING.
 
-Ngày 10/12/2026. **Lộ trình hiện hành: [owner trực tiếp review kịch bản](owner-review.md).** Owner đã bỏ bước nhờ người nghe audio và review ngoài; audio, tuyển người và hai coder không còn là điều kiện để đi tiếp. Review nội dung của owner đang PENDING_OWNER_REVIEW; thử nghiệm người nghe giữ NOT_RUN, disposition SKIPPED_BY_OWNER.
+Ngày 10/12/2026. **Lộ trình hiện hành: [owner trực tiếp quyết định phiên bản](owner-review.md).** Owner đã bỏ bước nhờ người nghe audio và review ngoài, sau đó chọn cả ba v2. Quyết định này là OWNER_EDITORIAL_JUDGMENT về phiên bản; chưa có nhận xét chi tiết hoặc điểm từ owner. Thử nghiệm người nghe giữ NOT_RUN, disposition SKIPPED_BY_OWNER.
 
 **Bổ sung theo yêu cầu mới: [một AI reviewer theo góc nhìn người nghe thị trường](market-listener-review/report.md) đã hoàn tất.** Reviewer ưu tiên B002 → C003 → B001 cho công biên tập, có điều kiện theo nhóm người nghe giả định. Đây là tư vấn AI từ văn bản và bối cảnh thị trường, không audience validation hoặc lựa chọn thay owner. Lượt review đó không sửa script; ba bản v2 ở trên là biên tập được owner giao sau đó, không có reviewer mới hoặc audio/participant.
 

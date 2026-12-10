@@ -1,5 +1,27 @@
 # Owner tự review — lộ trình hiện hành của Phase 13
 
+## Quyết định hiện hành — chọn cả ba bản v2
+
+Ngày 10/12/2026, Asia/Ho_Chi_Minh. Khi được hỏi có chọn B002-v2, C003-v2 và B001-v2 làm ba bản biên tập hiện hành hay còn bản cần chỉnh, owner trả lời trực tiếp trong chat:
+
+> Chọn cả ba bản v2
+
+Trạng thái: **OWNER_SELECTED_V2**. Nhãn bằng chứng: **OWNER_EDITORIAL_JUDGMENT** về lựa chọn phiên bản. Phản hồi này chọn đúng ba văn bản dưới đây; chưa có nhận xét chất lượng chi tiết hoặc điểm từ owner.
+
+| Truyện | Bản biên tập hiện hành | Commit bàn giao | SHA-256 của script được chọn |
+|---|---|---|---|
+|002|[B002-v2 — Hẹn trả vào thứ Sáu](editorial-revisions/B002-v2/script.md)|`c49866044f0478658b6d90f483cf1d29d444d8d6`|`a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71`|
+|003|[C003-v2 — Tấm ảnh Vân gửi thay cho một lời nhờ](editorial-revisions/C003-v2/script.md)|`4067e84983d1351d09ddfe6f9b2fcb853fb1becf`|`58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742`|
+|001|[B001-v2 — Kiện hàng có hai địa chỉ](editorial-revisions/B001-v2/script.md)|`4067e84983d1351d09ddfe6f9b2fcb853fb1becf`|`08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53`|
+
+Đã hoàn tất lựa chọn phiên bản cho cả ba truyện; chưa có đoạn sửa tiếp được yêu cầu. Chín baseline, mapping/export Stage A, các revision và receipt lịch sử giữ nguyên. Các trạng thái PENDING_OWNER_REVIEW trong receipt mô tả thời điểm bàn giao trước lựa chọn này; bản ghi hiện tại bổ sung quyết định sau đó, không sửa kết quả kiểm cũ.
+
+Quyết định chỉ chọn bản kịch bản. Audience collection vẫn SKIPPED_BY_OWNER / evidence NOT_RUN, media trực tiếp NOT_RUN, Studio analytics UNKNOWN; chưa có kết quả khán giả mới. KEEP_CURRENT_SYSTEM, G5 PENDING và nghiệm thu toàn Phase 13 PENDING giữ nguyên. Master research vẫn RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS tại `bab083d`.
+
+## Hồ sơ trước lựa chọn phiên bản
+
+Phần dưới giữ nguyên các quyết định phạm vi và mốc biên tập trước phản hồi chọn bản. Các câu và bảng PENDING_OWNER_REVIEW ở đây đã được lựa chọn hiện hành phía trên thay thế riêng về phiên bản; những giới hạn bằng chứng khác vẫn áp dụng.
+
 Ngày quyết định: 10/12/2026, Asia/Ho_Chi_Minh. Baseline bàn giao Stage A: `bfcfb076ce073be9caf43928bac7281bc3511e3b`. Bản ghi này bổ sung quyết định mới sau [owner decision tại Stage A](owner-decision.md); không sửa bản đã khóa.
 
 **Cập nhật tiếp nối:** owner đã giao riêng một AI reviewer theo góc nhìn người nghe thị trường, rồi cho biên tập lần lượt B002-v2, C003-v2 và B001-v2. [Báo cáo AI](market-listener-review/report.md) · [Bộ ba bản sửa và hồ sơ trước/sau](README.md); xem chỉ dẫn bổ sung ở cuối trang. Quyết định bỏ nhóm người nghe/audio và quyền lựa chọn cuối của owner giữ nguyên.

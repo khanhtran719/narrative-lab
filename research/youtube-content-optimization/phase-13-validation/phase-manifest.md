@@ -1,5 +1,19 @@
 # Phase 13 manifest — Stage A
 
+## Tiếp nối — hoàn tất biên tập và owner chọn cả ba bản v2
+
+Theo ủy quyền tiếp nối của owner, coordinator đã sửa lần lượt B002, C003 rồi B001, giữ nguyên các bản gốc và dùng S2/S4 hiện có. Ngày 10/12/2026, owner trả lời “Chọn cả ba bản v2”; [quyết định và version/hash](owner-review.md) ghi ba bản biên tập hiện hành. Không mở lượt reviewer hoặc tạo audio. Trạng thái hiện hành: **EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2**.
+
+| Artifact mới | Commit bàn giao | Phạm vi và evidence |
+|---|---|---|
+|[B002-v2](editorial-revisions/B002-v2/script.md)|`c498660`|C2/C7; [trước/sau và tự đối soát](editorial-revisions/B002-v2/revision-note.md), [receipt/hash](editorial-revisions/B002-v2/verification.json)|
+|[C003-v2](editorial-revisions/C003-v2/script.md)|`4067e84`|L33,39,49,53; [trước/sau và tự đối soát](editorial-revisions/C003-v2/revision-note.md), [receipt/hash](editorial-revisions/C003-v2/verification.json)|
+|[B001-v2](editorial-revisions/B001-v2/script.md)|`4067e84`|Phần đầu C5; [trước/sau và tự đối soát](editorial-revisions/B001-v2/revision-note.md), [receipt/hash](editorial-revisions/B001-v2/verification.json)|
+
+[README](README.md), [acceptance hiện hành](acceptance-report.md) và [khuyến nghị hiện hành](final-recommendation.md) dẫn tới bộ ba đã được chọn. Đây là OWNER_EDITORIAL_JUDGMENT về phiên bản; audience SKIPPED_BY_OWNER / NOT_RUN, KEEP_CURRENT_SYSTEM, G5 PENDING và nghiệm thu toàn Phase 13 PENDING giữ nguyên. Không thay mapping/export lịch sử bằng v2, không sửa 38 artifact Stage A, chín baseline, raw review hoặc receipt cũ; trạng thái chờ owner trong receipt là lịch sử trước lựa chọn này.
+
+Các mục phía dưới là hồ sơ theo từng mốc trước revision và lựa chọn của owner; câu “không sửa script” hoặc trạng thái chờ chọn bản mô tả phạm vi của lượt đó, không phủ nhận trạng thái hiện hành ở trên.
+
 ## Tiếp nối — một AI market-listener review
 
 Sau `f76233c`, owner giao đúng một reviewer đánh giá theo góc nhìn người nghe thị trường. [Báo cáo](market-listener-review/report.md) và [raw output](market-listener-review/raw-final.json) đã hoàn tất qua một fresh ephemeral CLI mang chỉ dẫn `product_manager`, task `ytco13_market_listener_review`; exit 0 được thu trước khi tích hợp. Requested Sol/medium, actual model/effort UNKNOWN. Không có reviewer thứ hai, subdelegation, audio, participant hoặc sửa kịch bản.

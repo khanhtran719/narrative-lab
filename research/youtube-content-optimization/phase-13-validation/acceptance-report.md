@@ -1,5 +1,23 @@
 # Acceptance — Phase 13 Stage A
 
+## Trạng thái hiện hành sau lựa chọn phiên bản — 10/12/2026
+
+**EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Owner đã trả lời “Chọn cả ba bản v2”; [bản ghi quyết định](owner-review.md) khóa lựa chọn B002-v2 tại `c498660`, C003-v2 và B001-v2 tại `4067e84` bằng hash từng script. [Bộ ba bản đọc và hồ sơ trước/sau](README.md) là điểm vào hiện hành. Các bản v2 được viết tại đường dẫn mới; chín baseline, 38 artifact Stage A và kết quả review lịch sử giữ nguyên.
+
+| Phần việc hiện hành | Trạng thái | Bằng chứng / bước còn lại |
+|---|---|---|
+|Biên tập B002-v2, C003-v2, B001-v2|COMPLETE trong phạm vi chỉnh văn bản đã giao|[B002-v2](editorial-revisions/B002-v2/revision-note.md), [C003-v2](editorial-revisions/C003-v2/revision-note.md), [B001-v2](editorial-revisions/B001-v2/revision-note.md); tự hậu kiểm, không reviewer mới|
+|Owner chọn phiên bản kịch bản|OWNER_SELECTED_V2|[Phản hồi trực tiếp và version/hash](owner-review.md): chọn B002-v2, C003-v2, B001-v2 làm bản biên tập hiện hành|
+|Concept/listening ngoài owner|SKIPPED_BY_OWNER / evidence NOT_RUN|Quyết định bỏ nhóm người nghe/audio/coder vẫn áp dụng; không có kết quả thực nghiệm để nâng trạng thái execution|
+|Media trực tiếp / Studio|DIRECT_MEDIA_NOT_RUN / ANALYTICS_UNKNOWN|Chưa có dữ liệu bổ sung; không chặn owner chọn bản văn bản|
+|Thay đổi hệ thống / G5|KEEP_CURRENT_SYSTEM / G5 PENDING|Chưa có nghiệm thu production hoặc bằng chứng hiệu quả khán giả|
+
+Các receipt của revision chỉ xác nhận kiểm cơ học và phạm vi tự đối soát đã ghi; trạng thái chờ owner trong receipt là lịch sử trước lựa chọn hiện hành. Quyết định chọn bản được ghi riêng, không thay một lượt review độc lập hoặc human validation. Master research vẫn RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS tại `bab083d`. Stage A và phần biên tập/lựa chọn phiên bản đã hoàn tất trong phạm vi được giao; audience validation chưa thực hiện, nghiệm thu toàn Phase 13 và G5 vẫn PENDING.
+
+## Snapshot sau AI advisory review, trước các bản v2
+
+Các đoạn dưới giữ trạng thái tại các mốc bàn giao trước. Chỉ dẫn “chưa sửa script”, trạng thái chờ chọn phiên bản và các bước thu dữ liệu trong snapshot không phải trạng thái công việc hiện hành ở bảng trên.
+
 **Bổ sung sau owner-only amendment:** theo yêu cầu mới, [một AI market-listener review](market-listener-review/report.md) đã COMPLETE, có raw output và exit 0. Đây là tư vấn biên tập, không khôi phục audience collection. Thứ tự B002 → C003 → B001 là ưu tiên có điều kiện của reviewer; owner selection còn PENDING, chưa sửa script hoặc xác minh lợi ích với khán giả. [Verification riêng](market-listener-review/verification.json) giữ kiểm tra lượt này tách khỏi các receipt cũ.
 
 **Cập nhật phạm vi sau bàn giao `bfcfb07`: OWNER_ONLY_REVIEW.** Theo [quyết định mới của owner](owner-review.md), bỏ thử nghe theo nhóm và bước review ngoài. Audio, participant, consent collection và coder không còn là blocker của lộ trình owner trực tiếp review văn bản. EXP-HUMAN-001 có disposition SKIPPED_BY_OWNER, evidence execution vẫn NOT_RUN. Owner review các kịch bản PENDING_OWNER_REVIEW; chưa có kết quả khán giả hoặc nghiệm thu toàn Phase 13. Phần dưới giữ báo cáo readiness tại thời điểm bàn giao; các “Next action” yêu cầu tuyển người/audio đã được lộ trình mới thay thế.
