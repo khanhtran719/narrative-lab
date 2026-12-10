@@ -38,3 +38,8 @@ Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/comp
 ## Supplement 02 — hoàn tất thực thi có giới hạn, 10/12/2026
 
 Ủy quyền tiếp tục sau36afe79. [Plan](supplement-02/plan.md), [kết quả](supplement-02/completion-report.md), [verification](supplement-02/verification.json). Hoàn tất3 catalogs/11 watchpages/31 pair checks,3 nguồn theo vấn đề, một independent packet-only scope review và đối chiếu7 findings. Không rerate hoặc sửa artifact cũ; baseline400 file study được khóa, chỉ3 append navigation. Master bàn giao có điều kiện, không100% acceptance; B/B/C và C1EXPERIMENTAL giữ nguyên. Không production/push, owner decisionPENDING.
+
+
+## Master research đã chốt — quyết định owner ngày 10/12/2026
+
+**Trạng thái chính thức: `RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS`. Mốc được chấp nhận: `bab083d`.** [Quyết định owner](owner-decision.md) đóng phạm vi nghiên cứu và xác nhận chấp nhận bàn giao với giới hạn. Các dòng `PENDING_OWNER` phía trên là lịch sử đối với acceptance nghiên cứu; roadmap/triển khai và lựa chọn phiên bản sản xuất chưa được phê duyệt bằng quyết định này. Không đổi evidence, điểm, tỷ lệ quản lý hoặc trạng thái PARTIAL/UNKNOWN/NOT_RUN; không tự mở vòng công việc mới.

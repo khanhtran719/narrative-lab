@@ -49,3 +49,8 @@ Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/comp
 ## Đối chiếu Supplement 02 — 10/12/2026
 
 [Bàn giao](supplement-02/completion-report.md), [clause reconciliation](supplement-02/clause-reconciliation.md), [receipt](supplement-02/verification.json). Thêm2 cặp phù hợp bộ lọc (một cặp là snapshot mới của cặp cũ),3 nguồn vấn đề và7 findings của review phạm vi. Phần30 deep dives/12 timelines đạt trong phạm vi caption; audiovisual0/30NOT_RUN là giới hạn claim nghe/xem, không gate bắt buộc mới. Validation plan đạt phạm vi kế hoạch; participant/Studio outcomeNOT_RUN. Audience/demand/performance cònPARTIAL; không đổi lịch sử91,3% hoặc tự kết luận toàn bộPASS. Owner acceptance/roadmap approval vẫnPENDING. Nội dung trước mục này giữ nguyên để truy vết.
+
+
+## Owner acceptance — 10/12/2026
+
+Owner đã chốt master research tại **`bab083d`** với trạng thái **`RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS`**. [Quyết định chính thức](owner-decision.md) thay thế `PENDING_OWNER` riêng cho việc chấp nhận bàn giao nghiên cứu. Các giới hạn bằng chứng được chấp nhận và giữ nguyên, không được chuyển thành PASS thực chứng. Quyền triển khai roadmap, lựa chọn phiên bản sản xuất và các hành động vòng sau vẫn cần quyết định riêng.

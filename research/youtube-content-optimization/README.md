@@ -38,3 +38,8 @@ Bản bàn giao mới: [kết quả và acceptance bổ sung](supplement-01/comp
 ## Supplement 02 — đối sánh và đối chiếu commission (10/12/2026)
 
 [Bàn giao Supplement 02](supplement-02/completion-report.md): chọn11 watchpages từ79 tiêu đề,2 cặp đủ bộ lọc; bổ sung3 nguồn theo vấn đề và review độc lập phạm vi. [Đối chiếu clause](supplement-02/clause-reconciliation.md) tách yêu cầu nghiên cứu khỏi outcome/owner acceptance. Không cập nhật phần trăm bằng đổi nhãn; evidence audience/demand/performance cònPARTIAL.
+
+
+## Quyết định owner — chốt master research, 10/12/2026
+
+**`RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS` tại `bab083d`.** Owner đã chấp nhận bàn giao master research với các giới hạn đã công bố. [Quyết định chính thức](owner-decision.md) thay thế trạng thái chờ owner đối với bàn giao nghiên cứu; phê duyệt roadmap/triển khai vẫn là quyết định riêng. Đóng master research, không tự mở bổ sung tiếp theo.
