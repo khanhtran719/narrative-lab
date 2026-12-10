@@ -1,6 +1,8 @@
 # Bắt đầu tại đây — YTCO Phase 13
 
-Stage A chuẩn bị một vòng kiểm chứng nhỏ cho ba truyện hiện có. **Chưa mở thu dữ liệu.** Master research đã chốt tại bab 083 d với RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS; việc đó không xác nhận người xem thích bản B/C hoặc phê duyệt production.
+**Stage A: READY_FOR_OWNER_VALIDATION.** Hồ sơ đã bàn giao; execution vẫn NOT_RUN. Readiness sau sửa F01–F02 do coordinator xác nhận, không thay thế quyết định owner hoặc outcome người nghe.
+
+Stage A chuẩn bị một vòng kiểm chứng nhỏ cho ba truyện hiện có. **Chưa mở thu dữ liệu.** Master research đã chốt tại bab083d với RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS; việc đó không xác nhận người xem thích bản B/C hoặc phê duyệt production.
 
 ## Việc owner cần làm tiếp
 

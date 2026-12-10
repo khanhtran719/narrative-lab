@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "design_bundle_version": "1.1",
+  "stage": "A_VALIDATION_READINESS",
+  "status": "DESIGN_LOCKED_COLLECTION_NOT_OPEN",
+  "locked_at_utc": "2026-12-10T03:03:23.033066+00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "based_on_head": "76613702b9fde707cd0cd71aeafcb4804eecf10f",
+  "note": "Post-review reconciliation; final handoff documents are being committed with this freeze. Not a participant collection lock. Finalization corrected whitespace in the existing video identifier in current-decision-index.md only; its hash was refreshed before collection. No protocol, stimulus, allocation, baseline or review evidence changed.",
+  "paths_relative_to": "phase-13-validation/",
+  "listening_protocol_version": "1.1",
+  "concept_protocol_version": "1.0",
+  "original_review_input_freeze": "reviews/input-freeze.json",
+  "files": [
+    {
+      "path": "allocation-plan.md",
+      "sha256": "9a2ec9fc0dcf98c667979a7930af1a6e8fa043122d184cf7c855dd89c97243c1"
+    },
+    {
+      "path": "analysis/evaluation-handoff.json",
+      "sha256": "172c9c630a6c5cf88faa38dfb3004c96bde68ef3443054c2b01a05b2b3edb48e"
+    },
+    {
+      "path": "comprehension-coding-guide.md",
+      "sha256": "7378e769f448f79d209cf45383af8c916ee4092d4e6ec293895b827e5af4cf5a"
+    },
+    {
+      "path": "concept-analysis-plan.md",
+      "sha256": "bb6e110b37e8bcc1dec03e8e42206bb9342ee62f63f3e01af1fbfe326e799862"
+    },
+    {
+      "path": "concept-validation-protocol.md",
+      "sha256": "5386797342b162ad539965cde801c3ca23341d74e27f6b2114e22f7e071cb02b"
+    },
+    {
+      "path": "current-decision-index.md",
+      "sha256": "b26305adcbf9eab43158217724de7c43cdb33bc16d144b606513342266eae7da"
+    },
+    {
+      "path": "evidence/allocation-schedule.json",
+      "sha256": "7c005318a10af37e99b60d3d642c3f8a85090ad919b64b7a2470ac5018890566"
+    },
+    {
+      "path": "existing-product-evidence-report.md",
+      "sha256": "e796a61111ad5c159076b186427f5aa7ea778acdfbbf0424fd79937f909fb045"
+    },
+    {
+      "path": "external-evaluation-handoff.md",
+      "sha256": "d14caa67e27f61e557ba99b285b7bca71096f81ba8b600ccd0935236b468e58b"
+    },
+    {
+      "path": "hypothesis-disposition.csv",
+      "sha256": "0256fa8a81b9b13ee047e444b6e2e42afc25a6b55c1b2e46d3d97a00cfbd4653"
+    },
+    {
+      "path": "hypothesis-registry.csv",
+      "sha256": "743d6988e6e1bcf4e74b5177f634c3c138e40b51129bd9f96838dc962d790dc0"
+    },
+    {
+      "path": "listening-analysis-plan.md",
+      "sha256": "ec8e3fe256f59cf47ac460d5651dda50777ef19319d6ebf2cce220cea874cc68"
+    },
+    {
+      "path": "listening-stimulus-manifest.json",
+      "sha256": "394b5f93b3eaf6601fbfb1c4bba16fe0c7bd6f80e56440f3b95d90130d90b2a4"
+    },
+    {
+      "path": "narrativelab-change-decisions.md",
+      "sha256": "7f7a93dc814a26687457850428c883807c35a8aa88a0aeb932fa896ae00e24f5"
+    },
+    {
+      "path": "owner-decision.md",
+      "sha256": "78affb9ff1e63f52670312424a8b72b291701f5340d781f472618421f9d2afdb"
+    },
+    {
+      "path": "owner-handoff/START-HERE.md",
+      "sha256": "29ff9db1a4480273fde732c9696e4031683123daa95784f3608be7aaaaaebb2e"
+    },
+    {
+      "path": "owner-handoff/participant-guide.md",
+      "sha256": "0a2f189da37b8d30faaf4fa699a066d522d634e18cab4e7f070b62033afde7f6"
+    },
+    {
+      "path": "owner-handoff/required-inputs.md",
+      "sha256": "7f038f3238ae954111df8701c73b32b3da13f6909c547ccd850f5e9596df49c1"
+    },
+    {
+      "path": "owner-handoff/studio-export-guide.md",
+      "sha256": "0bad05a07173feb1439f0b30fbae21cbf5e24c7b4dfef21ba1ba799a22f03e18"
+    },
+    {
+      "path": "protocols/EXP-HUMAN-001.md",
+      "sha256": "16b33342654e977c8146b4030d724bbf69f7eab8852c8686d71e91371ef5e567"
+    },
+    {
+      "path": "protocols/screening-consent.md",
+      "sha256": "5a665e3faa66854e0e1134955d54b78fcfef648525596a7886e5aa7d26ab81e1"
+    },
+    {
+      "path": "research-closure.md",
+      "sha256": "3811aad64e7d85012ba0c2bfe9d9855faf43cfff1d5e0c011ed40b266c8140a6"
+    },
+    {
+      "path": "sources/phase-13-commission.md",
+      "sha256": "0a7269b1e72cc941731b8d5e45f956cbb6092865ca2e8e645b97f4bfcee85372"
+    },
+    {
+      "path": "stimuli/concept-cards/participant-pack.md",
+      "sha256": "3ab9a545e917908bc1ba4c0595b82fa98f58ddd3ef69362af0e7ec92aa76992e"
+    },
+    {
+      "path": "stimuli/concept-mapping.json",
+      "sha256": "1d326d1c4c176f587b8403e214c802a1a4ebefa0a8cca3e71d8f3dbb0f640463"
+    },
+    {
+      "path": "templates/analytics-intake-template.csv",
+      "sha256": "2ffcad65a19228d04e0803f2822891336a247820e3b9034fd30728b7a5dd61bd"
+    },
+    {
+      "path": "templates/coding-template.csv",
+      "sha256": "b6a4c2382e604ac485c029646e2b5b2f6e6f6afbd34b20f0bd4125f58df5c8bd"
+    },
+    {
+      "path": "templates/collection-lock-template.json",
+      "sha256": "f0b3dff54c65b3d87f8ca955fbd8676f6db7df41e19927ce2a2595f05624358c"
+    },
+    {
+      "path": "templates/concept-response-template.csv",
+      "sha256": "9e4ac932ae53aae8082c349311d87a74a0fb81ab0bca1e00f6cb4bef38190b12"
+    },
+    {
+      "path": "templates/data-dictionary.md",
+      "sha256": "aa8046b19e0c1438f6e17a609b620d8723f226908b6bb26726ae1215cb9fe605"
+    },
+    {
+      "path": "templates/listening-response-template.csv",
+      "sha256": "5b0db1e226e5b163551548aa2e010da646bf15377aa90335ba6384e3d3b8ca88"
+    },
+    {
+      "path": "templates/media-observation-template.md",
+      "sha256": "ef0ec96cdeb44612b5e42c31849895ec005f8ffdd8071c2eab50d8b64f67f452"
+    },
+    {
+      "path": "templates/screening-template.csv",
+      "sha256": "450b3e5e3f978f51c2b38b342f3a71279122fe9706d32187ae8ee55e1b56f14f"
+    },
+    {
+      "path": "templates/session-allocation-template.csv",
+      "sha256": "551e3061c873c023943d4f29c1fac5148f107ff05dfa262f18653fd2e1d9a511"
+    },
+    {
+      "path": "templates/session-log-template.csv",
+      "sha256": "259ddd16fea30a848adbe92b8d4e9d0fa0825bc7d2bc44b4dc6d3a6c35a4e65a"
+    },
+    {
+      "path": "validation-baseline.json",
+      "sha256": "152a91390619ba128fdb08255dd39380a1ada2fdaa534754b8cf55c6dce4906a"
+    },
+    {
+      "path": "validation-evidence-synthesis.md",
+      "sha256": "fb2170da79f4cb2e3d613d8227b568c924fa2ad83bc98a3c52162fa344afbeb5"
+    },
+    {
+      "path": "validation-plan.md",
+      "sha256": "b7ed03e0d6e5d29f4533704016b0e46bb6939c20ab755ef02743154093704567"
+    }
+  ]
+}

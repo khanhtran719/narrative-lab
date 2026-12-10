@@ -1,6 +1,6 @@
 # P01–P06 — recommendations sau readiness
 
-Đối chiếu [34](../system-improvement/34-proposed-system-changes.md), bảng P01–P06. **Không quyết định nào dưới đây là production approval hoặc thay đổi đã triển khai**. Hệ thống hiện hành giữ nguyên; scope 13 A chỉ hồ sơ. Owner quyết định phạm vi tiếp sau evidence.
+Đối chiếu [34](../system-improvement/34-proposed-system-changes.md), bảng P01–P06. **Không quyết định nào dưới đây là production approval hoặc thay đổi đã triển khai**. Hệ thống hiện hành giữ nguyên; scope 13A chỉ hồ sơ. Owner quyết định phạm vi tiếp sau evidence.
 
 | Proposal | Recommendation | Căn cứ / counterevidence | Điều kiện và next owner |
 |---|---|---|---|

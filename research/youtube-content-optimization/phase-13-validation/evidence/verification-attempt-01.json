@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-12-10T02:57:24.638925+00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "checked_head": "76613702b9fde707cd0cd71aeafcb4804eecf10f",
+  "actor": "coordinator self-verification; independent review is separate",
+  "checks": [
+    {
+      "check": "baseline and source hashes",
+      "status": "PASS",
+      "evidence": {
+        "scripts": 9,
+        "references": 33,
+        "changed": []
+      }
+    },
+    {
+      "check": "historical artifacts preserved",
+      "status": "PASS",
+      "evidence": {
+        "oracle": "git diff intake head; changes restricted to new Phase13 directory",
+        "outside_scope_changes": []
+      }
+    },
+    {
+      "check": "JSON parses",
+      "status": "PASS",
+      "evidence": {
+        "count": 13,
+        "errors": []
+      }
+    },
+    {
+      "check": "CSV shape and no fabricated response rows",
+      "status": "PASS",
+      "evidence": {
+        "templates": [
+          {
+            "path": "templates/concept-response-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/session-allocation-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/screening-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/coding-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/listening-response-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/session-log-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/analytics-intake-template.csv",
+            "response_rows": 0
+          }
+        ],
+        "errors": []
+      }
+    },
+    {
+      "check": "H01-H07 registry and nonexecution",
+      "status": "PASS",
+      "evidence": {
+        "registry_rows": 7,
+        "disposition_rows": 7
+      }
+    },
+    {
+      "check": "local Markdown links",
+      "status": "FAIL",
+      "evidence": {
+        "links_checked": 145,
+        "broken": [
+          {
+            "file": "phase-manifest.md",
+            "target": "evidence/verification.json"
+          },
+          {
+            "file": "acceptance-report.md",
+            "target": "evidence/verification.json"
+          }
+        ],
+        "scope": "coordinator deliverables, excludes source commission and raw review prompt; external links not fetched"
+      }
+    },
+    {
+      "check": "allocation counts and no assigned participants",
+      "status": "PASS",
+      "evidence": {
+        "N64": 6,
+        "R27": 6
+      }
+    },
+    {
+      "check": "audio absence explicitly blocked",
+      "status": "PASS",
+      "evidence": {
+        "delivery_status": "SPEC_READY_AUDIO_BLOCKED",
+        "collection_lock": "NOT_OPEN"
+      }
+    },
+    {
+      "check": "concept card inventory and comparable detail",
+      "status": "PASS",
+      "evidence": {
+        "cards": [
+          {
+            "card_id": "K41",
+            "whitespace_units": 120
+          },
+          {
+            "card_id": "K73",
+            "whitespace_units": 123
+          },
+          {
+            "card_id": "K26",
+            "whitespace_units": 120
+          },
+          {
+            "card_id": "K58",
+            "whitespace_units": 121
+          },
+          {
+            "card_id": "K19",
+            "whitespace_units": 124
+          },
+          {
+            "card_id": "K82",
+            "whitespace_units": 121
+          }
+        ],
+        "scope": "mechanical length check, not evidence that prompts are cognitively equivalent"
+      }
+    },
+    {
+      "check": "financial simulation arithmetic",
+      "status": "PASS",
+      "evidence": {
+        "unit": "million VND per fictional project",
+        "Friday": 2,
+        "Monday_receipt": 220,
+        "project_difference_before_tax_owner_labor": 112,
+        "ending_balance_includes_capital120": 232,
+        "oracle": "existing Dossier002 / financial-simulation, not external finance guidance"
+      }
+    },
+    {
+      "check": "external artifact references and no empirical payload",
+      "status": "PASS",
+      "evidence": {
+        "records": 3,
+        "no_participant_fields": true,
+        "scope": "artifact metadata only; privacy assertion checked by field inventory, no actual export"
+      }
+    },
+    {
+      "check": "independent reviewer exit/schema/hash",
+      "status": "PASS",
+      "evidence": {
+        "exit_code": 0,
+        "schema_check": "required keys/enums/field-shape manual check; full library validator unavailable",
+        "raw_verdict": "PARTIAL_VALIDATION_READINESS",
+        "findings": 2,
+        "actual_model": "UNKNOWN"
+      }
+    },
+    {
+      "check": "final design freeze matches current files",
+      "status": "PASS",
+      "evidence": {
+        "files": 38,
+        "drift": [],
+        "scope": "design and owner input artifacts; excludes self/review/acceptance/verification reports"
+      }
+    }
+  ],
+  "passed": 12,
+  "failed": 1,
+  "not_run": [
+    "human collection/outcomes",
+    "audio creation/playback/fidelity",
+    "direct video observation",
+    "Studio analytics",
+    "external link refresh",
+    "production implementation",
+    "owner acceptance"
+  ],
+  "limitations": "Mechanical/document checks establish consistency and protected bytes, not audience efficacy. Review disposition is coordinator judgment after independent findings; no independent re-review unless explicitly recorded."
+}

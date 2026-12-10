@@ -1,6 +1,6 @@
 # Handoff cho repository Evaluation độc lập — contract v1.0
 
-[Payload hiện có](analysis/evaluation-handoff.json) là ba record thật về **artifact đã có**, không ví dụ participant hoặc kết quả giả. Không API/runtime/integration, không scoring framework. Bên nhận tự quyết định phương pháp; NarrativeLab chịu script, promise và evidence mình giao. Repository đích chưa hoàn thành không chặn 13 A.
+[Payload hiện có](analysis/evaluation-handoff.json) là ba record thật về **artifact đã có**, không ví dụ participant hoặc kết quả giả. Không API/runtime/integration, không scoring framework. Bên nhận tự quyết định phương pháp; NarrativeLab chịu script, promise và evidence mình giao. Repository đích chưa hoàn thành không chặn 13A.
 
 Đường dẫn trong payload tính từ root Phase 13, không thư mục analysis; bên nhận giữ relative paths hoặc xuất bundle có manifest đổi gốc rõ ràng. Không gửi local absolute path. SHA-256 khớp [baseline](validation-baseline.json); artifact version khác contract version. Khi có outcomes, tạo export revision mới giữ payload v1, không ghi đè chứng cứ.
 
