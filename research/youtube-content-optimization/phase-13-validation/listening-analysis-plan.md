@@ -1,29 +1,29 @@
 # Analysis plan — EXP-HUMAN-001 v1.0
 
-**NOT_RUN.** Khóa kế hoạch trước outcomes, không giả số để lấp kết quả. Primary là phân bố4category của từng112/120/2 từ **recall tự do R00**, đo được hiểu đã truy hồi trong điều kiện một lần nghe; không tách được retrieval khỏi comprehension. Secondary cued đo khả năng giải thích khi gợi số; không thay primary để gọi can thiệp thành công.
+**NOT_RUN.** Primary là phân bố bốn category của từng khoản 112/120/2 triệu từ R00 tự do. Phép đo này gộp truy hồi và hiểu; câu hỏi gợi số chỉ đo hiểu khi có gợi ý, không được thay primary. Không tạo tổng điểm hoặc đổi kế hoạch sau khi nhìn kết quả.
 
-## Tập phân tích và mẫu số
+## Tập phân tích
 
-Báo flow từng nhánh: allocated6 dự kiến → started → voluntary/technicalstop → completed → askedR00 → usable → excludedfirstpass/withdrawn. Mẫu chính là mọi người eligible được allocation và cóR00 lầnđầu hợp lệ, **kể cả voluntary stop**; báo missing trên allallocated. Tách nhóm hoàn tất làm sensitivity với giới hạn selectionbias, không dùng làm primarywinner. Sai file, exposure trước, replay trước lock hoặc cued trướcR00 là deviation loại khỏi comparison firstpass, không xóa dữ liệu; vẫn báo lýdo/số lượng.
+Báo từng nhánh: allocated → started → voluntary/technical stop → completed → asked R00 → usable → excluded/withdrawn. Mẫu chính gồm mọi người đủ điều kiện, được cấp bản nghe và có R00 first-pass hợp lệ, **kể cả người tự nguyện dừng**. Báo missing trên toàn bộ người đã allocation. Nhóm hoàn tất chỉ là phân tích bổ sung có thiên lệch chọn mẫu, không dùng thay primary.
 
-Với mỗi target, bảng A vàB: CORRECT/PARTIALLY_CORRECT/MATERIAL_MISUNDERSTANDING/NOT_RECALLED/missing, n/N;4category cộng đúng usableN. Missing và unresolved không thành NOT_RECALLED. Không gộp ba target thành mộtscore và không coi36ô là36người. Hiện denominators NOT_RUN, không0/0 hoặc0%. Giữ raw/coder1/coder2/adjudicated hashes; mởcondition saucodinglock.
+Sai file, đã tiếp xúc truyện, replay trước lock hoặc được gợi trước R00: giữ raw và deviation, tách khỏi so sánh lần đầu. Không thay người bỏ/dừng/trả lời sai. Người rút dữ liệu được xử lý theo consent. Chưa có data thì denominators là NOT_RUN, không 0/0 hoặc 0%.
 
-CuedC112/C120/C002 có bảng riêng cùngcodebook; n/N riêng. Có thể mô tả primaryNOT_RECALLED nhưng secondaryCORRECT là cue-associated recovery, không bằng chứng tự nhớ hoặc retention. Không suy retrieval/comprehension mechanism nhân quả từ hai câu hỏi có thứtự cốđịnh.
+Mỗi khoản có bảng A/B riêng: CORRECT, PARTIALLY_CORRECT, MATERIAL_MISUNDERSTANDING, NOT_RECALLED và missing. Bốn category cộng đúng số usable; ghi n/N và missing/all allocated. Missing/unresolved không thành NOT_RECALLED. Ba khoản trên một người không phải ba người độc lập. Giữ hash raw/coder1/coder2/adjudicated; chỉ mở mapping sau khóa mã hóa.
 
-SecondaryS01–S08 dùng trích đoạn/locus: kể đúng dilemma, quyền/lựa chọn và hệ quả; cảm xúc, tự nhiên, khó nghe, giátrị,format. Completion báo completed/started và voluntary/technicalstops riêng, mốc giây trênaudio thực; không làYouTube retention. Không cộng các outcome hay lấynaturalness thích hơn đểbù nhầmtiền.
+C112/C120/C002 có bảng secondary riêng và mẫu số riêng. Primary NOT_RECALLED nhưng cued CORRECT là phục hồi sau gợi ý, không chứng minh tự nhớ. S01–S08 giữ câu trả lời về dilemma, lựa chọn/hệ quả, cảm xúc, tự nhiên, khó nghe, giá trị và format riêng. Completion báo completed/started, số dừng tự nguyện/lỗi kỹ thuật và giây trong file; không gọi là retention YouTube.
 
-## Decision rule cục bộ đã định trước
+## Quy tắc quyết định cục bộ
 
-Đây là ngưỡng thực dụng **do coordinator đề xuất cho vòng12người**, không statisticalpower, mức thắng chuẩn hoặc rubric mới. Ưu tiên theo thứtự sau:
+Đây là tiêu chí thực dụng do coordinator đề xuất cho vòng 12 người, **không statistical power, equivalence test hoặc chuẩn thắng phổ quát**. Áp dụng theo thứ tự:
 
-1. Input/ordering/audio fidelity không xác nhận, protocol đổi sau thấydata, thiếucoder2, hoặc missing/unresolved khiến mẫukhôngđủ → **INCONCLUSIVE** cho A/B; vẫn báo lỗi cục bộ nếu đủevidence, không giấu negativecase.
-2. Nếu ít nhất2người độc lập trongmột nhánh mắc **cùng nhầm vật chất ởcùngtarget**, kèm raw/codedlocus và audiofidelity đãkiểm → **TARGETED_REVISION_REQUIRED** cho vịtrí/phiênbản đó; khôngsuy toàn hệthống. Nếu chỉB cólỗi thì giữA làm workingreference trongkhuyếnnghị. Với cảhai, khôngchọnB dù mộtcategorykhácđẹp hơn.
-3. Để đưa **SUPPORTS_LOCAL_INTERVENTION**, yêu cầu đúng6usableR00/nhánh ởcả3target, khôngcontradiction/deviationchưa xửlý; ít nhất1targetB có CORRECT nhiều hơnA ít nhất2người, hai targetcòn lạiB khôngthấp hơnA, MATERIAL_MISUNDERSTANDING củaB khôngcao hơnA ởbất kỳtarget. Thêm điều kiện: không có≥2ngườiB độc lập nêu cùngregression nhịp/giảng/cảm xúc ởC7 mà không có ởA, và B khôngcó voluntarystop nhiều hơnA. Dữ liệu địnhtính được code trướcunmask theo locus và lýdo; không chỉ câu“không thích”. Đây chỉ hỗtrợ dùngthử đoạncụthể, không statisticalsuperiority.
-4. Nếu đủ6usable/nhánh và không có tínhiệulặp cầnrevision: **KEEP_ORIGINAL** khi cả3target có CORRECT củaB khôngcao hơnA và số materialmistakes củaA khôngcao hơnB. Đây là lựa chọn ít thayđổi trongmẫu, **không chứngminh equivalence**. B cótínhiệu primary nhưng regressionlặp ởC7 → TARGETED_REVISION_REQUIRED choB, khôngADOPT.
-5. Mọi pattern khác, chênh nhỏ/mixed, chỉ secondarycued tốt hoặc missing khiếnkhông đạtcomparability → **INCONCLUSIVE**; giữ hệthống hiệnhành, khôngnângsample sauxemdata.
+1. Không xác nhận audio/order/fidelity, sửa protocol sau outcome, thiếu coder2 hoặc thiếu dữ liệu để so sánh: intervention verdict **INCONCLUSIVE**. Vẫn báo lỗi cục bộ có evidence theo bước 2.
+2. Ít nhất hai người độc lập trong cùng nhánh mắc cùng nhầm vật chất ở cùng khoản, có raw/coding locator và audio fidelity đã kiểm: đề nghị **TARGETED_REVISION_REQUIRED** cho vị trí/phiên bản đó. Nếu cả hai nhánh gặp lỗi, không chọn B bằng khoản khác tốt hơn. Khi mẫu chưa đủ, tách finding cần sửa khỏi intervention verdict INCONCLUSIVE.
+3. **SUPPORTS_LOCAL_INTERVENTION** chỉ khi có đúng 6 usable R00 mỗi nhánh cho cả ba khoản, không deviation/contradiction chưa xử lý; ít nhất một khoản B có CORRECT nhiều hơn A ít nhất hai người, các khoản còn lại B không thấp hơn A; MATERIAL_MISUNDERSTANDING của B không cao hơn A ở bất kỳ khoản nào. Đồng thời B không có nhiều người dừng tự nguyện hơn A và không có ít nhất hai người B độc lập nêu cùng regression về nhịp/giảng/cảm xúc tại C7 mà A không có. Nhận xét phải có locus/lý do, được mã hóa trước mở mapping. Kết luận chỉ hỗ trợ thử tiếp can thiệp cụ thể, không statistical superiority.
+4. Khi đủ 6 usable mỗi nhánh và không có tín hiệu cần sửa ở bước 2: **KEEP_ORIGINAL** nếu CORRECT của B không cao hơn A ở cả ba khoản và material misunderstanding của A không cao hơn B. Đây là lựa chọn ít thay đổi trong mẫu, không chứng minh tương đương. Nếu B có lợi ích primary nhưng regression lặp tại C7, đề nghị TARGETED_REVISION_REQUIRED cho B.
+5. Mọi kết quả khác — mixed, chênh nhỏ, chỉ cued tốt, thiếu mẫu hoặc thiếu comparability — là **INCONCLUSIVE**. Giữ hệ thống hiện hành, không tăng n sau khi xem kết quả.
 
-Các điều kiện logic áp dụng với counts thực, đủmẫusố và cả counterevidence. Khi nthiếu, có thể báo repeatedmaterialproblem như bước2 nhưng interventionverdict vẫnINCONCLUSIVE; tách hai ý, khônghoán đổi. Nếu outcome khôngcho thấylợiích, báo nguyênvăn; không đổicodebook/primary vì B“đáng lẽ thắng”. Không suy CTR/retention/demand. Mọi revision cần phạmviowner; không sửa frozen scripts hoặc production ởStageC.
+Khi B không tốt hơn, báo đúng kết quả; không đổi coding/primary để tìm winner. Không suy demand/CTR/retention hoặc thay đổi hệ thống từ một vòng nhỏ. Revision script cần phạm vi riêng của owner; chín script frozen không sửa trong vòng này.
 
-## Hồ sơ phân tích cần giao khi có dữ liệu
+## Bàn giao sau dữ liệu thực
 
-Một bảng counts3target×2nhánh; flow vàmissing; bảngcuedssecondary; bảngnegativecases/regressions; raw-to-derivedlocators; phiênbản/hash/deviations; quyếtđịnhvàđiều kiện đổi. Tách analyst interpretation khỏi người nghe nói. Không chuyểnparticipantIDs/quotesnhạycảm sangrepoEvaluation. Kết luận hiện tại: **INCONCLUSIVE — chưa códata**.
+Giao bảng counts ba khoản × hai nhánh, flow/missing, bảng cued và secondary, negative cases/regressions, raw-to-derived locators, version/hash/deviations, quyết định và điều kiện đổi. Tách lời người nghe khỏi diễn giải analyst. Không chuyển participant IDs hoặc quotes riêng tư sang repository Evaluation. Hiện tại: **INCONCLUSIVE — chưa có data**.

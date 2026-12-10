@@ -1,6 +1,6 @@
 # Synthesis — readiness, chưa có human outcome
 
-Ngày10/12/2026. Stage A tạo kế hoạch/khóa/input contract; **không tạo evidence thực nghiệm mới**. [Decision index](current-decision-index.md) và [baseline](validation-baseline.json) giữ kết luận master. Không dùng số file/protocol để nghiệm thu audience fit.
+Ngày 10/12/2026. Stage A tạo kế hoạch/khóa/input contract; **không tạo evidence thực nghiệm mới**. [Decision index](current-decision-index.md) và [baseline](validation-baseline.json) giữ kết luận master. Không dùng số file/protocol để nghiệm thu audience fit.
 
 | Evidence class | Có thể dùng hiện tại | Chưa có / không được suy |
 |---|---|---|
@@ -14,8 +14,8 @@ Ngày10/12/2026. Stage A tạo kế hoạch/khóa/input contract; **không tạo
 
 ## Tám tầng cần tách khi có dữ liệu
 
-Topic: giữ ba chủ đề, chưa có lý do loại. Content promise: sáu card cho H01/H02, mismatch cần đối chiếu text. Narrative structure: C003 đổi nhiều thành phần, H05 deferred. Economic storytelling: H03/H04 ưu tiên loại/kỳ112/120/2, không áp mọi truyện theo template. Listening experience: phải có audio cùng delivery; tự nhiên/khó nghe riêng hiểu. Emotional value: H06 tự thuật, không lấy scoreAI thay. Production: cần directmedia/time map, caption không đủ. Distribution: cần Studio scope/window/traffic, không lấy31views snapshot cũ làm phán quyết.
+Topic: giữ ba chủ đề, chưa có lý do loại. Content promise: sáu card cho H01/H02, mismatch cần đối chiếu text. Narrative structure: C003 đổi nhiều thành phần, H05 deferred. Economic storytelling: H03/H04 ưu tiên loại/kỳ 112/120/2, không áp mọi truyện theo template. Listening experience: phải có audio cùng delivery; tự nhiên/khó nghe riêng hiểu. Emotional value: H06 tự thuật, không lấy scoreAI thay. Production: cần directmedia/time map, caption không đủ. Distribution: cần Studio scope/window/traffic, không lấy 31 views snapshot cũ làm phán quyết.
 
-H01–H04/H06–H07 **NOT_RUN**, H05 **DEFERRED**; xem [dispositions](hypothesis-disposition.csv). Không có kết luận empirical 13.5; phần hoàn tất là khuôn tổng hợp có căn cứ và trạng thái dữ liệu. Nếu thiếu chỉmột stream, phân tích phầncóinput theo protocol sauownerhandoff, không tự gộpnhóm.
+H01–H04/H06–H07 **NOT_RUN**, H05 **DEFERRED**; xem [dispositions](hypothesis-disposition.csv). Không có kết luận empirical 13.5; phần hoàn tất là khuôn tổng hợp có căn cứ và trạng thái dữ liệu. Nếu thiếu chỉ một stream, phân tích phần có input theo protocol sauownerhandoff, không tự gộp nhóm.
 
-Khuyến nghị hệ thống hiện tại: **KEEP_CURRENT_SYSTEM**. Ưu tiên chuẩn bị một bounded validation002; kết quả intervention **INCONCLUSIVE** cho đến khi có data. [P01–P06](narrativelab-change-decisions.md) là recommendations, không patchproduction. Không tạo agent/skill/API mới.
+Khuyến nghị hệ thống hiện tại: **KEEP_CURRENT_SYSTEM**. Ưu tiên chuẩn bị một bounded validation 002; kết quả intervention **INCONCLUSIVE** cho đến khi có data. [P01–P06](narrativelab-change-decisions.md) là recommendations, không patchproduction. Không tạo agent/skill/API mới.

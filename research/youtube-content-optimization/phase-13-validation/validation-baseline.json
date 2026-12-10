@@ -187,6 +187,18 @@
     {
       "path": "../../../projects/YT-EXP-002/financial-simulation.md",
       "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    },
+    {
+      "path": "../rewrites/script-01/Dossier.md",
+      "sha256": "a06e7e12b024893281271c5c5d1f6c08c43a18896ccc26a2b00f67474efe60f7"
+    },
+    {
+      "path": "../rewrites/script-03/Dossier.md",
+      "sha256": "9becd63312e2075ca5597a3eacebe3841c3019e186bae9faf82eaeb4946db83b"
+    },
+    {
+      "path": "../datasets/content-case-index.csv",
+      "sha256": "92586d31c2b5dae1f8dabd7610905116c9acdbcc69124a3ec7e5cc6d8b172f31"
     }
   ],
   "phase_commission": {
