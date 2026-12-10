@@ -1,0 +1,1 @@
+session_id,participant_id,experiment_id,protocol_version,opaque_audio_id,question_id,stage,response_status,response_text,collected_at_utc,primary_locked_at_utc,completion_state,stop_timestamp_seconds,replay_count,technical_issue,prior_exposure_recheck,deviation_ids,raw_ref,raw_sha256

@@ -1,0 +1,25 @@
+# Data dictionary và missing data — v1.0
+
+CSV UTF-8/RFC4180. Template chỉ có header, **không phải0người phản hồi**. Khi chưa thu: dataset NOT_RUN. Tạo file collection ngoàiGit, giữ bản gốc riêng/bản phái sinh riêng, SHA-256 sau mỗi lock; không ghi đè raw. Trích dẫn phải khử tên/đơn vị cụ thể trước chia sẻ. Không xuất participant IDs, câu trả lời cá nhân hoặc mapping liên hệ sang repo Evaluation.
+
+## Khóa, phạm vi và loại dữ liệu
+
+- `participant_id`: mã ngẫu nhiên không chứa tên; unique trong vòng. `session_id`: phiên thực; một người một first-listen002. `experiment_id`: EXP-HUMAN-001 hoặc CONCEPT-001. `protocol_version`: v1.0 hoặc revision đã khóa. `raw_ref`: relative path trong kho thu riêng, không URL nhận dạng; `raw_sha256`:64hex của file raw chốt. `raw_row_locator`: số dòng/response ID; phải truy ngược được.
+- `slot_id`:01–12 theo allocation; `opaque_audio_id`:N64/R27. Không có tên A/B trong file cho coder. `assigned_at_utc` và các timestamp dùngISO8601 UTC; report ghi Asia/Ho_Chi_Minh để đọc. Không dùng giờ máy làm ngày phiên nếu chưa thu.
+- Các screeningYES/NO/UNKNOWN theo câu trả lời; `consent_notes` là YES/NO cho ghi chép, không ghi tên. `consent_recording`, `consent_anonymous_quote` độc lập. `experience_group`:A/B/C/MULTI/NONE; `experience_level`:NONE/SOME/REGULAR/UNKNOWN. `eligibility`:ELIGIBLE/INELIGIBLE/UNCERTAIN. `consent_receipt_ref`:pointer kho riêng; không lưu chữ ký.
+- `question_id`:R00 primary tự do; C112/C120/C002 secondary cued; S01–S08 secondary. `stage`:PRIMARY_FREE / SECONDARY_CUED / SECONDARY_OPEN. `response_text`:nguyên ý người nói, không sửa thành đáp án. Nếu facilitator chỉ ghi tóm lược, đánh dấu deviation thay vì gọi verbatim.
+- `response_status`:ANSWERED / EXPLICIT_NO_RECALL / SKIPPED / NOT_ASKED / TECHNICAL_MISSING / WITHDRAWN. Ô chưa thu không tạo row. ANSWERED phải có text; EXPLICIT_NO_RECALL ghi đúng lời “không nhớ”. SKIPPED khác NOT_RECALLED. Không suy blank=0/NO/khôngnhớ.
+- `primary_locked_at_utc`:thời điểm khóa rawR00 trước bất kỳC/S; không là giờ nhập liệu sau. Bản export có thể nộp muộn nhưng cần chứng cứ ordering theo session log. Không sửaR00 saucues.
+- `completion_state`:COMPLETED / VOLUNTARY_STOP / TECHNICAL_STOP / NOT_STARTED / WITHDRAWN. `stop_timestamp_seconds`:giây trong file từ0, tách wall-clock; nếu không có ghi blank vàdeviation. `replay_count`:số lần replay quan sát được, UNKNOWN nếu không biết; không tự điền0. `technical_issue`:NONE hoặc mô tả cụ thể/UNKNOWN. `prior_exposure_recheck`:YES/NO/UNKNOWN. `deviation_ids`:cácID phân tách bằng dấu|; không có thìNONE.
+- `category`:bốn nhãn trong coding guide hoặc blank khi thiếu/không thể mã hóa. `target_amount_million_vnd`:112/120/2. `confidence`:HIGH/MEDIUM/LOW về cách mã hóa, không về trí nhớ thật. `resolution_status`:INDEPENDENT / AGREED / ADJUDICATED / UNRESOLVED. Hai coder lưu2bản, bản hòa giải mới không xóa bất đồng.
+- `outcome_state` và `withdrawal_state` trong allocation:theo completion_state; withdrawalNONE/REQUESTED/REMOVED. Slot đã allocation không tái cấp; người rút được loại response theo consent nhưng giữ tổngcount không định danh nếu được phép.
+
+## Mẫu số và thiếu dữ liệu
+
+Luôn báo flow:screened/eligible/allocated/started/stopped/completed/askedR00/primaryusable/withdrawn, từngnhánh khi mapping mở. Mỗiamount: denominator=những người cóR00 ANSWERED hoặc EXPLICIT_NO_RECALL và đủ điều kiện first-listen; mỗi người đúng1category. Nếu đã trả lời mở nhưng không nhắc khoản đó:NOT_RECALLED. NếuR00 bịbỏ/khônghỏi/mấtâmthanh/rút:missing riêng cả3, không NOT_RECALLED. Báo n/N cho từngcategory và missing/allallocated; không loại người voluntary stop cóR00 hợp lệ khỏi mẫu chính. Tách complete-listen subset như sensitivity cóselectionbias, không dùng làm winner.
+
+Không impute; không thay người vì bỏ/nghekhônghết/trảlờisai. Exposure trước hoặc sai audio:giữ deviation và nhóm mô tả, loại khỏifirst-listencomparison theo rule đãkhóa; n phân tích giảm phải thấy trongflow. Missingness không chứng minh treatment kém/tốt. Nếu coding không rõ, giữUNRESOLVED vàcategoryblank, không ép đồng thuận. Cued và free recall códataset/denominatorriêng. Không cộng tỷ lệ từcohort khác nhau.
+
+Concept: `choice`=mộtcardID hoặcNONE; blankkèmstatus khi missing. Mộtparticipant có6rowPROMPT và1rowCHOICE; lựa chọn chỉ ởrowCHOICE. `display_order` ghi chuỗiID thực; `prior_story_exposure` cóstoryIDs+YES/NO/UNKNOWN. `format_preference`:STORY/DIRECT/EITHER/NEITHER/UNSURE, chỉ self-report; `time_willingness`:YES/NO/DEPENDS/UNSURE. `expectation_alignment` là mã analystMATCH/PARTIAL/MISMATCH/UNCLEAR với rawlocator, khôngngười thamgia tựchấm. Không coding human fit bằngAI scores.
+
+Analytics: xem [Studio guide](../owner-handoff/studio-export-guide.md) cho đơnvị/cửasổ/mẫusố. `availability`=PROVIDED/MISSING/SUPPRESSED/NOT_AVAILABLE/UNKNOWN; missingvalue đểblank, không0. `window_start/end` dùngISO8601vớioffset; `window_type`=INTERVAL/CUMULATIVE; `traffic_scope`, `cohort_scope`, `denominator_note` giữđúngexport, không tựsuy. Templates là cấu trúc evidence dùng một vòng, không scoring framework hay API.
