@@ -1,5 +1,11 @@
 # Phase 13 manifest — Stage A
 
+## Tiếp nối — G4 ba v2 và dự thảo nghiệm thu
+
+Ngày 10/12/2026, trên baseline `eadf629`, owner giao hoàn tất đối soát G4 cho cả ba v2 và chuẩn bị bản nghiệm thu Phase 13. [G4 reconciliation](g4-reconciliation.md) ghi PASS_IN_SCOPE cho từng script đúng hash: coordinator đọc toàn bản và hậu kiểm theo S4, SELF_REVIEW. Tái sử dụng raw review của tiền nhiệm qua mapping/hash, recheck các đoạn sửa và phụ thuộc; không chạy reviewer mới, không chuyển điểm cũ thành điểm v2.
+
+[Receipt mới](evidence/g4-reconciliation-verification.json) lưu snapshot và kiểm cơ học; [dự thảo nghiệm thu v1](acceptance-draft.md) tách G5 script khỏi quyết định nhận phạm vi Stage A/AI advisory/biên tập/G4. **G5 PENDING / DRAFT_AWAITING_OWNER_ACCEPTANCE / KEEP_CURRENT_SYSTEM.** Lệnh lập hồ sơ chưa là chấp nhận của owner. Các script, receipt/review cũ, 38 artifact Stage A và baseline giữ nguyên; không sửa state dự án cũ, không media, push hoặc publication.
+
 ## Tiếp nối — hoàn tất biên tập và owner chọn cả ba bản v2
 
 Theo ủy quyền tiếp nối của owner, coordinator đã sửa lần lượt B002, C003 rồi B001, giữ nguyên các bản gốc và dùng S2/S4 hiện có. Ngày 10/12/2026, owner trả lời “Chọn cả ba bản v2”; [quyết định và version/hash](owner-review.md) ghi ba bản biên tập hiện hành. Không mở lượt reviewer hoặc tạo audio. Trạng thái hiện hành: **EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2**.

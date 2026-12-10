@@ -1,0 +1,846 @@
+{
+  "schema_version": "1.0",
+  "audit_id": "YTCO13-G4-eadf629",
+  "audit_id_meaning": "Local evidence identifier, not a Codex invocation ID",
+  "checked_on": "2026-12-10",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "baseline_head": "eadf629d311628863dd9558bd05b9cb5278c2793",
+  "paths_relative_to": "phase-13-validation/",
+  "actor": "current coordinator and author session",
+  "independence": "SELF_REVIEW",
+  "method": "Full read of three v2 scripts, scoped dependency/oracle and prior findings reconciliation, then mechanical identity/link/scope/arithmetic checks.",
+  "variants": [
+    {
+      "artifact": "B002-v2",
+      "path": "editorial-revisions/B002-v2/script.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+      "full_read_range_current_audit": [
+        1,
+        112
+      ],
+      "predecessor": {
+        "path": "../rewrites/script-02/B-targeted.md",
+        "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f",
+        "variant_id": "V7335"
+      },
+      "G4": "PASS_IN_SCOPE",
+      "kind": "assessment",
+      "independence": "SELF_REVIEW",
+      "semantic_evidence": "g4-reconciliation.md",
+      "independent_review_of_v2": "NOT_RUN",
+      "G5": "PENDING"
+    },
+    {
+      "artifact": "C003-v2",
+      "path": "editorial-revisions/C003-v2/script.md",
+      "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+      "full_read_range_current_audit": [
+        1,
+        99
+      ],
+      "predecessor": {
+        "path": "../rewrites/script-03/C-structural.md",
+        "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9",
+        "variant_id": "V6817"
+      },
+      "G4": "PASS_IN_SCOPE",
+      "kind": "assessment",
+      "independence": "SELF_REVIEW",
+      "semantic_evidence": "g4-reconciliation.md",
+      "independent_review_of_v2": "NOT_RUN",
+      "G5": "PENDING"
+    },
+    {
+      "artifact": "B001-v2",
+      "path": "editorial-revisions/B001-v2/script.md",
+      "sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+      "full_read_range_current_audit": [
+        1,
+        95
+      ],
+      "predecessor": {
+        "path": "../rewrites/script-01/B-targeted.md",
+        "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9",
+        "variant_id": "V2510"
+      },
+      "G4": "PASS_IN_SCOPE",
+      "kind": "assessment",
+      "independence": "SELF_REVIEW",
+      "semantic_evidence": "g4-reconciliation.md",
+      "independent_review_of_v2": "NOT_RUN",
+      "G5": "PENDING"
+    }
+  ],
+  "new_confirmed_critical_findings": [],
+  "new_material_holds_in_final_script_scope": [],
+  "semantic_assessment": "g4-reconciliation.md",
+  "phase_acceptance": "DRAFT_AWAITING_OWNER_ACCEPTANCE",
+  "G5": "PENDING",
+  "system_decision": "KEEP_CURRENT_SYSTEM",
+  "audience": {
+    "disposition": "SKIPPED_BY_OWNER",
+    "evidence": "NOT_RUN"
+  },
+  "direct_media": "NOT_RUN",
+  "studio_analytics": "UNKNOWN",
+  "snapshots": [
+    {
+      "path": "../../../benchmarks/script-quality-rubric.md",
+      "sha256": "635a84af9ce8d588d5c4a8b254db57272b88988f52bf807e78e88462b43c8d29"
+    },
+    {
+      "path": "../../../projects/YT-EXP-001/brief.md",
+      "sha256": "1c5bc33c892466f9636ada9dd9dc66a97c24a7422f14d16a805103b2b35ee132"
+    },
+    {
+      "path": "../../../projects/YT-EXP-002/brief.md",
+      "sha256": "6ea27bdbc00be7ed9f8651b2a1a71c326133eb292ca9867b0d84a8c7618dd8fd"
+    },
+    {
+      "path": "../../../projects/YT-EXP-002/financial-simulation.md",
+      "sha256": "f4a83d45b2a1a21c5a8d8002e2c6c38568ae84ce455c70d59c01d6c941781d25"
+    },
+    {
+      "path": "../../../projects/YT-EXP-003/brief.md",
+      "sha256": "0b0c32c8241951caf499ab7f6dddedaa0b124a92a8665be72e1bbab7c558bd16"
+    },
+    {
+      "path": "../../../projects/YT-EXP-003/financial-simulation.md",
+      "sha256": "fb4fd853004905b4b2f232b7c83600d2edc48f419146821c16ad94707425a87a"
+    },
+    {
+      "path": "../council/final-red-team-disposition.md",
+      "sha256": "4e02b3bfa7ac8783595b5943feaf13d24bf1087f30c6be4d8f1d45d0e6498657"
+    },
+    {
+      "path": "../packaging-analysis/phase10-packaging-disposition.md",
+      "sha256": "3d33d4a8c411253cc3dec51b016e90baa70fcca26cd71403613675c545029d54"
+    },
+    {
+      "path": "editorial-revisions/B001-v2/revision-note.md",
+      "sha256": "846a458dd164acae04293c42ee9e1a2a7eac7da44d94084e32564c70d6b3d47f"
+    },
+    {
+      "path": "editorial-revisions/B001-v2/script.md",
+      "sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53"
+    },
+    {
+      "path": "editorial-revisions/B001-v2/verification.json",
+      "sha256": "9801272b85902f7aeedb882347440875dc85eb1ce32d7214b2a5bfa5153cd936"
+    },
+    {
+      "path": "editorial-revisions/B002-v2/revision-note.md",
+      "sha256": "f5156c5d9c990dcdd74a909580f997d95885718eee5f745d3680b2f48f8185aa"
+    },
+    {
+      "path": "editorial-revisions/B002-v2/script.md",
+      "sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71"
+    },
+    {
+      "path": "editorial-revisions/B002-v2/verification.json",
+      "sha256": "7b660d17ffc125960a72b32f6a2003d6de2343420455ff7805b0a16d4265b33a"
+    },
+    {
+      "path": "editorial-revisions/C003-v2/revision-note.md",
+      "sha256": "06ed1756502e4c8895ee667ab45283549dcba60870b651d6f44c2d55b53b2709"
+    },
+    {
+      "path": "editorial-revisions/C003-v2/script.md",
+      "sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742"
+    },
+    {
+      "path": "editorial-revisions/C003-v2/verification.json",
+      "sha256": "f9eb9c61f4b36b5d8d69d0f4fb9fb405576e5a8091842d0728e6ae8b63dff088"
+    },
+    {
+      "path": "evidence/readiness-freeze.json",
+      "sha256": "570266ffb5bfc91bf7bd522a20f9adc854dc3eefa47ac78f62469046c830bb2e"
+    },
+    {
+      "path": "market-listener-review/report.md",
+      "sha256": "724bb91e6a5b27045a05df1b53d022c7cf98b5bf9aeba46fba4f3c32ec387a04"
+    },
+    {
+      "path": "owner-review.md",
+      "sha256": "8bb5360cb36067af381675d6603ca4531111e2cc2c70474a9bc5671d6c934f5d"
+    },
+    {
+      "path": "reviews/disposition.md",
+      "sha256": "18349869cb269c04a84b56025f7cf226f0ee29bd5d2f82c739865a19f48bf774"
+    },
+    {
+      "path": "sources/phase-13-commission.md",
+      "sha256": "0a7269b1e72cc941731b8d5e45f956cbb6092865ca2e8e645b97f4bfcee85372"
+    },
+    {
+      "path": "validation-baseline.json",
+      "sha256": "152a91390619ba128fdb08255dd39380a1ada2fdaa534754b8cf55c6dce4906a"
+    },
+    {
+      "path": "../rewrites/31-independent-blind-review.md",
+      "sha256": "f4098897872a1036b68e168acd952636d7afc2f970d3f418330b71f9a2ef320e"
+    },
+    {
+      "path": "../rewrites/review-01/Receipt.json",
+      "sha256": "bf166f7edd5a97e737e3e2e4900f2856312c896b8df12783aaa92b3c501ebf56"
+    },
+    {
+      "path": "../rewrites/review-01/Review.md",
+      "sha256": "e29b716a9c3b08195619d7728c7a5c9ffdccb0c5f536c61312f0783311ad5def"
+    },
+    {
+      "path": "../rewrites/review-01-execution.json",
+      "sha256": "f277b608c1630e85c072528ad380c31ab2f40b5926f6fb13e6700237d1920cb5"
+    },
+    {
+      "path": "../rewrites/review-01-lock.json",
+      "sha256": "84f35fa5d91b73d53a5bb0d63e1a93a995b2d6fd126f043f6c88fd604261bd5e"
+    },
+    {
+      "path": "../rewrites/review-02/Receipt.json",
+      "sha256": "975bf662197fb9d716aa876f18ee1969eed7bcba426a27c8dc0614b2152d314e"
+    },
+    {
+      "path": "../rewrites/review-02/Review.md",
+      "sha256": "9ba7352556e4419e806b79949ab12390216bdf281f48560ee4dbe0f6d3e49314"
+    },
+    {
+      "path": "../rewrites/review-02-execution.json",
+      "sha256": "64bf04d50c2559afaf4ec0a06ed111dbeb94206f34c71caf6d77aeb60ed79cb4"
+    },
+    {
+      "path": "../rewrites/review-02-lock.json",
+      "sha256": "c42bd8ad4cf94c3873b6816c33db549221bf36e06d2c5ff77fc48d05360818ff"
+    },
+    {
+      "path": "../rewrites/review-03/Receipt.json",
+      "sha256": "fdc8c4adfb8f5961d989557c47e825521bcedbb61d822b082448d87cfa349e07"
+    },
+    {
+      "path": "../rewrites/review-03/Review.md",
+      "sha256": "cffd783af42ed109879b0ef7cda0b46a8ed79e746e1d137d5d9e481226b31421"
+    },
+    {
+      "path": "../rewrites/review-03-execution.json",
+      "sha256": "01022a9cfad42e3c0a67af3cb57f2facba9b2a35b0560c553c6e29954a67ba50"
+    },
+    {
+      "path": "../rewrites/review-03-lock.json",
+      "sha256": "dbe41c8b1e931924f3666fb8cce6a5c49f8fc6f0683c3bde3c00998c26b11e32"
+    },
+    {
+      "path": "../rewrites/review-packets/set-01/V2510.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+    },
+    {
+      "path": "../rewrites/review-packets/set-01/source-context.md",
+      "sha256": "d346b4639479700bd910ce980820ac99d3572a0ee3bb60af68886fd125202d04"
+    },
+    {
+      "path": "../rewrites/review-packets/set-02/V7335.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+    },
+    {
+      "path": "../rewrites/review-packets/set-02/source-context.md",
+      "sha256": "9ee602bddc6a78e1bf1dab0bd7f75eb979536324a6d6e8bfaf9379d969a976fc"
+    },
+    {
+      "path": "../rewrites/review-packets/set-03/V6817.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+    },
+    {
+      "path": "../rewrites/review-packets/set-03/source-context.md",
+      "sha256": "e6188369398322bad46a648888d19f07f4558a23148b4b34dd1e1d88951ad588"
+    },
+    {
+      "path": "../rewrites/script-01/A-original.md",
+      "sha256": "c5f8b26466d119b7c696bf8a75be25bd22209a6438407df2ed2edac2c0ee1f51"
+    },
+    {
+      "path": "../rewrites/script-01/B-targeted.md",
+      "sha256": "af3c526474a74dbde650eeee37d09a5c3abfc1249cf5835323dcdc13e52c12c9"
+    },
+    {
+      "path": "../rewrites/script-01/Dossier.md",
+      "sha256": "a06e7e12b024893281271c5c5d1f6c08c43a18896ccc26a2b00f67474efe60f7"
+    },
+    {
+      "path": "../rewrites/script-02/B-targeted.md",
+      "sha256": "65795921c25277745f4d10128e49ee673d4f4b6fde9b1384860912642c05119f"
+    },
+    {
+      "path": "../rewrites/script-03/C-structural.md",
+      "sha256": "d37fee317b0c3a02bc0c339c202c4a7b9f1e72000c42e6a0a00f61be697304c9"
+    },
+    {
+      "path": "../rewrites/selection-and-dispositions.md",
+      "sha256": "ebbadfb98315878f3601225ed2248fc01623eef937fb51b3d2efb49e39274373"
+    },
+    {
+      "path": "../rewrites/set-01-freeze-mapping.json",
+      "sha256": "d42feb8d067cecdb02e1bc0144afbc1b8750692c1f0ab117a7703fe961978814"
+    },
+    {
+      "path": "../rewrites/set-02-freeze-mapping.json",
+      "sha256": "b6a7381d7ac33400050e64eae8230fc9b0a9d4508ce3f75ad951526c5033340a"
+    },
+    {
+      "path": "../rewrites/set-03-freeze-mapping.json",
+      "sha256": "a375fcaadb238a1a761795bbaf5085153deac807bd36ef5a846346c8260e34e3"
+    },
+    {
+      "path": "../../../skills/narrative-integrity-audit/SKILL.md",
+      "sha256": "609c05eea4536498e43ac0040094ee5294e8911be5ea9119a12eaa13384ea303"
+    },
+    {
+      "path": "../../../standards/editorial-standard-v1.0.md",
+      "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+    },
+    {
+      "path": "../../../standards/narrative-writing-standard-v1.0.md",
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042"
+    },
+    {
+      "path": "../../../standards/research-standard-v1.0.md",
+      "sha256": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977"
+    },
+    {
+      "path": "../../../studio/contracts.md",
+      "sha256": "d3cd76ee5b3c7286a884bfcd53586367a05bcbd87b0249339a3d654308b4d54d"
+    },
+    {
+      "path": "../../../workflows/standard-writing-workflow-v1.0.md",
+      "sha256": "4ab92b13ea657e50b31bf7067a63d9230541d4c38856efc0c34ce043015a05e4"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "README.md",
+      "sha256": "46a341e4adc071ffa94d881c134506dbb03bc1de655add152e8136dc6ce645a3"
+    },
+    {
+      "path": "acceptance-report.md",
+      "sha256": "091c72ac138709fc8cb8f2b9eef9d9fa0ed5884d0c08a684008d46d8dcae1bc7"
+    },
+    {
+      "path": "final-recommendation.md",
+      "sha256": "acec0d7a8e40702076cacd420abeba86c945a69ddbfe893dc4c25185ef75db5e"
+    },
+    {
+      "path": "phase-manifest.md",
+      "sha256": "02b094326e8fba5910c239af6430d53231246497b48b313579fec91841946161"
+    },
+    {
+      "path": "g4-reconciliation.md",
+      "sha256": "6afe9a48d3f9c43ca1ef638e1130e5fc46f6560287dd0d6c6b9daedccb0bd068"
+    },
+    {
+      "path": "acceptance-draft.md",
+      "sha256": "338affd049a0159e8b1ff5b26f4ef9d9f1e8d97adf2baf40590ddaed2c78d9aa"
+    }
+  ],
+  "checks": [
+    {
+      "check": "audit_baseline",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "baseline_head": "eadf629d311628863dd9558bd05b9cb5278c2793"
+      }
+    },
+    {
+      "check": "frozen_scripts",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "count": 9,
+        "oracle": "validation-baseline.json"
+      }
+    },
+    {
+      "check": "frozen_references",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "count": 33,
+        "oracle": "validation-baseline.json"
+      }
+    },
+    {
+      "check": "frozen_commission",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "count": 1,
+        "oracle": "validation-baseline.json"
+      }
+    },
+    {
+      "check": "frozen_stage_a",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "count": 38,
+        "oracle": "evidence/readiness-freeze.json"
+      }
+    },
+    {
+      "check": "B002-v2_predecessor_review_chain",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "variant_id": "V7335",
+        "inputs_checked": 13,
+        "locked_outputs_checked": 5,
+        "declared_read_ranges": [
+          [
+            1,
+            40
+          ],
+          [
+            41,
+            80
+          ],
+          [
+            81,
+            118
+          ]
+        ],
+        "review_receipt": "../rewrites/review-02/Receipt.json",
+        "execution": "../rewrites/review-02-execution.json",
+        "lock": "../rewrites/review-02-lock.json",
+        "meaning": "Identity, declared coverage and recorded execution, not proof of comprehension or a new review."
+      }
+    },
+    {
+      "check": "B002-v2_edit_boundary",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "old": [
+          [
+            17,
+            27
+          ],
+          [
+            103,
+            107
+          ]
+        ],
+        "new": [
+          [
+            17,
+            23
+          ],
+          [
+            99,
+            101
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B002-v2_selected_version_binding",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "script_sha256": "a470ca3bd367fe49e015948ab7b7d566886c3bc0abf9016d8ed9a44056105b71",
+        "delivery_commit": "c49866044f0478658b6d90f483cf1d29d444d8d6"
+      }
+    },
+    {
+      "check": "C003-v2_predecessor_review_chain",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "variant_id": "V6817",
+        "inputs_checked": 13,
+        "locked_outputs_checked": 5,
+        "declared_read_ranges": [
+          "1-40",
+          "41-80",
+          "81-99"
+        ],
+        "review_receipt": "../rewrites/review-03/Receipt.json",
+        "execution": "../rewrites/review-03-execution.json",
+        "lock": "../rewrites/review-03-lock.json",
+        "meaning": "Identity, declared coverage and recorded execution, not proof of comprehension or a new review."
+      }
+    },
+    {
+      "check": "C003-v2_edit_boundary",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "changed_lines": [
+          33,
+          39,
+          49,
+          53
+        ]
+      }
+    },
+    {
+      "check": "C003-v2_selected_version_binding",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "script_sha256": "58a4a8e2d56929008e26d61e07498ec90703987dcfcc2ec20a213e435e59b742",
+        "delivery_commit": "4067e84983d1351d09ddfe6f9b2fcb853fb1becf"
+      }
+    },
+    {
+      "check": "B001-v2_predecessor_review_chain",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "variant_id": "V2510",
+        "inputs_checked": 13,
+        "locked_outputs_checked": 5,
+        "declared_read_ranges": [
+          [
+            1,
+            51
+          ],
+          [
+            52,
+            101
+          ]
+        ],
+        "review_receipt": "../rewrites/review-01/Receipt.json",
+        "execution": "../rewrites/review-01-execution.json",
+        "lock": "../rewrites/review-01-lock.json",
+        "meaning": "Identity, declared coverage and recorded execution, not proof of comprehension or a new review."
+      }
+    },
+    {
+      "check": "B001-v2_edit_boundary",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "old": [
+          [
+            61,
+            73
+          ]
+        ],
+        "new": [
+          [
+            61,
+            67
+          ]
+        ]
+      }
+    },
+    {
+      "check": "B001-v2_selected_version_binding",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "script_sha256": "08c73f63428f46fef1bafcf178b4da8c7c1f3451146a7ffbf49ab94f8c303f53",
+        "delivery_commit": "4067e84983d1351d09ddfe6f9b2fcb853fb1becf"
+      }
+    },
+    {
+      "check": "historical_reviews_and_revision_artifacts_preserved",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "editorial-revisions": {
+          "tracked_files": 9,
+          "mismatches": []
+        },
+        "market-listener-review": {
+          "tracked_files": 10,
+          "mismatches": []
+        },
+        "reviews": {
+          "tracked_files": 8,
+          "mismatches": []
+        },
+        "evidence": {
+          "tracked_files": 5,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "check": "simulation_arithmetic",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "calculations": [
+          {
+            "id": "002-1",
+            "expression": "120+600-692",
+            "observed": "28",
+            "expected": "28",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-2",
+            "expression": "64+42",
+            "observed": "106",
+            "expected": "106",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-3",
+            "expression": "106-28",
+            "observed": "78",
+            "expected": "78",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-4",
+            "expression": "64-28",
+            "observed": "36",
+            "expected": "36",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-5",
+            "expression": "28+80-64-42",
+            "observed": "2",
+            "expected": "2",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-6",
+            "expression": "300-80",
+            "observed": "220",
+            "expected": "220",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-7",
+            "expression": "2+220",
+            "observed": "222",
+            "expected": "222",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-8",
+            "expression": "600+80+220+240+82",
+            "observed": "1222",
+            "expected": "1222",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-9",
+            "expression": "692+64+42+210+102",
+            "observed": "1110",
+            "expected": "1110",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-10",
+            "expression": "692+106+266+46",
+            "observed": "1110",
+            "expected": "1110",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-11",
+            "expression": "1222-1110",
+            "observed": "112",
+            "expected": "112",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-12",
+            "expression": "120+112",
+            "observed": "232",
+            "expected": "232",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-13",
+            "expression": "56+46",
+            "observed": "102",
+            "expected": "102",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "002-14",
+            "expression": "240+360+300+240+60",
+            "observed": "1200",
+            "expected": "1200",
+            "units": "million VND / one fictional 2024 project",
+            "oracle": "../../../projects/YT-EXP-002/financial-simulation.md:L7-L20",
+            "pass": true
+          },
+          {
+            "id": "003-1",
+            "expression": "7.2-1.5",
+            "observed": "5.7",
+            "expected": "5.7",
+            "units": "million VND/person/month, incomplete expense basket",
+            "oracle": "../../../projects/YT-EXP-003/financial-simulation.md:L7-L13",
+            "pass": true
+          },
+          {
+            "id": "003-2",
+            "expression": "6.0-0.6",
+            "observed": "5.4",
+            "expected": "5.4",
+            "units": "million VND/person/month, different incomplete expense basket",
+            "oracle": "../../../projects/YT-EXP-003/financial-simulation.md:L7-L13",
+            "pass": true
+          },
+          {
+            "id": "003-3",
+            "expression": "5.7-5.4",
+            "observed": "0.3",
+            "expected": "0.3",
+            "units": "million VND, not comparable savings",
+            "oracle": "../../../projects/YT-EXP-003/financial-simulation.md:L7-L13",
+            "pass": true
+          },
+          {
+            "id": "003-4",
+            "expression": "6.5-2-1",
+            "observed": "3.5",
+            "expected": "3.5",
+            "units": "approximately million VND/person/month before other expenses",
+            "oracle": "../../../projects/YT-EXP-003/financial-simulation.md:L7-L13",
+            "pass": true
+          },
+          {
+            "id": "003-5",
+            "expression": "2024-2015",
+            "observed": "9",
+            "expected": "9",
+            "units": "years from shared employment",
+            "oracle": "editorial-revisions/C003-v2/script.md:L39,L89",
+            "pass": true
+          },
+          {
+            "id": "003-6",
+            "expression": "2024-2017",
+            "observed": "7",
+            "expected": "7",
+            "units": "years from separation",
+            "oracle": "editorial-revisions/C003-v2/script.md:L11,L45,L89",
+            "pass": true
+          },
+          {
+            "id": "001-1",
+            "expression": "220-120",
+            "observed": "100",
+            "expected": "100",
+            "units": "thousand VND/machine, projected incremental receipts net of future costs",
+            "oracle": "../rewrites/script-01/A-original.md:L63-L65",
+            "pass": true
+          },
+          {
+            "id": "001-2",
+            "expression": "130-100",
+            "observed": "30",
+            "expected": "30",
+            "units": "thousand VND/machine, alternative difference; not full-cycle profit",
+            "oracle": "../rewrites/script-01/A-original.md:L63-L69",
+            "pass": true
+          }
+        ],
+        "meaning": "Input meanings manually matched to the read script/ledger; arithmetic does not establish real-world prices or audience outcomes."
+      }
+    },
+    {
+      "check": "local_links",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "count": 168,
+        "fragment_targets": 0
+      }
+    },
+    {
+      "check": "authorized_file_scope",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "expected_paths": [
+          "research/youtube-content-optimization/phase-13-validation/README.md",
+          "research/youtube-content-optimization/phase-13-validation/acceptance-draft.md",
+          "research/youtube-content-optimization/phase-13-validation/acceptance-report.md",
+          "research/youtube-content-optimization/phase-13-validation/evidence/g4-reconciliation-verification.json",
+          "research/youtube-content-optimization/phase-13-validation/final-recommendation.md",
+          "research/youtube-content-optimization/phase-13-validation/g4-reconciliation.md",
+          "research/youtube-content-optimization/phase-13-validation/phase-manifest.md"
+        ],
+        "actual_paths": [
+          "research/youtube-content-optimization/phase-13-validation/README.md",
+          "research/youtube-content-optimization/phase-13-validation/acceptance-draft.md",
+          "research/youtube-content-optimization/phase-13-validation/acceptance-report.md",
+          "research/youtube-content-optimization/phase-13-validation/evidence/g4-reconciliation-verification.json",
+          "research/youtube-content-optimization/phase-13-validation/final-recommendation.md",
+          "research/youtube-content-optimization/phase-13-validation/g4-reconciliation.md",
+          "research/youtube-content-optimization/phase-13-validation/phase-manifest.md"
+        ]
+      }
+    },
+    {
+      "check": "whitespace",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "git_diff_check_exit": 0
+      }
+    },
+    {
+      "check": "historical_report_bodies_preserved",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "historical_sections_checked": 3
+      }
+    },
+    {
+      "check": "acceptance_draft_and_final_bindings",
+      "status": "PASS",
+      "failures": [],
+      "evidence": {
+        "G5": "PENDING",
+        "owner_choice": "OWNER_SELECTED_V2",
+        "draft": "DRAFT_AWAITING_OWNER_ACCEPTANCE"
+      }
+    }
+  ],
+  "limits": [
+    "No new independent reviewer or fresh G3 for v2. Predecessor independent reviews are reused only through documented lineage and targeted recheck.",
+    "Source re-authentication, legal/technical sign-off, external plagiarism comparison and human listening were not run.",
+    "Mechanical checks do not establish literary quality, market efficacy or human acceptance.",
+    "No runtime behavior changes; software test suites do not apply. Old Foundation states and all historical receipts remain unchanged."
+  ],
+  "summary": {
+    "PASS": 21,
+    "FAIL": 0
+  }
+}

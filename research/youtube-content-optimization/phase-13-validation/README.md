@@ -2,6 +2,8 @@
 
 **EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Ngày 10/12/2026, owner chọn cả ba bản B002-v2, C003-v2 và B001-v2 làm bản biên tập hiện hành. [Quyết định và hash từng phiên bản](owner-review.md) xác định đúng văn bản được chọn; chín baseline, Stage A và raw review giữ nguyên.
 
+**G4 PASS_IN_SCOPE cho cả ba — SELF_REVIEW.** [Đối soát G4](g4-reconciliation.md) nối review tiền nhiệm với đúng v2, giữ disposition Minor và giới hạn; [receipt](evidence/g4-reconciliation-verification.json) khóa evidence của lượt kiểm. [Bản nghiệm thu Phase 13 dự thảo v1](acceptance-draft.md) đã sẵn để owner xem; G5 và nghiệm thu vẫn PENDING, hai quyết định được tách riêng.
+
 | Bản đọc mới | Phần sửa | Trước/sau và tự đối soát |
 |---|---|---|
 |[B002-v2 — Hẹn trả vào thứ Sáu](editorial-revisions/B002-v2/script.md)|C2/C7; đã bàn giao ở `c498660`, giữ nguyên trong lượt này|[Hồ sơ B002-v2](editorial-revisions/B002-v2/revision-note.md)|

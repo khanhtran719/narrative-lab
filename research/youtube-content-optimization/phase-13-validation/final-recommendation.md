@@ -1,12 +1,14 @@
 # Khuyến nghị cuối — Stage A
 
-## Khuyến nghị hiện hành sau lựa chọn phiên bản — 10/12/2026
+## Khuyến nghị hiện hành sau đối soát G4 — 10/12/2026
 
 **OWNER_SELECTED_V2.** Dùng [B002-v2, C003-v2 và B001-v2](README.md) làm ba bản biên tập hiện hành theo phản hồi “Chọn cả ba bản v2” của owner. Hai lượt revision đã hoàn tất tại `c498660` và `4067e84`; [quyết định và version/hash](owner-review.md) xác định văn bản được chọn. Hồ sơ trước/sau ghi rõ những chức năng giữ lại và đánh đổi. Không có chỉ dẫn sửa cụ thể nào từ lượt AI review còn chưa được xử lý trong phạm vi đã nhận.
 
 **KEEP_CURRENT_SYSTEM.** Các bản v2 đã biên tập, tự đối soát và được owner chọn; lựa chọn này là OWNER_EDITORIAL_JUDGMENT về phiên bản. Chưa có bằng chứng mới về nhu cầu, hiểu/nhớ khi nghe, CTR hoặc retention để chuyển thành thay đổi production. Một ý kiến AI về bản gốc không tự đánh giá các bản mới; số chữ giảm cũng không xác minh tốt hơn.
 
-Phần biên tập và lựa chọn phiên bản đã hoàn tất trong phạm vi được giao; không còn yêu cầu chỉnh văn bản đang mở. Giữ bản gốc, bản v2 và hồ sơ đã khóa để tham chiếu. Media/Studio chỉ được phân tích khi có dữ liệu phù hợp. Nhóm người nghe/audio/coder vẫn SKIPPED_BY_OWNER / NOT_RUN; không mở thêm vòng đó hoặc reviewer mới. G5 và nghiệm thu toàn Phase 13 vẫn PENDING, tách khỏi quyết định chọn bản.
+Phần biên tập, lựa chọn và [G4 ba v2](g4-reconciliation.md) đã hoàn tất trong phạm vi được giao; G4 PASS_IN_SCOPE là self-review, giữ các Minor và giới hạn đã nêu. Không còn yêu cầu chỉnh văn bản trọng yếu đang mở. Đề nghị owner xem [dự thảo nghiệm thu v1](acceptance-draft.md): nhận phạm vi Stage A/AI advisory/biên tập/G4 có giới hạn, KEEP_CURRENT_SYSTEM; G5 chỉ sau khi owner thực sự đọc và chấp nhận đúng bản cuối. Hai quyết định vẫn PENDING, không suy từ lựa chọn phiên bản hoặc lệnh đối soát.
+
+Giữ bản gốc, v2 và hồ sơ đã khóa để tham chiếu. Media/Studio chỉ được phân tích khi có dữ liệu phù hợp. Nhóm người nghe/audio/coder vẫn SKIPPED_BY_OWNER / NOT_RUN; không mở thêm vòng đó hoặc reviewer mới. Nghiệm thu phạm vi hiện tại không xác lập hiệu quả với khán giả hoặc tự mở production.
 
 ## Snapshot khuyến nghị trước các bản v2
 
