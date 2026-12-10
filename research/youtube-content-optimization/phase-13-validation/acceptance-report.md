@@ -1,22 +1,24 @@
-# Acceptance — Phase 13 Stage A
+# Acceptance — Phase 13 Stage A và tiếp nhận G5
 
-## Trạng thái hiện hành sau owner nghiệm thu — 10/12/2026
+## Trạng thái hiện hành sau tiếp nhận YCIEL — 11/12/2026
 
-**ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM.** Owner đã [nghiệm thu Phase 13 trong phạm vi đã điều chỉnh](owner-acceptance.md) tại gói bàn giao `05ea703`, giữ các giới hạn của dự thảo v1. G5 được owner để riêng, **PENDING** chờ đọc ba bản v2.
+**Phase 13 ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM** theo [quyết định riêng của owner](owner-acceptance.md), ghi tại `86efb2c` trên gói `05ea703`. **G5 ACCEPTED** cho đúng B001-v2-YCIEL, B002-v2 và C003-v2 theo [lời duyệt tại YCIEL và provenance đã kiểm trực tiếp](g5-acceptance.md).
 
-**EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Owner đã trả lời “Chọn cả ba bản v2”; [bản ghi quyết định](owner-review.md) khóa lựa chọn B002-v2 tại `c498660`, C003-v2 và B001-v2 tại `4067e84` bằng hash từng script. [Bộ ba bản đọc và hồ sơ trước/sau](README.md) là điểm vào hiện hành. Các bản v2 được viết tại đường dẫn mới; chín baseline, 38 artifact Stage A và kết quả review lịch sử giữ nguyên.
+001 mới được tiếp nhận nguyên byte ở đường dẫn riêng, hash `8734db753824ad2bd2ffdb60562113208558bda04343ec710dce4e3ec0854abc`. B001-v2 nguồn `08c73f…` giữ lựa chọn/G4 lịch sử, không được gán G5 từ lời duyệt khác hash. Hai bản 002/003 giữ nguyên. Chín baseline, 38 artifact Stage A, mọi review/receipt cũ và hồ sơ nghiệm thu Phase 13 giữ nguyên.
 
-| Phần việc hiện hành | Trạng thái | Bằng chứng / bước còn lại |
+| Phần việc hiện hành | Trạng thái | Bằng chứng / giới hạn |
 |---|---|---|
-|Biên tập B002-v2, C003-v2, B001-v2|COMPLETE trong phạm vi chỉnh văn bản đã giao|[B002-v2](editorial-revisions/B002-v2/revision-note.md), [C003-v2](editorial-revisions/C003-v2/revision-note.md), [B001-v2](editorial-revisions/B001-v2/revision-note.md); tự hậu kiểm, không reviewer mới|
-|Final integrity của ba v2|G4 PASS_IN_SCOPE / SELF_REVIEW|[Đối soát mới đúng version/hash](g4-reconciliation.md), [receipt](evidence/g4-reconciliation-verification.json); review tiền nhiệm được tái sử dụng có giới hạn, không fresh final review|
-|Owner chọn phiên bản kịch bản|OWNER_SELECTED_V2|[Phản hồi trực tiếp và version/hash](owner-review.md): chọn B002-v2, C003-v2, B001-v2 làm bản biên tập hiện hành|
-|Nghiệm thu phạm vi Phase 13|ACCEPTED_WITH_LIMITATIONS|[Quyết định thực của owner](owner-acceptance.md) nhận Stage A/AI advisory/ba revision/G4 tại `05ea703`, giữ giới hạn của [dự thảo v1](acceptance-draft.md); tách khỏi G5 và audience execution|
-|Concept/listening ngoài owner|SKIPPED_BY_OWNER / evidence NOT_RUN|Quyết định bỏ nhóm người nghe/audio/coder vẫn áp dụng; không có kết quả thực nghiệm để nâng trạng thái execution|
-|Media trực tiếp / Studio|DIRECT_MEDIA_NOT_RUN / ANALYTICS_UNKNOWN|Chưa có dữ liệu bổ sung; không chặn owner chọn bản văn bản|
-|Thay đổi hệ thống / G5|KEEP_CURRENT_SYSTEM / G5 PENDING|Owner xác nhận giữ hệ thống; G5 chờ owner đọc ba v2, chưa có nghiệm thu production hoặc bằng chứng hiệu quả khán giả|
+|Ba revision trong gói Phase 13|COMPLETE|[B002-v2](editorial-revisions/B002-v2/revision-note.md), [C003-v2](editorial-revisions/C003-v2/revision-note.md), [B001-v2 nguồn](editorial-revisions/B001-v2/revision-note.md); hồ sơ lịch sử không viết lại|
+|Tiếp nhận 001 đã duyệt ở YCIEL|COMPLETE, nguyên byte|[B001-v2-YCIEL](editorial-revisions/B001-v2-YCIEL/script.md), [đối soát mới](g4-yciel-reconciliation.md)|
+|Final integrity của bộ hiện hành|G4 PASS_IN_SCOPE / SELF_REVIEW|[Đối soát đúng hash](g4-yciel-reconciliation.md), [receipt bên nhận](evidence/yciel-g5-acceptance/verification.json); không fresh independent review|
+|Human acceptance bộ hiện hành|G5 ACCEPTED — workflow nội dung|[Lời duyệt thực, message IDs và hash](g5-acceptance.md); không tạo điểm hoặc feedback thay owner|
+|Nghiệm thu phạm vi Phase 13|ACCEPTED_WITH_LIMITATIONS|[Quyết định thực](owner-acceptance.md) nhận Stage A/AI advisory/ba revision/G4 tại `05ea703`, giữ giới hạn [dự thảo v1](acceptance-draft.md); không dùng bàn giao YCIEL để thay quyết định đó|
+|Concept/listening ngoài owner|SKIPPED_BY_OWNER / evidence NOT_RUN|Không có kết quả thực nghiệm mới|
+|Media trực tiếp / Studio|DIRECT_MEDIA_NOT_RUN / ANALYTICS_UNKNOWN|Không suy hiệu quả khán giả từ G5|
+|Hệ thống / foundation|KEEP_CURRENT_SYSTEM / import NOT_PERFORMED / validator NOT_RUN|Ghi nhận G5 nội dung, không sửa state dự án hoặc tuyên bố validator PASS|
 
-Các receipt của revision chỉ xác nhận kiểm cơ học và phạm vi tự đối soát đã ghi; trạng thái chờ owner trong receipt là lịch sử trước lựa chọn hiện hành. G4 được lập trong báo cáo/receipt riêng tại gói `05ea703`, không sửa receipt cũ. Quyết định chọn bản và nghiệm thu được ghi riêng, không thay một lượt review độc lập hoặc human validation. Master research vẫn RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS tại `bab083d`. Stage A, AI advisory, ba revision và G4 đã được owner nghiệm thu có giới hạn; audience validation chưa thực hiện, Stage B/C không được ghi đã chạy. Chỉ G5 còn PENDING chờ owner đọc và quyết định chấp nhận ba bản v2.
+Các trạng thái chờ owner trong receipt, dự thảo và quyết định cũ là lịch sử trước từng phản hồi thực. [G4 trước](g4-reconciliation.md) và [receipt trước](evidence/g4-reconciliation-verification.json) giữ nguyên; G4 mới cho 001 và G5 được ghi ở hồ sơ tiếp nối. Master research vẫn RESEARCH_HANDOVER_ACCEPTABLE_WITH_LIMITATIONS tại `bab083d`. Stage B/C chưa thực thi; nghiệm thu phạm vi và G5 không nâng audience validation thành kết quả đã đo.
+
 
 ## Snapshot sau AI advisory review, trước các bản v2
 

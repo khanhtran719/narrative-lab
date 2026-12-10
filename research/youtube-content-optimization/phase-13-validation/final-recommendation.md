@@ -1,16 +1,15 @@
-# Khuyến nghị cuối — Stage A
+# Khuyến nghị cuối — Phase 13 và G5 nội dung
 
-## Quyết định hiện hành sau owner nghiệm thu — 10/12/2026
+## Quyết định hiện hành sau tiếp nhận YCIEL — 11/12/2026
 
-**PHASE 13 — ACCEPTED_WITH_LIMITATIONS.** Owner đã [nghiệm thu phạm vi đã điều chỉnh](owner-acceptance.md) tại gói bàn giao `05ea703` và xác nhận **KEEP_CURRENT_SYSTEM**. G5 để chờ owner đọc ba bản v2.
+**Giữ KEEP_CURRENT_SYSTEM.** Phase 13 đã [ACCEPTED_WITH_LIMITATIONS](owner-acceptance.md) tại gói `05ea703`, quyết định được ghi trong `86efb2c`. Bộ ba nội dung hiện hành nay có [G5 ACCEPTED](g5-acceptance.md), trên lời duyệt thực của owner tại YCIEL và [G4 PASS_IN_SCOPE / SELF_REVIEW](g4-yciel-reconciliation.md).
 
-**OWNER_SELECTED_V2.** Dùng [B002-v2, C003-v2 và B001-v2](README.md) làm ba bản biên tập hiện hành theo phản hồi “Chọn cả ba bản v2” của owner. Hai lượt revision đã hoàn tất tại `c498660` và `4067e84`; [quyết định và version/hash](owner-review.md) xác định văn bản được chọn. Hồ sơ trước/sau ghi rõ những chức năng giữ lại và đánh đổi. Không có chỉ dẫn sửa cụ thể nào từ lượt AI review còn chưa được xử lý trong phạm vi đã nhận.
+Dùng [B001-v2-YCIEL, B002-v2 và C003-v2](README.md) làm bộ đã duyệt. 001 là bản `8734db…` tiếp nhận riêng, không thay bytes hoặc gắn G5 cho B001-v2 nguồn `08c73f…`. 002/003 giữ đúng hash đã qua G4 trước. Các Minor, giới hạn bằng chứng và packaging HOLD tiếp tục áp dụng; không có yêu cầu sửa cụ thể mới từ owner.
 
-**KEEP_CURRENT_SYSTEM.** Các bản v2 đã biên tập, tự đối soát và được owner chọn; lựa chọn này là OWNER_EDITORIAL_JUDGMENT về phiên bản. Chưa có bằng chứng mới về nhu cầu, hiểu/nhớ khi nghe, CTR hoặc retention để chuyển thành thay đổi production. Một ý kiến AI về bản gốc không tự đánh giá các bản mới; số chữ giảm cũng không xác minh tốt hơn.
+Dừng ở bàn giao nội dung đã được duyệt. Không còn bước yêu cầu owner đọc/duyệt lại chính ba hash này. Foundation state import NOT_PERFORMED và validator NOT_RUN; không suy G1–G4 hoặc state-machine acceptance từ lời duyệt. Revision khác hash về sau cần đối soát và quyết định riêng.
 
-Phần biên tập, lựa chọn và [G4 ba v2](g4-reconciliation.md) đã hoàn tất trong phạm vi được giao; G4 PASS_IN_SCOPE là self-review, giữ các Minor và giới hạn đã nêu. Không còn yêu cầu chỉnh văn bản trọng yếu đang mở. Owner đã nhận phạm vi Stage A/AI advisory/biên tập/G4 có giới hạn theo [dự thảo nghiệm thu v1 được giữ nguyên](acceptance-draft.md). Công việc trong phạm vi Phase 13 này được đóng; G5 vẫn PENDING, chỉ được chốt sau khi owner thực sự đọc và chấp nhận đúng bản cuối. Bước tiếp theo thuộc owner: đọc B002-v2, C003-v2 và B001-v2 rồi phản hồi G5 hoặc chỉ rõ đoạn cần sửa.
+Giữ các bản cũ, [dự thảo nghiệm thu v1](acceptance-draft.md) và hồ sơ đã khóa. Nhóm người nghe/audio/coder vẫn SKIPPED_BY_OWNER / NOT_RUN; media NOT_RUN, Studio UNKNOWN. G5 không xác minh nhu cầu, hiểu/nhớ, CTR hoặc retention; không tự mở production, publication hay phase mới.
 
-Giữ bản gốc, v2 và hồ sơ đã khóa để tham chiếu. Media/Studio chỉ được phân tích khi có dữ liệu phù hợp. Nhóm người nghe/audio/coder vẫn SKIPPED_BY_OWNER / NOT_RUN; không mở thêm vòng đó hoặc reviewer mới. Nghiệm thu phạm vi hiện tại không xác lập hiệu quả với khán giả hoặc tự mở production.
 
 ## Snapshot khuyến nghị trước các bản v2
 

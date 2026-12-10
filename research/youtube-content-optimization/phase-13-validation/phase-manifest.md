@@ -1,5 +1,13 @@
 # Phase 13 manifest — Stage A
 
+## Tiếp nối — tiếp nhận YCIEL và G5 nội dung
+
+Tiếp nhận ngày 10/12, hoàn tất hồ sơ ngày 11/12/2026, Asia/Ho_Chi_Minh, trên baseline 86efb2c. [G5 ACCEPTED](g5-acceptance.md) cho đúng B001-v2-YCIEL, B002-v2 và C003-v2 đã được owner đọc/duyệt tại YCIEL; lời duyệt và yêu cầu bàn giao được đối chiếu trực tiếp bằng read_thread.
+
+[001 đã duyệt](editorial-revisions/B001-v2-YCIEL/script.md) được tiếp nhận nguyên byte (8734db…), giữ bản nguồn 08c73f…; 002/003 khớp byte bản đã audit. [G4 tiếp nối](g4-yciel-reconciliation.md) là PASS_IN_SCOPE / SELF_REVIEW; [receipt bên nhận](evidence/yciel-g5-acceptance/verification.json) khóa mapping, provenance và các kiểm thực chạy.
+
+Phase 13 giữ ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM; foundation state import NOT_PERFORMED, validator NOT_RUN. Không ghi lại G1–G3, receipt cũ, script nguồn hoặc quyết định nghiệm thu trước. Những trạng thái G5 PENDING ở các mốc dưới là lịch sử; không mở audio, audience, pilot, reviewer mới, publication hoặc phase mới.
+
 ## Tiếp nối — owner nghiệm thu Phase 13, G5 chờ đọc
 
 Ngày 10/12/2026, owner [nghiệm thu Phase 13 với các giới hạn đã nêu](owner-acceptance.md) tại gói bàn giao `05ea703ab780698ee104fdf5196630e72d78934f`. Trạng thái hiện hành: **ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM / G5 PENDING**. Phạm vi được nhận là Stage A, một AI advisory review, ba revision và G4; G5 chờ owner đọc B002-v2, C003-v2 và B001-v2, không nhận thay qua quyết định này.

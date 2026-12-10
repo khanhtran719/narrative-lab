@@ -1,20 +1,21 @@
 # YTCO Phase 13 — Bounded Validation Readiness
 
-**PHASE 13 — ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM.** Ngày 10/12/2026, owner [nghiệm thu phạm vi đã điều chỉnh](owner-acceptance.md) tại gói bàn giao `05ea703`, với các giới hạn đã nêu. **G5 vẫn PENDING**, chờ owner đọc ba bản v2; quyết định nghiệm thu hồ sơ không chốt G5.
+**PHASE 13 — ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM.** Owner đã [nghiệm thu phạm vi đã điều chỉnh](owner-acceptance.md), ghi tại `86efb2c` trên gói `05ea703`. Quyết định này giữ nguyên.
 
-**EDITORIAL_REVISIONS_COMPLETE / OWNER_SELECTED_V2.** Ngày 10/12/2026, owner chọn cả ba bản B002-v2, C003-v2 và B001-v2 làm bản biên tập hiện hành. [Quyết định và hash từng phiên bản](owner-review.md) xác định đúng văn bản được chọn; chín baseline, Stage A và raw review giữ nguyên.
+**G5 ACCEPTED — đúng ba script owner đã đọc tại YCIEL.** [Bản ghi G5 và provenance](g5-acceptance.md) tiếp nối lời duyệt thực cùng yêu cầu chuyển sang Narrative Lab. Tiếp nhận ngày 10/12, hoàn tất hồ sơ ngày 11/12/2026, Asia/Ho_Chi_Minh. Bản hiện hành của 001 là **B001-v2-YCIEL**, hash `8734db…`, khác B001-v2 nguồn `08c73f…`. Bản nguồn giữ lịch sử, không nhận G5 từ lời duyệt này.
 
-**G4 PASS_IN_SCOPE cho cả ba — SELF_REVIEW.** [Đối soát G4](g4-reconciliation.md) nối review tiền nhiệm với đúng v2, giữ disposition Minor và giới hạn; [receipt](evidence/g4-reconciliation-verification.json) khóa evidence của lượt kiểm tại `05ea703`. [Bản nghiệm thu Phase 13 dự thảo v1](acceptance-draft.md) giữ nguyên để truy vết; [quyết định nghiệm thu thực](owner-acceptance.md) đã tiếp nối dự thảo, tách biệt với G5 còn PENDING.
+**G4 PASS_IN_SCOPE / SELF_REVIEW.** [Đối soát hiện hành](g4-yciel-reconciliation.md) kiểm lại C5 và các phụ thuộc của 001; 002/003 khớp byte bản đã qua [G4 trước](g4-reconciliation.md). [Receipt tiếp nhận](evidence/yciel-g5-acceptance/verification.json) khóa phiên bản và phạm vi kiểm. G5 là human acceptance trong workflow nội dung; foundation state import NOT_PERFORMED, foundation validator NOT_RUN.
 
-| Bản đọc mới | Phần sửa | Trước/sau và tự đối soát |
+| Bản đã duyệt | Phạm vi biên tập / tiếp nhận | Hồ sơ |
 |---|---|---|
-|[B002-v2 — Hẹn trả vào thứ Sáu](editorial-revisions/B002-v2/script.md)|C2/C7; đã bàn giao ở `c498660`, giữ nguyên trong lượt này|[Hồ sơ B002-v2](editorial-revisions/B002-v2/revision-note.md)|
-|[C003-v2 — Tấm ảnh Vân gửi thay cho một lời nhờ](editorial-revisions/C003-v2/script.md)|Neo hai tối năm 2023 và chuyển về đời Mai; rút hai đoạn thao tác nghề|[Hồ sơ C003-v2](editorial-revisions/C003-v2/revision-note.md)|
-|[B001-v2 — Kiện hàng có hai địa chỉ](editorial-revisions/B001-v2/script.md)|Thu gọn nhánh máy xay và giới hạn môi trường tại C5|[Hồ sơ B001-v2](editorial-revisions/B001-v2/revision-note.md)|
+|[B002-v2 — Hẹn trả vào thứ Sáu](editorial-revisions/B002-v2/script.md)|C2/C7; giữ nguyên bản tại `c498660`|[Revision](editorial-revisions/B002-v2/revision-note.md)|
+|[C003-v2 — Tấm ảnh Vân gửi thay cho một lời nhờ](editorial-revisions/C003-v2/script.md)|Neo thời gian và rút hai đoạn nghề; giữ nguyên bản tại `4067e84`|[Revision](editorial-revisions/C003-v2/revision-note.md)|
+|[B001-v2-YCIEL — Kiện hàng có hai địa chỉ](editorial-revisions/B001-v2-YCIEL/script.md)|Tiếp nhận nguyên byte; chia phép tính/chi phí và hạn giao lô trong C5|[Đối soát nguồn → bản đã duyệt](g4-yciel-reconciliation.md)|
 
-Lựa chọn phiên bản đã hoàn tất; dùng ba bản trên khi tham chiếu kịch bản biên tập hiện hành. Hồ sơ trước/sau và receipt giữ nguyên trạng thái tại lúc bàn giao, trước khi owner chọn bản. Chưa có kết quả khán giả hoặc production acceptance; G5 vẫn PENDING.
+Dùng ba bản trong bảng cho nội dung hiện hành. [Lựa chọn B001-v2 nguồn trước đây](owner-review.md), các receipt, [dự thảo nghiệm thu](acceptance-draft.md) và chín baseline giữ nguyên lịch sử. Không có kết quả khán giả hoặc production acceptance.
 
-Ngày 10/12/2026. **Lộ trình hiện hành: [owner trực tiếp quyết định phiên bản](owner-review.md).** Owner đã bỏ bước nhờ người nghe audio và review ngoài, sau đó chọn cả ba v2. Quyết định này là OWNER_EDITORIAL_JUDGMENT về phiên bản; chưa có nhận xét chi tiết hoặc điểm từ owner. Thử nghiệm người nghe giữ NOT_RUN, disposition SKIPPED_BY_OWNER.
+Owner đã bỏ bước nhờ người nghe audio và review ngoài, sau đó đọc và duyệt nội dung bộ ba tại YCIEL. G5 không bổ sung điểm hoặc nhận xét chi tiết thay owner. Thử nghiệm người nghe giữ NOT_RUN / SKIPPED_BY_OWNER; không mở lại vòng đó.
+
 
 **Bổ sung theo yêu cầu mới: [một AI reviewer theo góc nhìn người nghe thị trường](market-listener-review/report.md) đã hoàn tất.** Reviewer ưu tiên B002 → C003 → B001 cho công biên tập, có điều kiện theo nhóm người nghe giả định. Đây là tư vấn AI từ văn bản và bối cảnh thị trường, không audience validation hoặc lựa chọn thay owner. Lượt review đó không sửa script; ba bản v2 ở trên là biên tập được owner giao sau đó, không có reviewer mới hoặc audio/participant.
 

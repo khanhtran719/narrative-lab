@@ -1,6 +1,12 @@
 # Owner tự review — lộ trình hiện hành của Phase 13
 
-## Quyết định hiện hành — nghiệm thu Phase 13, G5 chờ đọc
+## Quyết định hiện hành — G5 đúng bộ YCIEL đã duyệt
+
+Tiếp nhận ngày 10/12, hoàn tất hồ sơ ngày 11/12/2026, Asia/Ho_Chi_Minh. [G5 ACCEPTED](g5-acceptance.md) cho B001-v2-YCIEL (8734db…), B002-v2 và C003-v2, dựa trên lời duyệt thực của owner tại YCIEL và [G4 hiện hành](g4-yciel-reconciliation.md). B001-v2 nguồn (08c73f…) giữ nguyên lịch sử, không nhận G5 của bản khác hash.
+
+Phase 13 giữ ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM theo quyết định đã ghi tại 86efb2c. Foundation state import NOT_PERFORMED, validator NOT_RUN. Các mục dưới là snapshot trước khi tiếp nhận G5; trạng thái chờ đọc/duyệt đã được thay thế riêng cho đúng ba hash trong bản ghi G5.
+
+## Mốc trước G5 — nghiệm thu Phase 13, G5 chờ đọc
 
 Ngày 10/12/2026, owner [nghiệm thu Phase 13 với các giới hạn đã nêu](owner-acceptance.md) tại gói bàn giao `05ea703`: **ACCEPTED_WITH_LIMITATIONS / KEEP_CURRENT_SYSTEM**. Phản hồi thực và phạm vi được lưu trong bản ghi tiếp nối; **G5 vẫn PENDING**, chờ owner đọc ba bản v2. Lựa chọn OWNER_SELECTED_V2 giữ nguyên, chưa có chấp nhận nội dung G5 thay owner.
 
