@@ -1,6 +1,8 @@
 # YTCO Phase 13 — Bounded Validation Readiness
 
-Ngày 10/12/2026 · chỉ Stage A. [Bắt đầu cho owner](owner-handoff/START-HERE.md) · [Acceptance](acceptance-report.md) · [Review độc lập](independent-review.md) · [Manifest](phase-manifest.md).
+Ngày 10/12/2026. **Lộ trình hiện hành: [owner trực tiếp review kịch bản](owner-review.md).** Owner đã bỏ bước nhờ người nghe audio và review ngoài; audio, tuyển người và hai coder không còn là điều kiện để đi tiếp. Review nội dung của owner đang PENDING_OWNER_REVIEW; thử nghiệm người nghe giữ NOT_RUN, disposition SKIPPED_BY_OWNER.
+
+[Acceptance](acceptance-report.md) · [Review độc lập đã có](independent-review.md) · [Manifest](phase-manifest.md). [START-HERE cũ](owner-handoff/START-HERE.md) là hướng dẫn Stage A đã khóa, được quyết định owner-only thay thế ở phần yêu cầu thu dữ liệu.
 
 **READY_FOR_OWNER_VALIDATION — Stage A.** Giữ master đã chốt tại `bab083d`; intake `6322ea4`. Gói này chuẩn bị feedback cho những câu chuyện hiện có, không xây toolkit Evaluation. Chưa có participant/audio/Studio outcome; Stage B/C chưa mở, production giữ nguyên. Review độc lập phát hiện hai Major đã được coordinator xử lý trước freeze v1.1; raw verdict và giới hạn re-review giữ trong acceptance. Không dùng số file làm tỷ lệ nghiệm thu.
 
@@ -14,3 +16,5 @@ Ngày 10/12/2026 · chỉ Stage A. [Bắt đầu cho owner](owner-handoff/START-
 |Synthesis/handoff|[Synthesis](validation-evidence-synthesis.md), [disposition](hypothesis-disposition.csv), [P01–P06](narrativelab-change-decisions.md), [external contract](external-evaluation-handoff.md)|
 
 Mapping, allocation, codebook và hồ sơ review dành coordinator/coder đúng vai trò; không gửi cả repository cho participant. Tất cả chín script frozen và dữ liệu lịch sử nguyên trạng. Header-only templates là biểu mẫu, không evidence collection. Không có push hoặc thay đổi agents/skills/workflow.
+
+Bảng artifact trên giữ lịch sử chuẩn bị Stage A. Để làm việc tiếp theo quyết định mới, dùng [owner-review](owner-review.md), không cần mở collection lock hoặc điền dữ liệu người nghe.

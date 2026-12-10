@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-12-10T03:09:56.245137+00:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "checked_head": "bfcfb076ce073be9caf43928bac7281bc3511e3b",
+  "scope": "Owner-only review amendment; static documentation checks, not software tests or audience outcomes",
+  "actor": "coordinator self-verification",
+  "checks": [
+    {
+      "check": "Stage A design freeze preserved",
+      "status": "PASS",
+      "evidence": {
+        "artifacts": 38,
+        "drift": []
+      }
+    },
+    {
+      "check": "Scripts and research references preserved",
+      "status": "PASS",
+      "evidence": {
+        "scripts": 9,
+        "references": 33,
+        "source_commission": 1,
+        "drift": []
+      }
+    },
+    {
+      "check": "Only authorized amendment and entrypoint changes",
+      "status": "PASS",
+      "evidence": {
+        "changed_paths": [
+          "research/youtube-content-optimization/phase-13-validation/README.md",
+          "research/youtube-content-optimization/phase-13-validation/acceptance-report.md",
+          "research/youtube-content-optimization/phase-13-validation/evidence/owner-review-amendment-verification.json",
+          "research/youtube-content-optimization/phase-13-validation/final-recommendation.md",
+          "research/youtube-content-optimization/phase-13-validation/owner-review.md",
+          "research/youtube-content-optimization/phase-13-validation/phase-manifest.md"
+        ],
+        "unexpected_paths": [],
+        "preexisting_staged_paths": [],
+        "preserves": "All other tracked bytes including original protocols, review evidence, payload v1 and both Stage A verification receipts"
+      }
+    },
+    {
+      "check": "Local document links",
+      "status": "PASS",
+      "evidence": {
+        "links_checked": 169,
+        "broken": [],
+        "scope": "Local file existence only; historical source/reviewer prompts and external links excluded"
+      }
+    },
+    {
+      "check": "No fabricated collection or audio",
+      "status": "PASS",
+      "evidence": {
+        "templates": [
+          {
+            "path": "templates/concept-response-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/session-allocation-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/screening-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/coding-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/listening-response-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/session-log-template.csv",
+            "response_rows": 0
+          },
+          {
+            "path": "templates/analytics-intake-template.csv",
+            "response_rows": 0
+          }
+        ],
+        "audio_collection_lock": "NOT_OPEN",
+        "collection_template": "TEMPLATE_NOT_LOCKED",
+        "current_work_disposition": "SKIPPED_BY_OWNER",
+        "audience_evidence": "NOT_RUN"
+      }
+    },
+    {
+      "check": "Owner instruction and pending decisions represented",
+      "status": "PASS",
+      "evidence": {
+        "scope": "Exact instruction and unfilled owner decision rows; document review separately confirms evidence labels and supersession of recruitment/audio gates",
+        "reviewer": "coordinator self-review; no additional independent reviewer"
+      }
+    }
+  ],
+  "passed": 6,
+  "failed": 0,
+  "not_run": [
+    "owner script review or selection",
+    "audience experiment",
+    "audio creation or playback",
+    "new independent review",
+    "Studio analysis",
+    "production changes"
+  ],
+  "limitations": "Passing checks establish preserved bytes, local references and recorded scope. Owner-only judgment does not validate audience hypotheses. Existing research and independent-review limitations remain."
+}

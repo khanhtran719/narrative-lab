@@ -1,5 +1,7 @@
 # Khuyến nghị cuối — Stage A
 
+**Lộ trình hiện hành sau quyết định owner: đọc và review văn bản trực tiếp.** Bỏ bước nhờ người nghe audio và review ngoài; dùng [trang owner review](owner-review.md) để chọn bản hoặc chỉ rõ đoạn muốn sửa. Không yêu cầu tạo audio, tuyển 12 người, cohort concept hoặc hai coder để tiếp tục. Kết quả sau này được ghi là owner editorial judgment, không audience validation. Khuyến nghị thử nghe 12/18 người ở phần dưới là lịch sử Stage A và không còn là bước tiếp theo bắt buộc. Review nội dung thực tế đang PENDING_OWNER_REVIEW; hệ thống giữ nguyên.
+
 Trạng thái bàn giao **READY_FOR_OWNER_VALIDATION**. Protocol/coding/analysis/dictionary listening v1.1 đã xử lý hai finding của review; kiểm sau sửa là self-verification, không independent re-review. Audio/participant/Studio còn thiếu và được giữ là điều kiện mở execution.
 
 **KEEP_CURRENT_SYSTEM.** Ưu tiên một vòng validation 002 có giới hạn khi owner cung cấp input, thay vì triển khai thay đổi production từ điểm AI. Intervention hiện **INCONCLUSIVE**, vì không có người nghe/audio/outcomes. Master acceptance tại bab083d được giữ nguyên.

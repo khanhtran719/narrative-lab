@@ -1,5 +1,13 @@
 # Phase 13 manifest — Stage A
 
+## Quyết định tiếp nối — owner tự review
+
+Sau bàn giao Stage A tại `bfcfb076ce073be9caf43928bac7281bc3511e3b`, owner yêu cầu bỏ bước nhờ người nghe audio và review vì tự mình làm review. [Owner review](owner-review.md) lưu nguyên chỉ dẫn, thay đổi phạm vi và ba quyết định biên tập còn chờ. Chế độ hiện hành OWNER_ONLY_REVIEW; audio, tuyển người và coder không còn là gate. Audience collection SKIPPED_BY_OWNER / evidence NOT_RUN; không đổi thành kết quả thành công hoặc thất bại. Không thêm lượt reviewer, không sửa script, không tự ghi phản hồi owner.
+
+Giữ nguyên 38 artifact trong design freeze, baseline và review/verification receipts tại `bfcfb07`. Chỉ cập nhật các trang điều hướng/báo cáo không thuộc freeze và thêm bản ghi owner-review; các protocol, START-HERE, required-inputs, disposition và export v1 là snapshot lịch sử. Bên nhận export v1 cần đọc kèm owner-review để biết thay đổi phạm vi. Kiểm tra amendment được lưu riêng tại [receipt](evidence/owner-review-amendment-verification.json), không ghi đè verification Stage A.
+
+## Bàn giao Stage A trước thay đổi phạm vi
+
 Intake `6322ea428bcb1b6d4ec1214171e5be053890409e`; research baseline `bab083d09aef0764c7ce52268569fcd18086cdd6`. Ngày10/12/2026, Asia/Ho_Chi_Minh. Scope theo [commission](sources/phase-13-commission.md). **Stage A READY_FOR_OWNER_VALIDATION** sau một fresh review và coordinator reconciliation F01–F02. Raw verdict PARTIAL được giữ nguyên; chưa independent re-review bản sửa. Execution NOT_RUN, owner acceptance PENDING.
 
 | Workstream | Phạm vi và output | Evidence/execution |
