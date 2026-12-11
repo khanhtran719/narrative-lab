@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "project_id": "FLAGSHIP-018",
+  "mode": "live",
+  "revision": 3,
+  "profile": "standard",
+  "stage": "intake",
+  "author_id": "author",
+  "designated_humans": [
+    "user"
+  ],
+  "brief": {
+    "topic": {
+      "value": "Hành trình gây dựng một kho nhỏ cho thuê bàn ghế sự kiện — tên tạm: Những chiếc ghế phải quay về",
+      "origin": "assumption"
+    },
+    "audience": {
+      "value": "Người nghe phổ thông, tiếng Việt",
+      "origin": "default"
+    },
+    "objective": {
+      "value": "Immersive Business, Career & Life Journey Storytelling",
+      "origin": "default"
+    },
+    "duration_minutes": {
+      "value": 30,
+      "origin": "default"
+    },
+    "geography": {
+      "value": "Vùng ven Biên Hòa, Đồng Nai theo địa giới năm 2024",
+      "origin": "assumption"
+    },
+    "period": {
+      "value": "Một năm hoạt động trong năm 2024",
+      "origin": "assumption"
+    },
+    "perspective": {
+      "value": "second-person",
+      "origin": "default"
+    },
+    "genre": "primary",
+    "references": [],
+    "constraints": [
+      "USER: triển khai commission viết mới, đề xuất chủ đề và brief, dùng nguyên hệ thống hiện có.",
+      "USER: chỉ chạy một Codex invocation tại một thời điểm; chờ xong mới chạy lượt tiếp.",
+      "Chỉ ghi trong projects/FLAGSHIP-018; bảo toàn hệ thống và hồ sơ đã nghiệm thu.",
+      "Một tác giả giữ toàn bản thảo và revision chính; G3 phải là người thực thi khác đọc actual draft toàn bản.",
+      "Research trước architecture; flagship khoảng 30 phút cần ít nhất 8 xuất xứ độc lập có giá trị và cơ chế trung tâm được hỗ trợ.",
+      "Không media, publish/push, audience recruitment, mở lại audio/pilot hoặc sửa agents/skills/standards.",
+      "Dừng ở human review; không suy G5 từ approval của các commission trước."
+    ],
+    "identity_requirements": [
+      "ambition",
+      "vision",
+      "experience_gap"
+    ],
+    "questions": [
+      "Q1 CENTRAL: Đồ qua những trạng thái nào từ lúc xuất kho tới khi thật sự có thể thuê tiếp?",
+      "Q2 CENTRAL: Ai sử dụng, ai nhận/trả, ai trả tiền và ai có quyền từ chối hoặc đổi điều kiện?",
+      "Q3 CENTRAL: Chi phí một lượt thuê, công chủ và vốn nằm trong đồ khác dòng tiền nhận trước như thế nào?",
+      "Q4 CENTRAL: Giữ dự phòng, mua thêm hoặc thuê bù làm thay lựa chọn và rủi ro ra sao?",
+      "Q5 CONDITIONAL LEGAL: Chủ thể và nghĩa vụ nào áp dụng với mô hình tại địa bàn/thời kỳ đề xuất?",
+      "Q6 SUPPORTING: Người giỏi giao nhận học thêm gì khi sở hữu kho; lịch người khác giới hạn tham vọng thế nào?"
+    ],
+    "assumptions": [
+      "Đây là đề xuất tác giả, chưa phải chủ đề/nhân vật/thời lượng được owner chọn; authorization commission không đồng nghĩa approval nội dung.",
+      "Nhân vật Minh, 32 tuổi, sáu năm giao nhận: SIMULATION; ambition/vision/experience gap được mô tả trong brief.md.",
+      "Mô hình dự kiến: sở hữu đồ, thuê kho, thuê vận chuyển; bàn ghế và đồ phủ nếu cần; không rạp/sân khấu/điện/âm thanh/nấu tiệc.",
+      "Chưa khóa pháp nhân, giá, số lượng đồ, vốn, hợp đồng, biến cố hoặc kết thúc; không có nguồn ngành đã đọc từ tra cứu mới.",
+      "Thời lượng chỉ là default và estimator, chưa có narration/audio hoặc dữ liệu audience.",
+      "Standard là lựa chọn vận hành; không hạ ngưỡng nguồn hoặc điều kiện review."
+    ],
+    "minimum_source_origins": 8
+  },
+  "artifacts": {
+    "brief": {
+      "path": "brief-v2.json",
+      "kind": "brief",
+      "owner": "author",
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": [
+        {
+          "path": "brief.json",
+          "kind": "brief",
+          "owner": "author",
+          "version": 1,
+          "sha256": "387d41d119fbbbda42b344de80d43e833b49d3f41254e480806de30c7e6431cc",
+          "status": "READY",
+          "dependencies": {},
+          "dependency_inputs": {}
+        }
+      ]
+    },
+    "brief-prose": {
+      "path": "brief.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c4b23f28499cecdc1580aff796f84f56806ea157289c5ab5add2564c4145e536",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        }
+      },
+      "history": []
+    },
+    "research-plan": {
+      "path": "research-plan.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "brief-prose": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "brief-prose": {
+          "version": 1,
+          "sha256": "c4b23f28499cecdc1580aff796f84f56806ea157289c5ab5add2564c4145e536"
+        }
+      },
+      "history": []
+    }
+  },
+  "tasks": {},
+  "evidence": [],
+  "findings": [],
+  "assumptions": [
+    "Defaults có thể đổi; chưa research hoặc viết script"
+  ],
+  "budget": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 0
+  },
+  "checkpoint": {
+    "stage": "intake",
+    "reason": "initialized; no writing capability claimed"
+  },
+  "changes": [
+    {
+      "artifact": "brief",
+      "version": 2,
+      "impact": "all",
+      "reason": "Author proposes topic and reversible context under the new writing commission; topic remains assumption, duration remains default, no owner content approval claimed.",
+      "invalidated": []
+    }
+  ]
+}

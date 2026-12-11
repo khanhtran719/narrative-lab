@@ -1,0 +1,63 @@
+{
+  "topic": {
+    "value": "Hành trình gây dựng một kho nhỏ cho thuê bàn ghế sự kiện — tên tạm: Những chiếc ghế phải quay về",
+    "origin": "assumption"
+  },
+  "audience": {
+    "value": "Người nghe phổ thông, tiếng Việt",
+    "origin": "default"
+  },
+  "objective": {
+    "value": "Immersive Business, Career & Life Journey Storytelling",
+    "origin": "default"
+  },
+  "duration_minutes": {
+    "value": 30,
+    "origin": "default"
+  },
+  "geography": {
+    "value": "Vùng ven Biên Hòa, Đồng Nai theo địa giới năm 2024",
+    "origin": "assumption"
+  },
+  "period": {
+    "value": "Một năm hoạt động trong năm 2024",
+    "origin": "assumption"
+  },
+  "perspective": {
+    "value": "second-person",
+    "origin": "default"
+  },
+  "genre": "primary",
+  "references": [],
+  "constraints": [
+    "USER: triển khai commission viết mới, đề xuất chủ đề và brief, dùng nguyên hệ thống hiện có.",
+    "USER: chỉ chạy một Codex invocation tại một thời điểm; chờ xong mới chạy lượt tiếp.",
+    "Chỉ ghi trong projects/FLAGSHIP-018; bảo toàn hệ thống và hồ sơ đã nghiệm thu.",
+    "Một tác giả giữ toàn bản thảo và revision chính; G3 phải là người thực thi khác đọc actual draft toàn bản.",
+    "Research trước architecture; flagship khoảng 30 phút cần ít nhất 8 xuất xứ độc lập có giá trị và cơ chế trung tâm được hỗ trợ.",
+    "Không media, publish/push, audience recruitment, mở lại audio/pilot hoặc sửa agents/skills/standards.",
+    "Dừng ở human review; không suy G5 từ approval của các commission trước."
+  ],
+  "identity_requirements": [
+    "ambition",
+    "vision",
+    "experience_gap"
+  ],
+  "questions": [
+    "Q1 CENTRAL: Đồ qua những trạng thái nào từ lúc xuất kho tới khi thật sự có thể thuê tiếp?",
+    "Q2 CENTRAL: Ai sử dụng, ai nhận/trả, ai trả tiền và ai có quyền từ chối hoặc đổi điều kiện?",
+    "Q3 CENTRAL: Chi phí một lượt thuê, công chủ và vốn nằm trong đồ khác dòng tiền nhận trước như thế nào?",
+    "Q4 CENTRAL: Giữ dự phòng, mua thêm hoặc thuê bù làm thay lựa chọn và rủi ro ra sao?",
+    "Q5 CONDITIONAL LEGAL: Chủ thể và nghĩa vụ nào áp dụng với mô hình tại địa bàn/thời kỳ đề xuất?",
+    "Q6 SUPPORTING: Người giỏi giao nhận học thêm gì khi sở hữu kho; lịch người khác giới hạn tham vọng thế nào?"
+  ],
+  "assumptions": [
+    "Đây là đề xuất tác giả, chưa phải chủ đề/nhân vật/thời lượng được owner chọn; authorization commission không đồng nghĩa approval nội dung.",
+    "Nhân vật Minh, 32 tuổi, sáu năm giao nhận: SIMULATION; ambition/vision/experience gap được mô tả trong brief.md.",
+    "Mô hình dự kiến: sở hữu đồ, thuê kho, thuê vận chuyển; bàn ghế và đồ phủ nếu cần; không rạp/sân khấu/điện/âm thanh/nấu tiệc.",
+    "Chưa khóa pháp nhân, giá, số lượng đồ, vốn, hợp đồng, biến cố hoặc kết thúc; không có nguồn ngành đã đọc từ tra cứu mới.",
+    "Thời lượng chỉ là default và estimator, chưa có narration/audio hoặc dữ liệu audience.",
+    "Standard là lựa chọn vận hành; không hạ ngưỡng nguồn hoặc điều kiện review."
+  ],
+  "minimum_source_origins": 8
+}
