@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "project_id": "FLAGSHIP-018",
+  "decision_actor": "user",
+  "recorded_by": "author",
+  "decision": "accepted",
+  "decision_text": "Oke, tôi duyệt D2. Chốt G5 và ghi nhận nghiệm thu FLAGSHIP-018, commit local. Giữ nguyên hệ thống và chỉ chạy một Codex.",
+  "provenance": {
+    "source": "Direct current owner message in this conversation, following complete D2 text",
+    "thread_id": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "external_reference": "NarrativeLab thread 01a259d8-819e-7923-91c7-5d170ef3f36f; direct owner message immediately following full D2 delivery at local commit76a0828: Oke, tôi duyệt D2. Chốt G5 và ghi nhận nghiệm thu FLAGSHIP-018, commit local. Giữ nguyên hệ thống và chỉ chạy một Codex.",
+    "method": "Coordinator binds the visible owner approval to the unchanged D2 delivered immediately before it. No inferred approval or cross-thread claim. Foundation checks record shape/freshness, not independent human identity authentication."
+  },
+  "approved_artifact": {
+    "key": "final",
+    "artifact_version": 1,
+    "document_version": "D2",
+    "path": "draft-d2.md",
+    "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c",
+    "delivery_commit": "76a0828c57d41e0e83904045dff1f8feeb3de580"
+  },
+  "prerequisite_check": {
+    "errors": [],
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "stage": "human_acceptance"
+  },
+  "prior_state_revision": 88,
+  "gate_record": {
+    "gate": "G5",
+    "kind": "human_acceptance",
+    "actor_id": "user",
+    "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:record-owner-D2-acceptance",
+    "report": "g5-owner-acceptance",
+    "targets": {
+      "final": {
+        "version": 1,
+        "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+      },
+      "final-ledger": {
+        "version": 1,
+        "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+      },
+      "final-architecture": {
+        "version": 1,
+        "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+      },
+      "d2-recheck": {
+        "version": 1,
+        "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+      }
+    },
+    "scope": "Actual owner editorial acceptance of FLAGSHIP-018 D2, Những chiếc ghế phải quay về, as delivered in full in the preceding response; accepted artifact is frozen final/draft-d2.md at the exact hash recorded here.",
+    "limitations": "Acceptance retains the dossier limitations: fictional model and prices/time; D1 independent review and D2 author self-review; no new audience/audio/field/legal/technical/annual-profit validation. Does not authorize publication, production, system changes or another commission.",
+    "result": "PASS",
+    "details": {
+      "external_reference": "NarrativeLab thread 01a259d8-819e-7923-91c7-5d170ef3f36f; direct owner message immediately following full D2 delivery at local commit76a0828: Oke, tôi duyệt D2. Chốt G5 và ghi nhận nghiệm thu FLAGSHIP-018, commit local. Giữ nguyên hệ thống và chỉ chạy một Codex.",
+      "decision": "accepted"
+    }
+  },
+  "constraints": [
+    "KEEP_CURRENT_SYSTEM",
+    "One current Codex coordinator; no new invocation or delegation",
+    "Local commit only; no push",
+    "Historical artifacts remain unchanged; state mutations only via foundation CLI"
+  ],
+  "budget_unchanged": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 300
+  }
+}

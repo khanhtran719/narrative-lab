@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 88,
+  "revision": 92,
   "profile": "standard",
-  "stage": "human_acceptance",
+  "stage": "accepted",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -2060,6 +2060,95 @@
         }
       },
       "history": []
+    },
+    "g5-owner-acceptance": {
+      "path": "evidence/g5-owner-acceptance-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c54c7b377f9c489494be9722f6afb27f1821a8a5a92882005b249dc23d802014",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "final-architecture": [
+          "all"
+        ],
+        "d2-recheck": [
+          "all"
+        ],
+        "d2-handover": [
+          "all"
+        ],
+        "d2-verification": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "d2-recheck": {
+          "version": 1,
+          "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+        },
+        "d2-handover": {
+          "version": 1,
+          "sha256": "60d4203edd6d95add71b5d11745673da67f73e654f1e4bd888322f5051fe6cfe"
+        },
+        "d2-verification": {
+          "version": 1,
+          "sha256": "dcac0327d89837a320acb58f5c60e5f9d81a926b5d32619b16e1c1a5e89fef7f"
+        }
+      },
+      "history": []
+    },
+    "g5-closure": {
+      "path": "acceptance-d2.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "334bc74c88e7531e8646e43584d33aa86bfe8a59621674035d3af064e2db8a19",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "g5-owner-acceptance": [
+          "all"
+        ],
+        "d2-handover": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "g5-owner-acceptance": {
+          "version": 1,
+          "sha256": "c54c7b377f9c489494be9722f6afb27f1821a8a5a92882005b249dc23d802014"
+        },
+        "d2-handover": {
+          "version": 1,
+          "sha256": "60d4203edd6d95add71b5d11745673da67f73e654f1e4bd888322f5051fe6cfe"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {
@@ -3354,6 +3443,42 @@
         "version": 1,
         "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
       }
+    },
+    {
+      "gate": "G5",
+      "kind": "human_acceptance",
+      "actor_id": "user",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:record-owner-D2-acceptance",
+      "report": "g5-owner-acceptance",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "d2-recheck": {
+          "version": 1,
+          "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+        }
+      },
+      "scope": "Actual owner editorial acceptance of FLAGSHIP-018 D2, Những chiếc ghế phải quay về, as delivered in full in the preceding response; accepted artifact is frozen final/draft-d2.md at the exact hash recorded here.",
+      "limitations": "Acceptance retains the dossier limitations: fictional model and prices/time; D1 independent review and D2 author self-review; no new audience/audio/field/legal/technical/annual-profit validation. Does not authorize publication, production, system changes or another commission.",
+      "result": "PASS",
+      "details": {
+        "external_reference": "NarrativeLab thread 01a259d8-819e-7923-91c7-5d170ef3f36f; direct owner message immediately following full D2 delivery at local commit76a0828: Oke, tôi duyệt D2. Chốt G5 và ghi nhận nghiệm thu FLAGSHIP-018, commit local. Giữ nguyên hệ thống và chỉ chạy một Codex.",
+        "decision": "accepted"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "c54c7b377f9c489494be9722f6afb27f1821a8a5a92882005b249dc23d802014"
+      }
     }
   ],
   "findings": [
@@ -3555,8 +3680,8 @@
     "reserved_seconds": 300
   },
   "checkpoint": {
-    "stage": "human_acceptance",
-    "reason": "D2 G4 scoped author self-review passed. STOP for delivery of full D2 and owner reading; G5 PENDING. KEEP_CURRENT_SYSTEM, one coordinator, no next revision/media/push/commission without instruction."
+    "stage": "accepted",
+    "reason": "Owner explicitly approved D2 in the direct message after full-text delivery. G5 bound to final e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c; FLAGSHIP-018 accepted within existing dossier scope/limitations. KEEP_CURRENT_SYSTEM; stop commission, local commit only, no push or next commission."
   },
   "changes": [
     {
