@@ -1,0 +1,48 @@
+{
+  "decision": "APPROVED_DIRECT_SOURCE_RECOVERY_WITHIN_EXISTING_LIMIT",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "provenance": {
+    "type": "direct_user_message",
+    "thread": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "quote": "Oke, dùng 6 lượt còn lại để mở trực tiếp các URL đã tìm thấy và điều khoản nhà cung cấp, tiếp tục FLAGSHIP-018. Giữ trần 32 lượt, nguyên hệ thống và chỉ chạy một Codex."
+  },
+  "baseline_commit": "1c8ba46486dbd3e60372322c3d7f580c205d41be",
+  "baseline_revision": 26,
+  "retrieval_limit": 32,
+  "retrieval_used_at_authorization": 26,
+  "retrieval_remaining_at_authorization": 6,
+  "supersedes_pending_recovery_decision": {
+    "path": "phase-r2.1-handover-v4.md",
+    "sha256": "5e9929c8532eb46f37605d1a5af638f94a53cde87e94e543456f779a5ad16183"
+  },
+  "recovery_plan": [
+    "Up to two retrievals: direct L01 URL then a relevant observed operator link; stop this branch if only thin marketing.",
+    "Up to two retrievals: specific operator terms; fallback observed VietPower ordering/cancellation URLs; do not assume furniture applicability.",
+    "Up to two retrievals: specific operational/cost/subrenting lead or authoritative legal source required by an actual claim. No concrete lead: retain budget."
+  ],
+  "checkpoint": "After at most four recovery retrievals, stop early if no new evidence beyond generic sales material. Do not automatically spend to R32.",
+  "preserved": [
+    "R01-R26 and all failures",
+    "R26 checkpoint NOT_MET",
+    "Existing approval raising limit to32",
+    "Same system, profile and model; one Codex; no YCIEL dispatch",
+    "Per-origin access permissions unchanged; no bypass",
+    "Existing source minimum and substantive G1 prerequisite for S2"
+  ],
+  "reservation_budget_unchanged": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 0
+  },
+  "reconciliation": {
+    "worktree_before": "clean main ahead origin/main by4",
+    "yciel_thread_status_observed": "idle",
+    "foundation_resume": "research / G1 HOLD / G2-G5 PENDING / tasks empty"
+  },
+  "not_approval_of": [
+    "G1 PASS",
+    "source truth",
+    "new permissions",
+    "full script or R2.2"
+  ]
+}

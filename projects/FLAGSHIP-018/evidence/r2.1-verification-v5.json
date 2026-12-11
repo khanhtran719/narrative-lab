@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "baseline": "1c8ba46486dbd3e60372322c3d7f580c205d41be",
+  "scope": "Static prose/state/hash/history/budget/boundary consistency only; not software tests, independent review, source truth, legal applicability or substantive research readiness.",
+  "verification_attempts": [
+    {
+      "attempt": 1,
+      "status": "ERROR",
+      "cause": "Ad hoc checker referenced nonexistent author key; actual schema uses author_id. No state/artifact mutation or receipt written by that failed check."
+    },
+    {
+      "attempt": 2,
+      "status": "COMPLETED",
+      "correction": "Read actual schema key author_id and designated_humans; reran static checks."
+    }
+  ],
+  "checks": [
+    {
+      "id": "foundation-check",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "check",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "errors": [],
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "stage": "research"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "foundation-resume",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "resume",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "research",
+          "reason": "Authorized recovery completed through R29: 29/32 used, three approved unused. S07-S08 add provider booking/cancellation detail, L01 excluded; eight useful documents/three of eight origins. Q1-Q4 PARTIAL, Q5 UNSUPPORTED; G1 HOLD. STOP_NO_CONCRETE_NEXT_LEAD / HOLD_FOR_SOURCE_EVIDENCE; not exhaustion, new permission denial or pending budget reapproval. R26 NOT_MET and failures preserved. S2/R2.2 NOT_RUN; KEEP_CURRENT_SYSTEM, one Codex, tasks empty, reservation0/1200."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "COMPLETE_RESEARCH_READINESS"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "tracked-whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "",
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "gates-stage-identity-budget",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Research/revision33; identity/profile/task reservation unchanged; G1 HOLD and G2-G5 PENDING."
+    },
+    {
+      "id": "retrieval-and-source-count",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "R27-R29 recorded; no R30-R32; eight useful documents/three origins; three already-approved retrievals retained, not budget exhaustion or approval pending."
+    },
+    {
+      "id": "historical-snapshots",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "checked": 18,
+        "mismatches": [],
+        "paths": [
+          "brief-v2.json",
+          "brief.json",
+          "brief.md",
+          "evidence/g1-r2.1-v2.json",
+          "evidence/g1-r2.1-v3.json",
+          "evidence/g1-r2.1-v4.json",
+          "evidence/g1-r2.1.json",
+          "evidence/r2.0-reconciliation.json",
+          "evidence/retrieval-budget-approval-01.json",
+          "phase-r2.1-handover-v2.md",
+          "phase-r2.1-handover-v3.md",
+          "phase-r2.1-handover-v4.md",
+          "phase-r2.1-handover.md",
+          "research-plan.md",
+          "research-v2.md",
+          "research-v3.md",
+          "research-v4.md",
+          "research.md"
+        ]
+      }
+    },
+    {
+      "id": "prior-verdicts-preserved",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Only a new exact-target HOLD appended; historical evidence unchanged."
+    },
+    {
+      "id": "exact-bindings",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Research/G1/handover v5 and current brief bound to actual hashes; four prior versions retained."
+    },
+    {
+      "id": "scope-boundary",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "tracked_changed": [
+          "projects/FLAGSHIP-018/project-state.json"
+        ],
+        "new_before_receipt": [
+          "projects/FLAGSHIP-018/evidence/g1-r2.1-v5.json",
+          "projects/FLAGSHIP-018/evidence/retrieval-recovery-approval-01.json",
+          "projects/FLAGSHIP-018/phase-r2.1-handover-v5.md",
+          "projects/FLAGSHIP-018/research-v5.md"
+        ],
+        "note": "No tracked research snapshot/system/other project modified."
+      }
+    },
+    {
+      "id": "local-links",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "checked": 10,
+        "missing": [],
+        "note": "File existence only, not anchors or external fetches. Receipt link resolves when this command writes receipt."
+      }
+    },
+    {
+      "id": "new-file-whitespace",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": []
+    },
+    {
+      "id": "foundation-actions",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": [
+        {
+          "phase": "approval",
+          "action": 1,
+          "exit_code": 0
+        },
+        {
+          "phase": "approval",
+          "action": 2,
+          "exit_code": 0
+        },
+        {
+          "phase": "final",
+          "action": 1,
+          "exit_code": 0
+        },
+        {
+          "phase": "final",
+          "action": 2,
+          "exit_code": 0
+        },
+        {
+          "phase": "final",
+          "action": 3,
+          "exit_code": 0
+        },
+        {
+          "phase": "final",
+          "action": 4,
+          "exit_code": 0
+        },
+        {
+          "phase": "final",
+          "action": 5,
+          "exit_code": 0
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "evidence/g1-r2.1-v5.json": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9",
+    "evidence/retrieval-recovery-approval-01.json": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b",
+    "phase-r2.1-handover-v5.md": "cc6531fbde0458189797dc76a2bbf08d09b23c8601b5336cae6e7471136d194d",
+    "project-state.json": "b0502b0a59f1de7c43f5031a364a6eeb26db626753d60943c92881277efa6c87",
+    "research-v5.md": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
+  },
+  "result": "PASS_CONSISTENCY_ONLY",
+  "failures": [],
+  "not_verified": [
+    "Provider policy implementation, enforceability or applicability to a specific furniture contract in2024",
+    "Meaning or reconciliation of equipment payment/deposit and cancellation terms",
+    "Vietnamese small-warehouse process, order costs, owner labour and actual subrenting cases",
+    "Five missing useful independent origins and substantive G1 readiness",
+    "S2/G2, script, S3/S4/G3-G5, audience usefulness or production",
+    "Restored Google permission or repaired web route",
+    "Unopened operator websites and any external link beyond R27-R29"
+  ]
+}

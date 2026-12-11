@@ -2,7 +2,7 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 26,
+  "revision": 33,
   "profile": "standard",
   "stage": "research",
   "author_id": "author",
@@ -163,11 +163,11 @@
       "history": []
     },
     "research": {
-      "path": "research-v4.md",
+      "path": "research-v5.md",
       "kind": "research",
       "owner": "author",
-      "version": 4,
-      "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128",
+      "version": 5,
+      "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -177,6 +177,9 @@
           "all"
         ],
         "retrieval-budget-approval-01": [
+          "all"
+        ],
+        "retrieval-recovery-approval-01": [
           "all"
         ]
       },
@@ -192,6 +195,10 @@
         "retrieval-budget-approval-01": {
           "version": 1,
           "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+        },
+        "retrieval-recovery-approval-01": {
+          "version": 1,
+          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
         }
       },
       "history": [
@@ -272,15 +279,48 @@
               "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
             }
           }
+        },
+        {
+          "path": "research-v4.md",
+          "kind": "research",
+          "owner": "author",
+          "version": 4,
+          "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128",
+          "status": "READY",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research-plan": [
+              "all"
+            ],
+            "retrieval-budget-approval-01": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research-plan": {
+              "version": 1,
+              "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
+            },
+            "retrieval-budget-approval-01": {
+              "version": 1,
+              "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+            }
+          }
         }
       ]
     },
     "g1-r2.1": {
-      "path": "evidence/g1-r2.1-v4.json",
+      "path": "evidence/g1-r2.1-v5.json",
       "kind": "evidence",
       "owner": "author",
-      "version": 4,
-      "sha256": "08c09868323206704bb16b5aac6fcb466ebd4131c8a39d9c7863dc04dde04084",
+      "version": 5,
+      "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -291,6 +331,9 @@
         ],
         "retrieval-budget-approval-01": [
           "all"
+        ],
+        "retrieval-recovery-approval-01": [
+          "all"
         ]
       },
       "dependency_inputs": {
@@ -299,12 +342,16 @@
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
         },
         "research": {
-          "version": 4,
-          "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128"
+          "version": 5,
+          "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
         },
         "retrieval-budget-approval-01": {
           "version": 1,
           "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+        },
+        "retrieval-recovery-approval-01": {
+          "version": 1,
+          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
         }
       },
       "history": [
@@ -385,15 +432,48 @@
               "sha256": "2d4724a748125640789deda43ac9ac5c6513dab98e85e4e3cbf973c21f251b83"
             }
           }
+        },
+        {
+          "path": "evidence/g1-r2.1-v4.json",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 4,
+          "sha256": "08c09868323206704bb16b5aac6fcb466ebd4131c8a39d9c7863dc04dde04084",
+          "status": "STALE",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "retrieval-budget-approval-01": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research": {
+              "version": 4,
+              "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128"
+            },
+            "retrieval-budget-approval-01": {
+              "version": 1,
+              "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+            }
+          }
         }
       ]
     },
     "r2.1-handover": {
-      "path": "phase-r2.1-handover-v4.md",
+      "path": "phase-r2.1-handover-v5.md",
       "kind": "other",
       "owner": "author",
-      "version": 4,
-      "sha256": "5e9929c8532eb46f37605d1a5af638f94a53cde87e94e543456f779a5ad16183",
+      "version": 5,
+      "sha256": "cc6531fbde0458189797dc76a2bbf08d09b23c8601b5336cae6e7471136d194d",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -407,6 +487,9 @@
         ],
         "r2.0-reconciliation": [
           "all"
+        ],
+        "retrieval-recovery-approval-01": [
+          "all"
         ]
       },
       "dependency_inputs": {
@@ -415,16 +498,20 @@
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
         },
         "research": {
-          "version": 4,
-          "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128"
+          "version": 5,
+          "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
         },
         "g1-r2.1": {
-          "version": 4,
-          "sha256": "08c09868323206704bb16b5aac6fcb466ebd4131c8a39d9c7863dc04dde04084"
+          "version": 5,
+          "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9"
         },
         "r2.0-reconciliation": {
           "version": 1,
           "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
+        },
+        "retrieval-recovery-approval-01": {
+          "version": 1,
+          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
         }
       },
       "history": [
@@ -547,6 +634,46 @@
               "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
             }
           }
+        },
+        {
+          "path": "phase-r2.1-handover-v4.md",
+          "kind": "other",
+          "owner": "author",
+          "version": 4,
+          "sha256": "5e9929c8532eb46f37605d1a5af638f94a53cde87e94e543456f779a5ad16183",
+          "status": "STALE",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "g1-r2.1": [
+              "all"
+            ],
+            "r2.0-reconciliation": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research": {
+              "version": 4,
+              "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128"
+            },
+            "g1-r2.1": {
+              "version": 4,
+              "sha256": "08c09868323206704bb16b5aac6fcb466ebd4131c8a39d9c7863dc04dde04084"
+            },
+            "r2.0-reconciliation": {
+              "version": 1,
+              "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
+            }
+          }
         }
       ]
     },
@@ -566,6 +693,33 @@
         "brief": {
           "version": 2,
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        }
+      },
+      "history": []
+    },
+    "retrieval-recovery-approval-01": {
+      "path": "evidence/retrieval-recovery-approval-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "retrieval-budget-approval-01": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "retrieval-budget-approval-01": {
+          "version": 1,
+          "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
         }
       },
       "history": []
@@ -1007,6 +1161,154 @@
         "version": 4,
         "sha256": "08c09868323206704bb16b5aac6fcb466ebd4131c8a39d9c7863dc04dde04084"
       }
+    },
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-direct-recovery-r29",
+      "report": "g1-r2.1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 5,
+          "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
+        }
+      },
+      "scope": "SELF_REVIEW after authorized R27-R29 direct navigation. L01 full article excluded as discovery; S07-S08 provider terms fully read, same O03 origin. F11-F14 provide bounded Q2 and cash-timing context without resolving rental applicability, actual costs or 2024 scope.",
+      "limitations": "Eight useful documents but three of eight origins. Q1-Q4 PARTIAL, Q5 UNSUPPORTED. Equipment payment/deposit and cancellation language remains unresolved. Policy is neither observed practice nor law. 29/32 retrievals used; three approved retained because no concrete next operational/cost/subrenting lead. No S2 or full script.",
+      "result": "HOLD",
+      "details": {
+        "source_origins": [
+          "O01-CORT",
+          "O02-ARA-INTERVIEWS",
+          "O03-VIETPOWER"
+        ],
+        "coverage": [
+          {
+            "domain": "Q1 Asset lifecycle/readiness",
+            "question": "Returned assets becoming rentable again",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F01/F04/F05/F08 retained; no new warehouse process or timing evidence.",
+            "gap": "Small Vietnamese warehouse return/inspection/repair/readiness process, timing and practitioner evidence still missing.",
+            "locator": "research-v5.md#coverage-và-g1 — Q1"
+          },
+          {
+            "domain": "Q2 Commitments/capacity",
+            "question": "Delivery, return and booking obligations",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F11-F14 add actual published booking, payment, change and cancellation terms from one Vietnamese provider; uncertainty is explicit.",
+            "gap": "Furniture-specific agreement, deposit/fee interpretation, handover/signing roles, late return and 2024 applicability remain unknown.",
+            "locator": "research-v5.md#coverage-và-g1 — Q2"
+          },
+          {
+            "domain": "Q3 Rental economics",
+            "question": "Cash timing, deposits, contribution and owner compensation",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F11-F13 add conditional payment/refund timing but no usable cash balance, margin or order costs.",
+            "gap": "Owner labour, warehouse/transport/cleaning costs, actual cash timing, capital and refund treatment remain unsupported.",
+            "locator": "research-v5.md#coverage-và-g1 — Q3"
+          },
+          {
+            "domain": "Q4 Investment/alternatives",
+            "question": "Buying, reserving, hiring substitutes or refusing orders",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F14 adds provider policy to help arrange an alternative supplier when provider cancels, not a completed subrental case.",
+            "gap": "Local buying/subrenting/refusal cases, partner timing/costs and counterexamples remain missing.",
+            "locator": "research-v5.md#coverage-và-g1 — Q4"
+          },
+          {
+            "domain": "Q5 Legal scope",
+            "question": "Applicable entity, contract and legal obligations",
+            "central": false,
+            "status": "UNSUPPORTED",
+            "implication": "No operative legal claim applied. Commercial cancellation/force-majeure terms not treated as law.",
+            "gap": "Vietnamese entity, applicable 2024 provisions and contract enforceability remain unknown, not exempt or checked.",
+            "locator": "research-v5.md#coverage-và-g1 — Q5"
+          },
+          {
+            "domain": "Q6 Professional journey",
+            "question": "Transferable competence and responsibility gaps",
+            "central": false,
+            "status": "PARTIAL",
+            "implication": "Inherited practitioner accounts remain partial; no new Vietnamese occupational testimony.",
+            "gap": "Local practitioner voice and Minh’s specific delivery-to-owner journey remain unverified.",
+            "locator": "research-v5.md#coverage-và-g1 — Q6"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "No legal rule is applied in this partial report. S07-S08 are provider terms, not a legal source or enforceability assessment. Entity and 2024 applicability remain UNKNOWN; no law research added without a defined operative claim. Reassess before any dependent G1 PASS."
+        },
+        "source_feasibility": "SOURCE_PARTIALLY_FEASIBLE",
+        "terminal_outcome": "HOLD_FOR_SOURCE_EVIDENCE",
+        "retrieval_limit": 32,
+        "retrieval_used": 29,
+        "retrieval_remaining": 3,
+        "reservation_used_seconds": 0,
+        "reservation_remaining_seconds": 1200,
+        "documents_read": 8,
+        "source_count_method": "S01-S08 useful documents; O01 CORT, O02 conservative ARA interview family and O03 VietPower unchanged. S05-S08 one provider; L01 full-read marketing list excluded. No source reclassification to meet G1.",
+        "new_retrievals": [
+          "R27",
+          "R28",
+          "R29"
+        ],
+        "owner_instruction": "Approved direct-source recovery using six remaining within total32; KEEP_CURRENT_SYSTEM, one Codex. Executed three retrievals, retained three under the approved no-concrete-lead stop branch; no reapproval of budget required.",
+        "budget_authorization": {
+          "artifact": "retrieval-budget-approval-01",
+          "version": 1,
+          "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200",
+          "approved": true,
+          "additional_authorized": 12,
+          "additional_used": 9,
+          "remaining": 3
+        },
+        "new_source_documents_fully_read": 2,
+        "recovery_article_bodies_read": 3,
+        "excluded_full_read_documents": [
+          "L01: marketing/discovery only"
+        ],
+        "new_useful_origins": 0,
+        "recovery_approval": {
+          "artifact": "retrieval-recovery-approval-01",
+          "version": 1,
+          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+        },
+        "prior_checkpoint": {
+          "after": "R26",
+          "required_new_useful_origins": 2,
+          "actual_new_useful_origins": 0,
+          "material_central_gap_reduction": false,
+          "result": "NOT_MET",
+          "decision": "STOP_COLLECTION_FOR_REPLAN",
+          "not_budget_exhaustion": true
+        },
+        "checkpoint": {
+          "after": "R29",
+          "recovery_retrievals": 3,
+          "new_useful_documents": 2,
+          "new_useful_origins": 0,
+          "central_gap_progress": "Bounded Q2 policy/payment/cancellation detail and Q3 timing context; no local cost or process data; Q1-Q4 remain PARTIAL.",
+          "generic_sales_only": false,
+          "next_concrete_operational_cost_or_subrenting_lead": false,
+          "decision": "STOP_NO_CONCRETE_NEXT_LEAD",
+          "unused_approved_retrievals": 3,
+          "not_budget_exhaustion": true,
+          "budget_reapproval_required": false
+        }
+      },
+      "report_input": {
+        "version": 5,
+        "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9"
+      }
     }
   ],
   "findings": [],
@@ -1019,7 +1321,7 @@
   },
   "checkpoint": {
     "stage": "research",
-    "reason": "R26 checkpoint NOT_MET under approved total32 retrievals: R01-R26 preserved, 26 used/6 approved unused. Zero new useful origins or material central-gap reduction in R21-R26; still six useful documents/three of eight origins, Q1-Q4 PARTIAL, Q5 UNSUPPORTED. STOP_COLLECTION_FOR_REPLAN; HOLD_FOR_SOURCE_EVIDENCE / OWNER_DECISION_REQUIRED at checkpoint, not budget exhaustion. No R27; recovery proposal in handover v4. Reservation 0/1200, tasks empty, KEEP_CURRENT_SYSTEM and one Codex; S2/R2.2 not run."
+    "reason": "Authorized recovery completed through R29: 29/32 used, three approved unused. S07-S08 add provider booking/cancellation detail, L01 excluded; eight useful documents/three of eight origins. Q1-Q4 PARTIAL, Q5 UNSUPPORTED; G1 HOLD. STOP_NO_CONCRETE_NEXT_LEAD / HOLD_FOR_SOURCE_EVIDENCE; not exhaustion, new permission denial or pending budget reapproval. R26 NOT_MET and failures preserved. S2/R2.2 NOT_RUN; KEEP_CURRENT_SYSTEM, one Codex, tasks empty, reservation0/1200."
   },
   "changes": [
     {
@@ -1105,6 +1407,32 @@
       "version": 4,
       "impact": "research",
       "reason": "Checkpoint handover, partial preserved and proposed bounded recovery within six remaining; no new budget request or automatic continuation past failed checkpoint.",
+      "invalidated": []
+    },
+    {
+      "artifact": "research",
+      "version": 5,
+      "impact": "research",
+      "reason": "Authorized direct recovery R27-R29: two useful provider-policy documents, no new origin, unresolved rental terms, 29/32 used, three retained without concrete next lead. Preserve all historical snapshots.",
+      "invalidated": [
+        "g1-r2.1",
+        "r2.1-handover"
+      ]
+    },
+    {
+      "artifact": "g1-r2.1",
+      "version": 5,
+      "impact": "research",
+      "reason": "Authorized direct recovery R27-R29: two useful provider-policy documents, no new origin, unresolved rental terms, 29/32 used, three retained without concrete next lead. Preserve all historical snapshots.",
+      "invalidated": [
+        "r2.1-handover"
+      ]
+    },
+    {
+      "artifact": "r2.1-handover",
+      "version": 5,
+      "impact": "research",
+      "reason": "Authorized direct recovery R27-R29: two useful provider-policy documents, no new origin, unresolved rental terms, 29/32 used, three retained without concrete next lead. Preserve all historical snapshots.",
       "invalidated": []
     }
   ]
