@@ -1,0 +1,40 @@
+{
+  "decision": "APPROVED_RETRIEVAL_LIMIT_INCREASE",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "provenance": {
+    "type": "direct_user_message",
+    "thread": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "quote": "Oke, duyệt thêm 12 lượt, nâng trần lên 32. Triển khai tiếp FLAGSHIP-018, kiểm lại sau 6 lượt, giữ nguyên hệ thống và chỉ chạy một Codex."
+  },
+  "baseline_commit": "486dfa25f1417549079983ff66feb5a1ec91deaf",
+  "previous_limit": 20,
+  "new_limit": 32,
+  "previous_retrievals_used": 20,
+  "additional_authorized": 12,
+  "remaining_at_approval": 12,
+  "checkpoint_after": "R26",
+  "checkpoint_contract": "At least two new useful origins and material reduction of a central gap. Stop early if this is not met or only similar advertising is added without Q3/Q4 progress. See phase-r2.1-handover-v3.md.",
+  "scope": "Existing FLAGSHIP-018 R2.0-R2.1 only. S1 before G1; S2 only if G1 substantive PASS. No full script/R2.2.",
+  "constraints": [
+    "KEEP_CURRENT_SYSTEM",
+    "One Codex; no agents/threads/YCIEL dispatch",
+    "Preserve R01-R20 and failed attempts; no reset",
+    "Per-origin permissions unchanged",
+    "No push or publication"
+  ],
+  "reservation_budget_unchanged": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 0
+  },
+  "supersedes_pending_proposal": {
+    "path": "phase-r2.1-handover-v3.md",
+    "sha256": "e7be6147a91824567119068db412ca0777c16a438f3a53560252b079b242743f"
+  },
+  "not_approval_of": [
+    "G1 readiness",
+    "source truth",
+    "new access permissions",
+    "full script or R2.2"
+  ]
+}

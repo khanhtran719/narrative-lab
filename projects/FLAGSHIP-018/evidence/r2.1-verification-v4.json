@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "scope": "Static document/state/hash/version/budget consistency; not software tests, independent review, acquisition success or substantive G1 PASS.",
+  "baseline": "486dfa25f1417549079983ff66feb5a1ec91deaf",
+  "checks": [
+    {
+      "id": "foundation-check",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "check",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "errors": [],
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "stage": "research"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "foundation-resume",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "resume",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "research",
+          "reason": "R26 checkpoint NOT_MET under approved total32 retrievals: R01-R26 preserved, 26 used/6 approved unused. Zero new useful origins or material central-gap reduction in R21-R26; still six useful documents/three of eight origins, Q1-Q4 PARTIAL, Q5 UNSUPPORTED. STOP_COLLECTION_FOR_REPLAN; HOLD_FOR_SOURCE_EVIDENCE / OWNER_DECISION_REQUIRED at checkpoint, not budget exhaustion. No R27; recovery proposal in handover v4. Reservation 0/1200, tasks empty, KEEP_CURRENT_SYSTEM and one Codex; S2/R2.2 not run."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "COMPLETE_RESEARCH_READINESS"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "",
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "state-gates-reservation",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Revision26/research; G1 HOLD, G2-G5 PENDING; same profile/author, no tasks, reservation0/1200 unchanged."
+    },
+    {
+      "id": "approved-budget-and-checkpoint",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Approval persisted before R21; 20+6=26 of32; six approved unused; checkpoint stops acquisition without calling budget exhausted. Source values are self-assessment, not an external truth oracle."
+    },
+    {
+      "id": "historical-verdicts",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "All prior evidence records remain unchanged; one current HOLD appended."
+    },
+    {
+      "id": "historical-snapshots",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "unchanged": [
+          "brief-v2.json",
+          "brief.json",
+          "brief.md",
+          "evidence/g1-r2.1-v2.json",
+          "evidence/g1-r2.1-v3.json",
+          "evidence/g1-r2.1.json",
+          "evidence/r2.0-reconciliation.json",
+          "phase-r2.1-handover-v2.md",
+          "phase-r2.1-handover-v3.md",
+          "phase-r2.1-handover.md",
+          "research-plan.md",
+          "research-v2.md",
+          "research-v3.md",
+          "research.md"
+        ],
+        "mismatches": []
+      }
+    },
+    {
+      "id": "bindings",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Current research/report/handover v4 exact hashes, three prior versions retained, budget approval linked exactly."
+    },
+    {
+      "id": "scope-boundary",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "tracked_changed": [
+          "projects/FLAGSHIP-018/project-state.json"
+        ],
+        "new_before_receipt": [
+          "projects/FLAGSHIP-018/evidence/g1-r2.1-v4.json",
+          "projects/FLAGSHIP-018/evidence/retrieval-budget-approval-01.json",
+          "projects/FLAGSHIP-018/phase-r2.1-handover-v4.md",
+          "projects/FLAGSHIP-018/research-v4.md"
+        ],
+        "note": "No tracked system, historical artifact or other project changed. Approval adds retrieval cap only, not permissions or stage readiness."
+      }
+    },
+    {
+      "id": "local-links",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "checked": [
+          {
+            "file": "research-v4.md",
+            "target": "research-v3.md"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "evidence/retrieval-budget-approval-01.json"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "research.md"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "research-v2.md"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "research-v3.md"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "phase-r2.1-handover-v3.md"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "phase-r2.1-handover-v4.md"
+          },
+          {
+            "file": "research-v4.md",
+            "target": "evidence/g1-r2.1-v4.json"
+          },
+          {
+            "file": "phase-r2.1-handover-v4.md",
+            "target": "phase-r2.1-handover-v3.md"
+          },
+          {
+            "file": "phase-r2.1-handover-v4.md",
+            "target": "evidence/retrieval-budget-approval-01.json"
+          },
+          {
+            "file": "phase-r2.1-handover-v4.md",
+            "target": "research-v4.md"
+          },
+          {
+            "file": "phase-r2.1-handover-v4.md",
+            "target": "evidence/g1-r2.1-v4.json"
+          },
+          {
+            "file": "phase-r2.1-handover-v4.md",
+            "target": "evidence/r2.1-verification-v4.json"
+          }
+        ],
+        "missing": [],
+        "note": "File paths only; external links and fragment anchors not fetched. This receipt created by this command."
+      }
+    },
+    {
+      "id": "new-file-whitespace",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "failures": []
+      }
+    },
+    {
+      "id": "foundation-action-results",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": [
+        {
+          "phase": "approval",
+          "action": 1,
+          "exit_code": 0
+        },
+        {
+          "phase": "approval",
+          "action": 2,
+          "exit_code": 0
+        },
+        {
+          "phase": "checkpoint",
+          "action": 1,
+          "exit_code": 0
+        },
+        {
+          "phase": "checkpoint",
+          "action": 2,
+          "exit_code": 0
+        },
+        {
+          "phase": "checkpoint",
+          "action": 3,
+          "exit_code": 0
+        },
+        {
+          "phase": "checkpoint",
+          "action": 4,
+          "exit_code": 0
+        },
+        {
+          "phase": "checkpoint",
+          "action": 5,
+          "exit_code": 0
+        }
+      ]
+    }
+  ],
+  "artifact_hashes": {
+    "research-v4.md": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128",
+    "phase-r2.1-handover-v4.md": "5e9929c8532eb46f37605d1a5af638f94a53cde87e94e543456f779a5ad16183",
+    "evidence/g1-r2.1-v4.json": "08c09868323206704bb16b5aac6fcb466ebd4131c8a39d9c7863dc04dde04084",
+    "evidence/retrieval-budget-approval-01.json": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200",
+    "project-state.json": "981eea206d1e5f6905ca89fd3ddef556ed394c30ec0aa0e41910759bc5f35836"
+  },
+  "result": "PASS_CONSISTENCY_ONLY",
+  "failures": [],
+  "not_verified": [
+    "Content of R25 leads or successful R26 article acquisition",
+    "Vietnamese small-operator practice, costs and owner labour",
+    "2024 legal applicability",
+    "Substantive G1 readiness; S2/G2 or G3-G5",
+    "Independent source truth or audience outcomes",
+    "Restored Google permission or repaired web-tool route",
+    "Approval to override the failed checkpoint stop condition"
+  ]
+}

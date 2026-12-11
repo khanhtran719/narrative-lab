@@ -1,0 +1,124 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-budget32-checkpoint-r26-direct",
+  "report": "g1-r2.1",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 4,
+      "sha256": "8cc8567de234c2a152be918d72649ab0dbfda18689391e7502e717cc4fb57128"
+    }
+  },
+  "scope": "SELF_REVIEW after approved budget increase and six acquisition attempts R21-R26. Inherits six useful documents and F01-F10 from research v3; zero new useful origins or substantive central-gap reductions. Checkpoint NOT_MET; no new source article fully read.",
+  "limitations": "Three of eight origins; Q1-Q4 PARTIAL and Q5 UNSUPPORTED remain unchanged. Search/listing metadata is not source-content evidence. R26 click did not reach article content and is conservatively charged. 26/32 retrievals used, six approved remaining; stopping for the accepted checkpoint rule, not budget exhaustion. No independent review, new legal fact or audience measurement.",
+  "result": "HOLD",
+  "details": {
+    "source_origins": [
+      "O01-CORT",
+      "O02-ARA-INTERVIEWS",
+      "O03-VIETPOWER"
+    ],
+    "coverage": [
+      {
+        "domain": "Q1 Asset lifecycle/readiness",
+        "question": "Returned assets becoming rentable again",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F01/F04/F05/F08 add Vietnamese advertised cleaning before delivery and collection scope; no measured turnaround. No substantive update from R21-R26.",
+        "gap": "Small Vietnamese warehouse return/inspection/repair/readiness process, timing and practitioner evidence still missing.",
+        "locator": "research-v4.md#coverage-và-checkpoint — Q1"
+      },
+      {
+        "domain": "Q2 Commitments/capacity",
+        "question": "Delivery, return and booking obligations",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F02/F03/F07/F08 add Vietnamese advice on handover inspection, timing and service scope. No substantive update from R21-R26.",
+        "gap": "Specific booking/advance/deposit/cancellation/late-return terms, signing/payment actors and 2024 applicability remain missing.",
+        "locator": "research-v4.md#coverage-và-checkpoint — Q2"
+      },
+      {
+        "domain": "Q3 Rental economics",
+        "question": "Cash timing, deposits, contribution and owner compensation",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F02/F04/F07/F09 identify cost/service distinctions and non-comparable price units; no ledger or financial result. No substantive update from R21-R26.",
+        "gap": "Order costs, owner labour, warehouse/transport/cleaning costs, cash timing and capital assumptions remain unsupported.",
+        "locator": "research-v4.md#coverage-và-checkpoint — Q3"
+      },
+      {
+        "domain": "Q4 Investment/alternatives",
+        "question": "Buying, reserving, hiring substitutes or refusing orders",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F03/F04/F10 support conditional alternatives and questions about product/service compatibility; no option selected. No substantive update from R21-R26.",
+        "gap": "Local operator evidence for buying, subrenting or refusing, partner timing/costs and counterexamples still missing.",
+        "locator": "research-v4.md#coverage-và-checkpoint — Q4"
+      },
+      {
+        "domain": "Q5 Legal scope",
+        "question": "Applicable entity, contract and legal obligations",
+        "central": false,
+        "status": "UNSUPPORTED",
+        "implication": "No operative legal story claim introduced; provider advice about compensation is not Vietnamese law. No substantive update from R21-R26.",
+        "gap": "Entity, applicable 2024 provisions and legal scope remain unknown, not exempt or checked.",
+        "locator": "research-v4.md#coverage-và-checkpoint — Q5"
+      },
+      {
+        "domain": "Q6 Professional journey",
+        "question": "Transferable competence and responsibility gaps",
+        "central": false,
+        "status": "PARTIAL",
+        "implication": "Inherited practitioner accounts remain partial; Vietnamese service pages add no direct occupational testimony. No substantive update from R21-R26.",
+        "gap": "Local practitioner voice and Minh’s specific delivery-to-owner journey remain unverified.",
+        "locator": "research-v4.md#coverage-và-checkpoint — Q6"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "No legal rule is applied in this partial assessment. Commercial advice about loss/damage is not treated as a legal obligation. Vietnamese entity and 2024 applicability remain UNKNOWN; reassess before any operative claim or dependent G1 PASS."
+    },
+    "source_feasibility": "SOURCE_PARTIALLY_FEASIBLE",
+    "terminal_outcome": "HOLD_FOR_SOURCE_EVIDENCE / OWNER_DECISION_REQUIRED",
+    "retrieval_limit": 32,
+    "retrieval_used": 26,
+    "retrieval_remaining": 6,
+    "reservation_used_seconds": 0,
+    "reservation_remaining_seconds": 1200,
+    "documents_read": 6,
+    "source_count_method": "Unchanged O01 CORT, O02 conservative ARA interview family and O03 VietPower. Homepage, search results and unvisited leads excluded. No origin reclassification to meet the checkpoint.",
+    "new_retrievals": [
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R25",
+      "R26"
+    ],
+    "owner_instruction": "Approved +12 retrievals, total32; recheck after six; KEEP_CURRENT_SYSTEM and one Codex. The checkpoint stop rule from handover v3 applies. No R27 executed.",
+    "budget_authorization": {
+      "artifact": "retrieval-budget-approval-01",
+      "version": 1,
+      "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200",
+      "approved": true,
+      "additional_authorized": 12,
+      "additional_used": 6,
+      "remaining": 6
+    },
+    "checkpoint": {
+      "after": "R26",
+      "required_new_useful_origins": 2,
+      "actual_new_useful_origins": 0,
+      "material_central_gap_reduction": false,
+      "result": "NOT_MET",
+      "decision": "STOP_COLLECTION_FOR_REPLAN",
+      "not_budget_exhaustion": true
+    },
+    "new_source_documents_fully_read": 0
+  }
+}
