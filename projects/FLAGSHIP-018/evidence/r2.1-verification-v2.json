@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "scope": "Static partial-research document/state consistency, preserved snapshots and boundaries; not independent review, software tests, source truth, or G1 readiness PASS.",
+  "baseline": "bc02696f18cc14ec04e4498229171a6f157a5539",
+  "checks": [
+    {
+      "id": "foundation-check",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "check",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "errors": [],
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "stage": "research"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "foundation-resume",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "resume",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "research",
+          "reason": "SOURCE_PARTIALLY_FEASIBLE after permitted direct browsing. S1 PARTIAL; G1 HOLD: 4 documents / 2 conservative origin groups of 8, Q1-Q4 PARTIAL, local/cost/legal scope missing. HOLD_FOR_SOURCE_EVIDENCE / BLOCKED_EXTERNAL_INPUT: need concrete Vietnamese operator/process/terms/cost leads. Retrieval 17/20 used, 3 remaining; reservation 0/1200 used. Preserve R01-R17; do not retry failed web/Google routes or start S2/R2.2."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "COMPLETE_RESEARCH_READINESS"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "",
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "version-budget-gate-bindings",
+      "result": "PASS",
+      "detail": "Revision 14; research stage; G1 HOLD; G2-G5 pending; research/report/handover v2 with v1 history; 17/20 retrievals used; no task or reservation fabricated."
+    },
+    {
+      "id": "historical-preservation",
+      "result": "PASS",
+      "old_snapshots_unchanged": [
+        "brief-v2.json",
+        "brief.json",
+        "brief.md",
+        "evidence/g1-r2.1.json",
+        "evidence/r2.0-reconciliation.json",
+        "phase-r2.1-handover.md",
+        "research-plan.md",
+        "research.md"
+      ],
+      "required_inputs_unchanged": [
+        "AGENTS.md",
+        "projects/FLAGSHIP-018/brief.md",
+        "projects/FLAGSHIP-018/brief.json",
+        "projects/FLAGSHIP-018/brief-v2.json",
+        "projects/FLAGSHIP-018/research-plan.md",
+        "studio/contracts.md",
+        "studio/skill-contracts.md",
+        "studio/intake-and-context.md",
+        "workflows/standard-writing-workflow-v1.0.md",
+        "skills/narrative-industry-research/SKILL.md",
+        "skills/narrative-journey-writing/SKILL.md",
+        "standards/narrative-writing-standard-v1.0.md",
+        "standards/research-standard-v1.0.md",
+        "architecture/execution-profiles.md"
+      ]
+    },
+    {
+      "id": "file-boundary",
+      "result": "PASS",
+      "tracked_changed": [
+        "projects/FLAGSHIP-018/project-state.json"
+      ],
+      "new_before_this_receipt": [
+        "projects/FLAGSHIP-018/evidence/g1-r2.1-v2.json",
+        "projects/FLAGSHIP-018/phase-r2.1-handover-v2.md",
+        "projects/FLAGSHIP-018/research-v2.md"
+      ]
+    },
+    {
+      "id": "local-links",
+      "result": "PASS",
+      "checked": [
+        {
+          "file": "research-v2.md",
+          "target": "research.md"
+        },
+        {
+          "file": "research-v2.md",
+          "target": "research-plan.md"
+        },
+        {
+          "file": "research-v2.md",
+          "target": "brief-v2.json"
+        },
+        {
+          "file": "research-v2.md",
+          "target": "research.md#nhật-ký-truy-xuất-và-ngân-sách"
+        },
+        {
+          "file": "research-v2.md",
+          "target": "evidence/g1-r2.1-v2.json"
+        },
+        {
+          "file": "phase-r2.1-handover-v2.md",
+          "target": "research-v2.md"
+        },
+        {
+          "file": "phase-r2.1-handover-v2.md",
+          "target": "phase-r2.1-handover.md"
+        },
+        {
+          "file": "phase-r2.1-handover-v2.md",
+          "target": "evidence/g1-r2.1-v2.json"
+        },
+        {
+          "file": "phase-r2.1-handover-v2.md",
+          "target": "evidence/r2.1-verification-v2.json"
+        }
+      ],
+      "missing": [],
+      "note": "This receipt is created by this command; external URLs and anchors were not re-fetched."
+    }
+  ],
+  "artifact_hashes": {
+    "research-v2.md": "5841ade02948912688485ce8e93b64a496bd7ee2d5dd5522d2ff65d2e0bb5ad0",
+    "phase-r2.1-handover-v2.md": "d2674291e24321c18b694d278e03f4e3654dc106fd6a851e43dade16711764f7",
+    "evidence/g1-r2.1-v2.json": "a519973b0401a6a068b2164589c717b1c9fbed59452ed9f9186847048a129009",
+    "project-state.json": "efe9bc5d9e3e9a310977b14e960a2c4da1b9362d10581330e50d54394db44c94"
+  },
+  "result": "PASS_CONSISTENCY_ONLY",
+  "failures": [],
+  "not_verified": [
+    "Vietnamese/local applicability and costs",
+    "Independence of each informant beyond two conservative source families",
+    "G1 substantive readiness",
+    "S2/G2 and G3-G5",
+    "Market, audience and financial outcomes",
+    "Restoration of Google permission or web search route"
+  ]
+}

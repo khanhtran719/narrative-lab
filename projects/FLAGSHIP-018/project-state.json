@@ -2,7 +2,7 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 9,
+  "revision": 14,
   "profile": "standard",
   "stage": "research",
   "author_id": "author",
@@ -163,11 +163,11 @@
       "history": []
     },
     "research": {
-      "path": "research.md",
+      "path": "research-v2.md",
       "kind": "research",
       "owner": "author",
-      "version": 1,
-      "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603",
+      "version": 2,
+      "sha256": "5841ade02948912688485ce8e93b64a496bd7ee2d5dd5522d2ff65d2e0bb5ad0",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -187,14 +187,41 @@
           "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
         }
       },
-      "history": []
+      "history": [
+        {
+          "path": "research.md",
+          "kind": "research",
+          "owner": "author",
+          "version": 1,
+          "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603",
+          "status": "READY",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research-plan": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research-plan": {
+              "version": 1,
+              "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
+            }
+          }
+        }
+      ]
     },
     "g1-r2.1": {
-      "path": "evidence/g1-r2.1.json",
+      "path": "evidence/g1-r2.1-v2.json",
       "kind": "evidence",
       "owner": "author",
-      "version": 1,
-      "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4",
+      "version": 2,
+      "sha256": "a519973b0401a6a068b2164589c717b1c9fbed59452ed9f9186847048a129009",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -210,18 +237,45 @@
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
         },
         "research": {
-          "version": 1,
-          "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+          "version": 2,
+          "sha256": "5841ade02948912688485ce8e93b64a496bd7ee2d5dd5522d2ff65d2e0bb5ad0"
         }
       },
-      "history": []
+      "history": [
+        {
+          "path": "evidence/g1-r2.1.json",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 1,
+          "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4",
+          "status": "STALE",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+            }
+          }
+        }
+      ]
     },
     "r2.1-handover": {
-      "path": "phase-r2.1-handover.md",
+      "path": "phase-r2.1-handover-v2.md",
       "kind": "other",
       "owner": "author",
-      "version": 1,
-      "sha256": "2c63982814161f1438223d9627f5fdb65a30f6e20ddbea3934e298d472ede0e5",
+      "version": 2,
+      "sha256": "d2674291e24321c18b694d278e03f4e3654dc106fd6a851e43dade16711764f7",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -243,19 +297,60 @@
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
         },
         "research": {
-          "version": 1,
-          "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+          "version": 2,
+          "sha256": "5841ade02948912688485ce8e93b64a496bd7ee2d5dd5522d2ff65d2e0bb5ad0"
         },
         "g1-r2.1": {
-          "version": 1,
-          "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4"
+          "version": 2,
+          "sha256": "a519973b0401a6a068b2164589c717b1c9fbed59452ed9f9186847048a129009"
         },
         "r2.0-reconciliation": {
           "version": 1,
           "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
         }
       },
-      "history": []
+      "history": [
+        {
+          "path": "phase-r2.1-handover.md",
+          "kind": "other",
+          "owner": "author",
+          "version": 1,
+          "sha256": "2c63982814161f1438223d9627f5fdb65a30f6e20ddbea3934e298d472ede0e5",
+          "status": "STALE",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "g1-r2.1": [
+              "all"
+            ],
+            "r2.0-reconciliation": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+            },
+            "g1-r2.1": {
+              "version": 1,
+              "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4"
+            },
+            "r2.0-reconciliation": {
+              "version": 1,
+              "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
+            }
+          }
+        }
+      ]
     }
   },
   "tasks": {},
@@ -353,6 +448,105 @@
         "version": 1,
         "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4"
       }
+    },
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-source-access-01-direct",
+      "report": "g1-r2.1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 2,
+          "sha256": "5841ade02948912688485ce8e93b64a496bd7ee2d5dd5522d2ff65d2e0bb5ad0"
+        }
+      },
+      "scope": "SELF_REVIEW of four actually read public documents, bounded findings F01-F06, source families, applicability and gaps. Complete partial report; not completed domain research.",
+      "limitations": "Two conservatively grouped source origins below eight required; Q1-Q4 PARTIAL; no Vietnamese operator/cost/legal applicability evidence. Provider policy and mediated practitioner accounts are not field verification. No independent review or audience measurement. Browser access succeeds for ARA/CORT; Google permission not retested; web search route still fails.",
+      "result": "HOLD",
+      "details": {
+        "source_origins": [
+          "O01-CORT",
+          "O02-ARA-INTERVIEWS"
+        ],
+        "coverage": [
+          {
+            "domain": "Q1 Asset lifecycle/readiness",
+            "question": "Returned assets becoming rentable again",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F01/F04/F05 support possible preparation and storage states; no local workflow or turnaround duration verified.",
+            "gap": "Vietnamese small-operator return/inspection/preparation process and timing remain missing.",
+            "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q1"
+          },
+          {
+            "domain": "Q2 Commitments/capacity",
+            "question": "Delivery, return and booking obligations",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F02/F03 show provider-specific commitments and capacity constraints; no local contract or decision rights established.",
+            "gap": "Applicable local delivery/collection/deposit/cancellation terms and actors remain missing.",
+            "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q2"
+          },
+          {
+            "domain": "Q3 Rental economics",
+            "question": "Cash timing, deposits, contribution and owner compensation",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F02/F04 identify cost categories and payment distinctions; no financial outcome or ledger supported.",
+            "gap": "Order costs, owner labour, cash timing, refundable obligations and capital costs remain missing.",
+            "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q3"
+          },
+          {
+            "domain": "Q4 Investment/alternatives",
+            "question": "Buying, reserving, hiring substitutes or refusing orders",
+            "central": true,
+            "status": "PARTIAL",
+            "implication": "F03/F04 show buying and subrenting alternatives in other scopes; no winning option selected.",
+            "gap": "Chair/table-specific local partner constraints, costs and counterexamples remain missing.",
+            "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q4"
+          },
+          {
+            "domain": "Q5 Legal scope",
+            "question": "Applicable entity, contract and legal obligations",
+            "central": false,
+            "status": "UNSUPPORTED",
+            "implication": "No operative legal story claim introduced; provider terms are not Vietnamese law.",
+            "gap": "Entity, applicable 2024 legal obligations and source scope remain unknown.",
+            "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q5"
+          },
+          {
+            "domain": "Q6 Professional journey",
+            "question": "Transferable competence and responsibility gaps",
+            "central": false,
+            "status": "PARTIAL",
+            "implication": "F03/F06 give practitioner accounts through trade reporting; Minh remains fictional.",
+            "gap": "Local professional voice and the specific delivery-to-owner journey remain unverified.",
+            "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q6"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "This partial evidence assessment does not apply a legal rule to the proposed business. CORT policies are described as provider statements only. Vietnamese entity and 2024 legal applicability remain UNKNOWN, not exempt or checked; reassess before any operative claim or G1 PASS depending on it."
+        },
+        "source_feasibility": "SOURCE_PARTIALLY_FEASIBLE",
+        "terminal_outcome": "HOLD_FOR_SOURCE_EVIDENCE / BLOCKED_EXTERNAL_INPUT",
+        "retrieval_limit": 20,
+        "retrieval_used": 17,
+        "retrieval_remaining": 3,
+        "reservation_used_seconds": 0,
+        "reservation_remaining_seconds": 1200,
+        "documents_read": 4,
+        "source_count_method": "Conservative two-family assessment. Three ARA reports contain distinct informants, but no inflation of their names into separate independent origins without further provenance assessment."
+      },
+      "report_input": {
+        "version": 2,
+        "sha256": "a519973b0401a6a068b2164589c717b1c9fbed59452ed9f9186847048a129009"
+      }
     }
   ],
   "findings": [],
@@ -365,7 +559,7 @@
   },
   "checkpoint": {
     "stage": "research",
-    "reason": "R2.0 reconciled; R2.1A SOURCE_ACCESS_BLOCKED; G1 HOLD. BLOCKED_EXTERNAL_INPUT: obtain permitted source access or suitable local source material before further S1. Retrieval budget 15/20 remaining; reservation 1200 seconds remaining. Do not start S2 or R2.2."
+    "reason": "SOURCE_PARTIALLY_FEASIBLE after permitted direct browsing. S1 PARTIAL; G1 HOLD: 4 documents / 2 conservative origin groups of 8, Q1-Q4 PARTIAL, local/cost/legal scope missing. HOLD_FOR_SOURCE_EVIDENCE / BLOCKED_EXTERNAL_INPUT: need concrete Vietnamese operator/process/terms/cost leads. Retrieval 17/20 used, 3 remaining; reservation 0/1200 used. Preserve R01-R17; do not retry failed web/Google routes or start S2/R2.2."
   },
   "changes": [
     {
@@ -373,6 +567,32 @@
       "version": 2,
       "impact": "all",
       "reason": "Author proposes topic and reversible context under the new writing commission; topic remains assumption, duration remains default, no owner content approval claimed.",
+      "invalidated": []
+    },
+    {
+      "artifact": "research",
+      "version": 2,
+      "impact": "research",
+      "reason": "Versioned partial S1 report after successful permitted direct browsing; four documents, two conservative source groups, 17/20 used, material gaps and G1 HOLD. READY means report freshness only.",
+      "invalidated": [
+        "g1-r2.1",
+        "r2.1-handover"
+      ]
+    },
+    {
+      "artifact": "g1-r2.1",
+      "version": 2,
+      "impact": "research",
+      "reason": "Reassess G1 HOLD against exact research v2, preserving earlier report and verdict.",
+      "invalidated": [
+        "r2.1-handover"
+      ]
+    },
+    {
+      "artifact": "r2.1-handover",
+      "version": 2,
+      "impact": "research",
+      "reason": "Versioned handover: source access partially recovered, S1 partial, hold for local/cost/source evidence; no S2 or R2.2.",
       "invalidated": []
     }
   ]

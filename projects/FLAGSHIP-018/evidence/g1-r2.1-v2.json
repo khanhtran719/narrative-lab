@@ -1,0 +1,95 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-source-access-01-direct",
+  "report": "g1-r2.1",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 2,
+      "sha256": "5841ade02948912688485ce8e93b64a496bd7ee2d5dd5522d2ff65d2e0bb5ad0"
+    }
+  },
+  "scope": "SELF_REVIEW of four actually read public documents, bounded findings F01-F06, source families, applicability and gaps. Complete partial report; not completed domain research.",
+  "limitations": "Two conservatively grouped source origins below eight required; Q1-Q4 PARTIAL; no Vietnamese operator/cost/legal applicability evidence. Provider policy and mediated practitioner accounts are not field verification. No independent review or audience measurement. Browser access succeeds for ARA/CORT; Google permission not retested; web search route still fails.",
+  "result": "HOLD",
+  "details": {
+    "source_origins": [
+      "O01-CORT",
+      "O02-ARA-INTERVIEWS"
+    ],
+    "coverage": [
+      {
+        "domain": "Q1 Asset lifecycle/readiness",
+        "question": "Returned assets becoming rentable again",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F01/F04/F05 support possible preparation and storage states; no local workflow or turnaround duration verified.",
+        "gap": "Vietnamese small-operator return/inspection/preparation process and timing remain missing.",
+        "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q1"
+      },
+      {
+        "domain": "Q2 Commitments/capacity",
+        "question": "Delivery, return and booking obligations",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F02/F03 show provider-specific commitments and capacity constraints; no local contract or decision rights established.",
+        "gap": "Applicable local delivery/collection/deposit/cancellation terms and actors remain missing.",
+        "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q2"
+      },
+      {
+        "domain": "Q3 Rental economics",
+        "question": "Cash timing, deposits, contribution and owner compensation",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F02/F04 identify cost categories and payment distinctions; no financial outcome or ledger supported.",
+        "gap": "Order costs, owner labour, cash timing, refundable obligations and capital costs remain missing.",
+        "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q3"
+      },
+      {
+        "domain": "Q4 Investment/alternatives",
+        "question": "Buying, reserving, hiring substitutes or refusing orders",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F03/F04 show buying and subrenting alternatives in other scopes; no winning option selected.",
+        "gap": "Chair/table-specific local partner constraints, costs and counterexamples remain missing.",
+        "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q4"
+      },
+      {
+        "domain": "Q5 Legal scope",
+        "question": "Applicable entity, contract and legal obligations",
+        "central": false,
+        "status": "UNSUPPORTED",
+        "implication": "No operative legal story claim introduced; provider terms are not Vietnamese law.",
+        "gap": "Entity, applicable 2024 legal obligations and source scope remain unknown.",
+        "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q5"
+      },
+      {
+        "domain": "Q6 Professional journey",
+        "question": "Transferable competence and responsibility gaps",
+        "central": false,
+        "status": "PARTIAL",
+        "implication": "F03/F06 give practitioner accounts through trade reporting; Minh remains fictional.",
+        "gap": "Local professional voice and the specific delivery-to-owner journey remain unverified.",
+        "locator": "research-v2.md#coverage-và-gaps-hiện-hành — Q6"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "This partial evidence assessment does not apply a legal rule to the proposed business. CORT policies are described as provider statements only. Vietnamese entity and 2024 legal applicability remain UNKNOWN, not exempt or checked; reassess before any operative claim or G1 PASS depending on it."
+    },
+    "source_feasibility": "SOURCE_PARTIALLY_FEASIBLE",
+    "terminal_outcome": "HOLD_FOR_SOURCE_EVIDENCE / BLOCKED_EXTERNAL_INPUT",
+    "retrieval_limit": 20,
+    "retrieval_used": 17,
+    "retrieval_remaining": 3,
+    "reservation_used_seconds": 0,
+    "reservation_remaining_seconds": 1200,
+    "documents_read": 4,
+    "source_count_method": "Conservative two-family assessment. Three ARA reports contain distinct informants, but no inflation of their names into separate independent origins without further provenance assessment."
+  }
+}
