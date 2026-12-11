@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 52,
+  "revision": 70,
   "profile": "standard",
-  "stage": "review",
+  "stage": "revision",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -1268,9 +1268,541 @@
         }
       },
       "history": []
+    },
+    "d1-review-authorization": {
+      "path": "evidence/d1-review-authorization-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "20f8cfcac8d58f5307de390cd32e9979b9fe8afd629ea679594fefaeddd2c121",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        }
+      },
+      "history": []
+    },
+    "d1-s3-review": {
+      "path": "review/d1-s3-raw-v1.json",
+      "kind": "evidence",
+      "owner": "n018-d1-independent-editorial-1",
+      "version": 1,
+      "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        }
+      },
+      "history": []
+    },
+    "d1-s3-execution": {
+      "path": "evidence/d1-s3-execution-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "d1-s3-review": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "d1-s3-review": {
+          "version": 1,
+          "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+        }
+      },
+      "history": []
+    },
+    "d1-s3-acceptance": {
+      "path": "evidence/d1-s3-acceptance-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "40a1b184d27c31e08f7f269d13761bce251a3d156652c4f616c460891b2d01b3",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "d1-s3-review": [
+          "all"
+        ],
+        "d1-s3-execution": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "d1-s3-review": {
+          "version": 1,
+          "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+        },
+        "d1-s3-execution": {
+          "version": 1,
+          "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+        }
+      },
+      "history": []
+    },
+    "d1-s4-arithmetic": {
+      "path": "evidence/d1-s4-arithmetic-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "93d931a6551cc4ffe520b21274eac86f3a34fa638af7f4b6a153e68f05f490f8",
+      "status": "READY",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        }
+      },
+      "history": []
+    },
+    "d1-s4-audit": {
+      "path": "review/d1-s4-audit-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9d45f0aebe38eb1cdc7da9cfb41f38e96040242f415390df599287c9f1cf32c3",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "d1-s4-arithmetic": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "d1-s4-arithmetic": {
+          "version": 1,
+          "sha256": "93d931a6551cc4ffe520b21274eac86f3a34fa638af7f4b6a153e68f05f490f8"
+        }
+      },
+      "history": []
+    },
+    "d1-review-handover": {
+      "path": "review/d1-review-handover-v1.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "cb7fca985b7df0f4ad4513f77aab9130c9884f241b4dc4d874027e888484edbd",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "d1-s3-review": [
+          "all"
+        ],
+        "d1-s3-execution": [
+          "all"
+        ],
+        "d1-s3-acceptance": [
+          "all"
+        ],
+        "d1-s4-audit": [
+          "all"
+        ],
+        "d1-s4-arithmetic": [
+          "all"
+        ],
+        "d1-review-authorization": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "d1-s3-review": {
+          "version": 1,
+          "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+        },
+        "d1-s3-execution": {
+          "version": 1,
+          "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+        },
+        "d1-s3-acceptance": {
+          "version": 1,
+          "sha256": "40a1b184d27c31e08f7f269d13761bce251a3d156652c4f616c460891b2d01b3"
+        },
+        "d1-s4-audit": {
+          "version": 1,
+          "sha256": "9d45f0aebe38eb1cdc7da9cfb41f38e96040242f415390df599287c9f1cf32c3"
+        },
+        "d1-s4-arithmetic": {
+          "version": 1,
+          "sha256": "93d931a6551cc4ffe520b21274eac86f3a34fa638af7f4b6a153e68f05f490f8"
+        },
+        "d1-review-authorization": {
+          "version": 1,
+          "sha256": "20f8cfcac8d58f5307de390cd32e9979b9fe8afd629ea679594fefaeddd2c121"
+        }
+      },
+      "history": []
+    },
+    "g3-d1-assessment": {
+      "path": "evidence/g3-d1-assessment-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b85307651a6cddf606f3c9e98b6d778b73fe67c70eea9c12f9fb602cf5ae86ac",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "d1-s3-review": [
+          "all"
+        ],
+        "d1-s3-execution": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "d1-s3-review": {
+          "version": 1,
+          "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+        },
+        "d1-s3-execution": {
+          "version": 1,
+          "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+        }
+      },
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "n018-d1-editorial-1": {
+      "id": "n018-d1-editorial-1",
+      "project_id": "FLAGSHIP-018",
+      "purpose": "Independent whole-D1 editorial critique under S3; report only, no canon edits",
+      "role": "A2",
+      "actor": "n018-d1-independent-editorial-1",
+      "inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        }
+      },
+      "context": [
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "Current S3 own-brief/full-script review input",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc",
+          "supplied_sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "Current S3 own-brief/full-script review input",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6",
+          "supplied_sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "Current S3 own-brief/full-script review input",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21",
+          "supplied_sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "Current S3 own-brief/full-script review input",
+          "required": true,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47",
+          "supplied_sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        {
+          "path": "draft-d1.md",
+          "section": "FULL",
+          "reason": "Current S3 own-brief/full-script review input",
+          "required": true,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db",
+          "supplied_sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "d1-s3-review"
+      ],
+      "outputs": [
+        "d1-s3-review"
+      ],
+      "acceptance_criteria": [
+        "Read full supplied D1 and own brief; bind version/hash and read ranges; preserve strengths; actionable findings and counterevidence; honest limits"
+      ],
+      "limit_seconds": 300,
+      "stop_conditions": [
+        "300-second deadline",
+        "Incomplete input or output"
+      ],
+      "failure_behavior": "Keep partial output and actual failure; never fabricate completion or reset reservation",
+      "escalation": "If independent review unavailable keep G3 PENDING",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 300,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "brief-prose": {
+              "version": 1,
+              "sha256": "c4b23f28499cecdc1580aff796f84f56806ea157289c5ab5add2564c4145e536"
+            },
+            "research-plan": {
+              "version": 1,
+              "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
+            },
+            "r2.0-reconciliation": {
+              "version": 1,
+              "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
+            },
+            "research": {
+              "version": 6,
+              "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+            },
+            "g1-r2.1": {
+              "version": 6,
+              "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+            },
+            "r2.1-handover": {
+              "version": 6,
+              "sha256": "404801f2928fc271a55272a24fc10fa52fdb5dd76e860e853919e13be20bf8e6"
+            },
+            "retrieval-budget-approval-01": {
+              "version": 1,
+              "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+            },
+            "retrieval-recovery-approval-01": {
+              "version": 1,
+              "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+            },
+            "retrieval-ceiling-removal-01": {
+              "version": 1,
+              "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+            },
+            "s2-model-check": {
+              "version": 1,
+              "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508"
+            },
+            "g2-r2.1": {
+              "version": 1,
+              "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
+            },
+            "r2.2-authorization-01": {
+              "version": 1,
+              "sha256": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+            },
+            "d1-self-check": {
+              "version": 1,
+              "sha256": "c2170c92ff90c3a289f7de31844a45859e901c8d762a4b3b8b8c843803f1e9d9"
+            },
+            "r2.2-d1-handover": {
+              "version": 1,
+              "sha256": "65e2f885962a144fca2bf166cdc844c98f9c26fc85315cbfbc569ddc6048e777"
+            },
+            "d1-review-authorization": {
+              "version": 1,
+              "sha256": "20f8cfcac8d58f5307de390cd32e9979b9fe8afd629ea679594fefaeddd2c121"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "S3 independent full D1 review with supplied own brief; report only",
+            "evidence": [
+              "d1-s3-review",
+              "d1-s3-execution"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "next_action": "Complete direct S4 D1 audit and report findings to owner; no automatic D2/final. Two editorial findings remain open in report.",
+            "acceptance": {
+              "evidence": {
+                "d1-s3-acceptance": {
+                  "version": 1,
+                  "sha256": "40a1b184d27c31e08f7f269d13761bce251a3d156652c4f616c460891b2d01b3"
+                }
+              }
+            },
+            "evidence_inputs": {
+              "d1-s3-review": {
+                "version": 1,
+                "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+              },
+              "d1-s3-execution": {
+                "version": 1,
+                "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+              }
+            },
+            "actual_outputs": {
+              "d1-s3-review": {
+                "version": 1,
+                "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "S3 independent full D1 review with supplied own brief; report only",
+        "evidence": [
+          "d1-s3-review",
+          "d1-s3-execution"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "next_action": "Complete direct S4 D1 audit and report findings to owner; no automatic D2/final. Two editorial findings remain open in report.",
+        "acceptance": {
+          "evidence": {
+            "d1-s3-acceptance": {
+              "version": 1,
+              "sha256": "40a1b184d27c31e08f7f269d13761bce251a3d156652c4f616c460891b2d01b3"
+            }
+          }
+        },
+        "evidence_inputs": {
+          "d1-s3-review": {
+            "version": 1,
+            "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+          },
+          "d1-s3-execution": {
+            "version": 1,
+            "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+          }
+        },
+        "actual_outputs": {
+          "d1-s3-review": {
+            "version": 1,
+            "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+          }
+        }
+      }
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -2055,19 +2587,238 @@
         "version": 1,
         "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n018-d1-independent-editorial-1",
+      "execution_id": "01a263db-c682-7f92-98e5-4769db80653a",
+      "report": "d1-s3-review",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        }
+      },
+      "scope": "Independent complete own-brief reading of frozen D1 lines1-259, all eight sections. Completeness of critique only; no D2/final approval.",
+      "limitations": "Fresh AI execution, not human/audience review. No original-source or financial audit; two Minor findings open. Serving model not independently attested.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "D1 chương 1, dòng 13–27; chương 3, dòng 65–77: Experience gap đáng tin: Minh biết nghề giao nhận nhưng chưa biết tổ chức phần việc thuộc trách nhiệm chủ kho và chưa biết công nhận việc người khác đã hoàn tất. Câu hỏi của Tuấn ở dòng 69 khiến mục tiêu có người thay mình va trực tiếp vào thói quen tự kiểm lại. Giữ cảnh ăn cơm và giờ Tuấn về; đây là nền quan hệ, không phải khoảng trống cần tăng biến cố.",
+          "D1 chương 2, dòng 35–49; chương 4–5, dòng 105–145: Khách và đối tác có nhu cầu riêng: khách chọn nơi gần hơn, Hòa giữ giờ gặp, Nga giữ ca, Liên giữ giờ nhận, Diễm hỏi phương án tự chở và hỏi lại gia đình. Những quyền lựa chọn này thực sự giới hạn kế hoạch của Minh; không ai chỉ xuất hiện để xác nhận anh đúng.",
+          "D1 chương 3–6, dòng 73–81, 97–115, 127–135, 169–201: Cơ chế nghề được chuyển thành lựa chọn cụ thể: hàng đã về khác hàng sẵn sàng; thuê bù tám mươi thay vì hai mươi bảo vệ lô sạch và cửa sổ xử lý; đồ cùng kiểu vẫn có chủ khác nhau. Việc tách mười hai ghế và một bàn kiểm chứng giá trị của phần dự phòng trong diễn biến hư cấu, không cần một tai nạn lớn để tạo sức nặng.",
+          "D1 chương 7, dòng 215–229: Phân biệt tiền bảo đảm, tiền dịch vụ, chi tiền và giá trị công chủ tương đối rõ trong lời kể. Văn bản chủ động giới hạn kết luận ở một lượt việc, không dùng khoản còn lại để tuyên bố lợi nhuận cả năm. Giữ giới hạn này khi sửa.",
+          "D1 chương 5, dòng 159–161; chương 8, dòng 241–259: Khoảng ghế sạch nằm yên và bát mì cuối truyện đều có chức năng: một bên là năng lực được chủ động giữ lại, bên kia là thời gian Minh thực sự lấy lại được. Payoff nằm ở việc không gọi Tuấn quay lại đếm toàn bộ, sau quá trình phân quyền có thử từng bước. Giữ nhịp lặng và phần chưa đạt vẫn nằm riêng; kết không giả vờ mọi việc đã hoàn hảo."
+        ],
+        "findings": [
+          {
+            "id": "N018-S3-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "D1 chương 5, dòng 137–145; chương 7, dòng 225–229",
+            "supporting_text": "“Trước khi nhận, bạn đã phải tính những việc đó.” / “Bạn vẫn có thể cho rằng nhận nó là đáng.”",
+            "summary": "Lý do riêng để Minh chọn nhận phần bổ sung còn mờ hơn quá trình chứng minh phương án có thể thực hiện. Anh đã biết biên còn lại mỏng, có quyền giữ nguyên đơn cũ và phải dùng gần kín cửa sổ xử lý; đoạn đối soát vẫn để nhận định 'đáng' ở dạng khả năng thay vì cho thấy anh đã cân nhắc được/mất ra sao.",
+            "impact": "Lựa chọn trung tâm thiên về giải bài toán vận hành. Người đọc hiểu cách Minh nhận thêm nhưng ít hiểu vì sao chính Minh muốn đánh đổi công và dư địa ấy, trong hành trình tìm sự chủ động về nghề và thu nhập.",
+            "proposed_change": "Bổ sung ngắn tại lúc chốt hoặc lúc đối soát một lý do chủ quan cụ thể, cùng điều Minh chấp nhận mất hoặc giới hạn khiến anh sẽ từ chối lần sau. Không bắt tăng giá, từ chối đơn, thêm bi kịch hoặc khẳng định khách sẽ quay lại.",
+            "verification_criterion": "Đọc liền dòng 113–145 và 225–229 có thể chỉ ra vì sao Minh chọn nhận phần thêm thay vì giữ hai đơn cũ, dù đã biết khoản còn lại nhỏ; lý do không dựa vào kết quả tương lai chưa có trong truyện.",
+            "limitation_counterevidence": "Dòng 229 đã đưa ra lý do hợp lệ: trả đủ công, phục vụ đủ hai khách và phần thêm không âm theo phép tính được kể. Nhận đơn biên mỏng không tự thân là sai hoặc thiếu đáng tin; finding chỉ đề nghị làm rõ mức ưu tiên riêng của nhân vật, không kết luận phương án kinh doanh sai.",
+            "disposition": "open"
+          },
+          {
+            "id": "N018-S3-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "D1 chương 6–7, dòng 197, 203–205, 209–213",
+            "supporting_text": "“Mỗi lô có một nơi phải đến…” / “ngày mai… một phần việc nữa sẽ bắt đầu” / “Cái vòng… không kết thúc ở tiếng máy xe rời cửa sáng Chủ nhật.”",
+            "summary": "Sau khi hai chuyến đã diễn tả rõ các trạng thái và nghĩa vụ khác nhau, một số câu tổng kết gần nhau tiếp tục giải thích rằng giao xong chưa phải hết việc. Cơ chế được nhắc lại nhiều hơn mức thông tin mới của từng đoạn.",
+            "impact": "Đoạn chuyển từ cao điểm Chủ nhật sang đối soát tiền chậm lại do cùng một kết luận được diễn đạt nhiều lần; phát hiện tiếp theo về công chủ đến muộn hơn cần thiết.",
+            "proposed_change": "Gộp hoặc lược một vài câu giải nghĩa trùng chức năng trong cụm này. Giữ diễn biến thu hồi thứ Hai, sửa và kiểm thứ Ba, cam kết trả công, cùng hình ảnh khoảng ghế đã trống; không cắt cả những khối làm việc cần thiết cho nhân quả.",
+            "verification_criterion": "Sau một lượt polish, vẫn theo được lịch Chủ nhật–thứ Ba và trạng thái từng lô, nhưng các câu tổng kết liên tiếp không cùng nhắc lại một kết luận mà thiếu thông tin hoặc chuyển biến mới.",
+            "limitation_counterevidence": "Nhắc lại có chủ đích hỗ trợ motif 'khép một vòng'; dòng 203 còn bảo vệ quyền lợi người làm và dòng 213 xác lập mốc hoàn tất. Không coi toàn bộ sự lặp hoặc nhịp chậm là lỗi, và không có dữ liệu nghe để suy phản ứng khán giả.",
+            "disposition": "open"
+          }
+        ],
+        "disposition": "Hoàn tất review biên tập D1; hai finding Minor đang mở để tác giả cân nhắc trong một lượt chỉnh có mục tiêu. Không phát hiện đủ căn cứ cho Critical, Major hoặc material HOLD trong phạm vi đọc này. Stop after S4/review handover; no revision in this task.",
+        "execution_receipt": {
+          "d1-s3-execution": {
+            "version": 1,
+            "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+      }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n018-d1-independent-editorial-1",
+      "execution_id": "01a263db-c682-7f92-98e5-4769db80653a",
+      "report": "g3-d1-assessment",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        }
+      },
+      "scope": "Independent complete own-brief reading of frozen D1 lines1-259, all eight sections. Completeness of critique only; no D2/final approval. Coordinator binds unchanged architecture as G2 prerequisite; reviewer did not read design/development notes.",
+      "limitations": "Fresh AI execution, not human/audience review. No original-source or financial audit; two Minor findings open. Serving model not independently attested. Initial import omitted architecture binding; this superseding normalization remedies metadata only, not new review.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "strengths": [
+          "D1 chương 1, dòng 13–27; chương 3, dòng 65–77: Experience gap đáng tin: Minh biết nghề giao nhận nhưng chưa biết tổ chức phần việc thuộc trách nhiệm chủ kho và chưa biết công nhận việc người khác đã hoàn tất. Câu hỏi của Tuấn ở dòng 69 khiến mục tiêu có người thay mình va trực tiếp vào thói quen tự kiểm lại. Giữ cảnh ăn cơm và giờ Tuấn về; đây là nền quan hệ, không phải khoảng trống cần tăng biến cố.",
+          "D1 chương 2, dòng 35–49; chương 4–5, dòng 105–145: Khách và đối tác có nhu cầu riêng: khách chọn nơi gần hơn, Hòa giữ giờ gặp, Nga giữ ca, Liên giữ giờ nhận, Diễm hỏi phương án tự chở và hỏi lại gia đình. Những quyền lựa chọn này thực sự giới hạn kế hoạch của Minh; không ai chỉ xuất hiện để xác nhận anh đúng.",
+          "D1 chương 3–6, dòng 73–81, 97–115, 127–135, 169–201: Cơ chế nghề được chuyển thành lựa chọn cụ thể: hàng đã về khác hàng sẵn sàng; thuê bù tám mươi thay vì hai mươi bảo vệ lô sạch và cửa sổ xử lý; đồ cùng kiểu vẫn có chủ khác nhau. Việc tách mười hai ghế và một bàn kiểm chứng giá trị của phần dự phòng trong diễn biến hư cấu, không cần một tai nạn lớn để tạo sức nặng.",
+          "D1 chương 7, dòng 215–229: Phân biệt tiền bảo đảm, tiền dịch vụ, chi tiền và giá trị công chủ tương đối rõ trong lời kể. Văn bản chủ động giới hạn kết luận ở một lượt việc, không dùng khoản còn lại để tuyên bố lợi nhuận cả năm. Giữ giới hạn này khi sửa.",
+          "D1 chương 5, dòng 159–161; chương 8, dòng 241–259: Khoảng ghế sạch nằm yên và bát mì cuối truyện đều có chức năng: một bên là năng lực được chủ động giữ lại, bên kia là thời gian Minh thực sự lấy lại được. Payoff nằm ở việc không gọi Tuấn quay lại đếm toàn bộ, sau quá trình phân quyền có thử từng bước. Giữ nhịp lặng và phần chưa đạt vẫn nằm riêng; kết không giả vờ mọi việc đã hoàn hảo."
+        ],
+        "findings": [
+          {
+            "id": "N018-S3-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "D1 chương 5, dòng 137–145; chương 7, dòng 225–229",
+            "supporting_text": "“Trước khi nhận, bạn đã phải tính những việc đó.” / “Bạn vẫn có thể cho rằng nhận nó là đáng.”",
+            "summary": "Lý do riêng để Minh chọn nhận phần bổ sung còn mờ hơn quá trình chứng minh phương án có thể thực hiện. Anh đã biết biên còn lại mỏng, có quyền giữ nguyên đơn cũ và phải dùng gần kín cửa sổ xử lý; đoạn đối soát vẫn để nhận định 'đáng' ở dạng khả năng thay vì cho thấy anh đã cân nhắc được/mất ra sao.",
+            "impact": "Lựa chọn trung tâm thiên về giải bài toán vận hành. Người đọc hiểu cách Minh nhận thêm nhưng ít hiểu vì sao chính Minh muốn đánh đổi công và dư địa ấy, trong hành trình tìm sự chủ động về nghề và thu nhập.",
+            "proposed_change": "Bổ sung ngắn tại lúc chốt hoặc lúc đối soát một lý do chủ quan cụ thể, cùng điều Minh chấp nhận mất hoặc giới hạn khiến anh sẽ từ chối lần sau. Không bắt tăng giá, từ chối đơn, thêm bi kịch hoặc khẳng định khách sẽ quay lại.",
+            "verification_criterion": "Đọc liền dòng 113–145 và 225–229 có thể chỉ ra vì sao Minh chọn nhận phần thêm thay vì giữ hai đơn cũ, dù đã biết khoản còn lại nhỏ; lý do không dựa vào kết quả tương lai chưa có trong truyện.",
+            "limitation_counterevidence": "Dòng 229 đã đưa ra lý do hợp lệ: trả đủ công, phục vụ đủ hai khách và phần thêm không âm theo phép tính được kể. Nhận đơn biên mỏng không tự thân là sai hoặc thiếu đáng tin; finding chỉ đề nghị làm rõ mức ưu tiên riêng của nhân vật, không kết luận phương án kinh doanh sai.",
+            "disposition": "open"
+          },
+          {
+            "id": "N018-S3-02",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "affected": [
+              "draft"
+            ],
+            "locator": "D1 chương 6–7, dòng 197, 203–205, 209–213",
+            "supporting_text": "“Mỗi lô có một nơi phải đến…” / “ngày mai… một phần việc nữa sẽ bắt đầu” / “Cái vòng… không kết thúc ở tiếng máy xe rời cửa sáng Chủ nhật.”",
+            "summary": "Sau khi hai chuyến đã diễn tả rõ các trạng thái và nghĩa vụ khác nhau, một số câu tổng kết gần nhau tiếp tục giải thích rằng giao xong chưa phải hết việc. Cơ chế được nhắc lại nhiều hơn mức thông tin mới của từng đoạn.",
+            "impact": "Đoạn chuyển từ cao điểm Chủ nhật sang đối soát tiền chậm lại do cùng một kết luận được diễn đạt nhiều lần; phát hiện tiếp theo về công chủ đến muộn hơn cần thiết.",
+            "proposed_change": "Gộp hoặc lược một vài câu giải nghĩa trùng chức năng trong cụm này. Giữ diễn biến thu hồi thứ Hai, sửa và kiểm thứ Ba, cam kết trả công, cùng hình ảnh khoảng ghế đã trống; không cắt cả những khối làm việc cần thiết cho nhân quả.",
+            "verification_criterion": "Sau một lượt polish, vẫn theo được lịch Chủ nhật–thứ Ba và trạng thái từng lô, nhưng các câu tổng kết liên tiếp không cùng nhắc lại một kết luận mà thiếu thông tin hoặc chuyển biến mới.",
+            "limitation_counterevidence": "Nhắc lại có chủ đích hỗ trợ motif 'khép một vòng'; dòng 203 còn bảo vệ quyền lợi người làm và dòng 213 xác lập mốc hoàn tất. Không coi toàn bộ sự lặp hoặc nhịp chậm là lỗi, và không có dữ liệu nghe để suy phản ứng khán giả.",
+            "disposition": "open"
+          }
+        ],
+        "disposition": "Hoàn tất review biên tập D1; hai finding Minor đang mở để tác giả cân nhắc trong một lượt chỉnh có mục tiêu. Không phát hiện đủ căn cứ cho Critical, Major hoặc material HOLD trong phạm vi đọc này. Stop after S4/review handover; no revision in this task.",
+        "execution_receipt": {
+          "d1-s3-execution": {
+            "version": 1,
+            "sha256": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "b85307651a6cddf606f3c9e98b6d778b73fe67c70eea9c12f9fb602cf5ae86ac"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "N018-S3-01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Lý do riêng để Minh chọn nhận phần bổ sung còn mờ hơn quá trình chứng minh phương án có thể thực hiện. Anh đã biết biên còn lại mỏng, có quyền giữ nguyên đơn cũ và phải dùng gần kín cửa sổ xử lý; đoạn đối soát vẫn để nhận định 'đáng' ở dạng khả năng thay vì cho thấy anh đã cân nhắc được/mất ra sao.",
+      "locator": "D1 chương 5, dòng 137–145; chương 7, dòng 225–229",
+      "disposition": "acknowledged",
+      "origins": [
+        {
+          "d1-s3-review": {
+            "version": 1,
+            "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+          }
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "N018-S3-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "summary": "Sau khi hai chuyến đã diễn tả rõ các trạng thái và nghĩa vụ khác nhau, một số câu tổng kết gần nhau tiếp tục giải thích rằng giao xong chưa phải hết việc. Cơ chế được nhắc lại nhiều hơn mức thông tin mới của từng đoạn.",
+      "locator": "D1 chương 6–7, dòng 197, 203–205, 209–213",
+      "disposition": "acknowledged",
+      "origins": [
+        {
+          "d1-s3-review": {
+            "version": 1,
+            "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+          }
+        }
+      ],
+      "history": []
+    },
+    {
+      "id": "N018-S4-01",
+      "severity": "Minor",
+      "confirmed": false,
+      "material_hold": false,
+      "affected": [
+        "ledger",
+        "draft"
+      ],
+      "locator": "economic-model.json labour.work_spans / cash_events (2024-09-14 13:00,18:00;09-15 18:00;09-16 10:00;09-17 18:00) / operating_assumptions.admin_and_payments; draft-d1.md C7:219,225,231",
+      "summary": "Cần làm rõ thời gian thao tác thanh toán có nằm trong24giờ công chủ: năm mốc tiền ra ngoài work_spans. Chưa đủ căn cứ kết luận24giờ sai.",
+      "impact": "Con số24giờ đang có độ chính xác lớn hơn phần giải thích admin trong dossier; có thể bỏ sót ít công hoặc nhầm thời điểm thao tác với thời điểm ghi tiền. Chưa có bằng chứng làm sai lựa chọn thuê80/8 hoặc khoản chi tiền.",
+      "proposed_change": "Trong revision, xác định rõ thời điểm/thời lượng thao tác và thời điểm tiền ghi sổ. Nếu phát sinh công ngoài khung, bổ sung đúng công và tính lại phần công chủ/công tăng thêm cùng lời kể; nếu thao tác đã nằm trong khung thì ghi căn cứ đó. Không tự dời mốc chi, bịa thanh toán tự động hoặc lấy nguồn khác để ép PASS.",
+      "verification_criterion": "Mỗi một trong năm mốc có đối soát admin; daily_hours/work_spans/owner_hours/owner_extra_hours và kết quả công chủ khớp cách kể sau sửa. Giữ riêng cash trace và thời gian lao động.",
+      "limitation_counterevidence": "Chuyển tiền có thể được chuẩn bị trước hoặc ghi sổ sau; bản hiện tại không xác định. Năm timestamp không tự chứng minh năm ca làm thêm. Các phép cộng tiền và giờ khai báo đều đúng. Đây là clarification Minor, không confirmed Critical/material HOLD.",
+      "disposition": "acknowledged",
+      "history": []
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
   "budget": {
     "limit_seconds": 1200,
-    "reserved_seconds": 0
+    "reserved_seconds": 300
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "R2.2 D1 COMPLETE and FROZEN, self-reviewed only; READY_FOR_OWNER_D1_READING. STOP_AFTER_D1 / WAIT_OWNER_READING as directly instructed. G1/G2 remain PASS; G3-G5 PENDING. No automatic S3/S4, reviewer/YCIEL dispatch, D2/final, media or push. KEEP_CURRENT_SYSTEM; one Codex, tasks empty, reservation0/1200."
+    "stage": "revision",
+    "reason": "D1 S3/S4 review completed. G3 PASS for independent full D1 critique with exact prerequisite binding; two Minor editorial findings acknowledged. S4 self-audit core arithmetic/inventory/chronology PASS, one nonmaterial admin-time clarification HOLD. G4/G5 PENDING; no final. STOP_AFTER_REVIEW: report to owner, no D2 edits/automatic reviewer/media/push. KEEP_CURRENT_SYSTEM; one Codex exec completed; reservation300/1200."
   },
   "changes": [
     {

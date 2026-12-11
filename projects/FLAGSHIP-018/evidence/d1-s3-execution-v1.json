@@ -1,0 +1,55 @@
+{
+  "task_id": "n018-d1-editorial-1",
+  "attempt": 1,
+  "actor": "n018-d1-independent-editorial-1",
+  "outcome": "COMPLETED",
+  "exit_code": 0,
+  "started_unix_seconds": 1796971676.8643782,
+  "elapsed_seconds": 70.834,
+  "requested_model": "No override; existing CLI config gpt-6-astra",
+  "requested_effort": "No override; existing CLI config medium",
+  "profile": "standard, unchanged",
+  "serving_model": "not independently attested",
+  "runtime_events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a263db-c682-7f92-98e5-4769db80653a"
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 43009,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3459,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "packet_sha256": "a0b5b7ce2d6373c48801ead173967f0078f2c312934eefc43b695758ca3325d6",
+  "foundation_input_snapshots": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    }
+  },
+  "add_start_reserve_verified_before_launch": true,
+  "all_required_contents_supplied": true,
+  "read_only_sandbox_requested": true,
+  "write_denial_probe": "NOT_RUN; no tool use or canon writes requested",
+  "raw_logs_storage": "temporary local only; not committed",
+  "cost": null,
+  "concurrency_check": "No existing Codex exec process at launch; one child invocation; coordinator waits",
+  "output_sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220",
+  "coordinator_verification": {
+    "full_packet": "Whole frozen draft lines1-259 supplied with line numbers, current JSON brief, core/EDR/S3, and character-only excerpt of brief.md; no development notes or scores",
+    "output_read": "Complete returned report inspected; five strengths and two Minor findings checked against actual passages",
+    "runtime_tool_use": "No command/tool item events; only reasoning and final agent_message metadata observed. Private reasoning/log content excluded from receipt.",
+    "identity_limit": "Independent AI execution, not human review; serving model not independently attested",
+    "packet_storage": "Temporary local only; canonical source files remain in repository and are bound by snapshots"
+  }
+}

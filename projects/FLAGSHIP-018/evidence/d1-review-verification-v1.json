@@ -1,0 +1,76 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "scope": "Final review handover consistency, not script quality or human acceptance",
+  "baseline_commit": "b6c750b78feb63318e6bba421926617c0ab3bb12",
+  "state_revision": 70,
+  "foundation_check": {
+    "errors": [],
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PENDING",
+      "G5": "PENDING"
+    },
+    "stage": "revision"
+  },
+  "resume": {
+    "status": "PENDING",
+    "remaining_seconds": 900,
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PENDING",
+      "G5": "PENDING"
+    },
+    "checkpoint": {
+      "stage": "revision",
+      "reason": "D1 S3/S4 review completed. G3 PASS for independent full D1 critique with exact prerequisite binding; two Minor editorial findings acknowledged. S4 self-audit core arithmetic/inventory/chronology PASS, one nonmaterial admin-time clarification HOLD. G4/G5 PENDING; no final. STOP_AFTER_REVIEW: report to owner, no D2 edits/automatic reviewer/media/push. KEEP_CURRENT_SYSTEM; one Codex exec completed; reservation300/1200."
+    },
+    "partial_artifacts": [],
+    "stale_tasks": [],
+    "action": "REVISE_TARGETED"
+  },
+  "previous_registered_unique_files_unchanged": 34,
+  "previous_registered_hash_mismatches": [],
+  "system_and_prior_project_file_hash_mismatches": [],
+  "draft_sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db",
+  "s3_raw_matches_execution_receipt": true,
+  "new_json_parse": "PASS",
+  "local_handover_links": "PASS after verification file creation",
+  "git_diff_check": "PASS",
+  "tasks": {
+    "n018-d1-editorial-1": "COMPLETE"
+  },
+  "budget": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 300
+  },
+  "one_codex": "Single serial child exec, 70.834 seconds, then direct S4; no retry/model/profile override",
+  "checks_not_run": [
+    "Independent second S4 reviewer",
+    "Original-source revalidation/fieldwork/legal compliance",
+    "Audio or audience validation",
+    "Runtime software test suites: no system behavior changes",
+    "D2/final recheck or G4/G5 acceptance"
+  ],
+  "integration_reconciliation": {
+    "failed_transition": "First attempt was correctly blocked because initial G3 import omitted architecture in targets. State stayed revision67/review; no successful action was replayed.",
+    "correction": "New g3-d1-assessment-v1 binds unchanged architecture as coordinator prerequisite only, does not claim reviewer read it. Superseding evidence preserves raw review and original record. Foundation check actually rerun PASS for G3 at revision70.",
+    "actual_review_retries": 0
+  },
+  "artifacts": {
+    "evidence/d1-review-authorization-01.json": "20f8cfcac8d58f5307de390cd32e9979b9fe8afd629ea679594fefaeddd2c121",
+    "evidence/d1-s3-acceptance-v1.json": "40a1b184d27c31e08f7f269d13761bce251a3d156652c4f616c460891b2d01b3",
+    "evidence/d1-s3-execution-v1.json": "43cc8d56663e319b0ac51e69422a9887e127de1b313d71e2013925038fed1d55",
+    "evidence/d1-s4-arithmetic-v1.json": "93d931a6551cc4ffe520b21274eac86f3a34fa638af7f4b6a153e68f05f490f8",
+    "evidence/g3-d1-assessment-v1.json": "b85307651a6cddf606f3c9e98b6d778b73fe67c70eea9c12f9fb602cf5ae86ac",
+    "review/d1-review-handover-v1.md": "cb7fca985b7df0f4ad4513f77aab9130c9884f241b4dc4d874027e888484edbd",
+    "review/d1-s3-raw-v1.json": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220",
+    "review/d1-s4-audit-v1.json": "9d45f0aebe38eb1cdc7da9cfb41f38e96040242f415390df599287c9f1cf32c3"
+  },
+  "boundary": "STOP_AFTER_REVIEW, no D1 mutation/D2/final/push; next owner decision is targeted revision."
+}

@@ -1,0 +1,200 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "skill": "skills/narrative-integrity-audit/SKILL.md",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:D1-S4-direct-01",
+  "review_type": "SELF_REVIEW / coordinator direct, after independent S3 process exited; no second Codex invocation",
+  "status": "COMPLETE",
+  "result": "HOLD",
+  "result_scope": "Audit completed. Core arithmetic/inventory/critical chronology PASS within SIMULATION. One nonmaterial administrative-time clarification remains HOLD at IC09. No G4 assessment/final approval imported.",
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    },
+    "d1-s4-arithmetic": {
+      "version": 1,
+      "sha256": "93d931a6551cc4ffe520b21274eac86f3a34fa638af7f4b6a153e68f05f490f8"
+    }
+  },
+  "read_scope": {
+    "draft": "Whole D1 lines1-259: full canonical text supplied earlier in this conversation, reread for this audit; targeted current line locators and input hashes checked. Not inferred from hash alone.",
+    "ledger": "Entire native model: initial structured read plus untruncated inventory/cash/operating_assumptions supplement; no missing numeric section used as evidence.",
+    "research": "research-v6.md source register S09-S20, F18-F24, coverage and legal scoping; historical source chain not independently re-read or revalidated.",
+    "standards": "S4, integrity-contract, EDR1-4, N5 and R3-R4"
+  },
+  "method": "Native ledger retained because studio/integrity.py does not cover supplier refundable-deposit asset/inventory/capacity schema; no lossy translation. Recomputed with Python integer/date arithmetic and compared each material script passage to scoped simulation assumptions. No new source retrieval.",
+  "claims": [
+    {
+      "id": "IC01",
+      "status": "PASS",
+      "locator": "draft-d1.md:1-3; C1:9-15",
+      "claim_passage": "Framing hư cấu; Minh32 tuổi/sáu năm giao nhận/Biên Hòa2024",
+      "oracle": "brief-v2.json; economic-model.json classification/scope",
+      "observation": "Câu chuyện và mọi số liệu được nhận diện là SIMULATION. Không trình bày lời kể nhân vật là phỏng vấn thật.",
+      "material_to_story": true,
+      "limitation": "Không kiểm chứng tiểu sử hoặc thị trường địa phương."
+    },
+    {
+      "id": "IC02",
+      "status": "PASS",
+      "locator": "draft-d1.md C3:73-81; C4:85-115; C5:131-159",
+      "claim_passage": "240/24 sở hữu; A180/18 tăng260/26; giữ60/6 sạch; thuê80/8",
+      "oracle": "economic-model.json orders/alternatives/inventory_states I0-I5; d1-s4-arithmetic-v1.json",
+      "observation": "260-240=20 là thiếu số lượng; thuê20/2 dùng hết đồ riêng, cần160×2+16×5=400 phút công trước B, vượt270. Thuê80/8 giữ60/6, xử lý100×2+10×5=250≤270.",
+      "material_to_story": true,
+      "limitation": "Định mức2/5 phút và số lượng là giả định, không năng suất nghề đã đo."
+    },
+    {
+      "id": "IC03",
+      "status": "PASS",
+      "locator": "draft-d1.md C6:171-189; C7:209-213",
+      "claim_passage": "12ghế/1bàn cách ly; đủ lô B; chỉ sẵn sàng sau kiểm",
+      "oracle": "economic-model.json inventory_states I3-I10; operating_assumptions.repairs; native inventory sums",
+      "observation": "180/18 trả về:168/17 pending+12/1 cách ly. B dùng100/10 bổ sung+60/6 sạch; còn68/7 pending. ThứBa xử lý B160/16+12/1 đã sửa, khép240/24. Không xuất đồ cách ly.",
+      "material_to_story": true,
+      "limitation": "Công sửa thuê ngoài và khả năng sửa được là SIMULATION; không xác nhận an toàn kỹ thuật thực."
+    },
+    {
+      "id": "IC04",
+      "status": "PASS",
+      "locator": "draft-d1.md C5:121-135; C6:167-201",
+      "claim_passage": "Ba người ở kho; B đi10:00/nhận10:30; Liên nhận12:30 trước14:00",
+      "oracle": "economic-model.json labour/capacity_windows/operating_assumptions; integer/date recalculation",
+      "observation": "W1 250/270 phút công, W1-load45/45; W2 245/360 gồm xếp trả. Đội vận chuyển/bốc xếp riêng giữ người kho khỏi trùng vị trí. Lô thuê không dùng cho B.",
+      "material_to_story": true,
+      "limitation": "Không đo thời gian xe, thao tác hoặc khả năng xếp thực địa. W1 chỉ dư20 phút công, không bảo đảm cho đơn thực."
+    },
+    {
+      "id": "IC05",
+      "status": "PASS",
+      "locator": "draft-d1.md C6:203-205; C7:209-213",
+      "claim_passage": "Hàng còn chờ; phần A xử lý thứHai, B và hàng sửa thứBa",
+      "oracle": "economic-model.json W3/W4; labour.work_spans; inventory_states I8-I10",
+      "observation": "W3=68×2+7×5+30=201/240 phút công; W4=172×2+17×5+30=459/480. Có nghỉ trưa, chưa đổi pending thành ready khi xe mới về.",
+      "material_to_story": true,
+      "limitation": "Chỉ kiểm năng lực giả định đã khai; không xác minh kỹ thuật sửa."
+    },
+    {
+      "id": "IC06",
+      "status": "PASS",
+      "locator": "draft-d1.md C4:85; C5:147-155; C6:201; C7:209,215",
+      "claim_passage": "Tiền ứng và khoản bảo đảm tách; hoàn đủ các cọc",
+      "oracle": "economic-model.json cash_events; recalculated cash/advance/deposit trace",
+      "observation": "Tiền ứng A/B tất toán vào doanh thu phân tích, bảo đảm khách3m+2m được hoàn, tài sản cọc Liên2m nhận lại. Không cọc nào cộng vào12.6m doanh thu.",
+      "material_to_story": true,
+      "limitation": "Không xác nhận chuẩn kế toán/thuế hoặc quyền giữ cọc; không có claim thực thi luật."
+    },
+    {
+      "id": "IC07",
+      "status": "PASS",
+      "locator": "draft-d1.md C7:217-221",
+      "claim_passage": "Doanh thu12.6m; sau chi tiền còn5.68m; chưa tính công chủ/chung/vốn",
+      "oracle": "economic-model.json costs/summary_expected/cash_events; independent recomputation",
+      "observation": "7.8m+4.8m=12.6m; bảy nhóm chi=6.92m; còn5.68m. Công chủ danh nghĩa24×60k=1.44m; còn4.24m trước chung/vốn, không phải lợi nhuận ròng. Tiền cuối25.68m gồm số mở20m.",
+      "material_to_story": true,
+      "limitation": "Script không nói25.68m là tiền tự do hoặc chứng minh nuôi nghề cả năm. IC09 giữ riêng giới hạn thời gian admin."
+    },
+    {
+      "id": "IC08",
+      "status": "PASS",
+      "locator": "draft-d1.md C7:223-229",
+      "claim_passage": "Phần thêm2.4m, sau tiền mặt220k, sau công thêm100k",
+      "oracle": "economic-model.json incremental_A_addition and costs",
+      "observation": "1.28m thuê+400k xe thuê bù+200k xe khách tăng+240k công+60k vật tư=2.18m. 2.4m-2.18m=220k; trừ2×60k=100k. Các chi nằm trong6.92m, không trừ hai lần.",
+      "material_to_story": true,
+      "limitation": "Giá, hai giờ tăng thêm và lựa chọn nhận đơn là SIMULATION; chưa kết luận phương án tối ưu hoặc hoàn vốn."
+    },
+    {
+      "id": "IC09",
+      "status": "HOLD",
+      "locator": "draft-d1.md C7:219,225,231; economic-model.json labour.work_spans/cash_events/operating_assumptions.admin_and_payments",
+      "claim_passage": "Tổng công Minh24giờ và bao phủ thao tác thanh toán",
+      "oracle": "Explicit work_spans vs five outgoing cash timestamps; d1-s4-arithmetic-v1.json.payment_times_outside_owner_work_spans",
+      "observation": "Tổng các khung làm đúng24giờ, nhưng chi xe14/9 13:00, công14/9 18:00, công15/9 18:00, vật tư16/9 10:00, công17/9 18:00 nằm ngoài khung Minh. Dossier nói phần admin/payment fit giờ đã khai nhưng chưa tách lúc thao tác với lúc tiền ghi sổ.",
+      "material_to_story": false,
+      "limitation": "HOLD cục bộ không trọng yếu: timestamp tiền không tự chứng minh có thao tác tay ngoài giờ. Chưa xác nhận24giờ sai, không suy thêm công hoặc tự giả định hẹn giờ. Xem N018-S4-01; không có bằng chứng đảo ngược phương án trung tâm."
+    },
+    {
+      "id": "IC10",
+      "status": "PASS",
+      "locator": "draft-d1.md C4:85-115; C5:145-149; C6-C7",
+      "claim_passage": "ThứNăm12/9/2024 đến thứBa17/9; khách xác nhận trước trả Liên; hỏng chỉ biết sau thu hồi",
+      "oracle": "Python calendar; economic-model.json orders/cash_events; whole D1 causal reading",
+      "observation": "Các thứ khớp lịch. Cảnh đổi/chốt đơn ở sáng thứSáu trước10:00; chi Liên10:00/10:01. Minh không biết trước12/1 cách ly; không dùng nguồn2026 thành kiến thức được trích dẫn của Minh2024.",
+      "material_to_story": true,
+      "limitation": "Không xác minh giao dịch ngoài đời; đây là chronology/knowledge consistency trong fiction."
+    },
+    {
+      "id": "IC11",
+      "status": "PASS",
+      "locator": "draft-d1.md C4:109-115; C5:121-145; C8:241-257",
+      "claim_passage": "Quyền từ chối, phạm vi giao/nhận và phân quyền",
+      "oracle": "economic-model.json alternatives/operating_assumptions; research-v6.md F15/F16/F18-F24",
+      "observation": "Các nguồn trong dossier chỉ đỡ cơ chế lựa chọn, không cung cấp giá/năng suất2024. D1 thể hiện đồng ý cụ thể của người thuê/người làm/đối tác, không biến policy nước ngoài thành luật áp dụng. Không hướng dẫn hóa chất/tải trọng/sửa nguy hiểm.",
+      "material_to_story": true,
+      "limitation": "Original-source revalidation và legal/practitioner sign-off NOT_RUN; no new legal claim detected."
+    },
+    {
+      "id": "IC12",
+      "status": "PASS",
+      "locator": "draft-d1.md C8:237-259",
+      "claim_passage": "Tuấn khép phần được giao, chủ vẫn giữ tiền/quyết định ngoài phạm vi",
+      "oracle": "Actual complete D1; brief identity and editorial causal reading",
+      "observation": "Năng lực cuối truyện phát triển qua thử từng lượt và quyền xử lý cụ thể; một món chưa đạt vẫn chờ. Không tuyên bố kho tự vận hành hoặc thành công tài chính cả năm.",
+      "material_to_story": false,
+      "limitation": "Đây là diễn giải narrative, không bằng chứng hiệu quả quản trị/audience."
+    },
+    {
+      "id": "IC13",
+      "status": "PASS",
+      "locator": "draft-d1.md whole body; estimated duration only",
+      "claim_passage": "Khoảng30phút theo brief",
+      "oracle": "Count body whitespace units excluding title/framing/section headings; existing220–250 units/minute assumption",
+      "observation": "6526đơn vị;6526/250=26.104phút;6526/220=29.6636phút. Không đổi estimator để ép đạt.",
+      "material_to_story": false,
+      "limitation": "Thời lượng đọc/nghe thực NOT_RUN; không đề nghị padding để đủ30."
+    }
+  ],
+  "findings": [
+    {
+      "id": "N018-S4-01",
+      "severity": "Minor",
+      "confirmed": false,
+      "material_hold": false,
+      "affected": [
+        "ledger",
+        "draft"
+      ],
+      "locator": "economic-model.json labour.work_spans / cash_events (2024-09-14 13:00,18:00;09-15 18:00;09-16 10:00;09-17 18:00) / operating_assumptions.admin_and_payments; draft-d1.md C7:219,225,231",
+      "summary": "Cần làm rõ thời gian thao tác thanh toán có nằm trong24giờ công chủ: năm mốc tiền ra ngoài work_spans. Chưa đủ căn cứ kết luận24giờ sai.",
+      "impact": "Con số24giờ đang có độ chính xác lớn hơn phần giải thích admin trong dossier; có thể bỏ sót ít công hoặc nhầm thời điểm thao tác với thời điểm ghi tiền. Chưa có bằng chứng làm sai lựa chọn thuê80/8 hoặc khoản chi tiền.",
+      "proposed_change": "Trong revision, xác định rõ thời điểm/thời lượng thao tác và thời điểm tiền ghi sổ. Nếu phát sinh công ngoài khung, bổ sung đúng công và tính lại phần công chủ/công tăng thêm cùng lời kể; nếu thao tác đã nằm trong khung thì ghi căn cứ đó. Không tự dời mốc chi, bịa thanh toán tự động hoặc lấy nguồn khác để ép PASS.",
+      "verification_criterion": "Mỗi một trong năm mốc có đối soát admin; daily_hours/work_spans/owner_hours/owner_extra_hours và kết quả công chủ khớp cách kể sau sửa. Giữ riêng cash trace và thời gian lao động.",
+      "limitation_counterevidence": "Chuyển tiền có thể được chuẩn bị trước hoặc ghi sổ sau; bản hiện tại không xác định. Năm timestamp không tự chứng minh năm ca làm thêm. Các phép cộng tiền và giờ khai báo đều đúng. Đây là clarification Minor, không confirmed Critical/material HOLD.",
+      "disposition": "acknowledged"
+    }
+  ],
+  "disposition": "Acknowledge two S3 Minor suggestions and clarify N018-S4-01 in a single authorized targeted revision later; this task stops before edits.",
+  "limits": [
+    "Not independent S4 review; author/coordinator audit explicitly.",
+    "No original-source revalidation, local operational validation, legal compliance, measured throughput or full-year business viability. These are not asserted as true in D1.",
+    "No audio, audience evidence or measured duration.",
+    "No D2/final exists; G4/G5 stay PENDING. S3 G3 PASS only records completed independent D1 review.",
+    "D1, inputs and system preserved unchanged."
+  ]
+}

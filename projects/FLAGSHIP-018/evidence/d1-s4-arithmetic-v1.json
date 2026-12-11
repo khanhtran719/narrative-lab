@@ -1,0 +1,1235 @@
+{
+  "classification": "VERIFIED-arithmetic within SIMULATION only",
+  "oracle": "Independent recomputation from native economic-model.json with Python integer/date arithmetic; not replay of old S2 verdict",
+  "ledger_sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710",
+  "checks": [
+    {
+      "id": "event-order-0",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-0",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-1",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-1",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-2",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-2",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-3",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-3",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-4",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-4",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-5",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-5",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-6",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-6",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-7",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-7",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-8",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-8",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-9",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-9",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-10",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-10",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-11",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-11",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-12",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-12",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-13",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-13",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-14",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-14",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-15",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-15",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-16",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-16",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-17",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-17",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-18",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-18",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-19",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-19",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-20",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-20",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-21",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-21",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-22",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-22",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-23",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-23",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "closing-cash",
+      "status": "PASS",
+      "actual": 25680000,
+      "expected": 25680000,
+      "scope": "Declared cash events only"
+    },
+    {
+      "id": "earned-revenue",
+      "status": "PASS",
+      "actual": 12600000,
+      "expected": 12600000,
+      "scope": "A7.8m+B4.8m"
+    },
+    {
+      "id": "closing-obligations",
+      "status": "PASS",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "All deposits returned and services earned"
+    },
+    {
+      "id": "cash-costs",
+      "status": "PASS",
+      "actual": 6920000,
+      "expected": 6920000,
+      "scope": "Seven in-window cash cost categories"
+    },
+    {
+      "id": "cash-paid-costs",
+      "status": "PASS",
+      "actual": 6920000,
+      "expected": 6920000,
+      "scope": "Cash cost schedule reconciles category totals"
+    },
+    {
+      "id": "contribution",
+      "status": "PASS",
+      "actual": 5680000,
+      "expected": 5680000,
+      "scope": "Before owner time/overheads/capital"
+    },
+    {
+      "id": "after-owner",
+      "status": "PASS",
+      "actual": 4240000,
+      "expected": 4240000,
+      "scope": "Before overheads/capital; not net profit"
+    },
+    {
+      "id": "incremental-cash-costs",
+      "status": "PASS",
+      "actual": 2180000,
+      "expected": 2180000,
+      "scope": "Subset, not additional subtraction from whole-window costs"
+    },
+    {
+      "id": "incremental-after-owner",
+      "status": "PASS",
+      "actual": 100000,
+      "expected": 100000,
+      "scope": "Before overheads/capital"
+    },
+    {
+      "id": "subrental",
+      "status": "PASS",
+      "actual": 1280000,
+      "expected": 1280000,
+      "scope": "SIMULATION quotes"
+    },
+    {
+      "id": "buy-alternative",
+      "status": "PASS",
+      "actual": 19600000,
+      "expected": 19600000,
+      "scope": "SIMULATION asset outlay, not operating cost"
+    },
+    {
+      "id": "hours-Tuấn",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Declared paid/on-duty hours"
+    },
+    {
+      "id": "spans-Tuấn",
+      "status": "PASS",
+      "actual": 1440,
+      "expected": 1440,
+      "scope": "Explicit work spans and rest gaps"
+    },
+    {
+      "id": "hours-Nga",
+      "status": "PASS",
+      "actual": 10,
+      "expected": 10,
+      "scope": "Declared paid/on-duty hours"
+    },
+    {
+      "id": "spans-Nga",
+      "status": "PASS",
+      "actual": 600,
+      "expected": 600,
+      "scope": "Explicit work spans and rest gaps"
+    },
+    {
+      "id": "hours-Minh",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Declared paid/on-duty hours"
+    },
+    {
+      "id": "spans-Minh",
+      "status": "PASS",
+      "actual": 1440,
+      "expected": 1440,
+      "scope": "Explicit work spans and rest gaps"
+    },
+    {
+      "id": "wages",
+      "status": "PASS",
+      "actual": 2040000,
+      "expected": 2040000,
+      "scope": "Cash wage, excludes contractor teams"
+    },
+    {
+      "id": "owner-time",
+      "status": "PASS",
+      "actual": 1440000,
+      "expected": 1440000,
+      "scope": "Non-cash opportunity cost"
+    },
+    {
+      "id": "W1-required",
+      "status": "PASS",
+      "actual": 250,
+      "expected": 250,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W1-available",
+      "status": "PASS",
+      "actual": 270,
+      "expected": 270,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W1-buffer",
+      "status": "PASS",
+      "actual": 20,
+      "expected": 20,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W1-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W1-load-required",
+      "status": "PASS",
+      "actual": 45,
+      "expected": 45,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W1-load-available",
+      "status": "PASS",
+      "actual": 45,
+      "expected": 45,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W1-load-buffer",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W1-load-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W2-required",
+      "status": "PASS",
+      "actual": 245,
+      "expected": 245,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W2-available",
+      "status": "PASS",
+      "actual": 360,
+      "expected": 360,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W2-buffer",
+      "status": "PASS",
+      "actual": 115,
+      "expected": 115,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W2-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W3-required",
+      "status": "PASS",
+      "actual": 201,
+      "expected": 201,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W3-available",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W3-buffer",
+      "status": "PASS",
+      "actual": 39,
+      "expected": 39,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W3-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W4-required",
+      "status": "PASS",
+      "actual": 459,
+      "expected": 459,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W4-available",
+      "status": "PASS",
+      "actual": 480,
+      "expected": 480,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W4-buffer",
+      "status": "PASS",
+      "actual": 21,
+      "expected": 21,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W4-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "minimal-subrental-shortfall",
+      "status": "PASS",
+      "actual": 130,
+      "expected": 130,
+      "scope": "Rejected 20/2 plan lacks person-minutes"
+    },
+    {
+      "id": "I0-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I0-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I0-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I0-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I1-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I1-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I1-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I1-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I2-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I2-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I2-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I2-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I3-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I3-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I3-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I3-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I4-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I4-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I4-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I4-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I5-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I5-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I5-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I5-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I6-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I6-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I6-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I6-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I7-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I7-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I7-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I7-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I8-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I8-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I8-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I8-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I9-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I9-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I9-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I9-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I10-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I10-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I10-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I10-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "calendar",
+      "status": "PASS",
+      "actual": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "expected": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "scope": "Story calendar"
+    },
+    {
+      "id": "supplier-before-deadline",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "12:30 < 14:00; borrowed goods not routed to B"
+    },
+    {
+      "id": "B-on-time",
+      "status": "PASS",
+      "actual": "10:30",
+      "expected": "10:30",
+      "scope": "B before 11:00 gathering"
+    }
+  ],
+  "cash_trace": [
+    {
+      "time": "2024-09-12 08:00",
+      "event": "A advance",
+      "cash": 23000000,
+      "customer_advances": 3000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-12 09:00",
+      "event": "B advance",
+      "cash": 25000000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-13 10:00",
+      "event": "Subrental fee",
+      "cash": 23720000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-13 10:01",
+      "event": "Supplier refundable deposit",
+      "cash": 21720000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-13 12:00",
+      "event": "Supplier pickup transport",
+      "cash": 21520000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 09:00",
+      "event": "A refundable deposit",
+      "cash": 24520000,
+      "customer_advances": 5000000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 12:00",
+      "event": "A balance",
+      "cash": 29320000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 13:00",
+      "event": "A delivery transport",
+      "cash": 28620000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 18:00",
+      "event": "Paid labour part1",
+      "cash": 27940000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-15 07:45",
+      "event": "A return transport",
+      "cash": 27240000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-15 08:15",
+      "event": "A cycle completed: analytical revenue",
+      "cash": 27240000,
+      "customer_advances": 2000000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 10:00",
+      "event": "B refundable deposit",
+      "cash": 29240000,
+      "customer_advances": 2000000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 10:30",
+      "event": "B balance",
+      "cash": 32040000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 11:00",
+      "event": "B delivery transport",
+      "cash": 31440000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 12:00",
+      "event": "Supplier return transport",
+      "cash": 31240000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 13:00",
+      "event": "Supplier deposit fully returned",
+      "cash": 33240000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 13:05",
+      "event": "A deposit fully refunded",
+      "cash": 30240000,
+      "customer_advances": 4800000,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 18:00",
+      "event": "Paid labour part2",
+      "cash": 29560000,
+      "customer_advances": 4800000,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-16 08:00",
+      "event": "B return transport",
+      "cash": 28960000,
+      "customer_advances": 4800000,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-16 08:30",
+      "event": "B cycle completed: analytical revenue",
+      "cash": 28960000,
+      "customer_advances": 0,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-16 09:00",
+      "event": "B deposit fully refunded",
+      "cash": 26960000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-16 10:00",
+      "event": "Consumables paid",
+      "cash": 26740000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-17 10:00",
+      "event": "Outsourced repair paid",
+      "cash": 26360000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-17 18:00",
+      "event": "Paid labour part3",
+      "cash": 25680000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    }
+  ],
+  "minimum_cash_including_opening": 20000000,
+  "minimum_cash_after_first_event": 21520000,
+  "payment_times_outside_owner_work_spans": [
+    {
+      "time": "2024-09-14 13:00",
+      "event": "A delivery transport",
+      "owner_work_spans": [
+        "08:00-12:00"
+      ]
+    },
+    {
+      "time": "2024-09-14 18:00",
+      "event": "Paid labour part1",
+      "owner_work_spans": [
+        "08:00-12:00"
+      ]
+    },
+    {
+      "time": "2024-09-15 18:00",
+      "event": "Paid labour part2",
+      "owner_work_spans": [
+        "07:30-12:00",
+        "13:00-16:30"
+      ]
+    },
+    {
+      "time": "2024-09-16 10:00",
+      "event": "Consumables paid",
+      "owner_work_spans": [
+        "08:00-09:00",
+        "13:00-15:00"
+      ]
+    },
+    {
+      "time": "2024-09-17 18:00",
+      "event": "Paid labour part3",
+      "owner_work_spans": [
+        "09:00-11:00",
+        "13:00-15:00"
+      ]
+    }
+  ],
+  "limits": "No field validation, legal compliance, measured throughput, full-year profitability or human/audience claim. Out-of-span cash timestamps require semantic audit; transfer timestamp alone does not prove manual owner work at that moment."
+}

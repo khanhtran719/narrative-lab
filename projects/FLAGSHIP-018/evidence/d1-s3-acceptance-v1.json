@@ -1,0 +1,23 @@
+{
+  "task_id": "n018-d1-editorial-1",
+  "attempt": 1,
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    }
+  },
+  "outputs": {
+    "d1-s3-review": {
+      "version": 1,
+      "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author/coordinator",
+  "method": "Read complete returned report; verified actual invocation completion and exact raw output hash, full packet/read-scope, independent execution identity, five supported strengths and two actionable Minor findings with counterevidence. Review completion does not mean fixes or approval."
+}

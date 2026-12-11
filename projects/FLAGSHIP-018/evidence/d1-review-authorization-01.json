@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "instruction": "Oke, triển khai review D1 theo S3/S4 cho FLAGSHIP-018. Giữ nguyên hệ thống, chỉ chạy một Codex và báo lại kết quả cùng những điểm cần sửa.",
+  "continuation": "Tiếp tục đi",
+  "provenance": "Direct owner messages in NarrativeLab thread 01a259d8-819e-7923-91c7-5d170ef3f36f",
+  "scope": "S3 independent editorial review then S4 scoped D1 integrity audit, serial. No D2/final or human acceptance. Supersedes WAIT_OWNER_READING only for this review.",
+  "system": "KEEP_CURRENT_SYSTEM",
+  "invocation_limit": "One Codex exec at a time; coordinator waits for completion. No new sidebar chat, YCIEL dispatch or model/profile overrides.",
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    }
+  }
+}
