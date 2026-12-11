@@ -1,0 +1,110 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-vietnam-sources-01-direct",
+  "report": "g1-r2.1",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 3,
+      "sha256": "2d4724a748125640789deda43ac9ac5c6513dab98e85e4e3cbf973c21f251b83"
+    }
+  },
+  "scope": "SELF_REVIEW of six useful public documents, including two Vietnamese provider pages read in R18/R19; R20 website 404 excluded. Findings F01-F10, conservative origins, applicability and gaps; complete partial report, not completed domain research.",
+  "limitations": "Three origin groups below eight required. Q1-Q4 PARTIAL; Vietnamese advertised service evidence does not establish small-operator practice, order costs, owner labour, contract terms or 2024 applicability. Q5 unsupported. Price units across provider pages are not comparable. No independent review or audience evidence. Retrieval 20/20 exhausted; proposed +12 is not approved. Google permission not retested; no web-route retry.",
+  "result": "HOLD",
+  "details": {
+    "source_origins": [
+      "O01-CORT",
+      "O02-ARA-INTERVIEWS",
+      "O03-VIETPOWER"
+    ],
+    "coverage": [
+      {
+        "domain": "Q1 Asset lifecycle/readiness",
+        "question": "Returned assets becoming rentable again",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F01/F04/F05/F08 add Vietnamese advertised cleaning before delivery and collection scope; no measured turnaround.",
+        "gap": "Small Vietnamese warehouse return/inspection/repair/readiness process, timing and practitioner evidence still missing.",
+        "locator": "research-v3.md#coverage-và-gaps-hiện-hành — Q1"
+      },
+      {
+        "domain": "Q2 Commitments/capacity",
+        "question": "Delivery, return and booking obligations",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F02/F03/F07/F08 add Vietnamese advice on handover inspection, timing and service scope.",
+        "gap": "Specific booking/advance/deposit/cancellation/late-return terms, signing/payment actors and 2024 applicability remain missing.",
+        "locator": "research-v3.md#coverage-và-gaps-hiện-hành — Q2"
+      },
+      {
+        "domain": "Q3 Rental economics",
+        "question": "Cash timing, deposits, contribution and owner compensation",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F02/F04/F07/F09 identify cost/service distinctions and non-comparable price units; no ledger or financial result.",
+        "gap": "Order costs, owner labour, warehouse/transport/cleaning costs, cash timing and capital assumptions remain unsupported.",
+        "locator": "research-v3.md#coverage-và-gaps-hiện-hành — Q3"
+      },
+      {
+        "domain": "Q4 Investment/alternatives",
+        "question": "Buying, reserving, hiring substitutes or refusing orders",
+        "central": true,
+        "status": "PARTIAL",
+        "implication": "F03/F04/F10 support conditional alternatives and questions about product/service compatibility; no option selected.",
+        "gap": "Local operator evidence for buying, subrenting or refusing, partner timing/costs and counterexamples still missing.",
+        "locator": "research-v3.md#coverage-và-gaps-hiện-hành — Q4"
+      },
+      {
+        "domain": "Q5 Legal scope",
+        "question": "Applicable entity, contract and legal obligations",
+        "central": false,
+        "status": "UNSUPPORTED",
+        "implication": "No operative legal story claim introduced; provider advice about compensation is not Vietnamese law.",
+        "gap": "Entity, applicable 2024 provisions and legal scope remain unknown, not exempt or checked.",
+        "locator": "research-v3.md#coverage-và-gaps-hiện-hành — Q5"
+      },
+      {
+        "domain": "Q6 Professional journey",
+        "question": "Transferable competence and responsibility gaps",
+        "central": false,
+        "status": "PARTIAL",
+        "implication": "Inherited practitioner accounts remain partial; Vietnamese service pages add no direct occupational testimony.",
+        "gap": "Local practitioner voice and Minh’s specific delivery-to-owner journey remain unverified.",
+        "locator": "research-v3.md#coverage-và-gaps-hiện-hành — Q6"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "No legal rule is applied in this partial assessment. Commercial advice about loss/damage is not treated as a legal obligation. Vietnamese entity and 2024 applicability remain UNKNOWN; reassess before any operative claim or dependent G1 PASS."
+    },
+    "source_feasibility": "SOURCE_PARTIALLY_FEASIBLE",
+    "terminal_outcome": "HOLD_FOR_SOURCE_EVIDENCE / OWNER_DECISION_REQUIRED",
+    "retrieval_limit": 20,
+    "retrieval_used": 20,
+    "retrieval_remaining": 0,
+    "reservation_used_seconds": 0,
+    "reservation_remaining_seconds": 1200,
+    "documents_read": 6,
+    "source_count_method": "O01 CORT; O02 conservative ARA interview family inherited without reclassification; O03 VietPower contains two same-provider pages. R20 website 404 not a useful source.",
+    "new_retrievals": [
+      "R18",
+      "R19",
+      "R20"
+    ],
+    "budget_proposal": {
+      "additional_retrievals": 12,
+      "proposed_total_limit": 32,
+      "approved": false,
+      "spent_from_proposal": 0,
+      "checkpoint_after_additional": 6,
+      "proposal_path": "phase-r2.1-handover-v3.md"
+    },
+    "owner_instruction": "Autonomously find Vietnamese sources within the three remaining acquisitions; propose an increase if insufficient. This supersedes v2 owner-supplied-lead dependency, not the existing retrieval limit."
+  }
+}

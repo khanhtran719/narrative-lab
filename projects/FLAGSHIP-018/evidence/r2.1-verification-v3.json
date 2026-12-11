@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "scope": "Static research/state consistency and preservation only; not software behavior tests, independent review, research truth or G1 PASS.",
+  "baseline": "cb482b5ef090fb599a5fe8cac9a981bdfba337f2",
+  "checks": [
+    {
+      "id": "check projects/FLAGSHIP-018",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "check",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "errors": [],
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "stage": "research"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "resume projects/FLAGSHIP-018",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "resume",
+        "projects/FLAGSHIP-018"
+      ],
+      "exit_code": 0,
+      "output": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "HOLD",
+          "G2": "PENDING",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "research",
+          "reason": "SOURCE_PARTIALLY_FEASIBLE; S1 PARTIAL; G1 HOLD_FOR_SOURCE_EVIDENCE: six useful documents / three of eight origin groups; Q1-Q4 PARTIAL, Q5 UNSUPPORTED. R01-R20 preserved; retrieval 20/20 exhausted, zero remaining. OWNER_DECISION_REQUIRED for proposed +12 (total 32), not approved or spent. Author searches autonomously after authorization; no owner-URL prerequisite. Reservation 0/1200; tasks empty; no S2/R2.2, no system/model/profile changes."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "COMPLETE_RESEARCH_READINESS"
+      },
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "whitespace",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "",
+      "stderr": "",
+      "result": "PASS_CONSISTENCY_ONLY"
+    },
+    {
+      "id": "state-budget-gate",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Revision 19, research stage, tasks empty, reservation 0/1200, G1 HOLD and G2-G5 PENDING."
+    },
+    {
+      "id": "retrieval-budget",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "20/20 spent; proposal +12/total32 unapproved/unspent; six documents and three origin groups. Count is assessment, not an independence oracle."
+    },
+    {
+      "id": "historical-evidence-preserved",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "All earlier evidence records preserved; one new G1 assessment appended."
+    },
+    {
+      "id": "historical-snapshots",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "paths": [
+          "brief-v2.json",
+          "brief.json",
+          "brief.md",
+          "evidence/g1-r2.1-v2.json",
+          "evidence/g1-r2.1.json",
+          "evidence/r2.0-reconciliation.json",
+          "phase-r2.1-handover-v2.md",
+          "phase-r2.1-handover.md",
+          "research-plan.md",
+          "research-v2.md",
+          "research.md"
+        ],
+        "mismatches": []
+      }
+    },
+    {
+      "id": "current-bindings",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": "Version 3 report/research/handover hashes bound to unchanged brief; both prior artifact versions retained."
+    },
+    {
+      "id": "edit-boundary",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "tracked_changed": [
+          "projects/FLAGSHIP-018/project-state.json"
+        ],
+        "new_before_receipt": [
+          "projects/FLAGSHIP-018/evidence/g1-r2.1-v3.json",
+          "projects/FLAGSHIP-018/phase-r2.1-handover-v3.md",
+          "projects/FLAGSHIP-018/research-v3.md"
+        ],
+        "note": "Only commission state and three new versioned artifacts before this receipt; no system or historical tracked file edits."
+      }
+    },
+    {
+      "id": "local-links",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "checked": [
+          {
+            "file": "research-v3.md",
+            "target": "research-v2.md"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "brief-v2.json"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "research-plan.md"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "research.md#nhật-ký-truy-xuất-và-ngân-sách"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "research-v2.md#nhật-ký-r01r17-và-ngân-sách"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "research-v2.md#findings-và-phản-chứng"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "evidence/g1-r2.1-v3.json"
+          },
+          {
+            "file": "research-v3.md",
+            "target": "phase-r2.1-handover-v3.md"
+          },
+          {
+            "file": "phase-r2.1-handover-v3.md",
+            "target": "phase-r2.1-handover-v2.md"
+          },
+          {
+            "file": "phase-r2.1-handover-v3.md",
+            "target": "research-v3.md"
+          },
+          {
+            "file": "phase-r2.1-handover-v3.md",
+            "target": "evidence/g1-r2.1-v3.json"
+          },
+          {
+            "file": "phase-r2.1-handover-v3.md",
+            "target": "evidence/r2.1-verification-v3.json"
+          }
+        ],
+        "missing": [],
+        "note": "Local files checked. Receipt created by this command. External pages and fragment anchors not re-fetched."
+      }
+    },
+    {
+      "id": "new-file-whitespace",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "detail": {
+        "trailing_whitespace": []
+      }
+    }
+  ],
+  "state_actions": [
+    {
+      "action": 1,
+      "expected_revision": 14,
+      "exit_code": 0
+    },
+    {
+      "action": 2,
+      "expected_revision": 15,
+      "exit_code": 0
+    },
+    {
+      "action": 3,
+      "expected_revision": 16,
+      "exit_code": 0
+    },
+    {
+      "action": 4,
+      "expected_revision": 17,
+      "exit_code": 0
+    },
+    {
+      "action": 5,
+      "expected_revision": 18,
+      "exit_code": 0
+    }
+  ],
+  "artifact_hashes": {
+    "research-v3.md": "2d4724a748125640789deda43ac9ac5c6513dab98e85e4e3cbf973c21f251b83",
+    "phase-r2.1-handover-v3.md": "e7be6147a91824567119068db412ca0777c16a438f3a53560252b079b242743f",
+    "evidence/g1-r2.1-v3.json": "b53e01f7a10a040c336136a36fc02d8236637c6d556d27ee3177946990c1757c",
+    "project-state.json": "c76f0f6500bc3f40086dcd49780d8fad33082ad7222617bda82bbb9ac14dd621"
+  },
+  "result": "PASS_CONSISTENCY_ONLY",
+  "failures": [],
+  "not_verified": [
+    "Small Vietnamese operator practice and cost/owner-labour data",
+    "2024 local/legal applicability",
+    "Substantive G1 readiness and independent review",
+    "S2/G2 and G3-G5",
+    "Market/audience or financial outcomes",
+    "Restoration of Google permission or web-tool route",
+    "Approval or use of proposed extra retrieval budget"
+  ]
+}
