@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "instruction": "Oke, triển khai D2 cho FLAGSHIP-018 theo ba điểm review, hậu kiểm phần sửa rồi gửi toàn văn để tôi đọc. Giữ nguyên hệ thống và chỉ chạy một Codex.",
+  "provenance": "Direct owner message in NarrativeLab thread 01a259d8-819e-7923-91c7-5d170ef3f36f",
+  "scope": "Same author produces D2 for the three D1 findings; scoped SELF_REVIEW and full text delivery. Supersedes STOP_AFTER_REVIEW. Does not constitute human acceptance.",
+  "system": "KEEP_CURRENT_SYSTEM",
+  "execution": "Main coordinator only; no delegated Codex invocation, parallel agent, new chat or model override.",
+  "baseline_revision": 70,
+  "baseline_head": "1da9dd7ab9791965702a1f135e5a5149972522b9",
+  "baseline_inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    },
+    "d1-s3-review": {
+      "version": 1,
+      "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+    },
+    "d1-s4-audit": {
+      "version": 1,
+      "sha256": "9d45f0aebe38eb1cdc7da9cfb41f38e96040242f415390df599287c9f1cf32c3"
+    }
+  },
+  "stop": "Deliver exact D2 full text for owner reading; G5 PENDING; no media/push/publication/next commission."
+}

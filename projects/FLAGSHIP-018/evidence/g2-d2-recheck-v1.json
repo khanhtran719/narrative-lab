@@ -1,0 +1,52 @@
+{
+  "gate": "G2",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.2-D2-self-review",
+  "report": "g2-d2-recheck",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    },
+    "final-architecture": {
+      "version": 1,
+      "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+    },
+    "final-ledger": {
+      "version": 1,
+      "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+    },
+    "d2-arithmetic": {
+      "version": 1,
+      "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+    }
+  },
+  "scope": "SELF_REVIEW of original eight-part architecture plus the explicit D2 amendments and model. Original architecture/ledger remain immutable D1 prerequisites. Final-architecture/final-ledger are the current revision context for D2; not new unrelated objects to avoid a recheck.",
+  "limitations": "All timing, rates and counterfactual attribution are SIMULATION. No source retrieval, empirical throughput, legal/safety certification or audience outcome. G3 remains only the actual independent D1 review.",
+  "result": "PASS",
+  "details": {
+    "promise": "An experienced delivery worker learns responsibility for a full rental cycle, preserves competing promises and delegates a bounded handover. D2 motivation grows from this promise.",
+    "scope": "Same fictional year2024 near Bien Hoa, eight chapters and brief. Model window12-17September. D2 has6500 whitespace body units, estimated26.00-29.55minutes at220-250units/minute; not measured audio.",
+    "genre": "Vietnamese primary immersive business/career/life journey, second person limited to Minh.",
+    "causality": "Addition still requires subrental80/8 to keep60/6ready, process100/10 for B and separately return supplier lot. New five manual admin spans add30minutes outside warehouse windows, not hidden labour or moved cash. Motive is serving a feasible full request under existing staff/customer limits.",
+    "industry": "Reuse of portable inventory, separation of pending/ready and owned/subrented lots, acceptance/return terms and preparation capacity remain unchanged. Model recomputation gives217checks with no failures.",
+    "world": "Nga, Tuấn, Hòa, Diễm and Liên retain independent schedules and choices. Tuấn pay-sheet check occurs within the Tuesday warehouse shift; only Minh returns to payment administration later.",
+    "ending": "The same limited delegation payoff in C8, unchanged text. No full-year profit/payback or autonomous-business claim.",
+    "ambition": "Build a small team able to close agreed work reliably; the thin-margin addition is a bounded choice, not an asserted optimal growth strategy.",
+    "vision": "The owner can eventually arrive after a step of the work, with responsibility and exceptions explicit.",
+    "experience_gap": "Minh already knows delivery but learns total preparation/admin time and the difference between checking others work and doing it all again."
+  }
+}

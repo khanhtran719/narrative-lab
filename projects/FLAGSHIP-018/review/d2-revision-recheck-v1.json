@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-11",
+  "review_type": "SELF_REVIEW",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.2-D2-self-review",
+  "result": "PASS_IN_SCOPE",
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    },
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+    },
+    "final-ledger": {
+      "version": 1,
+      "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+    },
+    "final-architecture": {
+      "version": 1,
+      "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+    },
+    "d1-s3-review": {
+      "version": 1,
+      "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+    },
+    "d1-s4-audit": {
+      "version": 1,
+      "sha256": "9d45f0aebe38eb1cdc7da9cfb41f38e96040242f415390df599287c9f1cf32c3"
+    },
+    "d2-arithmetic": {
+      "version": 1,
+      "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+    },
+    "g2-d2-recheck": {
+      "version": 1,
+      "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+    }
+  },
+  "read_scope": "Full actual D2 L1-261 read in two untruncated slices; complete D1 read and exact diff; model delta, actual native computations, architecture and three findings. D1 reviewer never claimed to read D2.",
+  "finding_checks": [
+    {
+      "id": "N018-S3-01",
+      "status": "PASS_IN_SCOPE",
+      "locator": "draft-d2.md:C5 L145;C7 L233",
+      "change": "Minh chooses the addition to keep Diễm gathering together and fulfil a feasible whole request, accepting thin proceeds only within agreed worker/customer time. The outcome remains a choice with a cost, not a proven optimum.",
+      "method": "Read C4-C7 in sequence against D1 finding/verification criterion; no new future customer promise or invented crisis."
+    },
+    {
+      "id": "N018-S3-02",
+      "status": "PASS_IN_SCOPE",
+      "locator": "draft-d2.md:C6 L199,207;C7 L211-215",
+      "change": "Remove repeated explanations that delivery is not the end, retaining concrete preparation, supplier return, Monday collection, Tuesday repair/recheck, wages and empty ready-stock place.",
+      "method": "Read all eight chapters and compare exact D1/D2 diff. Chapters1-4 and8 unchanged; no chronology-bearing block removed. Textual pacing judgment only, no audience/retention claim."
+    },
+    {
+      "id": "N018-S4-01",
+      "status": "PASS_IN_SCOPE",
+      "locator": "economic-model-v2.json:labour.manual_payment_work/work_spans/daily_hours;incremental_A_addition.owner_time_comparison;draft-d2.md:C7 L217-233",
+      "change": "Specify five six-minute manual admin blocks ending at original payment times. Total owner24.5hours, opportunity cost1470000VND, whole-window contribution4210000VND before overhead/capital. Tuấn pay sheet is before15:00; final payment is Minh-only17:54-18:00.",
+      "method": "217 executed native arithmetic/date/clock/delta checks all PASS; every outgoing payment covered, all cash events and staff hours preserved. New six-minute durations and common-admin attribution are explicit SIMULATION author choices, not recovered records or field observations.",
+      "counterfactual": "Original A/B without addition22.5owner-hours vs selected24.5, two extra hours. Five admin transactions exist in both scenarios despite different amounts; added supplier-specific effort already belongs to the two incremental hours.100000VND after extra owner time is conditional. Allocating all30admin-minutes to the addition instead gives70000VND, before overhead/capital."
+    }
+  ],
+  "preserved_strengths": [
+    "C1 shared meal and paid shift boundary",
+    "C3 Tuấn challenges duplicate rechecking; ownership knowledge gap",
+    "C5 ready60/6 left in warehouse",
+    "C6 owned/subrented lots, quarantine12/1 and two separate deliveries",
+    "C7 service revenue/cash/deposits/owner labour/overhead/capital distinction",
+    "C8 bowl of noodles and limited delegation; unfinished item remains visible"
+  ],
+  "checks_not_run": [
+    "New independent D2 review: not required for these three bounded Minor changes; no material new failure found during author recheck.",
+    "New source retrieval or empirical local labour/price/throughput validation.",
+    "Audio timing, audience response, legal/technical certification and full-year profitability.",
+    "Human acceptance/G5."
+  ],
+  "duration_estimate": {
+    "body_whitespace_units": 6500,
+    "assumed_units_per_minute": [
+      220,
+      250
+    ],
+    "minutes": [
+      26.0,
+      29.55
+    ],
+    "measured": false
+  },
+  "limits": "This verdict checks internal consistency and targeted editorial fixes in a fictional script, not publication readiness or market performance. Tight250/270 processing and45/45 loading windows remain assumptions, not guaranteed operations.",
+  "runtime": "One coordinator; zero new delegated Codex invocations; existing reservation300/1200 unchanged; no system/profile/source change."
+}

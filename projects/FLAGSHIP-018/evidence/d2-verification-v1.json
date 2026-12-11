@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-11",
+  "classification": "VERIFIED structural/hash/arithmetic checks; author self-review, not human acceptance",
+  "baseline_head": "1da9dd7ab9791965702a1f135e5a5149972522b9",
+  "checked_state_revision": 87,
+  "foundation_check": {
+    "errors": [],
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "stage": "human_acceptance"
+  },
+  "foundation_resume": {
+    "status": "PENDING",
+    "remaining_seconds": 900,
+    "gates": {
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PENDING"
+    },
+    "checkpoint": {
+      "stage": "human_acceptance",
+      "reason": "D2 G4 scoped author self-review passed. STOP for delivery of full D2 and owner reading; G5 PENDING. KEEP_CURRENT_SYSTEM, one coordinator, no next revision/media/push/commission without instruction."
+    },
+    "partial_artifacts": [],
+    "stale_tasks": [],
+    "action": "AWAIT_DESIGNATED_HUMAN"
+  },
+  "protected_baseline_file_count": 69,
+  "protected_hash_violations": [],
+  "baseline_tracked_change_scope": [
+    "projects/FLAGSHIP-018/project-state.json"
+  ],
+  "current_artifact_snapshots": {
+    "draft": {
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+    },
+    "final-ledger": {
+      "version": 1,
+      "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+    },
+    "final-architecture": {
+      "version": 1,
+      "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+    },
+    "d2-arithmetic": {
+      "version": 1,
+      "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+    },
+    "d2-recheck": {
+      "version": 1,
+      "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+    },
+    "g2-d2-recheck": {
+      "version": 1,
+      "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+    }
+  },
+  "json_parse": "PASS for new JSON outputs",
+  "local_links": "PASS; this verification path is created by this operation before handover completion",
+  "arithmetic": {
+    "executed_checks": 217,
+    "failures": 0,
+    "receipt": "d2-arithmetic-v1.json",
+    "oracle_script": "d2-arithmetic-check.py"
+  },
+  "canonical_findings": [
+    {
+      "id": "N018-S3-01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "disposition": "resolved"
+    },
+    {
+      "id": "N018-S3-02",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "disposition": "resolved"
+    },
+    {
+      "id": "N018-S4-01",
+      "severity": "Minor",
+      "confirmed": false,
+      "material_hold": false,
+      "disposition": "resolved"
+    }
+  ],
+  "budget": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 300
+  },
+  "new_delegated_invocations": 0,
+  "source_retrievals_this_revision": 0,
+  "unchanged_scope": "All baseline artifacts except project-state.json preserved by hash; tracked changes restricted to FLAGSHIP-018. No agent/skill/standard/foundation/model config mutation.",
+  "limitations": "A passing foundation check verifies state/artifact binding and readiness criteria, not audience usefulness or empirical truth. G3 is D1-only; G4 is author self-review of D2. G5 remains PENDING."
+}

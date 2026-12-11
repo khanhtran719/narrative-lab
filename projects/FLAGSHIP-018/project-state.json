@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 70,
+  "revision": 88,
   "profile": "standard",
-  "stage": "revision",
+  "stage": "human_acceptance",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -1568,6 +1568,498 @@
         }
       },
       "history": []
+    },
+    "d2-authorization": {
+      "path": "evidence/d2-authorization-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "bc9de6369d5fd1c67ed032a7cc15fd1ff4a1e6990646d82a7bd83cc053c629e7",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "d1-review-handover": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "d1-review-handover": {
+          "version": 1,
+          "sha256": "cb7fca985b7df0f4ad4513f77aab9130c9884f241b4dc4d874027e888484edbd"
+        }
+      },
+      "history": []
+    },
+    "final-ledger": {
+      "path": "economic-model-v2.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46",
+      "status": "READY",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "d2-authorization": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "d2-authorization": {
+          "version": 1,
+          "sha256": "bc9de6369d5fd1c67ed032a7cc15fd1ff4a1e6990646d82a7bd83cc053c629e7"
+        }
+      },
+      "history": []
+    },
+    "final-architecture": {
+      "path": "story-design-v2.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554",
+      "status": "READY",
+      "dependencies": {
+        "architecture": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "d2-authorization": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "d2-authorization": {
+          "version": 1,
+          "sha256": "bc9de6369d5fd1c67ed032a7cc15fd1ff4a1e6990646d82a7bd83cc053c629e7"
+        }
+      },
+      "history": []
+    },
+    "d2-arithmetic-tool": {
+      "path": "evidence/d2-arithmetic-check.py",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c98d69bb32c5bfc32ca5f788b781dd4b765f8eb850c60406d6f39710b7c407e8",
+      "status": "READY",
+      "dependencies": {},
+      "dependency_inputs": {},
+      "history": []
+    },
+    "d2-arithmetic": {
+      "path": "evidence/d2-arithmetic-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df",
+      "status": "READY",
+      "dependencies": {
+        "ledger": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "d2-arithmetic-tool": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "d2-arithmetic-tool": {
+          "version": 1,
+          "sha256": "c98d69bb32c5bfc32ca5f788b781dd4b765f8eb850c60406d6f39710b7c407e8"
+        }
+      },
+      "history": []
+    },
+    "g2-d2-recheck": {
+      "path": "evidence/g2-d2-recheck-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "final-architecture": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "d2-arithmetic": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "d2-arithmetic": {
+          "version": 1,
+          "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+        }
+      },
+      "history": []
+    },
+    "final": {
+      "path": "draft-d2.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "final-architecture": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "g2-d2-recheck": [
+          "all"
+        ],
+        "d2-authorization": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "g2-d2-recheck": {
+          "version": 1,
+          "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+        },
+        "d2-authorization": {
+          "version": 1,
+          "sha256": "bc9de6369d5fd1c67ed032a7cc15fd1ff4a1e6990646d82a7bd83cc053c629e7"
+        }
+      },
+      "history": []
+    },
+    "d2-recheck": {
+      "path": "review/d2-revision-recheck-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "final": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "final-architecture": [
+          "all"
+        ],
+        "d1-s3-review": [
+          "all"
+        ],
+        "d1-s4-audit": [
+          "all"
+        ],
+        "d2-arithmetic": [
+          "all"
+        ],
+        "g2-d2-recheck": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "d1-s3-review": {
+          "version": 1,
+          "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+        },
+        "d1-s4-audit": {
+          "version": 1,
+          "sha256": "9d45f0aebe38eb1cdc7da9cfb41f38e96040242f415390df599287c9f1cf32c3"
+        },
+        "d2-arithmetic": {
+          "version": 1,
+          "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+        },
+        "g2-d2-recheck": {
+          "version": 1,
+          "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+        }
+      },
+      "history": []
+    },
+    "d2-handover": {
+      "path": "phase-r2.2-d2-handover.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "60d4203edd6d95add71b5d11745673da67f73e654f1e4bd888322f5051fe6cfe",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "final-architecture": [
+          "all"
+        ],
+        "d2-recheck": [
+          "all"
+        ],
+        "d2-arithmetic": [
+          "all"
+        ],
+        "g2-d2-recheck": [
+          "all"
+        ],
+        "d2-authorization": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "d2-recheck": {
+          "version": 1,
+          "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+        },
+        "d2-arithmetic": {
+          "version": 1,
+          "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+        },
+        "g2-d2-recheck": {
+          "version": 1,
+          "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+        },
+        "d2-authorization": {
+          "version": 1,
+          "sha256": "bc9de6369d5fd1c67ed032a7cc15fd1ff4a1e6990646d82a7bd83cc053c629e7"
+        }
+      },
+      "history": []
+    },
+    "d2-verification": {
+      "path": "evidence/d2-verification-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dcac0327d89837a320acb58f5c60e5f9d81a926b5d32619b16e1c1a5e89fef7f",
+      "status": "READY",
+      "dependencies": {
+        "d2-handover": [
+          "all"
+        ],
+        "d2-recheck": [
+          "all"
+        ],
+        "final": [
+          "all"
+        ],
+        "final-ledger": [
+          "all"
+        ],
+        "final-architecture": [
+          "all"
+        ],
+        "d2-arithmetic": [
+          "all"
+        ],
+        "g2-d2-recheck": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "d2-handover": {
+          "version": 1,
+          "sha256": "60d4203edd6d95add71b5d11745673da67f73e654f1e4bd888322f5051fe6cfe"
+        },
+        "d2-recheck": {
+          "version": 1,
+          "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+        },
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "d2-arithmetic": {
+          "version": 1,
+          "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+        },
+        "g2-d2-recheck": {
+          "version": 1,
+          "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {
@@ -2745,6 +3237,123 @@
         "version": 1,
         "sha256": "b85307651a6cddf606f3c9e98b6d778b73fe67c70eea9c12f9fb602cf5ae86ac"
       }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.2-D2-self-review",
+      "report": "g2-d2-recheck",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "d2-arithmetic": {
+          "version": 1,
+          "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+        }
+      },
+      "scope": "SELF_REVIEW of original eight-part architecture plus the explicit D2 amendments and model. Original architecture/ledger remain immutable D1 prerequisites. Final-architecture/final-ledger are the current revision context for D2; not new unrelated objects to avoid a recheck.",
+      "limitations": "All timing, rates and counterfactual attribution are SIMULATION. No source retrieval, empirical throughput, legal/safety certification or audience outcome. G3 remains only the actual independent D1 review.",
+      "result": "PASS",
+      "details": {
+        "promise": "An experienced delivery worker learns responsibility for a full rental cycle, preserves competing promises and delegates a bounded handover. D2 motivation grows from this promise.",
+        "scope": "Same fictional year2024 near Bien Hoa, eight chapters and brief. Model window12-17September. D2 has6500 whitespace body units, estimated26.00-29.55minutes at220-250units/minute; not measured audio.",
+        "genre": "Vietnamese primary immersive business/career/life journey, second person limited to Minh.",
+        "causality": "Addition still requires subrental80/8 to keep60/6ready, process100/10 for B and separately return supplier lot. New five manual admin spans add30minutes outside warehouse windows, not hidden labour or moved cash. Motive is serving a feasible full request under existing staff/customer limits.",
+        "industry": "Reuse of portable inventory, separation of pending/ready and owned/subrented lots, acceptance/return terms and preparation capacity remain unchanged. Model recomputation gives217checks with no failures.",
+        "world": "Nga, Tuấn, Hòa, Diễm and Liên retain independent schedules and choices. Tuấn pay-sheet check occurs within the Tuesday warehouse shift; only Minh returns to payment administration later.",
+        "ending": "The same limited delegation payoff in C8, unchanged text. No full-year profit/payback or autonomous-business claim.",
+        "ambition": "Build a small team able to close agreed work reliably; the thin-margin addition is a bounded choice, not an asserted optimal growth strategy.",
+        "vision": "The owner can eventually arrive after a step of the work, with responsibility and exceptions explicit.",
+        "experience_gap": "Minh already knows delivery but learns total preparation/admin time and the difference between checking others work and doing it all again."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+      }
+    },
+    {
+      "gate": "G4",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.2-D2-self-review",
+      "report": "d2-recheck",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+        },
+        "final-ledger": {
+          "version": 1,
+          "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+        },
+        "final-architecture": {
+          "version": 1,
+          "sha256": "894c234ed8b85a465086964e759f55220911bcc31c9ff1d25d5f23ab19539554"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "d2-arithmetic": {
+          "version": 1,
+          "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+        },
+        "g2-d2-recheck": {
+          "version": 1,
+          "sha256": "474a67c140672b68be4175f8fb030d4e7682f90db65770cc91e453ad33c69f56"
+        }
+      },
+      "scope": "SELF_REVIEW: full D2 plus all three targeted revisions and changed model/chronology dependencies; independent G3 evidence is strictly D1.",
+      "limitations": "This verdict checks internal consistency and targeted editorial fixes in a fictional script, not publication readiness or market performance. Tight250/270 processing and45/45 loading windows remain assumptions, not guaranteed operations. New independent D2 review: not required for these three bounded Minor changes; no material new failure found during author recheck. New source retrieval or empirical local labour/price/throughput validation. Audio timing, audience response, legal/technical certification and full-year profitability. Human acceptance/G5.",
+      "result": "PASS",
+      "details": {
+        "rechecks": "Full D2 actual read and exact diff; C1-C4/C8 unchanged, three Minor findings resolved for D2.217 actual arithmetic/time/model-delta checks passed, G2 scoped recheck includes original and D2 architecture contexts. Every registered artifact and final dependency is hash-bound; historical draft/review/model retained.",
+        "claims": "All numbers and contracts fictional. Cash12600000 revenue minus6920000 cost=5680000 before owner/overhead/capital;24.5owner-hours at60000=1470000, leaving4210000 before overhead/capital. Incremental100000 conditional on2extra hours with30minutes common admin. No new legal/safety/annual-profit/market claims.",
+        "limits": "This verdict checks internal consistency and targeted editorial fixes in a fictional script, not publication readiness or market performance. Tight250/270 processing and45/45 loading windows remain assumptions, not guaranteed operations. New admin durations and attribution are assumptions. No independent D2, audio or human validation."
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+      }
     }
   ],
   "findings": [
@@ -2758,7 +3367,7 @@
       ],
       "summary": "Lý do riêng để Minh chọn nhận phần bổ sung còn mờ hơn quá trình chứng minh phương án có thể thực hiện. Anh đã biết biên còn lại mỏng, có quyền giữ nguyên đơn cũ và phải dùng gần kín cửa sổ xử lý; đoạn đối soát vẫn để nhận định 'đáng' ở dạng khả năng thay vì cho thấy anh đã cân nhắc được/mất ra sao.",
       "locator": "D1 chương 5, dòng 137–145; chương 7, dòng 225–229",
-      "disposition": "acknowledged",
+      "disposition": "resolved",
       "origins": [
         {
           "d1-s3-review": {
@@ -2767,7 +3376,47 @@
           }
         }
       ],
-      "history": []
+      "resolution": {
+        "changed_or_removed_claim": "Minh chooses the addition to keep Diễm gathering together and fulfil a feasible whole request, accepting thin proceeds only within agreed worker/customer time. The outcome remains a choice with a cost, not a proven optimum. Resolution applies to D2; original D1 remains unchanged.",
+        "evidence": {
+          "d2-recheck": {
+            "version": 1,
+            "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "N018-S3-01",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Lý do riêng để Minh chọn nhận phần bổ sung còn mờ hơn quá trình chứng minh phương án có thể thực hiện. Anh đã biết biên còn lại mỏng, có quyền giữ nguyên đơn cũ và phải dùng gần kín cửa sổ xử lý; đoạn đối soát vẫn để nhận định 'đáng' ở dạng khả năng thay vì cho thấy anh đã cân nhắc được/mất ra sao.",
+          "locator": "D1 chương 5, dòng 137–145; chương 7, dòng 225–229",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "d1-s3-review": {
+                "version": 1,
+                "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "N018-S3-02",
@@ -2779,7 +3428,7 @@
       ],
       "summary": "Sau khi hai chuyến đã diễn tả rõ các trạng thái và nghĩa vụ khác nhau, một số câu tổng kết gần nhau tiếp tục giải thích rằng giao xong chưa phải hết việc. Cơ chế được nhắc lại nhiều hơn mức thông tin mới của từng đoạn.",
       "locator": "D1 chương 6–7, dòng 197, 203–205, 209–213",
-      "disposition": "acknowledged",
+      "disposition": "resolved",
       "origins": [
         {
           "d1-s3-review": {
@@ -2788,7 +3437,47 @@
           }
         }
       ],
-      "history": []
+      "resolution": {
+        "changed_or_removed_claim": "Remove repeated explanations that delivery is not the end, retaining concrete preparation, supplier return, Monday collection, Tuesday repair/recheck, wages and empty ready-stock place. Resolution applies to D2; original D1 remains unchanged.",
+        "evidence": {
+          "d2-recheck": {
+            "version": 1,
+            "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "N018-S3-02",
+          "severity": "Minor",
+          "confirmed": true,
+          "material_hold": false,
+          "affected": [
+            "draft"
+          ],
+          "summary": "Sau khi hai chuyến đã diễn tả rõ các trạng thái và nghĩa vụ khác nhau, một số câu tổng kết gần nhau tiếp tục giải thích rằng giao xong chưa phải hết việc. Cơ chế được nhắc lại nhiều hơn mức thông tin mới của từng đoạn.",
+          "locator": "D1 chương 6–7, dòng 197, 203–205, 209–213",
+          "disposition": "acknowledged",
+          "origins": [
+            {
+              "d1-s3-review": {
+                "version": 1,
+                "sha256": "dcce6954152808f6f5ac3c384cc8c92f85cd25d1c3a49562178458e1644fc220"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "N018-S4-01",
@@ -2805,8 +3494,57 @@
       "proposed_change": "Trong revision, xác định rõ thời điểm/thời lượng thao tác và thời điểm tiền ghi sổ. Nếu phát sinh công ngoài khung, bổ sung đúng công và tính lại phần công chủ/công tăng thêm cùng lời kể; nếu thao tác đã nằm trong khung thì ghi căn cứ đó. Không tự dời mốc chi, bịa thanh toán tự động hoặc lấy nguồn khác để ép PASS.",
       "verification_criterion": "Mỗi một trong năm mốc có đối soát admin; daily_hours/work_spans/owner_hours/owner_extra_hours và kết quả công chủ khớp cách kể sau sửa. Giữ riêng cash trace và thời gian lao động.",
       "limitation_counterevidence": "Chuyển tiền có thể được chuẩn bị trước hoặc ghi sổ sau; bản hiện tại không xác định. Năm timestamp không tự chứng minh năm ca làm thêm. Các phép cộng tiền và giờ khai báo đều đúng. Đây là clarification Minor, không confirmed Critical/material HOLD.",
-      "disposition": "acknowledged",
-      "history": []
+      "disposition": "resolved",
+      "resolution": {
+        "changed_or_removed_claim": "Specify five six-minute manual admin blocks ending at original payment times. Total owner24.5hours, opportunity cost1470000VND, whole-window contribution4210000VND before overhead/capital. Tuấn pay sheet is before15:00; final payment is Minh-only17:54-18:00. Resolution applies to D2; original D1 remains unchanged.",
+        "evidence": {
+          "d2-recheck": {
+            "version": 1,
+            "sha256": "6452a1e9c02b77630168fdca9bb73db0e072c83bc35d418ed31f702e32f2fa38"
+          },
+          "d2-arithmetic": {
+            "version": 1,
+            "sha256": "e5032092cfdb96fc1a44f12eb4977fb4f69e208e002e21e80e92dce04206e6df"
+          }
+        },
+        "rechecked": {
+          "draft": {
+            "version": 1,
+            "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+          },
+          "final": {
+            "version": 1,
+            "sha256": "e9f2dd278ed935cbf3cb19e02f2ba57e109ef1805fce3fc2cfebff68924be18c"
+          },
+          "ledger": {
+            "version": 1,
+            "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+          },
+          "final-ledger": {
+            "version": 1,
+            "sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46"
+          }
+        }
+      },
+      "history": [
+        {
+          "id": "N018-S4-01",
+          "severity": "Minor",
+          "confirmed": false,
+          "material_hold": false,
+          "affected": [
+            "ledger",
+            "draft"
+          ],
+          "locator": "economic-model.json labour.work_spans / cash_events (2024-09-14 13:00,18:00;09-15 18:00;09-16 10:00;09-17 18:00) / operating_assumptions.admin_and_payments; draft-d1.md C7:219,225,231",
+          "summary": "Cần làm rõ thời gian thao tác thanh toán có nằm trong24giờ công chủ: năm mốc tiền ra ngoài work_spans. Chưa đủ căn cứ kết luận24giờ sai.",
+          "impact": "Con số24giờ đang có độ chính xác lớn hơn phần giải thích admin trong dossier; có thể bỏ sót ít công hoặc nhầm thời điểm thao tác với thời điểm ghi tiền. Chưa có bằng chứng làm sai lựa chọn thuê80/8 hoặc khoản chi tiền.",
+          "proposed_change": "Trong revision, xác định rõ thời điểm/thời lượng thao tác và thời điểm tiền ghi sổ. Nếu phát sinh công ngoài khung, bổ sung đúng công và tính lại phần công chủ/công tăng thêm cùng lời kể; nếu thao tác đã nằm trong khung thì ghi căn cứ đó. Không tự dời mốc chi, bịa thanh toán tự động hoặc lấy nguồn khác để ép PASS.",
+          "verification_criterion": "Mỗi một trong năm mốc có đối soát admin; daily_hours/work_spans/owner_hours/owner_extra_hours và kết quả công chủ khớp cách kể sau sửa. Giữ riêng cash trace và thời gian lao động.",
+          "limitation_counterevidence": "Chuyển tiền có thể được chuẩn bị trước hoặc ghi sổ sau; bản hiện tại không xác định. Năm timestamp không tự chứng minh năm ca làm thêm. Các phép cộng tiền và giờ khai báo đều đúng. Đây là clarification Minor, không confirmed Critical/material HOLD.",
+          "disposition": "acknowledged"
+        }
+      ]
     }
   ],
   "assumptions": [
@@ -2817,8 +3555,8 @@
     "reserved_seconds": 300
   },
   "checkpoint": {
-    "stage": "revision",
-    "reason": "D1 S3/S4 review completed. G3 PASS for independent full D1 critique with exact prerequisite binding; two Minor editorial findings acknowledged. S4 self-audit core arithmetic/inventory/chronology PASS, one nonmaterial admin-time clarification HOLD. G4/G5 PENDING; no final. STOP_AFTER_REVIEW: report to owner, no D2 edits/automatic reviewer/media/push. KEEP_CURRENT_SYSTEM; one Codex exec completed; reservation300/1200."
+    "stage": "human_acceptance",
+    "reason": "D2 G4 scoped author self-review passed. STOP for delivery of full D2 and owner reading; G5 PENDING. KEEP_CURRENT_SYSTEM, one coordinator, no next revision/media/push/commission without instruction."
   },
   "changes": [
     {

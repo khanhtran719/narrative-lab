@@ -1,0 +1,3506 @@
+{
+  "classification": "VERIFIED-arithmetic within SIMULATION only",
+  "review_type": "SELF_REVIEW",
+  "actor": "author",
+  "oracle": "Native-model clock/date/integer recomputation. Reuses D1 checker logic with changed owner-time inputs plus D2 delta checks; no independent reviewer claim.",
+  "ledger_sha256": "908a4c3a7b97404ec383753bbadf4882a266a9e071df1839af1bd05cac6b5a46",
+  "baseline_ledger_sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710",
+  "checks": [
+    {
+      "id": "event-order-0",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-0",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-1",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-1",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-2",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-2",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-3",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-3",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-4",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-4",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-5",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-5",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-6",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-6",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-7",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-7",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-8",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-8",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-9",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-9",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-10",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-10",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-11",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-11",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-12",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-12",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-13",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-13",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-14",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-14",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-15",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-15",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-16",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-16",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-17",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-17",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-18",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-18",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-19",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-19",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-20",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-20",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-21",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-21",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-22",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-22",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "event-order-23",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Chronological declared event order"
+    },
+    {
+      "id": "nonnegative-23",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "No intermediate negative declared balances"
+    },
+    {
+      "id": "closing-cash",
+      "status": "PASS",
+      "actual": 25680000,
+      "expected": 25680000,
+      "scope": "Declared cash events only"
+    },
+    {
+      "id": "earned-revenue",
+      "status": "PASS",
+      "actual": 12600000,
+      "expected": 12600000,
+      "scope": "A7.8m+B4.8m"
+    },
+    {
+      "id": "closing-obligations",
+      "status": "PASS",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "All deposits returned and services earned"
+    },
+    {
+      "id": "cash-costs",
+      "status": "PASS",
+      "actual": 6920000,
+      "expected": 6920000,
+      "scope": "Seven in-window cash cost categories"
+    },
+    {
+      "id": "cash-paid-costs",
+      "status": "PASS",
+      "actual": 6920000,
+      "expected": 6920000,
+      "scope": "Cash cost schedule reconciles category totals"
+    },
+    {
+      "id": "contribution",
+      "status": "PASS",
+      "actual": 5680000,
+      "expected": 5680000,
+      "scope": "Before owner time/overheads/capital"
+    },
+    {
+      "id": "after-owner",
+      "status": "PASS",
+      "actual": 4210000.0,
+      "expected": 4210000,
+      "scope": "Before overheads/capital; not net profit"
+    },
+    {
+      "id": "incremental-cash-costs",
+      "status": "PASS",
+      "actual": 2180000,
+      "expected": 2180000,
+      "scope": "Subset, not additional subtraction from whole-window costs"
+    },
+    {
+      "id": "incremental-after-owner",
+      "status": "PASS",
+      "actual": 100000,
+      "expected": 100000,
+      "scope": "Before overheads/capital"
+    },
+    {
+      "id": "subrental",
+      "status": "PASS",
+      "actual": 1280000,
+      "expected": 1280000,
+      "scope": "SIMULATION quotes"
+    },
+    {
+      "id": "buy-alternative",
+      "status": "PASS",
+      "actual": 19600000,
+      "expected": 19600000,
+      "scope": "SIMULATION asset outlay, not operating cost"
+    },
+    {
+      "id": "hours-Tuấn",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Declared paid/on-duty hours"
+    },
+    {
+      "id": "spans-Tuấn",
+      "status": "PASS",
+      "actual": 1440,
+      "expected": 1440,
+      "scope": "Explicit work spans and rest gaps"
+    },
+    {
+      "id": "hours-Nga",
+      "status": "PASS",
+      "actual": 10,
+      "expected": 10,
+      "scope": "Declared paid/on-duty hours"
+    },
+    {
+      "id": "spans-Nga",
+      "status": "PASS",
+      "actual": 600,
+      "expected": 600,
+      "scope": "Explicit work spans and rest gaps"
+    },
+    {
+      "id": "hours-Minh",
+      "status": "PASS",
+      "actual": 24.5,
+      "expected": 24.5,
+      "scope": "Declared paid/on-duty hours"
+    },
+    {
+      "id": "spans-Minh",
+      "status": "PASS",
+      "actual": 1470,
+      "expected": 1470.0,
+      "scope": "Explicit work spans and rest gaps"
+    },
+    {
+      "id": "wages",
+      "status": "PASS",
+      "actual": 2040000,
+      "expected": 2040000,
+      "scope": "Cash wage, excludes contractor teams"
+    },
+    {
+      "id": "owner-time",
+      "status": "PASS",
+      "actual": 1470000.0,
+      "expected": 1470000,
+      "scope": "Non-cash opportunity cost"
+    },
+    {
+      "id": "W1-required",
+      "status": "PASS",
+      "actual": 250,
+      "expected": 250,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W1-available",
+      "status": "PASS",
+      "actual": 270,
+      "expected": 270,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W1-buffer",
+      "status": "PASS",
+      "actual": 20,
+      "expected": 20,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W1-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W1-load-required",
+      "status": "PASS",
+      "actual": 45,
+      "expected": 45,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W1-load-available",
+      "status": "PASS",
+      "actual": 45,
+      "expected": 45,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W1-load-buffer",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W1-load-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W2-required",
+      "status": "PASS",
+      "actual": 245,
+      "expected": 245,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W2-available",
+      "status": "PASS",
+      "actual": 360,
+      "expected": 360,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W2-buffer",
+      "status": "PASS",
+      "actual": 115,
+      "expected": 115,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W2-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W3-required",
+      "status": "PASS",
+      "actual": 201,
+      "expected": 201,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W3-available",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W3-buffer",
+      "status": "PASS",
+      "actual": 39,
+      "expected": 39,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W3-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "W4-required",
+      "status": "PASS",
+      "actual": 459,
+      "expected": 459,
+      "scope": "Declared processing/loading tasks"
+    },
+    {
+      "id": "W4-available",
+      "status": "PASS",
+      "actual": 480,
+      "expected": 480,
+      "scope": "Person-minutes, not elapsed duration"
+    },
+    {
+      "id": "W4-buffer",
+      "status": "PASS",
+      "actual": 21,
+      "expected": 21,
+      "scope": "No assumed hidden labour"
+    },
+    {
+      "id": "W4-fit",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Conditional on simulated rates"
+    },
+    {
+      "id": "minimal-subrental-shortfall",
+      "status": "PASS",
+      "actual": 130,
+      "expected": 130,
+      "scope": "Rejected 20/2 plan lacks person-minutes"
+    },
+    {
+      "id": "I0-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I0-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I0-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I0-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I1-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I1-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I1-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I1-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I2-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I2-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I2-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I2-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I3-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I3-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I3-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I3-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I4-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I4-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I4-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I4-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I5-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I5-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I5-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I5-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I6-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I6-borrowed-chairs",
+      "status": "PASS",
+      "actual": 80,
+      "expected": 80,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I6-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I6-borrowed-tables",
+      "status": "PASS",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I7-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I7-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I7-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I7-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I8-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I8-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I8-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I8-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I9-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I9-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I9-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I9-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I10-owned-chairs",
+      "status": "PASS",
+      "actual": 240,
+      "expected": 240,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I10-borrowed-chairs",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "I10-owned-tables",
+      "status": "PASS",
+      "actual": 24,
+      "expected": 24,
+      "scope": "Conservation across ready/out/pending/repair"
+    },
+    {
+      "id": "I10-borrowed-tables",
+      "status": "PASS",
+      "actual": 0,
+      "expected": 0,
+      "scope": "Separate supplier ownership"
+    },
+    {
+      "id": "calendar",
+      "status": "PASS",
+      "actual": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "expected": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ],
+      "scope": "Story calendar"
+    },
+    {
+      "id": "supplier-before-deadline",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "12:30 < 14:00; borrowed goods not routed to B"
+    },
+    {
+      "id": "B-on-time",
+      "status": "PASS",
+      "actual": "10:30",
+      "expected": "10:30",
+      "scope": "B before 11:00 gathering"
+    },
+    {
+      "id": "unchanged-project_id",
+      "status": "PASS",
+      "actual": "FLAGSHIP-018",
+      "expected": "FLAGSHIP-018",
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-classification",
+      "status": "PASS",
+      "actual": "SIMULATION",
+      "expected": "SIMULATION",
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-currency",
+      "status": "PASS",
+      "actual": "VND",
+      "expected": "VND",
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-time_zone",
+      "status": "PASS",
+      "actual": "Asia/Ho_Chi_Minh",
+      "expected": "Asia/Ho_Chi_Minh",
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-window",
+      "status": "PASS",
+      "actual": "2024-09-12 through 2024-09-17",
+      "expected": "2024-09-12 through 2024-09-17",
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-scope",
+      "status": "PASS",
+      "actual": "One fictional rental cycle, not the first-year accounts or observed industry data. All prices, quantities, dates, durations and people are author assumptions.",
+      "expected": "One fictional rental cycle, not the first-year accounts or observed industry data. All prices, quantities, dates, durations and people are author assumptions.",
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-source_context",
+      "status": "PASS",
+      "actual": {
+        "Q1": "research-v6.md F18/F21/F22",
+        "Q2": "research-v6.md F15/F16/F19/F23",
+        "Q3": "research-v6.md F19/F20/F23",
+        "Q4": "research-v6.md F03/F04/F24"
+      },
+      "expected": {
+        "Q1": "research-v6.md F18/F21/F22",
+        "Q2": "research-v6.md F15/F16/F19/F23",
+        "Q3": "research-v6.md F19/F20/F23",
+        "Q4": "research-v6.md F03/F04/F24"
+      },
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-opening",
+      "status": "PASS",
+      "actual": {
+        "cash": 20000000,
+        "customer_advances": 0,
+        "customer_refundable_deposits": 0,
+        "supplier_refundable_deposit_asset": 0,
+        "owned_chairs": 240,
+        "owned_tables": 24,
+        "unpaid_in_window_costs": 0,
+        "note": "Imported fictional balance at the start of the focal window, not reconciled annual profit or capital recovered. Historical asset purchase value, loans, taxes and founder living reserve are not modeled; no claim about them is permitted."
+      },
+      "expected": {
+        "cash": 20000000,
+        "customer_advances": 0,
+        "customer_refundable_deposits": 0,
+        "supplier_refundable_deposit_asset": 0,
+        "owned_chairs": 240,
+        "owned_tables": 24,
+        "unpaid_in_window_costs": 0,
+        "note": "Imported fictional balance at the start of the focal window, not reconciled annual profit or capital recovered. Historical asset purchase value, loans, taxes and founder living reserve are not modeled; no claim about them is permitted."
+      },
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-goods",
+      "status": "PASS",
+      "actual": {
+        "chairs": "One compatible type of unupholstered plastic chair; no invented drying time for upholstery. Supplier model-specific cleaning and safety instructions required for technical detail.",
+        "tables": "One compatible folding-table type, no tent/stage/electrical equipment or linens.",
+        "ownership": "Owned and subrented lots tracked separately. Quarantined equipment cannot be released until checked; no technical repair instructions or customer-damage liability assertion."
+      },
+      "expected": {
+        "chairs": "One compatible type of unupholstered plastic chair; no invented drying time for upholstery. Supplier model-specific cleaning and safety instructions required for technical detail.",
+        "tables": "One compatible folding-table type, no tent/stage/electrical equipment or linens.",
+        "ownership": "Owned and subrented lots tracked separately. Quarantined equipment cannot be released until checked; no technical repair instructions or customer-damage liability assertion."
+      },
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-orders",
+      "status": "PASS",
+      "actual": {
+        "A": {
+          "base_chairs": 180,
+          "base_tables": 18,
+          "addition_chairs": 80,
+          "addition_tables": 8,
+          "final_chairs": 260,
+          "final_tables": 26,
+          "owned_allocated_chairs": 180,
+          "owned_allocated_tables": 18,
+          "subrented_allocated_chairs": 80,
+          "subrented_allocated_tables": 8,
+          "base_price": 5400000,
+          "addition_price": 2400000,
+          "total_price": 7800000,
+          "advance": 3000000,
+          "balance": 4800000,
+          "refundable_deposit": 3000000,
+          "delivery": "2024-09-14 12:00",
+          "collection": "2024-09-15 07:00",
+          "warehouse_arrival": "2024-09-15 07:45",
+          "physical_sort_complete": "2024-09-15 08:15",
+          "revenue_model_completion": "2024-09-15 08:15"
+        },
+        "B": {
+          "chairs": 160,
+          "tables": 16,
+          "owned_ready_before_A_return_chairs": 60,
+          "owned_ready_before_A_return_tables": 6,
+          "owned_to_process_before_dispatch_chairs": 100,
+          "owned_to_process_before_dispatch_tables": 10,
+          "price": 4800000,
+          "advance": 2000000,
+          "balance": 2800000,
+          "refundable_deposit": 2000000,
+          "dispatch": "2024-09-15 10:00",
+          "delivery": "2024-09-15 10:30",
+          "warehouse_return": "2024-09-16 08:00",
+          "revenue_model_completion": "2024-09-16 08:30",
+          "physical_sort_complete": "2024-09-16 08:30"
+        }
+      },
+      "expected": {
+        "A": {
+          "base_chairs": 180,
+          "base_tables": 18,
+          "addition_chairs": 80,
+          "addition_tables": 8,
+          "final_chairs": 260,
+          "final_tables": 26,
+          "owned_allocated_chairs": 180,
+          "owned_allocated_tables": 18,
+          "subrented_allocated_chairs": 80,
+          "subrented_allocated_tables": 8,
+          "base_price": 5400000,
+          "addition_price": 2400000,
+          "total_price": 7800000,
+          "advance": 3000000,
+          "balance": 4800000,
+          "refundable_deposit": 3000000,
+          "delivery": "2024-09-14 12:00",
+          "collection": "2024-09-15 07:00",
+          "warehouse_arrival": "2024-09-15 07:45",
+          "physical_sort_complete": "2024-09-15 08:15",
+          "revenue_model_completion": "2024-09-15 08:15"
+        },
+        "B": {
+          "chairs": 160,
+          "tables": 16,
+          "owned_ready_before_A_return_chairs": 60,
+          "owned_ready_before_A_return_tables": 6,
+          "owned_to_process_before_dispatch_chairs": 100,
+          "owned_to_process_before_dispatch_tables": 10,
+          "price": 4800000,
+          "advance": 2000000,
+          "balance": 2800000,
+          "refundable_deposit": 2000000,
+          "dispatch": "2024-09-15 10:00",
+          "delivery": "2024-09-15 10:30",
+          "warehouse_return": "2024-09-16 08:00",
+          "revenue_model_completion": "2024-09-16 08:30",
+          "physical_sort_complete": "2024-09-16 08:30"
+        }
+      },
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-subrental",
+      "status": "PASS",
+      "actual": {
+        "supplier": "Liên, fictional independent operator; stock and agreed schedule confirmed before A addition accepted",
+        "chairs": 80,
+        "tables": 8,
+        "chair_price_per_cycle": 12000,
+        "table_price_per_cycle": 40000,
+        "rental_total": 1280000,
+        "refundable_deposit_paid": 2000000,
+        "pickup_transport": 200000,
+        "return_transport": 200000,
+        "pickup": "2024-09-13",
+        "ready_to_return": "2024-09-15 12:00",
+        "warehouse_dispatch": "2024-09-15 12:00",
+        "supplier_receipt": "2024-09-15 12:30",
+        "contract_return_deadline": "2024-09-15 14:00",
+        "deposit_refund": "2024-09-15 13:00",
+        "refund_amount": 2000000,
+        "extension": "NOT_AGREED; supplier has its own later commitment. Do not assume stock can stay for B."
+      },
+      "expected": {
+        "supplier": "Liên, fictional independent operator; stock and agreed schedule confirmed before A addition accepted",
+        "chairs": 80,
+        "tables": 8,
+        "chair_price_per_cycle": 12000,
+        "table_price_per_cycle": 40000,
+        "rental_total": 1280000,
+        "refundable_deposit_paid": 2000000,
+        "pickup_transport": 200000,
+        "return_transport": 200000,
+        "pickup": "2024-09-13",
+        "ready_to_return": "2024-09-15 12:00",
+        "warehouse_dispatch": "2024-09-15 12:00",
+        "supplier_receipt": "2024-09-15 12:30",
+        "contract_return_deadline": "2024-09-15 14:00",
+        "deposit_refund": "2024-09-15 13:00",
+        "refund_amount": 2000000,
+        "extension": "NOT_AGREED; supplier has its own later commitment. Do not assume stock can stay for B."
+      },
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-capacity_windows",
+      "status": "PASS",
+      "actual": [
+        {
+          "id": "W1",
+          "time": "2024-09-15 08:15-09:45",
+          "workers": 3,
+          "minutes_each": 90,
+          "chair_count": 100,
+          "minutes_per_chair": 2,
+          "table_count": 10,
+          "minutes_per_table": 5,
+          "other_person_minutes": 0,
+          "required_person_minutes": 250,
+          "available_person_minutes": 270,
+          "buffer_person_minutes": 20,
+          "purpose": "Process own stock needed for B; ready60/6 was prepared before A return.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn",
+            "Nga"
+          ],
+          "segments": [
+            "08:15-09:45"
+          ]
+        },
+        {
+          "id": "W1-load",
+          "time": "2024-09-15 09:45-10:00",
+          "workers": 3,
+          "minutes_each": 15,
+          "required_person_minutes": 45,
+          "available_person_minutes": 45,
+          "buffer_person_minutes": 0,
+          "purpose": "Final count and load for B; contracted delivery takes30minutes. If actual work is late, call customer/transport, never mark ready automatically.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn",
+            "Nga"
+          ],
+          "segments": [
+            "09:45-10:00"
+          ]
+        },
+        {
+          "id": "W2",
+          "time": "2024-09-15 10:00-12:00",
+          "workers": 3,
+          "minutes_each": 120,
+          "chair_count": 80,
+          "minutes_per_chair": 2,
+          "table_count": 8,
+          "minutes_per_table": 5,
+          "other_person_minutes": 45,
+          "required_person_minutes": 245,
+          "available_person_minutes": 360,
+          "buffer_person_minutes": 115,
+          "purpose": "Process and load borrowed lot for return; supplier gets it12:30 before14:00.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn",
+            "Nga"
+          ],
+          "segments": [
+            "10:00-12:00"
+          ]
+        },
+        {
+          "id": "W3",
+          "time": "2024-09-16 13:00-15:00",
+          "workers": 2,
+          "minutes_each": 120,
+          "chair_count": 68,
+          "minutes_per_chair": 2,
+          "table_count": 7,
+          "minutes_per_table": 5,
+          "other_person_minutes": 30,
+          "required_person_minutes": 201,
+          "available_person_minutes": 240,
+          "buffer_person_minutes": 39,
+          "purpose": "Clear own pending remainder from A; B returned stock stays pending, not silently rentable.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn"
+          ],
+          "segments": [
+            "13:00-15:00"
+          ]
+        },
+        {
+          "id": "W4",
+          "time": "2024-09-17 09:00-11:00 and 13:00-15:00 per worker",
+          "workers": 2,
+          "minutes_each": 240,
+          "chair_count": 172,
+          "minutes_per_chair": 2,
+          "table_count": 17,
+          "minutes_per_table": 5,
+          "other_person_minutes": 30,
+          "required_person_minutes": 459,
+          "available_person_minutes": 480,
+          "buffer_person_minutes": 21,
+          "purpose": "Process B160/16 and recheck repaired12/1; technical work outsourced, included in repair cost. All own stock ready after this window.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn"
+          ],
+          "segments": [
+            "09:00-11:00",
+            "13:00-15:00"
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "id": "W1",
+          "time": "2024-09-15 08:15-09:45",
+          "workers": 3,
+          "minutes_each": 90,
+          "chair_count": 100,
+          "minutes_per_chair": 2,
+          "table_count": 10,
+          "minutes_per_table": 5,
+          "other_person_minutes": 0,
+          "required_person_minutes": 250,
+          "available_person_minutes": 270,
+          "buffer_person_minutes": 20,
+          "purpose": "Process own stock needed for B; ready60/6 was prepared before A return.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn",
+            "Nga"
+          ],
+          "segments": [
+            "08:15-09:45"
+          ]
+        },
+        {
+          "id": "W1-load",
+          "time": "2024-09-15 09:45-10:00",
+          "workers": 3,
+          "minutes_each": 15,
+          "required_person_minutes": 45,
+          "available_person_minutes": 45,
+          "buffer_person_minutes": 0,
+          "purpose": "Final count and load for B; contracted delivery takes30minutes. If actual work is late, call customer/transport, never mark ready automatically.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn",
+            "Nga"
+          ],
+          "segments": [
+            "09:45-10:00"
+          ]
+        },
+        {
+          "id": "W2",
+          "time": "2024-09-15 10:00-12:00",
+          "workers": 3,
+          "minutes_each": 120,
+          "chair_count": 80,
+          "minutes_per_chair": 2,
+          "table_count": 8,
+          "minutes_per_table": 5,
+          "other_person_minutes": 45,
+          "required_person_minutes": 245,
+          "available_person_minutes": 360,
+          "buffer_person_minutes": 115,
+          "purpose": "Process and load borrowed lot for return; supplier gets it12:30 before14:00.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn",
+            "Nga"
+          ],
+          "segments": [
+            "10:00-12:00"
+          ]
+        },
+        {
+          "id": "W3",
+          "time": "2024-09-16 13:00-15:00",
+          "workers": 2,
+          "minutes_each": 120,
+          "chair_count": 68,
+          "minutes_per_chair": 2,
+          "table_count": 7,
+          "minutes_per_table": 5,
+          "other_person_minutes": 30,
+          "required_person_minutes": 201,
+          "available_person_minutes": 240,
+          "buffer_person_minutes": 39,
+          "purpose": "Clear own pending remainder from A; B returned stock stays pending, not silently rentable.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn"
+          ],
+          "segments": [
+            "13:00-15:00"
+          ]
+        },
+        {
+          "id": "W4",
+          "time": "2024-09-17 09:00-11:00 and 13:00-15:00 per worker",
+          "workers": 2,
+          "minutes_each": 240,
+          "chair_count": 172,
+          "minutes_per_chair": 2,
+          "table_count": 17,
+          "minutes_per_table": 5,
+          "other_person_minutes": 30,
+          "required_person_minutes": 459,
+          "available_person_minutes": 480,
+          "buffer_person_minutes": 21,
+          "purpose": "Process B160/16 and recheck repaired12/1; technical work outsourced, included in repair cost. All own stock ready after this window.",
+          "worker_ids": [
+            "Minh",
+            "Tuấn"
+          ],
+          "segments": [
+            "09:00-11:00",
+            "13:00-15:00"
+          ]
+        }
+      ],
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-alternatives",
+      "status": "PASS",
+      "actual": {
+        "borrow_only_shortage": {
+          "chairs": 20,
+          "tables": 2,
+          "rental_cost": 320000,
+          "owned_ready_for_B_before_return_chairs": 0,
+          "owned_ready_for_B_before_return_tables": 0,
+          "B_required_person_minutes": 400,
+          "W1_available_person_minutes": 270,
+          "deficit_person_minutes": 130,
+          "verdict": "FAIL_CAPACITY under unchanged confirmed crew/time; physical count alone insufficient."
+        },
+        "borrow_80_8": {
+          "chairs": 80,
+          "tables": 8,
+          "rental_cost": 1280000,
+          "B_required_person_minutes": 250,
+          "W1_available_person_minutes": 270,
+          "verdict": "FEASIBLE_IN_SIMULATION with stated limits, selected."
+        },
+        "buy_80_8": {
+          "chairs": 80,
+          "chair_purchase_price": 180000,
+          "tables": 8,
+          "table_purchase_price": 650000,
+          "asset_purchase_outlay": 19600000,
+          "verdict": "Potential option, not inherently bad; seller delivery, lifetime, repeat demand and extra storage/care unverified. No universal payback assertion."
+        },
+        "decline_A_addition": {
+          "retained_A_chairs": 180,
+          "retained_A_tables": 18,
+          "total_A_B_revenue": 10200000,
+          "verdict": "Feasible with earlier commitments; expansion not forced to save business."
+        },
+        "reschedule_B": {
+          "verdict": "Buyer wants10:30 for an11:00 gathering; no agreement to delay. Treat acceptance as required, not assumed."
+        },
+        "add_two_workers": {
+          "potential_W1_capacity_person_minutes": 450,
+          "verdict": "Could change outcome if two additional competent workers actually confirm; none confirmed in selected scenario. Do not present as impossible in the industry."
+        }
+      },
+      "expected": {
+        "borrow_only_shortage": {
+          "chairs": 20,
+          "tables": 2,
+          "rental_cost": 320000,
+          "owned_ready_for_B_before_return_chairs": 0,
+          "owned_ready_for_B_before_return_tables": 0,
+          "B_required_person_minutes": 400,
+          "W1_available_person_minutes": 270,
+          "deficit_person_minutes": 130,
+          "verdict": "FAIL_CAPACITY under unchanged confirmed crew/time; physical count alone insufficient."
+        },
+        "borrow_80_8": {
+          "chairs": 80,
+          "tables": 8,
+          "rental_cost": 1280000,
+          "B_required_person_minutes": 250,
+          "W1_available_person_minutes": 270,
+          "verdict": "FEASIBLE_IN_SIMULATION with stated limits, selected."
+        },
+        "buy_80_8": {
+          "chairs": 80,
+          "chair_purchase_price": 180000,
+          "tables": 8,
+          "table_purchase_price": 650000,
+          "asset_purchase_outlay": 19600000,
+          "verdict": "Potential option, not inherently bad; seller delivery, lifetime, repeat demand and extra storage/care unverified. No universal payback assertion."
+        },
+        "decline_A_addition": {
+          "retained_A_chairs": 180,
+          "retained_A_tables": 18,
+          "total_A_B_revenue": 10200000,
+          "verdict": "Feasible with earlier commitments; expansion not forced to save business."
+        },
+        "reschedule_B": {
+          "verdict": "Buyer wants10:30 for an11:00 gathering; no agreement to delay. Treat acceptance as required, not assumed."
+        },
+        "add_two_workers": {
+          "potential_W1_capacity_person_minutes": 450,
+          "verdict": "Could change outcome if two additional competent workers actually confirm; none confirmed in selected scenario. Do not present as impossible in the industry."
+        }
+      },
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-inventory_states",
+      "status": "PASS",
+      "actual": [
+        {
+          "id": "I0",
+          "time": "2024-09-13 before supplier pickup",
+          "owned_chairs": {
+            "ready": 240,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 24,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            0,
+            0
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I1",
+          "time": "2024-09-13 after receipt",
+          "owned_chairs": {
+            "ready": 240,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 24,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 80,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 8,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I2",
+          "time": "2024-09-14 A dispatched",
+          "owned_chairs": {
+            "ready": 60,
+            "out": 180,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 6,
+            "out": 18,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 80,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 8,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I3",
+          "time": "2024-09-15 08:15",
+          "owned_chairs": {
+            "ready": 60,
+            "out": 0,
+            "pending": 168,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 6,
+            "out": 0,
+            "pending": 17,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 80,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 8,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I4",
+          "time": "2024-09-15 09:45",
+          "owned_chairs": {
+            "ready": 160,
+            "out": 0,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 16,
+            "out": 0,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 80,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 8,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I5",
+          "time": "2024-09-15 10:00 B dispatched",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 160,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 16,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 80,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 8,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I6",
+          "time": "2024-09-15 12:00 supplier return dispatched",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 160,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 16,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 80,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 8,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I7",
+          "time": "2024-09-15 12:30 supplier receipt",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 160,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 16,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        },
+        {
+          "id": "I8",
+          "time": "2024-09-16 08:00 B returned",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 228,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 23,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        },
+        {
+          "id": "I9",
+          "time": "2024-09-16 15:00 remainder A cleared",
+          "owned_chairs": {
+            "ready": 68,
+            "out": 0,
+            "pending": 160,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 7,
+            "out": 0,
+            "pending": 16,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        },
+        {
+          "id": "I10",
+          "time": "2024-09-17 after W4",
+          "owned_chairs": {
+            "ready": 240,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 24,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "id": "I0",
+          "time": "2024-09-13 before supplier pickup",
+          "owned_chairs": {
+            "ready": 240,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 24,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            0,
+            0
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I1",
+          "time": "2024-09-13 after receipt",
+          "owned_chairs": {
+            "ready": 240,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 24,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 80,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 8,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I2",
+          "time": "2024-09-14 A dispatched",
+          "owned_chairs": {
+            "ready": 60,
+            "out": 180,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 6,
+            "out": 18,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 80,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 8,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I3",
+          "time": "2024-09-15 08:15",
+          "owned_chairs": {
+            "ready": 60,
+            "out": 0,
+            "pending": 168,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 6,
+            "out": 0,
+            "pending": 17,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 80,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 8,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I4",
+          "time": "2024-09-15 09:45",
+          "owned_chairs": {
+            "ready": 160,
+            "out": 0,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 16,
+            "out": 0,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 80,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 8,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I5",
+          "time": "2024-09-15 10:00 B dispatched",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 160,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 16,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 80,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 8,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I6",
+          "time": "2024-09-15 12:00 supplier return dispatched",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 160,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 16,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 80,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 8,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            0,
+            0
+          ]
+        },
+        {
+          "id": "I7",
+          "time": "2024-09-15 12:30 supplier receipt",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 160,
+            "pending": 68,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 16,
+            "pending": 7,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        },
+        {
+          "id": "I8",
+          "time": "2024-09-16 08:00 B returned",
+          "owned_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 228,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 23,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        },
+        {
+          "id": "I9",
+          "time": "2024-09-16 15:00 remainder A cleared",
+          "owned_chairs": {
+            "ready": 68,
+            "out": 0,
+            "pending": 160,
+            "repair": 12
+          },
+          "owned_tables": {
+            "ready": 7,
+            "out": 0,
+            "pending": 16,
+            "repair": 1
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        },
+        {
+          "id": "I10",
+          "time": "2024-09-17 after W4",
+          "owned_chairs": {
+            "ready": 240,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "owned_tables": {
+            "ready": 24,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_chairs": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_tables": {
+            "ready": 0,
+            "out": 0,
+            "pending": 0,
+            "repair": 0
+          },
+          "borrowed_received_cumulative": [
+            80,
+            8
+          ],
+          "borrowed_returned_cumulative": [
+            80,
+            8
+          ]
+        }
+      ],
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "unchanged-cash_events",
+      "status": "PASS",
+      "actual": [
+        {
+          "time": "2024-09-12 08:00",
+          "event": "A advance",
+          "cash_delta": 3000000,
+          "customer_advance_delta": 3000000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-12 09:00",
+          "event": "B advance",
+          "cash_delta": 2000000,
+          "customer_advance_delta": 2000000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-13 10:00",
+          "event": "Subrental fee",
+          "cash_delta": -1280000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-13 10:01",
+          "event": "Supplier refundable deposit",
+          "cash_delta": -2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 2000000,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-13 12:00",
+          "event": "Supplier pickup transport",
+          "cash_delta": -200000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 09:00",
+          "event": "A refundable deposit",
+          "cash_delta": 3000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 3000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 12:00",
+          "event": "A balance",
+          "cash_delta": 4800000,
+          "customer_advance_delta": 4800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 13:00",
+          "event": "A delivery transport",
+          "cash_delta": -700000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 18:00",
+          "event": "Paid labour part1",
+          "cash_delta": -680000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 07:45",
+          "event": "A return transport",
+          "cash_delta": -700000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 08:15",
+          "event": "A cycle completed: analytical revenue",
+          "cash_delta": 0,
+          "customer_advance_delta": -7800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 7800000
+        },
+        {
+          "time": "2024-09-15 10:00",
+          "event": "B refundable deposit",
+          "cash_delta": 2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 2000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 10:30",
+          "event": "B balance",
+          "cash_delta": 2800000,
+          "customer_advance_delta": 2800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 11:00",
+          "event": "B delivery transport",
+          "cash_delta": -600000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 12:00",
+          "event": "Supplier return transport",
+          "cash_delta": -200000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 13:00",
+          "event": "Supplier deposit fully returned",
+          "cash_delta": 2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": -2000000,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 13:05",
+          "event": "A deposit fully refunded",
+          "cash_delta": -3000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": -3000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 18:00",
+          "event": "Paid labour part2",
+          "cash_delta": -680000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-16 08:00",
+          "event": "B return transport",
+          "cash_delta": -600000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-16 08:30",
+          "event": "B cycle completed: analytical revenue",
+          "cash_delta": 0,
+          "customer_advance_delta": -4800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 4800000
+        },
+        {
+          "time": "2024-09-16 09:00",
+          "event": "B deposit fully refunded",
+          "cash_delta": -2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": -2000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-16 10:00",
+          "event": "Consumables paid",
+          "cash_delta": -220000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-17 10:00",
+          "event": "Outsourced repair paid",
+          "cash_delta": -380000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-17 18:00",
+          "event": "Paid labour part3",
+          "cash_delta": -680000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        }
+      ],
+      "expected": [
+        {
+          "time": "2024-09-12 08:00",
+          "event": "A advance",
+          "cash_delta": 3000000,
+          "customer_advance_delta": 3000000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-12 09:00",
+          "event": "B advance",
+          "cash_delta": 2000000,
+          "customer_advance_delta": 2000000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-13 10:00",
+          "event": "Subrental fee",
+          "cash_delta": -1280000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-13 10:01",
+          "event": "Supplier refundable deposit",
+          "cash_delta": -2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 2000000,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-13 12:00",
+          "event": "Supplier pickup transport",
+          "cash_delta": -200000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 09:00",
+          "event": "A refundable deposit",
+          "cash_delta": 3000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 3000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 12:00",
+          "event": "A balance",
+          "cash_delta": 4800000,
+          "customer_advance_delta": 4800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 13:00",
+          "event": "A delivery transport",
+          "cash_delta": -700000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-14 18:00",
+          "event": "Paid labour part1",
+          "cash_delta": -680000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 07:45",
+          "event": "A return transport",
+          "cash_delta": -700000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 08:15",
+          "event": "A cycle completed: analytical revenue",
+          "cash_delta": 0,
+          "customer_advance_delta": -7800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 7800000
+        },
+        {
+          "time": "2024-09-15 10:00",
+          "event": "B refundable deposit",
+          "cash_delta": 2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 2000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 10:30",
+          "event": "B balance",
+          "cash_delta": 2800000,
+          "customer_advance_delta": 2800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 11:00",
+          "event": "B delivery transport",
+          "cash_delta": -600000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 12:00",
+          "event": "Supplier return transport",
+          "cash_delta": -200000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 13:00",
+          "event": "Supplier deposit fully returned",
+          "cash_delta": 2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": -2000000,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 13:05",
+          "event": "A deposit fully refunded",
+          "cash_delta": -3000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": -3000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-15 18:00",
+          "event": "Paid labour part2",
+          "cash_delta": -680000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-16 08:00",
+          "event": "B return transport",
+          "cash_delta": -600000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-16 08:30",
+          "event": "B cycle completed: analytical revenue",
+          "cash_delta": 0,
+          "customer_advance_delta": -4800000,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 4800000
+        },
+        {
+          "time": "2024-09-16 09:00",
+          "event": "B deposit fully refunded",
+          "cash_delta": -2000000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": -2000000,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-16 10:00",
+          "event": "Consumables paid",
+          "cash_delta": -220000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-17 10:00",
+          "event": "Outsourced repair paid",
+          "cash_delta": -380000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        },
+        {
+          "time": "2024-09-17 18:00",
+          "event": "Paid labour part3",
+          "cash_delta": -680000,
+          "customer_advance_delta": 0,
+          "customer_deposit_delta": 0,
+          "supplier_deposit_asset_delta": 0,
+          "earned_revenue_delta": 0
+        }
+      ],
+      "scope": "Unchanged baseline data, including every cash event and ownership/capacity state"
+    },
+    {
+      "id": "nonoverlap-2024-09-13-Tuấn",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-13-Tuấn",
+      "status": "PASS",
+      "actual": 4.0,
+      "expected": 4,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-13-Tuấn",
+      "status": "PASS",
+      "actual": [
+        "08:00-12:00"
+      ],
+      "expected": [
+        "08:00-12:00"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-13-Nga",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-13-Nga",
+      "status": "PASS",
+      "actual": 3.0,
+      "expected": 3,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-13-Nga",
+      "status": "PASS",
+      "actual": [
+        "09:00-12:00"
+      ],
+      "expected": [
+        "09:00-12:00"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-13-Minh",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-13-Minh",
+      "status": "PASS",
+      "actual": 5.0,
+      "expected": 5,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "nonoverlap-2024-09-14-Tuấn",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-14-Tuấn",
+      "status": "PASS",
+      "actual": 4.0,
+      "expected": 4,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-14-Tuấn",
+      "status": "PASS",
+      "actual": [
+        "08:00-12:00"
+      ],
+      "expected": [
+        "08:00-12:00"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-14-Nga",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-14-Nga",
+      "status": "PASS",
+      "actual": 0.0,
+      "expected": 0,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-14-Nga",
+      "status": "PASS",
+      "actual": [],
+      "expected": [],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-14-Minh",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-14-Minh",
+      "status": "PASS",
+      "actual": 4.2,
+      "expected": 4.2,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "nonoverlap-2024-09-15-Tuấn",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-15-Tuấn",
+      "status": "PASS",
+      "actual": 8.0,
+      "expected": 8,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-15-Tuấn",
+      "status": "PASS",
+      "actual": [
+        "07:30-12:00",
+        "13:00-16:30"
+      ],
+      "expected": [
+        "07:30-12:00",
+        "13:00-16:30"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-15-Nga",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-15-Nga",
+      "status": "PASS",
+      "actual": 7.0,
+      "expected": 7,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-15-Nga",
+      "status": "PASS",
+      "actual": [
+        "07:30-12:00",
+        "13:00-15:30"
+      ],
+      "expected": [
+        "07:30-12:00",
+        "13:00-15:30"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-15-Minh",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-15-Minh",
+      "status": "PASS",
+      "actual": 8.1,
+      "expected": 8.1,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "nonoverlap-2024-09-16-Tuấn",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-16-Tuấn",
+      "status": "PASS",
+      "actual": 4.0,
+      "expected": 4,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-16-Tuấn",
+      "status": "PASS",
+      "actual": [
+        "07:30-09:30",
+        "13:00-15:00"
+      ],
+      "expected": [
+        "07:30-09:30",
+        "13:00-15:00"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-16-Nga",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-16-Nga",
+      "status": "PASS",
+      "actual": 0.0,
+      "expected": 0,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-16-Nga",
+      "status": "PASS",
+      "actual": [],
+      "expected": [],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-16-Minh",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-16-Minh",
+      "status": "PASS",
+      "actual": 3.1,
+      "expected": 3.1,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "nonoverlap-2024-09-17-Tuấn",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-17-Tuấn",
+      "status": "PASS",
+      "actual": 4.0,
+      "expected": 4,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-17-Tuấn",
+      "status": "PASS",
+      "actual": [
+        "09:00-11:00",
+        "13:00-15:00"
+      ],
+      "expected": [
+        "09:00-11:00",
+        "13:00-15:00"
+      ],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-17-Nga",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-17-Nga",
+      "status": "PASS",
+      "actual": 0.0,
+      "expected": 0,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "staff-unchanged-2024-09-17-Nga",
+      "status": "PASS",
+      "actual": [],
+      "expected": [],
+      "scope": "No hidden employee overtime"
+    },
+    {
+      "id": "nonoverlap-2024-09-17-Minh",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "Positive nonoverlapping spans"
+    },
+    {
+      "id": "daily-2024-09-17-Minh",
+      "status": "PASS",
+      "actual": 4.1,
+      "expected": 4.1,
+      "scope": "Recompute hours from clock spans"
+    },
+    {
+      "id": "admin-block-count",
+      "status": "PASS",
+      "actual": 5,
+      "expected": 5,
+      "scope": "Five unresolved payment timestamps"
+    },
+    {
+      "id": "new-admin-minutes",
+      "status": "PASS",
+      "actual": 30,
+      "expected": 30,
+      "scope": "Added explicit fictional admin effort"
+    },
+    {
+      "id": "manual-end-0",
+      "status": "PASS",
+      "actual": "2024-09-14 13:00",
+      "expected": "2024-09-14 13:00",
+      "scope": "No moved payment timestamp"
+    },
+    {
+      "id": "manual-duration-0",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Six minutes is an explicit design assumption"
+    },
+    {
+      "id": "manual-added-0",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "New rather than double-counted admin"
+    },
+    {
+      "id": "manual-end-1",
+      "status": "PASS",
+      "actual": "2024-09-14 18:00",
+      "expected": "2024-09-14 18:00",
+      "scope": "No moved payment timestamp"
+    },
+    {
+      "id": "manual-duration-1",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Six minutes is an explicit design assumption"
+    },
+    {
+      "id": "manual-added-1",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "New rather than double-counted admin"
+    },
+    {
+      "id": "manual-end-2",
+      "status": "PASS",
+      "actual": "2024-09-15 18:00",
+      "expected": "2024-09-15 18:00",
+      "scope": "No moved payment timestamp"
+    },
+    {
+      "id": "manual-duration-2",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Six minutes is an explicit design assumption"
+    },
+    {
+      "id": "manual-added-2",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "New rather than double-counted admin"
+    },
+    {
+      "id": "manual-end-3",
+      "status": "PASS",
+      "actual": "2024-09-16 10:00",
+      "expected": "2024-09-16 10:00",
+      "scope": "No moved payment timestamp"
+    },
+    {
+      "id": "manual-duration-3",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Six minutes is an explicit design assumption"
+    },
+    {
+      "id": "manual-added-3",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "New rather than double-counted admin"
+    },
+    {
+      "id": "manual-end-4",
+      "status": "PASS",
+      "actual": "2024-09-17 18:00",
+      "expected": "2024-09-17 18:00",
+      "scope": "No moved payment timestamp"
+    },
+    {
+      "id": "manual-duration-4",
+      "status": "PASS",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Six minutes is an explicit design assumption"
+    },
+    {
+      "id": "manual-added-4",
+      "status": "PASS",
+      "actual": true,
+      "expected": true,
+      "scope": "New rather than double-counted admin"
+    },
+    {
+      "id": "no-out-of-span-payments",
+      "status": "PASS",
+      "actual": [],
+      "expected": [],
+      "scope": "All outgoing cash timestamps now covered; coverage is not proof of observed labour"
+    },
+    {
+      "id": "owner-minutes",
+      "status": "PASS",
+      "actual": 1470,
+      "expected": 1470,
+      "scope": "Twenty four and a half hours"
+    },
+    {
+      "id": "owner-cost-three-places",
+      "status": "PASS",
+      "actual": [
+        1470000.0,
+        1470000,
+        1470000
+      ],
+      "expected": [
+        1470000,
+        1470000,
+        1470000
+      ],
+      "scope": "Clock arithmetic vs declared cost"
+    },
+    {
+      "id": "summary-owner-result",
+      "status": "PASS",
+      "actual": 4210000.0,
+      "expected": 4210000,
+      "scope": "Recomputed from events and clock spans"
+    },
+    {
+      "id": "incremental-time",
+      "status": "PASS",
+      "actual": 2.0,
+      "expected": 2,
+      "scope": "Explicit common-admin counterfactual, not observed causality"
+    },
+    {
+      "id": "counterfactual-admin-bridge",
+      "status": "PASS",
+      "actual": [
+        0.5,
+        0.5
+      ],
+      "expected": [
+        0.5,
+        0.5
+      ],
+      "scope": "Same half-hour in both scenarios"
+    },
+    {
+      "id": "sensitivity-all-admin-incremental",
+      "status": "PASS",
+      "actual": 70000.0,
+      "expected": 70000,
+      "scope": "Alternative allocation, before overhead/capital"
+    },
+    {
+      "id": "Tuesday-on-duty-ends-Minh",
+      "status": "PASS",
+      "actual": "15:00",
+      "expected": "15:00",
+      "scope": "Tuấn pay-sheet handover is before end of existing block"
+    },
+    {
+      "id": "Tuesday-on-duty-ends-Tuấn",
+      "status": "PASS",
+      "actual": "15:00",
+      "expected": "15:00",
+      "scope": "Tuấn pay-sheet handover is before end of existing block"
+    },
+    {
+      "id": "Tuesday-owner-only-admin",
+      "status": "PASS",
+      "actual": "17:54-18:00",
+      "expected": "17:54-18:00",
+      "scope": "Final payment after staff departure"
+    }
+  ],
+  "cash_trace": [
+    {
+      "time": "2024-09-12 08:00",
+      "event": "A advance",
+      "cash": 23000000,
+      "customer_advances": 3000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-12 09:00",
+      "event": "B advance",
+      "cash": 25000000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-13 10:00",
+      "event": "Subrental fee",
+      "cash": 23720000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-13 10:01",
+      "event": "Supplier refundable deposit",
+      "cash": 21720000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-13 12:00",
+      "event": "Supplier pickup transport",
+      "cash": 21520000,
+      "customer_advances": 5000000,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 09:00",
+      "event": "A refundable deposit",
+      "cash": 24520000,
+      "customer_advances": 5000000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 12:00",
+      "event": "A balance",
+      "cash": 29320000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 13:00",
+      "event": "A delivery transport",
+      "cash": 28620000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-14 18:00",
+      "event": "Paid labour part1",
+      "cash": 27940000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-15 07:45",
+      "event": "A return transport",
+      "cash": 27240000,
+      "customer_advances": 9800000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 0
+    },
+    {
+      "time": "2024-09-15 08:15",
+      "event": "A cycle completed: analytical revenue",
+      "cash": 27240000,
+      "customer_advances": 2000000,
+      "customer_deposits": 3000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 10:00",
+      "event": "B refundable deposit",
+      "cash": 29240000,
+      "customer_advances": 2000000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 10:30",
+      "event": "B balance",
+      "cash": 32040000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 11:00",
+      "event": "B delivery transport",
+      "cash": 31440000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 12:00",
+      "event": "Supplier return transport",
+      "cash": 31240000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 2000000,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 13:00",
+      "event": "Supplier deposit fully returned",
+      "cash": 33240000,
+      "customer_advances": 4800000,
+      "customer_deposits": 5000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 13:05",
+      "event": "A deposit fully refunded",
+      "cash": 30240000,
+      "customer_advances": 4800000,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 18:00",
+      "event": "Paid labour part2",
+      "cash": 29560000,
+      "customer_advances": 4800000,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-16 08:00",
+      "event": "B return transport",
+      "cash": 28960000,
+      "customer_advances": 4800000,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 7800000
+    },
+    {
+      "time": "2024-09-16 08:30",
+      "event": "B cycle completed: analytical revenue",
+      "cash": 28960000,
+      "customer_advances": 0,
+      "customer_deposits": 2000000,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-16 09:00",
+      "event": "B deposit fully refunded",
+      "cash": 26960000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-16 10:00",
+      "event": "Consumables paid",
+      "cash": 26740000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-17 10:00",
+      "event": "Outsourced repair paid",
+      "cash": 26360000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    },
+    {
+      "time": "2024-09-17 18:00",
+      "event": "Paid labour part3",
+      "cash": 25680000,
+      "customer_advances": 0,
+      "customer_deposits": 0,
+      "supplier_deposit_asset": 0,
+      "earned_revenue": 12600000
+    }
+  ],
+  "minimum_cash_including_opening": 20000000,
+  "payment_times_outside_owner_work_spans": [],
+  "limits": "New admin duration and incremental attribution are author assumptions. No empirical labour, pricing, market, legal, safety, audio or audience validation."
+}
