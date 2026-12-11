@@ -1,0 +1,262 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "baseline": "0c715aab26521638f5a6285a716201d64dd71c81",
+  "scope": "Final R2.1 file/state/hash/dependency and local-change consistency. Not source truth, independent review, G3/G4/G5, industry profitability, legal/safety sign-off or audience validation.",
+  "verification_attempts": [
+    {
+      "attempt": 1,
+      "status": "COMPLETED",
+      "note": "Current-turn model checker and final static verifier completed on first execution; earlier failed attempts remain in historical receipts and research."
+    }
+  ],
+  "checks": [
+    {
+      "id": "foundation-check",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "check",
+        "projects/FLAGSHIP-018"
+      ],
+      "result": "PASS_CONSISTENCY_ONLY",
+      "exit_code": 0,
+      "output": {
+        "errors": [],
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "stage": "architecture"
+      },
+      "stderr": ""
+    },
+    {
+      "id": "foundation-resume",
+      "command": [
+        "python3",
+        "studio/foundation.py",
+        "resume",
+        "projects/FLAGSHIP-018"
+      ],
+      "result": "PASS_CONSISTENCY_ONLY",
+      "exit_code": 0,
+      "output": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "architecture",
+          "reason": "R2.1 COMPLETE / READY_FOR_FIRST_DRAFT: G1 PASS (20 useful documents,9 origin groups,R57); G2 PASS on checked design/M01, self-review with simulation/source limitations. Handover v6 closes authorized scope. STOP_BEFORE_R2.2; do not write D1 or dispatch YCIEL without next owner instruction. KEEP_CURRENT_SYSTEM, one Codex, tasks empty, reservation0/1200; no retrieval ceiling or new budget approval pending."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "WRITE_AND_FREEZE_DRAFT"
+      },
+      "stderr": ""
+    },
+    {
+      "id": "state-history-boundaries",
+      "result": "PASS",
+      "oracle": "Compare before-revision39 snapshot and25 captured artifact hashes; verify all current/history registered files; inspect tasks/profile/budget and gate evidence history.",
+      "preserved_prior_registered_files": 25,
+      "current_and_history_snapshots": 30,
+      "revision_before": 39,
+      "revision_after": 46,
+      "stage": "architecture",
+      "profile": "standard",
+      "tasks": {},
+      "reservation_seconds": {
+        "used": 0,
+        "limit": 1200
+      },
+      "new_gate_records": [
+        "G2 assessment only"
+      ],
+      "no_script_artifact": true,
+      "note": "Historical inline intake assumptions remain historical; current progress is in research/G1/design/G2/checkpoint. No raw state edits; seven CLI apply actions completed sequentially."
+    },
+    {
+      "id": "scope-and-whitespace",
+      "result": "PASS",
+      "oracle": "git diff HEAD names, untracked inventory and diff --check. Only existing tracked modification is commission project-state; no system, other-project or historical source edits.",
+      "changed_before_verification_file": [
+        "projects/FLAGSHIP-018/economic-model.json",
+        "projects/FLAGSHIP-018/evidence/g1-r2.1-v6.json",
+        "projects/FLAGSHIP-018/evidence/g2-r2.1-v1.json",
+        "projects/FLAGSHIP-018/evidence/retrieval-ceiling-removal-01.json",
+        "projects/FLAGSHIP-018/evidence/s2-model-check-v1.json",
+        "projects/FLAGSHIP-018/phase-r2.1-handover-v6.md",
+        "projects/FLAGSHIP-018/project-state.json",
+        "projects/FLAGSHIP-018/research-v6.md",
+        "projects/FLAGSHIP-018/story-design.md"
+      ],
+      "git_diff_check_exit_code": 0,
+      "staged_before_closure": []
+    },
+    {
+      "id": "s2-exact-inputs",
+      "result": "PASS",
+      "oracle": "Verify actual checker report targets still match registered model/design/research/brief; substantive and arithmetic results reside in separate report.",
+      "report": "evidence/s2-model-check-v1.json",
+      "groups": 7,
+      "mode": "SELF_REVIEW",
+      "script_runtime_tests": "NOT_APPLICABLE_NO_SOFTWARE_CHANGE"
+    },
+    {
+      "id": "json-and-local-links",
+      "result": "PASS",
+      "oracle": "Parse all commission JSON and resolve local links in research v6, design and handover v6. External sources not re-fetched.",
+      "links_checked": 24,
+      "checked_links": [
+        {
+          "from": "research-v6.md",
+          "target": "research-v5.md"
+        },
+        {
+          "from": "research-v6.md",
+          "target": "evidence/retrieval-ceiling-removal-01.json"
+        },
+        {
+          "from": "research-v6.md",
+          "target": "research-v2.md"
+        },
+        {
+          "from": "research-v6.md",
+          "target": "research-v3.md"
+        },
+        {
+          "from": "research-v6.md",
+          "target": "research-v5.md"
+        },
+        {
+          "from": "research-v6.md",
+          "target": "evidence/g1-r2.1-v6.json"
+        },
+        {
+          "from": "story-design.md",
+          "target": "brief-v2.json"
+        },
+        {
+          "from": "story-design.md",
+          "target": "research-v6.md"
+        },
+        {
+          "from": "story-design.md",
+          "target": "evidence/g1-r2.1-v6.json"
+        },
+        {
+          "from": "story-design.md",
+          "target": "economic-model.json"
+        },
+        {
+          "from": "story-design.md",
+          "target": "economic-model.json"
+        },
+        {
+          "from": "story-design.md",
+          "target": "../FLAGSHIP-006/final-script.md"
+        },
+        {
+          "from": "story-design.md",
+          "target": "../FLAGSHIP-015/final-script.md"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "brief-v2.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "research-v6.md"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "evidence/g1-r2.1-v6.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "story-design.md"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "economic-model.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "evidence/s2-model-check-v1.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "evidence/g2-r2.1-v1.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "project-state.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "evidence/r2.1-verification-v6.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "evidence/r2.0-reconciliation.json"
+        },
+        {
+          "from": "phase-r2.1-handover-v6.md",
+          "target": "evidence/retrieval-ceiling-removal-01.json"
+        }
+      ],
+      "json_files_parsed": 22
+    }
+  ],
+  "observed_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PENDING",
+    "G4": "PENDING",
+    "G5": "PENDING"
+  },
+  "state_revision": 46,
+  "hashes_before_local_commit": {
+    "projects/FLAGSHIP-018/economic-model.json": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710",
+    "projects/FLAGSHIP-018/evidence/g1-r2.1-v6.json": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d",
+    "projects/FLAGSHIP-018/evidence/g2-r2.1-v1.json": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63",
+    "projects/FLAGSHIP-018/evidence/retrieval-ceiling-removal-01.json": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a",
+    "projects/FLAGSHIP-018/evidence/s2-model-check-v1.json": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508",
+    "projects/FLAGSHIP-018/phase-r2.1-handover-v6.md": "404801f2928fc271a55272a24fc10fa52fdb5dd76e860e853919e13be20bf8e6",
+    "projects/FLAGSHIP-018/project-state.json": "0b87ef4eec325f6bac5d1f7313dd69ace7323e073790143cf9644d68b2ca39b5",
+    "projects/FLAGSHIP-018/research-v6.md": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0",
+    "projects/FLAGSHIP-018/story-design.md": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+  },
+  "resource_usage": {
+    "retrieval_total": 57,
+    "new_retrievals_in_this_closure": 0,
+    "retrieval_numeric_ceiling": null,
+    "reason_for_source_stop": "Sufficient evidence for scoped design; owner removed ceiling.",
+    "delegated_task_reservation_used_seconds": 0,
+    "delegated_task_reservation_limit_seconds": 1200,
+    "billing": "NOT_MEASURED"
+  },
+  "execution_scope": {
+    "one_codex": true,
+    "subagents_dispatched": 0,
+    "yciel_invoked": false,
+    "system_changes": false,
+    "full_script_or_R2_2": false,
+    "push_or_publication": false
+  },
+  "next_action": "Owner may commission R2.2 D1; existing resume suggests WRITE_AND_FREEZE_DRAFT as technical readiness only. Current checkpoint explicitly stops before that action.",
+  "result": "PASS_CONSISTENCY_ONLY",
+  "self_hash_excluded": true
+}

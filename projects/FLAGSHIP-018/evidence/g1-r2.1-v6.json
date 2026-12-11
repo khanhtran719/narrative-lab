@@ -1,0 +1,119 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-S1-r57",
+  "report": "g1-r2.1",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    }
+  },
+  "scope": "SELF_REVIEW of full current research synthesis, source-origin grouping, Q1-Q4 mechanism coverage, counterevidence and selected claim applicability. Acquisition R30-R57 with historical R01-R29 preserved. Read scope is source-specific; no independent reviewer or field verification.",
+  "limitations": "PASS is readiness for disclosed fictional concept/design, not observed industry profitability, local practitioner validation, legal compliance, audience demand or full script. Source commercial bias, missing Vietnamese small-warehouse testimony, material/market/time transfer limits and all quantitative assumptions remain explicit.",
+  "result": "PASS",
+  "details": {
+    "source_origins": [
+      "O01-CORT",
+      "O02-ARA-INTERVIEWS",
+      "O03-VIETPOWER",
+      "O04-NAIFOOD",
+      "O05-CUOIHOI24H",
+      "O06-BOOQABLE-ONEPARTY",
+      "O07-SBA",
+      "O08-MITYLITE",
+      "O09-EVENTHIREUK"
+    ],
+    "coverage": [
+      {
+        "domain": "Q1 Asset lifecycle/readiness",
+        "central": true,
+        "status": "COVERED",
+        "question": "Returned assets becoming rentable again",
+        "implication": "F01/F05/F18/F21/F22; S01/S04/S12/S13/S16-S18: returned, inspected, cleaned and unavailable-for-repair are distinct operational states.",
+        "gap": "No measured Vietnamese turnaround time or material-specific SOP. No chemicals, loading limits or universal delay asserted; exact hours and selected stock are simulation.",
+        "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q1"
+      },
+      {
+        "domain": "Q2 Commitments/capacity",
+        "central": true,
+        "status": "COVERED",
+        "question": "Who accepts, receives, returns and pays; conditional changes",
+        "implication": "F02/F07/F08/F11-F17/F19/F23: Vietnamese service scope and payment terms triangulated with operator handover/transport constraints.",
+        "gap": "No actual 2024 contract or enforceability verified. Ambiguous VietPower terms excluded from calculation; fictional parties and negotiated scope explicit, no statutory penalty/cancellation claim.",
+        "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q2"
+      },
+      {
+        "domain": "Q3 Rental economics",
+        "central": true,
+        "status": "COVERED",
+        "question": "Cash, deposits, contribution, capital and owner labour",
+        "implication": "F04/F09/F15/F16/F19/F20/F23; S03/S09/S10/S14/S15/S20 support separate cost drivers, refundable amounts and time/capital costs.",
+        "gap": "No observed margins, 2024 prices, wage rates or useful life. Numerical inputs simulation only; no accounting/tax profit or industry payback claim. SBA quarterly conversion error excluded.",
+        "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q3"
+      },
+      {
+        "domain": "Q4 Investment/alternatives",
+        "central": true,
+        "status": "COVERED",
+        "question": "Reserve, buy, subrent, renegotiate or refuse",
+        "implication": "F03/F04/F10/F14/F17/F18/F24; S02/S03/S11/S13/S20 provide operator alternatives and constraints beyond owned quantity.",
+        "gap": "No quantified Vietnamese comparison. Partner availability and compatibility are scenario assumptions, not guaranteed; no blanket recommendation to buy or outsource.",
+        "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q4"
+      },
+      {
+        "domain": "Q5 Legal scope",
+        "central": false,
+        "status": "NOT_APPLICABLE",
+        "question": "Legal applicability of selected claims",
+        "implication": "No operative law, tax, licensing, enforceability, exemption or statutory safety claim selected. Money obligations, if simulated, are fictional agreed terms only.",
+        "gap": "Actual entity/compliance/2024 applicability UNKNOWN and not verified. Any material legal claim added later reopens G1 for official sources; disclosure alone cannot clear it.",
+        "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q5"
+      },
+      {
+        "domain": "Q6 Professional journey",
+        "central": false,
+        "status": "PARTIAL",
+        "question": "From performing delivery work to coordinating promises",
+        "implication": "F03/F06/F17/F23 provide bounded operator perspectives and independent schedules; Minh remains fictional.",
+        "gap": "No local practitioner or customer interviews; neither psychology nor six-year career history empirically validated.",
+        "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q6"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "Selected concept research applies no operative legal rule. No claim of exemption, tax rate, registration sufficiency, lawful withholding, cancellation penalty or certified safe method. Refundable money is not presumed earned. Entity and 2024 legal applicability remain UNKNOWN; material legal additions require official-source recheck before dependent readiness."
+    },
+    "source_feasibility": "FEASIBLE_WITH_LIMITATIONS",
+    "terminal_outcome": "G1_PASS_FOR_SCOPED_FICTIONAL_DESIGN",
+    "retrieval_limit": null,
+    "retrieval_used": 57,
+    "retrieval_remaining": null,
+    "reservation_used_seconds": 0,
+    "reservation_remaining_seconds": 1200,
+    "documents_read": 20,
+    "minimum_source_origins": 8,
+    "source_count_method": "S01-S20. ARA remains one conservative family. Booqable case and help documents grouped together. Same-provider/manufacturer pages grouped. Discovery lists, failed/blocked pages and testimonials excluded. Corporate ownership not comprehensively audited.",
+    "new_useful_origins_since_v5": 6,
+    "retrieval_authorization": {
+      "artifact": "retrieval-ceiling-removal-01",
+      "version": 1,
+      "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a"
+    },
+    "decision_basis": "Nine useful origin groups and source-supported central mechanisms plus explicit claim exclusions support concept design without inventing local rates or law. Missing measured data is not labeled covered; quantified story outcomes must remain simulation. No source threshold/profile/duration reduction.",
+    "stop_reason": "Evidence sufficient for next authorized decision at R57; not exhaustion or a replacement numeric ceiling.",
+    "source_truth_verified": false,
+    "independent_review": false,
+    "local_practitioner_validation": "NOT_RUN",
+    "failures_preserved": [
+      "R01-R29 historical ledger/checkpoints unchanged",
+      "R42 tool continuation failure",
+      "R43 Cloudflare block; no bypass"
+    ]
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "actor_id": "author",
+  "scope": "Arithmetic/stock-flow/chronology/capacity and complete S2 design crosscheck. Model consistency only; not an independent S4 or industry, legal, safety, audio or audience validation.",
+  "result": "PASS_WITH_EXPLICIT_SIMULATION_LIMITS",
+  "inputs": {
+    "economic-model.json": {
+      "path": "economic-model.json",
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+    },
+    "story-design.md": {
+      "path": "story-design.md",
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+    },
+    "research-v6.md": {
+      "path": "research-v6.md",
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+    },
+    "brief-v2.json": {
+      "path": "brief-v2.json",
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    }
+  },
+  "corrections_before_registration": [
+    "Aligned B count/sort and analytical completion/cash event at08:30 on16 September.",
+    "Moved A deposit refund to13:05 on15 September, outside warehouse critical windows.",
+    "Made named crew working blocks/rest gaps and purchased transport/handling/repair scope explicit; no simultaneous offsite work by warehouse crew.",
+    "Clarified instalment labour payments and preserved all numeric cost/rate inputs."
+  ],
+  "checks": [
+    {
+      "id": "inventory",
+      "result": "PASS",
+      "oracle": "Replay receipt, allocation, quarantine, processing, dispatch, return and repaired recheck in order, then reconcile every I0-I10 snapshot; no dispatch from pending/repair.",
+      "observed": {
+        "snapshots": 11,
+        "owned_final": [
+          240,
+          24
+        ],
+        "borrowed_received_and_returned": [
+          80,
+          8
+        ],
+        "borrowed_outstanding": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "labour-capacity",
+      "result": "PASS",
+      "oracle": "Recompute working spans and nonoverlap, map each named worker to paid coverage; use count x allocated minutes plus other work and explicit feasible worker splits.",
+      "observed": {
+        "total_hours": {
+          "Tuấn": 24.0,
+          "Nga": 10.0,
+          "Minh": 24.0
+        },
+        "windows": [
+          {
+            "id": "W1",
+            "required": 250,
+            "available": 270,
+            "buffer": 20
+          },
+          {
+            "id": "W1-load",
+            "required": 45,
+            "available": 45,
+            "buffer": 0
+          },
+          {
+            "id": "W2",
+            "required": 245,
+            "available": 360,
+            "buffer": 115
+          },
+          {
+            "id": "W3",
+            "required": 201,
+            "available": 240,
+            "buffer": 39
+          },
+          {
+            "id": "W4",
+            "required": 459,
+            "available": 480,
+            "buffer": 21
+          }
+        ],
+        "contracted_transport": "Separate paid service; main crew remains at warehouse during W1/W2; no destination labour charged to the same simultaneous hours."
+      }
+    },
+    {
+      "id": "chronology",
+      "result": "PASS",
+      "oracle": "Compare timed delivery/return/sort/dispatch deadlines and declared paid service scope; 15 September2024 is Sunday.",
+      "observed": {
+        "B_delivered": "2024-09-15 10:30",
+        "supplier_received": "2024-09-15 12:30",
+        "supplier_deadline": "2024-09-15 14:00",
+        "B_count_completion": "2024-09-16 08:30",
+        "repair_recheck": "W4 on17 September, after outsourced return, before ready"
+      }
+    },
+    {
+      "id": "cash-deposits",
+      "result": "PASS",
+      "oracle": "Replay every timed cash event using cash=advances+earned revenue+customer deposit-supplier deposit asset-expense deltas; reconcile each customer separately and every expense category.",
+      "observed": {
+        "events": 24,
+        "expense_categories": {
+          "subrental": 1280000,
+          "subrental_transport": 400000,
+          "customer_transport_A": 1400000,
+          "customer_transport_B": 1200000,
+          "paid_labour": 2040000,
+          "consumables": 220000,
+          "repairs": 380000
+        },
+        "earned": 12600000,
+        "closing_cash": 25680000,
+        "minimum_cash": 20000000,
+        "minimum_cash_less_customer_advances_and_deposits": 14440000,
+        "closing_modelled_obligations": {
+          "customer_advances": 0,
+          "customer_deposits": 0,
+          "supplier_deposit_asset": 0
+        },
+        "scope": "Excludes historical liabilities, overheads/tax and capital recovery; cash here is not distributable owner profit."
+      }
+    },
+    {
+      "id": "economic-bridge",
+      "result": "PASS",
+      "oracle": "Recompute units x rates, labour hours, capital outlay and accepted-minus-declined addition; incremental costs are subsets of booked totals, not deducted again.",
+      "observed": {
+        "revenue": 12600000,
+        "cash_costs": 6920000,
+        "contribution_before_owner_overheads_capital": 5680000,
+        "owner_opportunity_non_cash": 1440000,
+        "after_owner_before_overheads_capital": 4240000,
+        "addition_revenue": 2400000,
+        "addition_cash_costs": 2180000,
+        "addition_cash_contribution": 220000,
+        "addition_after_owner_before_overheads": 100000,
+        "decline_addition_counterfactual": {
+          "revenue": 10200000,
+          "cash_costs": 4740000,
+          "owner_opportunity": 1320000,
+          "after_owner_before_overheads": 4140000
+        }
+      }
+    },
+    {
+      "id": "sensitivity",
+      "result": "PASS",
+      "oracle": "Counterfactual capacity recomputation, not an empirical throughput test.",
+      "observed": {
+        "borrow20_2": {
+          "required": 400,
+          "available": 270,
+          "outcome": "FAIL_CAPACITY"
+        },
+        "processing_time_plus_10_percent": {
+          "required": 275,
+          "available": 270,
+          "outcome": "FAIL_CAPACITY"
+        },
+        "one_worker_unavailable": {
+          "required": 250,
+          "available": 180,
+          "outcome": "FAIL_CAPACITY"
+        },
+        "load_window_buffer": 0,
+        "interpretation": "Selected feasible scenario is conditional; late returns, slower work, transport failure or failed repairs require replanning, not automatic readiness."
+      }
+    },
+    {
+      "id": "design-crosscheck",
+      "result": "PASS",
+      "oracle": "Read complete architecture against checked ledger; match essential quantities, terms, sequence, paid service scope and chapter budget.",
+      "observed": {
+        "chapter_budget_whitespace_units": 6700,
+        "proposed_units": [
+          6500,
+          7200
+        ],
+        "estimator_units_per_minute": [
+          220,
+          250
+        ],
+        "cross_end_minutes": [
+          26.0,
+          32.73
+        ],
+        "audio": "NOT_RUN",
+        "narrative_limits": "Future draft must preserve separate ownership, processing readiness, refund obligations, owner labour and unmodelled overheads; no real-world profitability claim."
+      }
+    }
+  ],
+  "cash_replay": [
+    {
+      "time": "2024-09-12 08:00",
+      "event": "A advance",
+      "cash": 23000000,
+      "customer_advances": 3000000,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-12 09:00",
+      "event": "B advance",
+      "cash": 25000000,
+      "customer_advances": 5000000,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-13 10:00",
+      "event": "Subrental fee",
+      "cash": 23720000,
+      "customer_advances": 5000000,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-13 10:01",
+      "event": "Supplier refundable deposit",
+      "cash": 21720000,
+      "customer_advances": 5000000,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-13 12:00",
+      "event": "Supplier pickup transport",
+      "cash": 21520000,
+      "customer_advances": 5000000,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-14 09:00",
+      "event": "A refundable deposit",
+      "cash": 24520000,
+      "customer_advances": 5000000,
+      "customer_refundable_deposits": 3000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-14 12:00",
+      "event": "A balance",
+      "cash": 29320000,
+      "customer_advances": 9800000,
+      "customer_refundable_deposits": 3000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-14 13:00",
+      "event": "A delivery transport",
+      "cash": 28620000,
+      "customer_advances": 9800000,
+      "customer_refundable_deposits": 3000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-14 18:00",
+      "event": "Paid labour part1",
+      "cash": 27940000,
+      "customer_advances": 9800000,
+      "customer_refundable_deposits": 3000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-15 07:45",
+      "event": "A return transport",
+      "cash": 27240000,
+      "customer_advances": 9800000,
+      "customer_refundable_deposits": 3000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 0
+    },
+    {
+      "time": "2024-09-15 08:15",
+      "event": "A cycle completed: analytical revenue",
+      "cash": 27240000,
+      "customer_advances": 2000000,
+      "customer_refundable_deposits": 3000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 10:00",
+      "event": "B refundable deposit",
+      "cash": 29240000,
+      "customer_advances": 2000000,
+      "customer_refundable_deposits": 5000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 10:30",
+      "event": "B balance",
+      "cash": 32040000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 5000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 11:00",
+      "event": "B delivery transport",
+      "cash": 31440000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 5000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 12:00",
+      "event": "Supplier return transport",
+      "cash": 31240000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 5000000,
+      "supplier_refundable_deposit_asset": 2000000,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 13:00",
+      "event": "Supplier deposit fully returned",
+      "cash": 33240000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 5000000,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 13:05",
+      "event": "A deposit fully refunded",
+      "cash": 30240000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 2000000,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-15 18:00",
+      "event": "Paid labour part2",
+      "cash": 29560000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 2000000,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-16 08:00",
+      "event": "B return transport",
+      "cash": 28960000,
+      "customer_advances": 4800000,
+      "customer_refundable_deposits": 2000000,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 7800000
+    },
+    {
+      "time": "2024-09-16 08:30",
+      "event": "B cycle completed: analytical revenue",
+      "cash": 28960000,
+      "customer_advances": 0,
+      "customer_refundable_deposits": 2000000,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 12600000
+    },
+    {
+      "time": "2024-09-16 09:00",
+      "event": "B deposit fully refunded",
+      "cash": 26960000,
+      "customer_advances": 0,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 12600000
+    },
+    {
+      "time": "2024-09-16 10:00",
+      "event": "Consumables paid",
+      "cash": 26740000,
+      "customer_advances": 0,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 12600000
+    },
+    {
+      "time": "2024-09-17 10:00",
+      "event": "Outsourced repair paid",
+      "cash": 26360000,
+      "customer_advances": 0,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 12600000
+    },
+    {
+      "time": "2024-09-17 18:00",
+      "event": "Paid labour part3",
+      "cash": 25680000,
+      "customer_advances": 0,
+      "customer_refundable_deposits": 0,
+      "supplier_refundable_deposit_asset": 0,
+      "completed_service_revenue": 12600000
+    }
+  ],
+  "limitations": [
+    "Every price, quantity, rate, task duration, customer acceptance and subcontract scope is fictional.",
+    "No fieldwork; material/vehicle safety and actual business compliance not validated.",
+    "No net annual profit, full capital recovery or owner livelihood result.",
+    "G2 semantic assessment is separately recorded; this result does not issue G3/G4/G5."
+  ]
+}

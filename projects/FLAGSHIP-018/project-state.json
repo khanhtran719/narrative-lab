@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 33,
+  "revision": 46,
   "profile": "standard",
-  "stage": "research",
+  "stage": "architecture",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -163,11 +163,11 @@
       "history": []
     },
     "research": {
-      "path": "research-v5.md",
+      "path": "research-v6.md",
       "kind": "research",
       "owner": "author",
-      "version": 5,
-      "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536",
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -176,10 +176,7 @@
         "research-plan": [
           "all"
         ],
-        "retrieval-budget-approval-01": [
-          "all"
-        ],
-        "retrieval-recovery-approval-01": [
+        "retrieval-ceiling-removal-01": [
           "all"
         ]
       },
@@ -192,13 +189,9 @@
           "version": 1,
           "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
         },
-        "retrieval-budget-approval-01": {
+        "retrieval-ceiling-removal-01": {
           "version": 1,
-          "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
-        },
-        "retrieval-recovery-approval-01": {
-          "version": 1,
-          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+          "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a"
         }
       },
       "history": [
@@ -312,15 +305,55 @@
               "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
             }
           }
+        },
+        {
+          "path": "research-v5.md",
+          "kind": "research",
+          "owner": "author",
+          "version": 5,
+          "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536",
+          "status": "READY",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research-plan": [
+              "all"
+            ],
+            "retrieval-budget-approval-01": [
+              "all"
+            ],
+            "retrieval-recovery-approval-01": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research-plan": {
+              "version": 1,
+              "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
+            },
+            "retrieval-budget-approval-01": {
+              "version": 1,
+              "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+            },
+            "retrieval-recovery-approval-01": {
+              "version": 1,
+              "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+            }
+          }
         }
       ]
     },
     "g1-r2.1": {
-      "path": "evidence/g1-r2.1-v5.json",
+      "path": "evidence/g1-r2.1-v6.json",
       "kind": "evidence",
       "owner": "author",
-      "version": 5,
-      "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9",
+      "version": 6,
+      "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -329,10 +362,7 @@
         "research": [
           "all"
         ],
-        "retrieval-budget-approval-01": [
-          "all"
-        ],
-        "retrieval-recovery-approval-01": [
+        "retrieval-ceiling-removal-01": [
           "all"
         ]
       },
@@ -342,16 +372,12 @@
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
         },
         "research": {
-          "version": 5,
-          "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
         },
-        "retrieval-budget-approval-01": {
+        "retrieval-ceiling-removal-01": {
           "version": 1,
-          "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
-        },
-        "retrieval-recovery-approval-01": {
-          "version": 1,
-          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+          "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a"
         }
       },
       "history": [
@@ -465,15 +491,55 @@
               "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
             }
           }
+        },
+        {
+          "path": "evidence/g1-r2.1-v5.json",
+          "kind": "evidence",
+          "owner": "author",
+          "version": 5,
+          "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9",
+          "status": "STALE",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "retrieval-budget-approval-01": [
+              "all"
+            ],
+            "retrieval-recovery-approval-01": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research": {
+              "version": 5,
+              "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
+            },
+            "retrieval-budget-approval-01": {
+              "version": 1,
+              "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+            },
+            "retrieval-recovery-approval-01": {
+              "version": 1,
+              "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+            }
+          }
         }
       ]
     },
     "r2.1-handover": {
-      "path": "phase-r2.1-handover-v5.md",
+      "path": "phase-r2.1-handover-v6.md",
       "kind": "other",
       "owner": "author",
-      "version": 5,
-      "sha256": "cc6531fbde0458189797dc76a2bbf08d09b23c8601b5336cae6e7471136d194d",
+      "version": 6,
+      "sha256": "404801f2928fc271a55272a24fc10fa52fdb5dd76e860e853919e13be20bf8e6",
       "status": "READY",
       "dependencies": {
         "brief": [
@@ -485,10 +551,22 @@
         "g1-r2.1": [
           "all"
         ],
+        "ledger": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "s2-model-check": [
+          "all"
+        ],
+        "g2-r2.1": [
+          "all"
+        ],
         "r2.0-reconciliation": [
           "all"
         ],
-        "retrieval-recovery-approval-01": [
+        "retrieval-ceiling-removal-01": [
           "all"
         ]
       },
@@ -498,20 +576,36 @@
           "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
         },
         "research": {
-          "version": 5,
-          "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
         },
         "g1-r2.1": {
-          "version": 5,
-          "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9"
+          "version": 6,
+          "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "s2-model-check": {
+          "version": 1,
+          "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508"
+        },
+        "g2-r2.1": {
+          "version": 1,
+          "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
         },
         "r2.0-reconciliation": {
           "version": 1,
           "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
         },
-        "retrieval-recovery-approval-01": {
+        "retrieval-ceiling-removal-01": {
           "version": 1,
-          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+          "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a"
         }
       },
       "history": [
@@ -674,6 +768,53 @@
               "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
             }
           }
+        },
+        {
+          "path": "phase-r2.1-handover-v5.md",
+          "kind": "other",
+          "owner": "author",
+          "version": 5,
+          "sha256": "cc6531fbde0458189797dc76a2bbf08d09b23c8601b5336cae6e7471136d194d",
+          "status": "STALE",
+          "dependencies": {
+            "brief": [
+              "all"
+            ],
+            "research": [
+              "all"
+            ],
+            "g1-r2.1": [
+              "all"
+            ],
+            "r2.0-reconciliation": [
+              "all"
+            ],
+            "retrieval-recovery-approval-01": [
+              "all"
+            ]
+          },
+          "dependency_inputs": {
+            "brief": {
+              "version": 2,
+              "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+            },
+            "research": {
+              "version": 5,
+              "sha256": "6a960f28f54f3647b8e1d31e9ef53c183975c0e1c31faeda88bbed4ccf0f1536"
+            },
+            "g1-r2.1": {
+              "version": 5,
+              "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9"
+            },
+            "r2.0-reconciliation": {
+              "version": 1,
+              "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
+            },
+            "retrieval-recovery-approval-01": {
+              "version": 1,
+              "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+            }
+          }
         }
       ]
     },
@@ -720,6 +861,211 @@
         "retrieval-budget-approval-01": {
           "version": 1,
           "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+        }
+      },
+      "history": []
+    },
+    "retrieval-ceiling-removal-01": {
+      "path": "evidence/retrieval-ceiling-removal-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "retrieval-budget-approval-01": [
+          "all"
+        ],
+        "retrieval-recovery-approval-01": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "retrieval-budget-approval-01": {
+          "version": 1,
+          "sha256": "bfbe84b68f5871f15a91d7b1e1dbf3d80f1bf86dee9f25a320c612d3b575f200"
+        },
+        "retrieval-recovery-approval-01": {
+          "version": 1,
+          "sha256": "df7706256b9af366d1459ffc4dc38b738390a6a2688deb23c912b312e3822c8b"
+        }
+      },
+      "history": []
+    },
+    "ledger": {
+      "path": "economic-model.json",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "g1-r2.1": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "g1-r2.1": {
+          "version": 6,
+          "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "story-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "g1-r2.1": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "g1-r2.1": {
+          "version": 6,
+          "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        }
+      },
+      "history": []
+    },
+    "s2-model-check": {
+      "path": "evidence/s2-model-check-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        }
+      },
+      "history": []
+    },
+    "g2-r2.1": {
+      "path": "evidence/g2-r2.1-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "s2-model-check": [
+          "all"
+        ],
+        "g1-r2.1": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "s2-model-check": {
+          "version": 1,
+          "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508"
+        },
+        "g1-r2.1": {
+          "version": 6,
+          "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
         }
       },
       "history": []
@@ -1309,6 +1655,207 @@
         "version": 5,
         "sha256": "b645e3785b032352bea4ab96ad9155bc58caac0311b33a757e69ad126217e8e9"
       }
+    },
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-S1-r57",
+      "report": "g1-r2.1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        }
+      },
+      "scope": "SELF_REVIEW of full current research synthesis, source-origin grouping, Q1-Q4 mechanism coverage, counterevidence and selected claim applicability. Acquisition R30-R57 with historical R01-R29 preserved. Read scope is source-specific; no independent reviewer or field verification.",
+      "limitations": "PASS is readiness for disclosed fictional concept/design, not observed industry profitability, local practitioner validation, legal compliance, audience demand or full script. Source commercial bias, missing Vietnamese small-warehouse testimony, material/market/time transfer limits and all quantitative assumptions remain explicit.",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "O01-CORT",
+          "O02-ARA-INTERVIEWS",
+          "O03-VIETPOWER",
+          "O04-NAIFOOD",
+          "O05-CUOIHOI24H",
+          "O06-BOOQABLE-ONEPARTY",
+          "O07-SBA",
+          "O08-MITYLITE",
+          "O09-EVENTHIREUK"
+        ],
+        "coverage": [
+          {
+            "domain": "Q1 Asset lifecycle/readiness",
+            "central": true,
+            "status": "COVERED",
+            "question": "Returned assets becoming rentable again",
+            "implication": "F01/F05/F18/F21/F22; S01/S04/S12/S13/S16-S18: returned, inspected, cleaned and unavailable-for-repair are distinct operational states.",
+            "gap": "No measured Vietnamese turnaround time or material-specific SOP. No chemicals, loading limits or universal delay asserted; exact hours and selected stock are simulation.",
+            "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q1"
+          },
+          {
+            "domain": "Q2 Commitments/capacity",
+            "central": true,
+            "status": "COVERED",
+            "question": "Who accepts, receives, returns and pays; conditional changes",
+            "implication": "F02/F07/F08/F11-F17/F19/F23: Vietnamese service scope and payment terms triangulated with operator handover/transport constraints.",
+            "gap": "No actual 2024 contract or enforceability verified. Ambiguous VietPower terms excluded from calculation; fictional parties and negotiated scope explicit, no statutory penalty/cancellation claim.",
+            "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q2"
+          },
+          {
+            "domain": "Q3 Rental economics",
+            "central": true,
+            "status": "COVERED",
+            "question": "Cash, deposits, contribution, capital and owner labour",
+            "implication": "F04/F09/F15/F16/F19/F20/F23; S03/S09/S10/S14/S15/S20 support separate cost drivers, refundable amounts and time/capital costs.",
+            "gap": "No observed margins, 2024 prices, wage rates or useful life. Numerical inputs simulation only; no accounting/tax profit or industry payback claim. SBA quarterly conversion error excluded.",
+            "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q3"
+          },
+          {
+            "domain": "Q4 Investment/alternatives",
+            "central": true,
+            "status": "COVERED",
+            "question": "Reserve, buy, subrent, renegotiate or refuse",
+            "implication": "F03/F04/F10/F14/F17/F18/F24; S02/S03/S11/S13/S20 provide operator alternatives and constraints beyond owned quantity.",
+            "gap": "No quantified Vietnamese comparison. Partner availability and compatibility are scenario assumptions, not guaranteed; no blanket recommendation to buy or outsource.",
+            "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q4"
+          },
+          {
+            "domain": "Q5 Legal scope",
+            "central": false,
+            "status": "NOT_APPLICABLE",
+            "question": "Legal applicability of selected claims",
+            "implication": "No operative law, tax, licensing, enforceability, exemption or statutory safety claim selected. Money obligations, if simulated, are fictional agreed terms only.",
+            "gap": "Actual entity/compliance/2024 applicability UNKNOWN and not verified. Any material legal claim added later reopens G1 for official sources; disclosure alone cannot clear it.",
+            "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q5"
+          },
+          {
+            "domain": "Q6 Professional journey",
+            "central": false,
+            "status": "PARTIAL",
+            "question": "From performing delivery work to coordinating promises",
+            "implication": "F03/F06/F17/F23 provide bounded operator perspectives and independent schedules; Minh remains fictional.",
+            "gap": "No local practitioner or customer interviews; neither psychology nor six-year career history empirically validated.",
+            "locator": "research-v6.md#coverage-và-g1-hiện-hành — Q6"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "Selected concept research applies no operative legal rule. No claim of exemption, tax rate, registration sufficiency, lawful withholding, cancellation penalty or certified safe method. Refundable money is not presumed earned. Entity and 2024 legal applicability remain UNKNOWN; material legal additions require official-source recheck before dependent readiness."
+        },
+        "source_feasibility": "FEASIBLE_WITH_LIMITATIONS",
+        "terminal_outcome": "G1_PASS_FOR_SCOPED_FICTIONAL_DESIGN",
+        "retrieval_limit": null,
+        "retrieval_used": 57,
+        "retrieval_remaining": null,
+        "reservation_used_seconds": 0,
+        "reservation_remaining_seconds": 1200,
+        "documents_read": 20,
+        "minimum_source_origins": 8,
+        "source_count_method": "S01-S20. ARA remains one conservative family. Booqable case and help documents grouped together. Same-provider/manufacturer pages grouped. Discovery lists, failed/blocked pages and testimonials excluded. Corporate ownership not comprehensively audited.",
+        "new_useful_origins_since_v5": 6,
+        "retrieval_authorization": {
+          "artifact": "retrieval-ceiling-removal-01",
+          "version": 1,
+          "sha256": "9859c824f816bd363341f65c316c3e340758bba227c8add0b917ccd3fe98494a"
+        },
+        "decision_basis": "Nine useful origin groups and source-supported central mechanisms plus explicit claim exclusions support concept design without inventing local rates or law. Missing measured data is not labeled covered; quantified story outcomes must remain simulation. No source threshold/profile/duration reduction.",
+        "stop_reason": "Evidence sufficient for next authorized decision at R57; not exhaustion or a replacement numeric ceiling.",
+        "source_truth_verified": false,
+        "independent_review": false,
+        "local_practitioner_validation": "NOT_RUN",
+        "failures_preserved": [
+          "R01-R29 historical ledger/checkpoints unchanged",
+          "R42 tool continuation failure",
+          "R43 Cloudflare block; no bypass"
+        ]
+      },
+      "report_input": {
+        "version": 6,
+        "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+      }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.1-S2-close",
+      "report": "g2-r2.1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "s2-model-check": {
+          "version": 1,
+          "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508"
+        },
+        "g1-r2.1": {
+          "version": 6,
+          "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+        }
+      },
+      "scope": "SELF_REVIEW: full current story-design and economic-model, current G1/research scope, all seven actual model-check groups and own-brief alignment. Existing comparison passage locators in design were read by the author during S2 development; not an independent portfolio review.",
+      "limitations": "Architecture readiness for a fictional Vietnamese business/career journey only. All quantitative inputs and contract/crew/transport/repair terms are SIMULATION. No fieldwork, independent review, legal/safety certification, audience validation or completed narration. Tight processing/load windows remain a material constraint, not a claim of robust real service.",
+      "result": "PASS",
+      "details": {
+        "promise": "Follow an experienced delivery worker learning to own a complete rental cycle and keep competing promises. The opening return loop is paid off by an actual completed handover with bounded delegation, not by asserted market success. story-design.md: Hướng được chọn và content promise; C1/C8.",
+        "scope": "One fictional year2024 near Bien Hoa, Minh32/six years in delivery, unupholstered chairs and folding tables only. Eight meaningful chapters, target6700 whitespace units, estimated26.0-32.7minutes for6500-7200 at220-250units/minute; no audio measurement. Economic model only12-17September, not a full-year account.",
+        "genre": "Primary immersive Business, Career & Life Journey, Vietnamese, second person with protagonist-bounded knowledge. Human ambition and responsibility organize the economic mechanism rather than a textbook explanation.",
+        "causality": "Earlier overlooked preparation work motivates segregating pending/ready stock and measuring fictional labour. A expansion competes with existing B timing; renting80/8 leaves60/6 ready and requires only100/10 processing. The solution adds costs and a separate return obligation to Lien. Quarantined12/1 remains unavailable until later repair/recheck. C7 preserves work and cash consequences; C8 resolves a bounded part of the ambition.",
+        "industry": "Rental-specific reusable inventory, readiness after return, separate ownership of borrowed stock, delivery/return acceptance and limited processing windows. SOURCE F18-F24 and inherited F01-F17 support categories, not rates or legal rules. Inventory I0-I10 and cash replay are internally checked; current G1 covers Q1-Q4 for this scope.",
+        "world": "Customers have budgets and fixed schedules; Lien has a14:00 return requirement and may refuse extensions; Tuan/Nga have paid schedules. Destination handling/transport and repairs are purchased services within explicit fictional costs. No worker is assumed at both a client site and warehouse during W1/W2. No invisible family/customer labour or convenient disaster.",
+        "ending": "A complete return/ready cycle and a small transfer of responsibility to Tuan; Minh can arrive after one step without abandoned work. No annual profit recap, automatic full autonomy, new offer phone call or general moral against expansion. Both guest deposits and supplier deposit settle; capital/overheads remain outside the window result.",
+        "ambition": "Build a small durable rental livelihood and a team able to close a whole work cycle without Minh personally standing at each handover. This is a character goal, not a claim that year-one economics already support it.",
+        "vision": "A bounded, reliable operation with shared responsibility and some personal time, expressed by ready/pending separation and explicit decision rights rather than scale for its own sake.",
+        "experience_gap": "Competent in checking, transporting and crew coordination; initially overestimates what owned quantity and past delivery experience say about future commitments. Has not owned all preparation hours, partner obligations and costs of acceptance. Learns through choices, paid work and limits, not sudden ignorance or omniscient narration.",
+        "recommendation": "GO_WITH_BOUNDED_REFINEMENT",
+        "executive_decision": "CONTINUE_CURRENT_CONCEPT",
+        "terminal_outcome": "READY_FOR_FIRST_DRAFT",
+        "financial_consistency": "s2-model-check-v1.json: seven PASS groups. Revenue12.6mVND; cash costs6.92m; contribution5.68m before owner/overheads/capital; owner opportunity1.44m; residual4.24m before overheads/capital. Opening20m, closing25.68m; final modelled advances/deposits zero. Addition2.4m less2.18m cash costs and0.12m owner time leaves0.1m before overheads. Not net profit.",
+        "distinctiveness": "Read-scope comparison with FLAGSHIP-006 L1-50/L255-365 and015 L1-75/L145-235 recorded in architecture.018 uses divisible goods under two owners and accepts expansion conditionally by reserving ready stock. Ending is completed circulation/bounded delegation, not006 final refusal/annual recap or015 drying linens/family-space payoff. Motifs of hidden labour/schedule remain shared; future prose still needs actual review.",
+        "quality_judgment": "C1/C3 preserve quiet work; C2 grants customers alternatives; C4-C6 make Minh act before uncertainty resolves; C7 retains cost; C8 serves career growth. Numeric density and a too-neat puzzle are creative risks for D1, not evidence of listening quality. No claim of uniqueness across the market.",
+        "bounded_refinements_for_future_D1": [
+          "Use a few decision-relevant numbers in narration; keep full cost/stock tables in the dossier. Preserve the distinction between cash, refundable money, contribution and owner compensation.",
+          "Show confirmed transport/paid handling, working-time limits and lender return deadline before resolving the conflict; do not place main warehouse crew on simultaneous delivery trips.",
+          "W1 has20person-minutes spare, W1-load zero. Slower processing by10percent fails capacity. No sudden overtime/free worker to erase this limit; any changed timing/quantity/cost must update model and recheck dependent G2.",
+          "Retain quiet work and negotiation, so the year is a professional journey rather than a single arithmetic puzzle. Do not pad to30minutes.",
+          "No new annual profitability, payback, actual2024 prices, statutory deposit/penalty or compliance claim without appropriate source/model recheck."
+        ],
+        "material_unresolved_blockers": [],
+        "not_run": [
+          "R2.2 first draft",
+          "G3 independent full-script critique",
+          "G4 final-script integrity",
+          "G5 human final-script acceptance",
+          "YCIEL live use",
+          "audio/audience/production"
+        ],
+        "owner_decision_required_for_this_closure": false,
+        "next_authorization_boundary": "Stop at R2.1 handover. R2.2 is recommended but requires the owner next instruction; do not transition to drafting or write D1 in this task.",
+        "source_truth_verified": false,
+        "independent_review": false
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
+      }
     }
   ],
   "findings": [],
@@ -1320,8 +1867,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "research",
-    "reason": "Authorized recovery completed through R29: 29/32 used, three approved unused. S07-S08 add provider booking/cancellation detail, L01 excluded; eight useful documents/three of eight origins. Q1-Q4 PARTIAL, Q5 UNSUPPORTED; G1 HOLD. STOP_NO_CONCRETE_NEXT_LEAD / HOLD_FOR_SOURCE_EVIDENCE; not exhaustion, new permission denial or pending budget reapproval. R26 NOT_MET and failures preserved. S2/R2.2 NOT_RUN; KEEP_CURRENT_SYSTEM, one Codex, tasks empty, reservation0/1200."
+    "stage": "architecture",
+    "reason": "R2.1 COMPLETE / READY_FOR_FIRST_DRAFT: G1 PASS (20 useful documents,9 origin groups,R57); G2 PASS on checked design/M01, self-review with simulation/source limitations. Handover v6 closes authorized scope. STOP_BEFORE_R2.2; do not write D1 or dispatch YCIEL without next owner instruction. KEEP_CURRENT_SYSTEM, one Codex, tasks empty, reservation0/1200; no retrieval ceiling or new budget approval pending."
   },
   "changes": [
     {
@@ -1433,6 +1980,32 @@
       "version": 5,
       "impact": "research",
       "reason": "Authorized direct recovery R27-R29: two useful provider-policy documents, no new origin, unresolved rental terms, 29/32 used, three retained without concrete next lead. Preserve all historical snapshots.",
+      "invalidated": []
+    },
+    {
+      "artifact": "research",
+      "version": 6,
+      "impact": "research",
+      "reason": "R30-R57 actual sources, 20 documents/9 origins and scoped Q1-Q4 synthesis; preserve prior snapshots and failures.",
+      "invalidated": [
+        "g1-r2.1",
+        "r2.1-handover"
+      ]
+    },
+    {
+      "artifact": "g1-r2.1",
+      "version": 6,
+      "impact": "all",
+      "reason": "Current exact-hash semantic G1 assessment after evidence coverage and claim-scope review; self-review explicitly.",
+      "invalidated": [
+        "r2.1-handover"
+      ]
+    },
+    {
+      "artifact": "r2.1-handover",
+      "version": 6,
+      "impact": "all",
+      "reason": "Supersede stale v5 with completed S1/S2, actual G1/G2 PASS and exact next-task boundary; all old handovers remain unchanged.",
       "invalidated": []
     }
   ]

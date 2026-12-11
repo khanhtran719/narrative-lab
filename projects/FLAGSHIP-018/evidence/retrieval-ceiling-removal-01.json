@@ -1,0 +1,53 @@
+{
+  "decision": "REMOVE_RETRIEVAL_COUNT_CEILING_AND_CONTINUE_G1_RESEARCH",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "provenance": {
+    "type": "direct_user_message",
+    "thread": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+    "quote": "Vậy bỏ giới hạn 32 lượt đi, tiếp tục tìm đủ nguồn để chốt G1 cho FLAGSHIP-018. Giữ nguyên hệ thống và chỉ chạy một Codex."
+  },
+  "baseline_commit": "0c715aab26521638f5a6285a716201d64dd71c81",
+  "baseline_revision": 33,
+  "retrieval_used_at_authorization": 29,
+  "previous_retrieval_limit": 32,
+  "retrieval_limit": null,
+  "limit_status": "REMOVED_BY_OWNER",
+  "scope": "Continue existing FLAGSHIP-018 S1 research toward substantive G1; broaden permitted discovery beyond the prior R27-R32 recovery allocation. No automatic G1 PASS.",
+  "superseded_operational_constraints": [
+    "Total32 ceiling",
+    "Six-retrieval recovery allocation and hold solely because prior observed direct leads were exhausted"
+  ],
+  "preserved": [
+    "All R01-R29 attempts and failures",
+    "One Codex in current thread; no subagents/YCIEL",
+    "KEEP_CURRENT_SYSTEM and current profile/model",
+    "G1 minimum8 useful independent origins and substantive Q1-Q4 coverage",
+    "Source access permissions and no circumvention",
+    "Versioned artifacts and CLI-only state changes",
+    "No full script/R2.2 or push/publication"
+  ],
+  "stopping_rule": "Continue while permitted sources materially reduce central uncertainty. Reassess after meaningful source groups; stop on genuine access blockage, exhausted useful leads or diminishing returns, reporting exact gaps. No replacement numeric retrieval cap.",
+  "reservation_budget_unchanged": {
+    "limit_seconds": 1200,
+    "reserved_seconds": 0
+  },
+  "reconciliation": {
+    "yciel_status_observed": "idle",
+    "worktree_before": "clean main ahead5",
+    "gates_before": {
+      "G1": "HOLD",
+      "G2": "PENDING",
+      "G3": "PENDING",
+      "G4": "PENDING",
+      "G5": "PENDING"
+    }
+  },
+  "not_approval_of": [
+    "Source truth",
+    "Gate PASS without evidence",
+    "Changed access permissions",
+    "New system, agents or engineering",
+    "Measured monetary spend"
+  ]
+}
