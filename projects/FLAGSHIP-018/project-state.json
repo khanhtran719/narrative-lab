@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 46,
+  "revision": 52,
   "profile": "standard",
-  "stage": "architecture",
+  "stage": "review",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -1069,6 +1069,205 @@
         }
       },
       "history": []
+    },
+    "r2.2-authorization-01": {
+      "path": "evidence/r2.2-authorization-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "g2-r2.1": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "g2-r2.1": {
+          "version": 1,
+          "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
+        }
+      },
+      "history": []
+    },
+    "draft": {
+      "path": "draft-d1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "g2-r2.1": [
+          "all"
+        ],
+        "r2.2-authorization-01": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "g2-r2.1": {
+          "version": 1,
+          "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
+        },
+        "r2.2-authorization-01": {
+          "version": 1,
+          "sha256": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb"
+        }
+      },
+      "history": []
+    },
+    "d1-self-check": {
+      "path": "evidence/d1-self-check-v1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c2170c92ff90c3a289f7de31844a45859e901c8d762a4b3b8b8c843803f1e9d9",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "g2-r2.1": [
+          "all"
+        ],
+        "s2-model-check": [
+          "all"
+        ],
+        "r2.2-authorization-01": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 6,
+          "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710"
+        },
+        "g2-r2.1": {
+          "version": 1,
+          "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
+        },
+        "s2-model-check": {
+          "version": 1,
+          "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508"
+        },
+        "r2.2-authorization-01": {
+          "version": 1,
+          "sha256": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb"
+        }
+      },
+      "history": []
+    },
+    "r2.2-d1-handover": {
+      "path": "phase-r2.2-d1-handover.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "65e2f885962a144fca2bf166cdc844c98f9c26fc85315cbfbc569ddc6048e777",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "d1-self-check": [
+          "all"
+        ],
+        "r2.2-authorization-01": [
+          "all"
+        ],
+        "g1-r2.1": [
+          "all"
+        ],
+        "g2-r2.1": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+        },
+        "d1-self-check": {
+          "version": 1,
+          "sha256": "c2170c92ff90c3a289f7de31844a45859e901c8d762a4b3b8b8c843803f1e9d9"
+        },
+        "r2.2-authorization-01": {
+          "version": 1,
+          "sha256": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb"
+        },
+        "g1-r2.1": {
+          "version": 6,
+          "sha256": "6349ccb742c18470fde7f53e643ac7a635ab4991dd4a581f79d90c21170ea87d"
+        },
+        "g2-r2.1": {
+          "version": 1,
+          "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {},
@@ -1867,8 +2066,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "architecture",
-    "reason": "R2.1 COMPLETE / READY_FOR_FIRST_DRAFT: G1 PASS (20 useful documents,9 origin groups,R57); G2 PASS on checked design/M01, self-review with simulation/source limitations. Handover v6 closes authorized scope. STOP_BEFORE_R2.2; do not write D1 or dispatch YCIEL without next owner instruction. KEEP_CURRENT_SYSTEM, one Codex, tasks empty, reservation0/1200; no retrieval ceiling or new budget approval pending."
+    "stage": "review",
+    "reason": "R2.2 D1 COMPLETE and FROZEN, self-reviewed only; READY_FOR_OWNER_D1_READING. STOP_AFTER_D1 / WAIT_OWNER_READING as directly instructed. G1/G2 remain PASS; G3-G5 PENDING. No automatic S3/S4, reviewer/YCIEL dispatch, D2/final, media or push. KEEP_CURRENT_SYSTEM; one Codex, tasks empty, reservation0/1200."
   },
   "changes": [
     {

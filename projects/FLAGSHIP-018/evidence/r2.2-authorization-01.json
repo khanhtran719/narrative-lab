@@ -1,0 +1,12 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "source": "Direct owner message in existing NarrativeLab thread 01a259d8-819e-7923-91c7-5d170ef3f36f; no message ID provided",
+  "owner_instruction": "Oke, triển khai R2.2 viết bản thảo D1 cho FLAGSHIP-018 theo hồ sơ đã chốt. Giữ nguyên hệ thống, chỉ chạy một Codex và dừng sau D1 để tôi xem.",
+  "authorized_scope": "Write and self-check one complete D1 using current brief/research/G2/design/model; freeze exact version for owner reading. Preserve current system and one Codex.",
+  "supersedes_stop_only": "Previous STOP_BEFORE_R2.2 is superseded by this direct instruction for D1 only.",
+  "stop": "After D1 handover; no independent critique, revision cycle, final script, G3-G5 acceptance, YCIEL dispatch, audio/audience/production/push. Owner reading of D1 is not automatic G5.",
+  "baseline": "504f4026711b6733947390e69d60a4a78c860887",
+  "mode": "AUTHORIZATION_RECORD_NOT_GATE_ACCEPTANCE"
+}

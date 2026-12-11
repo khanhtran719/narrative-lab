@@ -1,0 +1,149 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "baseline": "504f4026711b6733947390e69d60a4a78c860887",
+  "result": "PASS_CONSISTENCY_ONLY",
+  "scope": "D1 freeze/hash/state/history/scope and link checks only. Narrative self-review is separately recorded; no independent or final-script gate assessment.",
+  "checks": [
+    {
+      "id": "foundation-check",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "exit_code": 0,
+      "output": {
+        "errors": [],
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "stage": "review"
+      }
+    },
+    {
+      "id": "foundation-resume",
+      "result": "PASS_CONSISTENCY_ONLY",
+      "exit_code": 0,
+      "output": {
+        "status": "PENDING",
+        "remaining_seconds": 1200,
+        "gates": {
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PENDING",
+          "G4": "PENDING",
+          "G5": "PENDING"
+        },
+        "checkpoint": {
+          "stage": "review",
+          "reason": "R2.2 D1 COMPLETE and FROZEN, self-reviewed only; READY_FOR_OWNER_D1_READING. STOP_AFTER_D1 / WAIT_OWNER_READING as directly instructed. G1/G2 remain PASS; G3-G5 PENDING. No automatic S3/S4, reviewer/YCIEL dispatch, D2/final, media or push. KEEP_CURRENT_SYSTEM; one Codex, tasks empty, reservation0/1200."
+        },
+        "partial_artifacts": [],
+        "stale_tasks": [],
+        "action": "OBTAIN_INDEPENDENT_REVIEW"
+      }
+    },
+    {
+      "id": "frozen-draft-and-history",
+      "result": "PASS",
+      "preserved_baseline_registered_files": 30,
+      "all_registered_snapshots_checked": 34,
+      "draft": {
+        "artifact": "draft",
+        "version": 1,
+        "path": "draft-d1.md",
+        "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+      },
+      "body_whitespace_units": 6526,
+      "revision": 52,
+      "budget": {
+        "limit_seconds": 1200,
+        "reserved_seconds": 0
+      },
+      "tasks": {},
+      "profile": "standard",
+      "gate_evidence_unchanged": true,
+      "note": "Six sequential CLI actions from46 to52; no raw state mutation. Frozen D1 bytes match self-read receipt. Old brief/research/architecture/ledger and historical scripts were not changed."
+    },
+    {
+      "id": "change-scope",
+      "result": "PASS",
+      "paths_before_verification": [
+        "projects/FLAGSHIP-018/draft-d1.md",
+        "projects/FLAGSHIP-018/evidence/d1-self-check-v1.json",
+        "projects/FLAGSHIP-018/evidence/r2.2-authorization-01.json",
+        "projects/FLAGSHIP-018/phase-r2.2-d1-handover.md",
+        "projects/FLAGSHIP-018/project-state.json"
+      ],
+      "diff_check_exit_code": 0,
+      "staged_before_closure": []
+    },
+    {
+      "id": "local-links-and-json",
+      "result": "PASS",
+      "links": [
+        {
+          "from": "phase-r2.2-d1-handover.md",
+          "target": "draft-d1.md"
+        },
+        {
+          "from": "phase-r2.2-d1-handover.md",
+          "target": "evidence/r2.2-authorization-01.json"
+        },
+        {
+          "from": "phase-r2.2-d1-handover.md",
+          "target": "evidence/d1-self-check-v1.json"
+        },
+        {
+          "from": "phase-r2.2-d1-handover.md",
+          "target": "research-v6.md"
+        },
+        {
+          "from": "phase-r2.2-d1-handover.md",
+          "target": "evidence/r2.2-d1-verification-v1.json"
+        }
+      ],
+      "json_files_parsed": 25,
+      "external_links_refetched": false
+    }
+  ],
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PENDING",
+    "G4": "PENDING",
+    "G5": "PENDING"
+  },
+  "hashes_before_local_commit": {
+    "projects/FLAGSHIP-018/draft-d1.md": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db",
+    "projects/FLAGSHIP-018/evidence/d1-self-check-v1.json": "c2170c92ff90c3a289f7de31844a45859e901c8d762a4b3b8b8c843803f1e9d9",
+    "projects/FLAGSHIP-018/evidence/r2.2-authorization-01.json": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb",
+    "projects/FLAGSHIP-018/phase-r2.2-d1-handover.md": "65e2f885962a144fca2bf166cdc844c98f9c26fc85315cbfbc569ddc6048e777",
+    "projects/FLAGSHIP-018/project-state.json": "9cd3e1efbe2d81b19f21a05b4349154e6731eaeb69b30d2265aee7e7a183cacc"
+  },
+  "resource_usage": {
+    "new_retrievals": 0,
+    "cumulative_retrievals": 57,
+    "numeric_retrieval_ceiling": null,
+    "delegated_task_reservation_used_seconds": 0,
+    "delegated_task_reservation_limit_seconds": 1200,
+    "billing": "NOT_MEASURED"
+  },
+  "boundary": {
+    "one_codex": true,
+    "subagents": 0,
+    "yciel": "NOT_RUN",
+    "S3": "NOT_RUN",
+    "S4": "NOT_RUN",
+    "G5": "PENDING",
+    "audio_or_audience": "NOT_RUN",
+    "system_changed": false,
+    "push": false,
+    "stop": "WAIT_OWNER_D1_READING; resume technical suggestion is not permission to dispatch independent review."
+  },
+  "software_tests": "NOT_APPLICABLE_STATIC_NARRATIVE_DELIVERABLE",
+  "self_hash_excluded": true
+}

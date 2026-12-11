@@ -1,0 +1,176 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "mode": "SELF_REVIEW",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.2-D1",
+  "result": "READY_FOR_OWNER_D1_READING",
+  "draft": {
+    "artifact": "draft",
+    "version": 1,
+    "path": "draft-d1.md",
+    "sha256": "9535245b624bec2757e47de4fefeadc2545c865cd726e1302507afa5ae88f8db"
+  },
+  "inputs": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47",
+      "path": "brief-v2.json"
+    },
+    "research": {
+      "version": 6,
+      "sha256": "83290bf559d0ae5f4e23c69dadc483831b3e96378899b95d951ae870300ad6d0",
+      "path": "research-v6.md"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "24607efc995c27f9e0bbef72ed667c78e22c81da646a4ba530e076c652ad6cb2",
+      "path": "story-design.md"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "3a6a3ff8858f18c0df18257038d29bedd4322f66b6e67eceb5b6a2159370b710",
+      "path": "economic-model.json"
+    },
+    "g2-r2.1": {
+      "version": 1,
+      "sha256": "d01162aa5d0c427cced4c77e87e5dc587d0df9a77c0a85491ba4e594bfe97c63",
+      "path": "evidence/g2-r2.1-v1.json"
+    },
+    "s2-model-check": {
+      "version": 1,
+      "sha256": "6f7c1adb7a0ff7dfdb2d40d06811d3df2ab0e8ba452d50c0ffce67ac9b359508",
+      "path": "evidence/s2-model-check-v1.json"
+    },
+    "r2.2-authorization-01": {
+      "version": 1,
+      "sha256": "8395e08455e549f2d15abc40e0fa85bf1ab39e1c5f584a0eeb40fa0a3d669acb",
+      "path": "evidence/r2.2-authorization-01.json"
+    }
+  },
+  "full_read": true,
+  "full_read_scope": {
+    "path": "draft-d1.md",
+    "lines": 259,
+    "note": "Whole saved text read in two contiguous tool-return slices, then scoped recheck after corrections."
+  },
+  "checks": [
+    {
+      "id": "D1-01",
+      "result": "PASS_SCOPED",
+      "scope": "Whole narrative, sections1-8",
+      "method": "Author read actual saved lines1-259, then re-read the corrected paragraphs before freezing. Compared chapter functions with current architecture.",
+      "observation": "Complete Vietnamese second-person D1: quiet opening/work, favourable period, unpriced preparation cost, choices before commitment, negotiated addition, physical handovers, bounded financial reflection and gradual delegation. No complete-business-autonomy or industry success claim."
+    },
+    {
+      "id": "D1-02",
+      "result": "PASS_SCOPED",
+      "scope": "Sections4-7 against M01 orders/labour/work_spans/subrental/cash_events",
+      "method": "Manual timeline and named-actor reconciliation; arithmetic identities recomputed for narrated workload and contribution. Existing model replay reused only because its exact model hash is unchanged.",
+      "observation": "Thursday12September receives advances only. Addition request, staff consultation, alternatives and quote occur Friday13September during scheduled work; customer confirms before10:00 supplier fee. Saturday preparation/delivery explicit. Sunday crew stays in warehouse:07:45arrival,08:15processing,09:45ready,10:00dispatch,10:30delivery,12:30supplier receipt before14:00deadline. Deposits returned after critical windows; Monday B return/refund, Tuesday repair recheck and readiness. No Thursday unpaid crew scene remains."
+    },
+    {
+      "id": "D1-03",
+      "result": "PASS_SCOPED",
+      "scope": "Sections3-6, inventory/ownership/capacity",
+      "method": "Compare stated quantities and decisions with M01, separately tracking own and supplier lots, pending/ready/repair.",
+      "observation": "Own240/24, A180/18 plus80/8, B160/16. Borrowing only20/2 leaves no clean reserve and requires400person-minutes vs270. Selected80/8 preserves60/6; process100/10=250person-minutes.12chairs/1table excluded from dispatch, not magically fixed or blamed on customer. Supplier lot not reused for B. No extra crew/overtime rescue."
+    },
+    {
+      "id": "D1-04",
+      "result": "PASS_SCOPED",
+      "scope": "Sections5-7, money and owner labour",
+      "method": "Recompute material narrated results and inspect terminology against model and limits.",
+      "observation": "12.6m revenue less6.92m cash costs leaves5.68m before owner/overheads/capital. Narration explicitly deducts/recognizes owner24hours conceptually without pretending it is a cash transfer or a known annual income. Addition2.4m less2.18m gives220k, less120k owner2hours at model60k gives100k before overheads/capital. Deposits separate/refunded; receipt/payment timing not relabelled revenue. Whole-year profitability/capital recovery is not asserted."
+    },
+    {
+      "id": "D1-05",
+      "result": "PASS_SCOPED",
+      "scope": "Fiction/source applicability and viewpoint, entire D1",
+      "method": "Read for new operative law, market-wide assertion, source impersonation, unsafe technical recipe, future knowledge and omniscient statements; compare selected source mechanisms/limits in research/design.",
+      "observation": "Short fiction framing is present; no claimed interviews, historical market prices, law/penalty, safety instructions, software2026, audience metrics or legal compliance. Profession/people/scenes are disclosed fiction. Removed one assertion about what Hòa does not know and one unsupported statement about historical debt; no upstream claim-scope expansion."
+    },
+    {
+      "id": "D1-06",
+      "result": "PASS_SCOPE_WITH_EDITORIAL_LIMITS",
+      "scope": "Promise, agency, ending and information density",
+      "method": "Author assesses actual draft against G2 promise and bounded refinements. This is self-review, not independent critique or measured listener feedback.",
+      "observation": "Minh requests alternatives before agreeing; customers, supplier and crew keep their own limits. Delegation develops from repeated checking to explicit rights; ending completes one bounded handover while unresolved items remain visible. Chapters5-7 still carry schedule/number density; repetition around checks/paperwork may need refinement after actual owner reading. No claim that prose is final or market-distinctiveness empirically established."
+    },
+    {
+      "id": "D1-07",
+      "result": "PASS_MEASUREMENT_ONLY",
+      "scope": "Saved draft length and text estimate",
+      "method": "Split on Markdown chapter headings; count Python whitespace split in eight chapter bodies, excluding title, framing and headings.",
+      "observation": {
+        "body_whitespace_units": 6526,
+        "chapters": [
+          {
+            "title": "1. Sau khi tiệc hết",
+            "body_whitespace_units": 620
+          },
+          {
+            "title": "2. Người mua những phần khác nhau",
+            "body_whitespace_units": 689
+          },
+          {
+            "title": "3. Phần việc còn lại trong kho",
+            "body_whitespace_units": 715
+          },
+          {
+            "title": "4. Thiếu hai mươi hay thiếu một buổi sáng?",
+            "body_whitespace_units": 850
+          },
+          {
+            "title": "5. Một phần kho để lại",
+            "body_whitespace_units": 1123
+          },
+          {
+            "title": "6. Hai chuyến rời kho",
+            "body_whitespace_units": 1033
+          },
+          {
+            "title": "7. Phần tiền còn lại",
+            "body_whitespace_units": 835
+          },
+          {
+            "title": "8. Người khép một vòng",
+            "body_whitespace_units": 661
+          }
+        ],
+        "assumed_units_per_minute": [
+          220,
+          250
+        ],
+        "estimated_minutes": [
+          26.1,
+          29.66
+        ],
+        "audio_measured": false
+      }
+    }
+  ],
+  "pre_freeze_corrections": [
+    "Made Saturday preparation explicit to remove Friday/tomorrow ambiguity.",
+    "Moved the addition planning scene to Friday paid work blocks rather than adding unmodelled Thursday crew/owner labour; acceptance before10:00 supplier payment.",
+    "Replaced an omniscient statement about Hòa and unsupported historical-debt language with observable action/commitment scope.",
+    "Kept capital recovery excluded from addition residual and distinguished actual work/payables from completed cash disbursement."
+  ],
+  "tool_attempt_history": [
+    {
+      "event": "C3-C4 append",
+      "outcome": "Patch persisted, then orchestration ReferenceError: part is not defined.",
+      "recovery": "Read saved section headings, counts and tail; both chapters present. Did not replay the edit or erase partial work. No source retrieval or delegated attempt affected."
+    }
+  ],
+  "material_open_blockers_detected": [],
+  "limits": [
+    "No independent S3 critique, final-script S4 or G5 acceptance.",
+    "All model inputs are fictional; unchanged research limits apply.",
+    "No measured listening time, audience response, CTR or retention.",
+    "One author and one Codex; no subagents or YCIEL use.",
+    "No full-year economics, legal/safety/business sign-off."
+  ],
+  "stop": "D1 only; wait for owner reading/instruction, no automatic independent review or revision."
+}
