@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-018",
   "mode": "live",
-  "revision": 3,
+  "revision": 9,
   "profile": "standard",
-  "stage": "intake",
+  "stage": "research",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -141,10 +141,220 @@
         }
       },
       "history": []
+    },
+    "r2.0-reconciliation": {
+      "path": "evidence/r2.0-reconciliation.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        }
+      },
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research-plan": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research-plan": {
+          "version": 1,
+          "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0"
+        }
+      },
+      "history": []
+    },
+    "g1-r2.1": {
+      "path": "evidence/g1-r2.1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+        }
+      },
+      "history": []
+    },
+    "r2.1-handover": {
+      "path": "phase-r2.1-handover.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "2c63982814161f1438223d9627f5fdb65a30f6e20ddbea3934e298d472ede0e5",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "g1-r2.1": [
+          "all"
+        ],
+        "r2.0-reconciliation": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+        },
+        "g1-r2.1": {
+          "version": 1,
+          "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4"
+        },
+        "r2.0-reconciliation": {
+          "version": 1,
+          "sha256": "70a5da54823b295e0d3e0e412a602a222b26aca18f25b50d7897b2a431307da7"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {},
-  "evidence": [],
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.0-R2.1-direct",
+      "report": "g1-r2.1",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+        }
+      },
+      "scope": "SELF_REVIEW of current brief and complete source-access/gap report; no substantive industry-source validation possible.",
+      "limitations": "0 useful source origins; Q1-Q4 unsupported; web route failed; prior browser permission denial not bypassed; no independent review, source truth, audience or economic outcome verified.",
+      "result": "HOLD",
+      "details": {
+        "source_origins": [],
+        "coverage": [
+          {
+            "domain": "Q1 Asset lifecycle/readiness",
+            "question": "Returned assets becoming rentable again",
+            "central": true,
+            "status": "UNSUPPORTED",
+            "implication": "Cannot establish the operational state model or required preparation time.",
+            "gap": "No applicable permitted industry source content obtained.",
+            "locator": "research.md#coverage-và-gaps — Q1"
+          },
+          {
+            "domain": "Q2 Commitments/capacity",
+            "question": "Delivery, return and booking obligations",
+            "central": true,
+            "status": "UNSUPPORTED",
+            "implication": "Cannot base conflict on unverified terms, authority or timing.",
+            "gap": "No applicable permitted industry source content obtained.",
+            "locator": "research.md#coverage-và-gaps — Q2"
+          },
+          {
+            "domain": "Q3 Rental economics",
+            "question": "Cash timing, deposits, contribution and owner compensation",
+            "central": true,
+            "status": "UNSUPPORTED",
+            "implication": "Cannot construct grounded economic outcomes or a ledger.",
+            "gap": "No applicable permitted industry source content obtained.",
+            "locator": "research.md#coverage-và-gaps — Q3"
+          },
+          {
+            "domain": "Q4 Investment/alternatives",
+            "question": "Buying, reserving, hiring substitutes or refusing orders",
+            "central": true,
+            "status": "UNSUPPORTED",
+            "implication": "Cannot select a supported trade-off or bottleneck.",
+            "gap": "No applicable permitted industry source content obtained.",
+            "locator": "research.md#coverage-và-gaps — Q4"
+          },
+          {
+            "domain": "Q5 Legal scope",
+            "question": "Applicable entity, contract and legal obligations",
+            "central": false,
+            "status": "UNSUPPORTED",
+            "implication": "No operative legal claim introduced; applicability remains unknown.",
+            "gap": "No applicable permitted industry source content obtained.",
+            "locator": "research.md#coverage-và-gaps — Q5"
+          },
+          {
+            "domain": "Q6 Professional journey",
+            "question": "Transferable competence and responsibility gaps",
+            "central": false,
+            "status": "UNSUPPORTED",
+            "implication": "Protagonist details remain fictional proposals.",
+            "gap": "No applicable permitted industry source content obtained.",
+            "locator": "research.md#coverage-và-gaps — Q6"
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "This access/gap assessment makes no operative legal claim. The proposed business entity and applicable law remain UNKNOWN, not exempt or checked; reassess before any legal story premise or G1 PASS depending on it."
+        },
+        "source_feasibility": "SOURCE_ACCESS_BLOCKED",
+        "terminal_outcome": "BLOCKED_EXTERNAL_INPUT",
+        "retrieval_limit": 20,
+        "retrieval_used": 5,
+        "retrieval_remaining": 15,
+        "reservation_used_seconds": 0,
+        "reservation_remaining_seconds": 1200
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "23f3f846e36ceb14b01e7eb60e4c9498886d0d2f2891ca5684eff15d625978c4"
+      }
+    }
+  ],
   "findings": [],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
@@ -154,8 +364,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "intake",
-    "reason": "initialized; no writing capability claimed"
+    "stage": "research",
+    "reason": "R2.0 reconciled; R2.1A SOURCE_ACCESS_BLOCKED; G1 HOLD. BLOCKED_EXTERNAL_INPUT: obtain permitted source access or suitable local source material before further S1. Retrieval budget 15/20 remaining; reservation 1200 seconds remaining. Do not start S2 or R2.2."
   },
   "changes": [
     {

@@ -1,0 +1,90 @@
+{
+  "gate": "G1",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "thread:01a259d8-819e-7923-91c7-5d170ef3f36f:R2.0-R2.1-direct",
+  "report": "g1-r2.1",
+  "targets": {
+    "brief": {
+      "version": 2,
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "19fc8385341bb911835c28a03bf164baee31690c71b921751216e2be4f3cb603"
+    }
+  },
+  "scope": "SELF_REVIEW of current brief and complete source-access/gap report; no substantive industry-source validation possible.",
+  "limitations": "0 useful source origins; Q1-Q4 unsupported; web route failed; prior browser permission denial not bypassed; no independent review, source truth, audience or economic outcome verified.",
+  "result": "HOLD",
+  "details": {
+    "source_origins": [],
+    "coverage": [
+      {
+        "domain": "Q1 Asset lifecycle/readiness",
+        "question": "Returned assets becoming rentable again",
+        "central": true,
+        "status": "UNSUPPORTED",
+        "implication": "Cannot establish the operational state model or required preparation time.",
+        "gap": "No applicable permitted industry source content obtained.",
+        "locator": "research.md#coverage-và-gaps — Q1"
+      },
+      {
+        "domain": "Q2 Commitments/capacity",
+        "question": "Delivery, return and booking obligations",
+        "central": true,
+        "status": "UNSUPPORTED",
+        "implication": "Cannot base conflict on unverified terms, authority or timing.",
+        "gap": "No applicable permitted industry source content obtained.",
+        "locator": "research.md#coverage-và-gaps — Q2"
+      },
+      {
+        "domain": "Q3 Rental economics",
+        "question": "Cash timing, deposits, contribution and owner compensation",
+        "central": true,
+        "status": "UNSUPPORTED",
+        "implication": "Cannot construct grounded economic outcomes or a ledger.",
+        "gap": "No applicable permitted industry source content obtained.",
+        "locator": "research.md#coverage-và-gaps — Q3"
+      },
+      {
+        "domain": "Q4 Investment/alternatives",
+        "question": "Buying, reserving, hiring substitutes or refusing orders",
+        "central": true,
+        "status": "UNSUPPORTED",
+        "implication": "Cannot select a supported trade-off or bottleneck.",
+        "gap": "No applicable permitted industry source content obtained.",
+        "locator": "research.md#coverage-và-gaps — Q4"
+      },
+      {
+        "domain": "Q5 Legal scope",
+        "question": "Applicable entity, contract and legal obligations",
+        "central": false,
+        "status": "UNSUPPORTED",
+        "implication": "No operative legal claim introduced; applicability remains unknown.",
+        "gap": "No applicable permitted industry source content obtained.",
+        "locator": "research.md#coverage-và-gaps — Q5"
+      },
+      {
+        "domain": "Q6 Professional journey",
+        "question": "Transferable competence and responsibility gaps",
+        "central": false,
+        "status": "UNSUPPORTED",
+        "implication": "Protagonist details remain fictional proposals.",
+        "gap": "No applicable permitted industry source content obtained.",
+        "locator": "research.md#coverage-và-gaps — Q6"
+      }
+    ],
+    "legal": {
+      "applicable": false,
+      "reason": "This access/gap assessment makes no operative legal claim. The proposed business entity and applicable law remain UNKNOWN, not exempt or checked; reassess before any legal story premise or G1 PASS depending on it."
+    },
+    "source_feasibility": "SOURCE_ACCESS_BLOCKED",
+    "terminal_outcome": "BLOCKED_EXTERNAL_INPUT",
+    "retrieval_limit": 20,
+    "retrieval_used": 5,
+    "retrieval_remaining": 15,
+    "reservation_used_seconds": 0,
+    "reservation_remaining_seconds": 1200
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "project_id": "FLAGSHIP-018",
+  "date": "2026-12-11",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "assessment_mode": "SELF_REVIEW",
+  "authorization": {
+    "title": "MASTER COMMISSION TASK — FLAGSHIP-018 — R2.0–R2.1",
+    "attachment_sha256": "d673cbedb8d6fdf0c6400b04fbf967d25891e863dc80405768bb92436f103b39",
+    "read_scope": "FULL assignment, all 12 sections",
+    "owner_message": "Triển khai FLAGSHIP-018 R2.0–R2.1 trong thread NarrativeLab hiện có theo file nhiệm vụ đã cung cấp. YCIEL đã dừng; giữ đúng phạm vi và điều kiện dừng.",
+    "owner_message_representation": "Normalized to omit attachment filesystem path; exact file bound by SHA-256 above."
+  },
+  "source_handoff": {
+    "source_thread": "01a25db8-d24d-7481-b517-2247cd9da82b",
+    "source_turn": "01a26335-fc59-7603-b21c-78eb1c63394d",
+    "observed_thread_status": "idle",
+    "observed_turn_status": "completed",
+    "completed_at_epoch": 1796960927,
+    "checked_before_commission_work": true,
+    "method": "read_thread, newest turn and metadata; no message sent back"
+  },
+  "receiving_thread": "01a259d8-819e-7923-91c7-5d170ef3f36f",
+  "initial_repository": {
+    "head": "0e607292b92ddea8e4e22ef749bf7d7f6b7ab33f",
+    "branch": "main",
+    "worktree": "clean",
+    "changes_since_last_observed_head": []
+  },
+  "initial_foundation": {
+    "schema_version": 2,
+    "revision": 3,
+    "stage": "intake",
+    "checkpoint": {
+      "stage": "intake",
+      "reason": "initialized; no writing capability claimed"
+    },
+    "profile": "standard",
+    "author_id": "author",
+    "designated_humans": [
+      "user"
+    ],
+    "artifacts": {
+      "brief": {
+        "path": "brief-v2.json",
+        "kind": "brief",
+        "owner": "author",
+        "version": 2,
+        "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47",
+        "status": "READY",
+        "dependencies": {},
+        "dependency_inputs": {},
+        "history": [
+          {
+            "path": "brief.json",
+            "kind": "brief",
+            "owner": "author",
+            "version": 1,
+            "sha256": "387d41d119fbbbda42b344de80d43e833b49d3f41254e480806de30c7e6431cc",
+            "status": "READY",
+            "dependencies": {},
+            "dependency_inputs": {}
+          }
+        ]
+      },
+      "brief-prose": {
+        "path": "brief.md",
+        "kind": "other",
+        "owner": "author",
+        "version": 1,
+        "sha256": "c4b23f28499cecdc1580aff796f84f56806ea157289c5ab5add2564c4145e536",
+        "status": "READY",
+        "dependencies": {
+          "brief": [
+            "all"
+          ]
+        },
+        "dependency_inputs": {
+          "brief": {
+            "version": 2,
+            "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+          }
+        },
+        "history": []
+      },
+      "research-plan": {
+        "path": "research-plan.md",
+        "kind": "other",
+        "owner": "author",
+        "version": 1,
+        "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0",
+        "status": "READY",
+        "dependencies": {
+          "brief": [
+            "all"
+          ],
+          "brief-prose": [
+            "all"
+          ]
+        },
+        "dependency_inputs": {
+          "brief": {
+            "version": 2,
+            "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47"
+          },
+          "brief-prose": {
+            "version": 1,
+            "sha256": "c4b23f28499cecdc1580aff796f84f56806ea157289c5ab5add2564c4145e536"
+          }
+        },
+        "history": []
+      }
+    },
+    "tasks": {},
+    "gate_evidence_count": 0,
+    "check_command": "python3 studio/foundation.py check projects/FLAGSHIP-018",
+    "check_exit_code": 0,
+    "check_errors": [],
+    "gates": {
+      "G1": "PENDING",
+      "G2": "PENDING",
+      "G3": "PENDING",
+      "G4": "PENDING",
+      "G5": "PENDING"
+    },
+    "resume_command": "python3 studio/foundation.py resume projects/FLAGSHIP-018",
+    "resume_exit_code": 0,
+    "resume_action": "CONFIRM_SCOPE_OR_PLAN_RESEARCH",
+    "stale_tasks": [],
+    "partial_artifacts": []
+  },
+  "initial_resources": {
+    "retrieval_limit": 20,
+    "retrieval_used": 2,
+    "retrieval_remaining": 18,
+    "prior_attempts": [
+      "R01 web route failure",
+      "R02 browser permission denial"
+    ],
+    "reservation_limit_seconds": 1200,
+    "reservation_used_seconds": 0,
+    "reservation_remaining_seconds": 1200
+  },
+  "required_input_bindings": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "015977bf54765c78eb47139c546ea57e0d7b2d4f4c081850b8f492e56b5126be",
+      "baseline_match": true
+    },
+    {
+      "path": "projects/FLAGSHIP-018/brief.md",
+      "sha256": "c4b23f28499cecdc1580aff796f84f56806ea157289c5ab5add2564c4145e536",
+      "baseline_match": true
+    },
+    {
+      "path": "projects/FLAGSHIP-018/brief.json",
+      "sha256": "387d41d119fbbbda42b344de80d43e833b49d3f41254e480806de30c7e6431cc",
+      "baseline_match": true
+    },
+    {
+      "path": "projects/FLAGSHIP-018/brief-v2.json",
+      "sha256": "e6f15fd076050f993f02ffe5b7ba3361323ec7120f4023732e1b1f218dccdb47",
+      "baseline_match": true
+    },
+    {
+      "path": "projects/FLAGSHIP-018/research-plan.md",
+      "sha256": "91d8803a94d1af28dc7dea48e11882d02476471201e49173050f87dd0a49c6b0",
+      "baseline_match": true
+    },
+    {
+      "path": "projects/FLAGSHIP-018/project-state.json",
+      "sha256": "164c1402da93356438bad3c6fd7bdb244a50bdd831788a40f3545f44faa7bcdb",
+      "baseline_match": true
+    },
+    {
+      "path": "studio/contracts.md",
+      "sha256": "d3cd76ee5b3c7286a884bfcd53586367a05bcbd87b0249339a3d654308b4d54d",
+      "baseline_match": true
+    },
+    {
+      "path": "studio/skill-contracts.md",
+      "sha256": "82abc45f5979831f556ca6b9afbcc9253e302eb2a5436b4f697eb720a6e44eb2",
+      "baseline_match": true
+    },
+    {
+      "path": "studio/intake-and-context.md",
+      "sha256": "ff4dc6672e4f1c5ca6490e6d3dc40f90be49d4d6f20680512f832e0dcf9c5a46",
+      "baseline_match": true
+    },
+    {
+      "path": "workflows/standard-writing-workflow-v1.0.md",
+      "sha256": "4ab92b13ea657e50b31bf7067a63d9230541d4c38856efc0c34ce043015a05e4",
+      "baseline_match": true
+    },
+    {
+      "path": "skills/narrative-industry-research/SKILL.md",
+      "sha256": "e0a3ef44ed4b02f46f4aad2a7072b5f69701817db73521e98e35a14ff0ed4489",
+      "baseline_match": true
+    },
+    {
+      "path": "skills/narrative-journey-writing/SKILL.md",
+      "sha256": "66cc69af428c6c3f2bab379936ab3177987308f080ed5bd301db2dbe6b787856",
+      "baseline_match": true
+    },
+    {
+      "path": "standards/narrative-writing-standard-v1.0.md",
+      "sha256": "6f88bdbc161dae8f0d7fdd3ff1f7afcb38b73dfbda7121222c15c163c3342042",
+      "baseline_match": true
+    },
+    {
+      "path": "standards/research-standard-v1.0.md",
+      "sha256": "01be48fe331a7533339d6bc35bf84163dd9148c73c69dc79971b6bcfb379d977",
+      "baseline_match": true
+    },
+    {
+      "path": "architecture/execution-profiles.md",
+      "sha256": "d666feb88c77dc60443803eb0c6e140cd105be35a2f59d07ebd8c78a05817676",
+      "baseline_match": true
+    }
+  ],
+  "context_read_scope": "Assignment, current brief/source plan/state, applicable S1/S2, standards, profile and contracts read in this thread. Earlier full reads are reused where hashes match baseline; hash equivalence alone is not a claim of a new full read. No full historical YouTube dossier reloaded.",
+  "yciel": {
+    "accepted_head": "35b8565be616f4d312f7e0508875465ca4d16ef1",
+    "observed_head": "35b8565be616f4d312f7e0508875465ca4d16ef1",
+    "observed_worktree": "clean",
+    "r1": "R1_CLOSED_ACCEPTED_WITH_LIMITATIONS",
+    "operational_status": "READY_FOR_BOUNDED_LIVE_EDITORIAL_USE",
+    "live_use_execution": "NOT_RUN",
+    "human_usefulness": "NOT_RUN",
+    "records_read": [
+      "editorial-support/operations/operational-acceptance.md",
+      "editorial-support/operations/r2-handoff.md",
+      "editorial-support/evidence/r1/closure/owner-decision.json"
+    ],
+    "scope": "Read acceptance/closure provenance only; no YCIEL execution, writes, code verification or script review."
+  },
+  "reconciliation_result": "COMPLETE_IN_SCOPE",
+  "valid_next_action_at_reconciliation": "R2.1A bounded permitted source feasibility; stop if access remains unavailable.",
+  "execution_identity_note": "Direct coordinator work in the existing thread; no delegated task, provider execution receipt or independent reviewer is fabricated. Model/profile unchanged."
+}
