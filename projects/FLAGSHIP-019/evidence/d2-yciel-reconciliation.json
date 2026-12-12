@@ -1,0 +1,296 @@
+{
+  "project_id": "FLAGSHIP-019",
+  "date": "2026-12-12",
+  "checked_by": "author/coordinator",
+  "scope": "VERIFIED trong phạm vi toàn vẹn tệp và liên kết P1 → S3 → DRAFT và P2 → S4 → FINAL. INTERPRETATION về nhịp truyện do NarrativeLab quyết định.",
+  "narrative_lab": {
+    "thread": "01a2689d-8ef3-7e40-88a4-5a1d1243e56e",
+    "baseline": "6f8a35a3c01a9aef6a70673efc69d839695901a8",
+    "d2_commit": "c17a3cfe5fa225de1e0aff2b91c39bb7d597386c",
+    "artifacts": {
+      "draft": {
+        "version": 1,
+        "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+      },
+      "final": {
+        "version": 1,
+        "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f"
+      },
+      "brief": {
+        "version": 2,
+        "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+      },
+      "architecture": {
+        "version": 1,
+        "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+      },
+      "ledger": {
+        "version": 1,
+        "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+      },
+      "research": {
+        "version": 1,
+        "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+      },
+      "d1-title": {
+        "version": 1,
+        "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+      },
+      "d1-intake": {
+        "version": 1,
+        "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+      },
+      "d2-intake": {
+        "version": 1,
+        "sha256": "340cc6dffb22c1235c6a6d829de082f2057f5a4d6976032edc8c9202ff7d580d"
+      },
+      "g3-d1-assessment": {
+        "version": 1,
+        "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+      },
+      "d1-yciel-reconciliation": {
+        "version": 1,
+        "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162"
+      },
+      "d2-checks": {
+        "version": 1,
+        "sha256": "db2e16c425ced4d22a06e49bb07e2b6b3ec77defa4c78c660a13cac3486b382b"
+      },
+      "s4-raw": {
+        "version": 1,
+        "sha256": "b268d03859d5d2c49bde6d352ffd58cd1b254005c70c988ef1f1c14a2bf476f9"
+      },
+      "s4-normalized": {
+        "version": 1,
+        "sha256": "64b4af68fa66a7ded684b80bb8514689f8b82ebaa009f90cece04e9b6779181f"
+      },
+      "s4-execution": {
+        "version": 1,
+        "sha256": "825b7ddce054cf6b988f6fabb18f41542dc80b6dfbfeb823a43da50fac365910"
+      },
+      "d2-yciel-revision": {
+        "version": 1,
+        "sha256": "e6482c68a3ea5788855633a1edabdab16187d59d6335268218ca83c303d6f816"
+      }
+    }
+  },
+  "yciel": {
+    "repository": "ytb-content-intelligence-lab",
+    "source_commit": "10f800ba2802ff2815f20b1741c1253c8c4367af",
+    "thread": "01a25db8-d24d-7481-b517-2247cd9da82b",
+    "turns": {
+      "prepare": "01a26970-1c50-7621-9217-4d4ab669da7a",
+      "collect_report_check": "01a269a7-c890-7a71-80d0-511f8b87f974"
+    },
+    "bundles": {
+      "FLAGSHIP-019-P1": {
+        "path": "editorial-support/runs/packets/FLAGSHIP-019-P1",
+        "format": "yciel.packet/1",
+        "manifest_sha256": "4dbc43c0c966b6cb73daa34855d57fd712ba7f99fb91222871da3f324e01026d",
+        "manifest_files": 16,
+        "auxiliary_files": 5
+      },
+      "FLAGSHIP-019-S3": {
+        "path": "editorial-support/runs/reviews/FLAGSHIP-019-S3",
+        "format": "yciel.review/1",
+        "manifest_sha256": "32fe036e2f4f829aa0748fece676b34102c557529608aef26c6773da6672f364",
+        "manifest_files": 4,
+        "auxiliary_files": 0
+      },
+      "FLAGSHIP-019-DRAFT": {
+        "path": "editorial-support/runs/reports/FLAGSHIP-019-DRAFT",
+        "format": "yciel.report/1",
+        "manifest_sha256": "b595c805b06fd559301f1c19a3c49b3ed2777e8d38bce6823c9e9f5611436741",
+        "manifest_files": 2,
+        "auxiliary_files": 0
+      },
+      "FLAGSHIP-019-P2": {
+        "path": "editorial-support/runs/packets/FLAGSHIP-019-P2",
+        "format": "yciel.packet/1",
+        "manifest_sha256": "606e329aefae6eaf037c075c38ebf9946d2f92b846cd667a79656cf734788b3a",
+        "manifest_files": 16,
+        "auxiliary_files": 5
+      },
+      "FLAGSHIP-019-S4": {
+        "path": "editorial-support/runs/reviews/FLAGSHIP-019-S4",
+        "format": "yciel.review/1",
+        "manifest_sha256": "d383b607dda9a4f480f008c1ba09dbdff0d113d305e0d7118f6e0182620d2238",
+        "manifest_files": 4,
+        "auxiliary_files": 0
+      },
+      "FLAGSHIP-019-FINAL": {
+        "path": "editorial-support/runs/reports/FLAGSHIP-019-FINAL",
+        "format": "yciel.report/1",
+        "manifest_sha256": "92f68a1e5e6027a6af624e0724cc42f76a3c88a300db207eabf40f52f6099e2d",
+        "manifest_files": 3,
+        "auxiliary_files": 0
+      }
+    },
+    "packet_intake_sha256": "340cc6dffb22c1235c6a6d829de082f2057f5a4d6976032edc8c9202ff7d580d",
+    "packet_input_sha256": {
+      "script": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+      "brief": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494",
+      "content_promise": "d75e6ad242d3c941aa2365ab00fecf549b09ddabc0def597a4f67f174a7099b5",
+      "title": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae",
+      "research": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+      "ledger": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+    },
+    "review_file_sha256": {
+      "normalized.json": "64b4af68fa66a7ded684b80bb8514689f8b82ebaa009f90cece04e9b6779181f",
+      "raw.md": "b268d03859d5d2c49bde6d352ffd58cd1b254005c70c988ef1f1c14a2bf476f9",
+      "execution.json": "825b7ddce054cf6b988f6fabb18f41542dc80b6dfbfeb823a43da50fac365910",
+      "validation.json": "87879f66fcdbab8a245bfc5aac9a852aaba7754d9fff88addee2f4137d30c77b"
+    },
+    "report_file_sha256": {
+      "revision.json": "e6482c68a3ea5788855633a1edabdab16187d59d6335268218ca83c303d6f816",
+      "report.json": "be1b767ec1102d33466c53f4b2de20e23559bcfb950b36a53398a52f13d2357d",
+      "report.md": "4a0ed8c60169a58937b8497920a31e42a35c797885302df0d53503509b08ccc9"
+    }
+  },
+  "execution": {
+    "actor_id": "author",
+    "role": "S4",
+    "mode": "self_review",
+    "execution_id": "01a2699c-c510-7261-a460-c9a063490c56",
+    "checks_turn": "01a2697f-c12d-7320-885f-557b2f14220a",
+    "normalization": "Tác giả tự kiểm trên sáu đầu vào P2 bằng đọc văn bản và đối chiếu mô hình. Lượt 01a2697f-c12d-7320-885f-557b2f14220a đã để lại d2-checks, dù trạng thái lượt là failed. Lượt 01a2699c-c510-7261-a460-c9a063490c56 tiếp tục, tính lại, so đoạn sửa với D1, kiểm các trích dẫn và hoàn tất S4. Chuẩn hóa từ raw bằng cách thêm format, mở rộng dải đọc, gắn hash P2 cho từng trích dẫn theo đầu vào và ghi hình thức text. Không gọi reviewer riêng.",
+    "read_scope": [
+      {
+        "artifact_id": "script",
+        "start": 1,
+        "end": 445
+      },
+      {
+        "artifact_id": "brief",
+        "start": 1,
+        "end": 64
+      },
+      {
+        "artifact_id": "content_promise",
+        "start": 1,
+        "end": 5
+      },
+      {
+        "artifact_id": "title",
+        "start": 1,
+        "end": 1
+      },
+      {
+        "artifact_id": "research",
+        "start": 1,
+        "end": 42
+      },
+      {
+        "artifact_id": "ledger",
+        "start": 1,
+        "end": 54
+      }
+    ]
+  },
+  "verified": {
+    "check": "OK · check --source-current trên FINAL và đối chiếu lại bởi coordinator qua hàm check chỉ đọc cho P2, S4 và FINAL. So lại cả JSON và Markdown với bản dựng từ phụ thuộc.",
+    "manifest_and_ready": "6/6 gói khớp file list, SHA-256 từng tệp và READY. Giữ các gói tại YCIEL cục bộ.",
+    "current_contracts": 9,
+    "current_inputs": 6,
+    "byte_identical": [
+      "S4 raw",
+      "S4 normalized",
+      "S4 receipt",
+      "revision"
+    ],
+    "raw_reconstructed_from_normalized": true,
+    "locator_occurrences": 73,
+    "unique_artifact_range_quote": 67,
+    "locator_scope": "Trích dẫn chính, đối chiếu, điểm mạnh và coverage trong S4. Mỗi lượt kiểm tên, hash, dòng và chuỗi nguyên văn. Bốn trích dẫn của revision trùng bốn locator của D2-05 đến D2-08.",
+    "changed_bytes": [
+      "script"
+    ],
+    "changed_inputs": [
+      "brief",
+      "script"
+    ],
+    "changed_contracts": [],
+    "changed_scope": "Thay D1 L177–203 bằng D2 L177–207. Duy tính chênh lệch sau khi Tín nhắc sáng thứ Sáu, rồi chỉ từng tên đã hẹn trước khi dò khách từng phải từ chối. Ngoài đoạn này văn bản giữ nguyên. Chỉ script đổi nội dung. Brief v2 và script cùng đổi ghi chú ủy quyền sang Stage D."
+  },
+  "validation": {
+    "status": "VALID",
+    "errors": [],
+    "identity_authentication": "NOT_PERFORMED"
+  },
+  "report": {
+    "format": "yciel.synthesis/2",
+    "version": "D2",
+    "stage": "final_integrity",
+    "script_sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f",
+    "packet_sha256": "606e329aefae6eaf037c075c38ebf9946d2f92b846cd667a79656cf734788b3a",
+    "readiness": "REVISION_RECOMMENDED",
+    "not_required": [
+      "S3"
+    ],
+    "findings": [],
+    "material_blockers": [],
+    "missing": [],
+    "invalid": [],
+    "workflow_effect": "NONE",
+    "foundation_import": "NOT_PERFORMED",
+    "owner_approval": "NOT_REQUESTED_BY_TOOL",
+    "predictive_claims_enabled": false,
+    "claims": {
+      "D2-01": "PASS",
+      "D2-02": "PASS",
+      "D2-03": "PASS",
+      "D2-04": "PASS",
+      "D2-05": "PASS",
+      "D2-06": "PASS",
+      "D2-07": "PASS",
+      "D2-08": "PASS",
+      "D2-09": "PASS",
+      "D2-10": "PASS",
+      "D2-11": "PASS"
+    },
+    "strengths": 2,
+    "coverage": {
+      "narrative": "NOT_ASSESSED",
+      "economic_storytelling": "NOT_ASSESSED",
+      "character": "NOT_ASSESSED",
+      "content_promise": "NOT_ASSESSED",
+      "pacing": "NOT_ASSESSED",
+      "listening_clarity": "NOT_ASSESSED",
+      "title": "NOT_ASSESSED",
+      "thumbnail": "NOT_ASSESSED",
+      "alignment": "NOT_ASSESSED",
+      "integrity": "ASSESSED"
+    }
+  },
+  "history": {
+    "origin_version": "D1",
+    "origin_review": "FLAGSHIP-019-S3",
+    "origin_review_sha256": "32fe036e2f4f829aa0748fece676b34102c557529608aef26c6773da6672f364",
+    "origin_finding": "S3-01",
+    "prior_report": "FLAGSHIP-019-DRAFT",
+    "prior_readiness": "REVISION_RECOMMENDED",
+    "prior_strengths_preserved_in_history": 6,
+    "material": false,
+    "action": "recheck_supplied",
+    "recheck_claim_ids": [
+      "D2-05",
+      "D2-06",
+      "D2-07",
+      "D2-08"
+    ],
+    "canonical_resolution": "NOT_DECIDED_BY_YCIEL"
+  },
+  "coordinator": {
+    "reason_for_readiness": "editorial-support/editorial.py, link_history L733–745. Báo cáo giữ REVISION_RECOMMENDED do còn S3-01 trong lịch sử. S4 hiện hành không có finding mới, mục thiếu hay lỗi trọng yếu. YCIEL không cập nhật quyết định của NarrativeLab.",
+    "recheck": [
+      "D2 L177–191. Duy chìa máy tính, Tín nhìn sổ và nhắc bốn sáng thứ Sáu. Khi điểm mới đã kín, chênh lệch với một tiệm là −3,60 triệu đồng trong bốn tuần trước công chủ và vốn. Duy cần thêm 24 lượt ở tiệm cũ để ngang mức cũ.",
+      "D2 L193–209. Tín hỏi có nhận được sáu xe mỗi tuần. Duy có tám chỗ trống, nhưng những người hẹn từ tuần trước đã nằm trong sổ. Anh phải tìm người từng bị từ chối. Có tuần chẳng có số nào. Mở thêm vẫn có thể hơn nếu đủ khách.",
+      "D2 L211–217, 255–281. Tín đòi chính buổi Duy vừa gạch. Điểm mới có một chỗ, giữ xe cả buổi sẽ lấn việc thường. Đổi vai ở tiệm cũ có thể giữ phần góp nếu khách chịu gặp Tín và hai bên kín lịch."
+    ],
+    "decision": "ACCEPT → resolved · S3-01. D1 đã có mốc tuần và động tác lật sổ. D2 chuyển phần phân biệt chỗ trống với khách thực thành đối thoại và hành động. Bốn mục S4 kiểm tiền, lịch và điều kiện đổi vai. Coordinator đã đọc riêng đoạn sửa và đọc liền L167–217, L271–281. Hai câu hỏi nay có câu trả lời riêng. Chưa thử với người nghe."
+  },
+  "limitations": [
+    "Đối chiếu hash và trích dẫn không chứng thực danh tính hoặc mức hiểu của người đọc. S3 độc lập chỉ trên D1. S4 tự kiểm trên D2.",
+    "Không thử âm thanh, thumbnail hoặc phản ứng khán giả. Không có chấp nhận của chủ dự án."
+  ]
+}

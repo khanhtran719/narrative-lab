@@ -1,0 +1,194 @@
+{
+  "gate": "G4",
+  "kind": "assessment",
+  "actor_id": "author",
+  "execution_id": "01a2699c-c510-7261-a460-c9a063490c56",
+  "report": "g4-d2-assessment",
+  "targets": {
+    "draft": {
+      "version": 1,
+      "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+    },
+    "final": {
+      "version": 1,
+      "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+    },
+    "architecture": {
+      "version": 1,
+      "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+    },
+    "d1-title": {
+      "version": 1,
+      "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+    },
+    "d1-intake": {
+      "version": 1,
+      "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+    },
+    "d2-intake": {
+      "version": 1,
+      "sha256": "340cc6dffb22c1235c6a6d829de082f2057f5a4d6976032edc8c9202ff7d580d"
+    },
+    "g3-d1-assessment": {
+      "version": 1,
+      "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+    },
+    "d1-yciel-reconciliation": {
+      "version": 1,
+      "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162"
+    },
+    "d2-checks": {
+      "version": 1,
+      "sha256": "db2e16c425ced4d22a06e49bb07e2b6b3ec77defa4c78c660a13cac3486b382b"
+    },
+    "s4-raw": {
+      "version": 1,
+      "sha256": "b268d03859d5d2c49bde6d352ffd58cd1b254005c70c988ef1f1c14a2bf476f9"
+    },
+    "s4-normalized": {
+      "version": 1,
+      "sha256": "64b4af68fa66a7ded684b80bb8514689f8b82ebaa009f90cece04e9b6779181f"
+    },
+    "s4-execution": {
+      "version": 1,
+      "sha256": "825b7ddce054cf6b988f6fabb18f41542dc80b6dfbfeb823a43da50fac365910"
+    },
+    "d2-yciel-revision": {
+      "version": 1,
+      "sha256": "e6482c68a3ea5788855633a1edabdab16187d59d6335268218ca83c303d6f816"
+    },
+    "d2-yciel-reconciliation": {
+      "version": 1,
+      "sha256": "91907bfb62aaf6942eb2da099ed4107328cdcba83160238efc7a176f0f09d355"
+    }
+  },
+  "scope": "FLAGSHIP-019 · final v1 D2 FROZEN L1–445. Tác giả tự kiểm S4 trên sáu đầu vào P2. Coordinator kiểm phụ thuộc, thay đổi từ D1 và quyết định S3-01 trên chính D2.",
+  "limitations": "Chỉ xét tính nhất quán nội bộ và giới hạn chứng cứ. S3 độc lập trên D1, không chuyển kết quả sang D2. Chưa đọc thử thành tiếng, đo thời lượng hoặc nhận phản hồi người nghe. Chưa có G5.",
+  "result": "PASS",
+  "details": {
+    "mode": "self_review",
+    "read_scope": [
+      {
+        "artifact_id": "script",
+        "start": 1,
+        "end": 445
+      },
+      {
+        "artifact_id": "brief",
+        "start": 1,
+        "end": 64
+      },
+      {
+        "artifact_id": "content_promise",
+        "start": 1,
+        "end": 5
+      },
+      {
+        "artifact_id": "title",
+        "start": 1,
+        "end": 1
+      },
+      {
+        "artifact_id": "research",
+        "start": 1,
+        "end": 42
+      },
+      {
+        "artifact_id": "ledger",
+        "start": 1,
+        "end": 54
+      }
+    ],
+    "execution_receipt": {
+      "s4-execution": {
+        "version": 1,
+        "sha256": "825b7ddce054cf6b988f6fabb18f41542dc80b6dfbfeb823a43da50fac365910"
+      }
+    },
+    "rechecks": "ACCEPT → resolved · S3-01. D1 đã có mốc tuần và động tác lật sổ. D2 chuyển phần phân biệt chỗ trống với khách thực thành đối thoại và hành động. Bốn mục S4 kiểm tiền, lịch và điều kiện đổi vai. Coordinator đã đọc riêng đoạn sửa và đọc liền L167–217, L271–281. Hai câu hỏi nay có câu trả lời riêng. Chưa thử với người nghe. D2 L177–191. Duy chìa máy tính, Tín nhìn sổ và nhắc bốn sáng thứ Sáu. Khi điểm mới đã kín, chênh lệch với một tiệm là −3,60 triệu đồng trong bốn tuần trước công chủ và vốn. Duy cần thêm 24 lượt ở tiệm cũ để ngang mức cũ. D2 L193–209. Tín hỏi có nhận được sáu xe mỗi tuần. Duy có tám chỗ trống, nhưng những người hẹn từ tuần trước đã nằm trong sổ. Anh phải tìm người từng bị từ chối. Có tuần chẳng có số nào. Mở thêm vẫn có thể hơn nếu đủ khách. D2 L211–217, 255–281. Tín đòi chính buổi Duy vừa gạch. Điểm mới có một chỗ, giữ xe cả buổi sẽ lấn việc thường. Đổi vai ở tiệm cũ có thể giữ phần góp nếu khách chịu gặp Tín và hai bên kín lịch.",
+    "claims": "11/11 PASS trong phạm vi. D2-01 giới hạn hư cấu. D2-02–04 trình tự lời kể của chị Hạnh, khoản công đã thỏa thuận và tiền chưa chi cho điểm mới. D2-05–08 số lượt, sức chứa, giờ của Tín, điều kiện đổi lịch. D2-09–11 quyền quyết định, bàn giao và cuộc gọi kết. Không có lỗi trọng yếu hoặc HOLD còn mở.",
+    "limits": "S01–S08 chỉ hỗ trợ cơ chế. Không mở lại nguồn ngoài hoặc kiểm thực địa. M1–M5 là mô phỏng bốn tuần, chưa tính công chủ và vốn. Không suy lợi nhuận thực, thanh khoản, pháp lý, chẩn đoán xe hoặc tác động khán giả. Cần kiểm lại nếu văn bản hoặc giả định liên quan đổi.",
+    "evidence": {
+      "g3-d1-assessment": {
+        "version": 1,
+        "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+      },
+      "d1-yciel-reconciliation": {
+        "version": 1,
+        "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162"
+      },
+      "d2-checks": {
+        "version": 1,
+        "sha256": "db2e16c425ced4d22a06e49bb07e2b6b3ec77defa4c78c660a13cac3486b382b"
+      },
+      "s4-raw": {
+        "version": 1,
+        "sha256": "b268d03859d5d2c49bde6d352ffd58cd1b254005c70c988ef1f1c14a2bf476f9"
+      },
+      "s4-normalized": {
+        "version": 1,
+        "sha256": "64b4af68fa66a7ded684b80bb8514689f8b82ebaa009f90cece04e9b6779181f"
+      },
+      "s4-execution": {
+        "version": 1,
+        "sha256": "825b7ddce054cf6b988f6fabb18f41542dc80b6dfbfeb823a43da50fac365910"
+      },
+      "d2-yciel-revision": {
+        "version": 1,
+        "sha256": "e6482c68a3ea5788855633a1edabdab16187d59d6335268218ca83c303d6f816"
+      },
+      "d2-yciel-reconciliation": {
+        "version": 1,
+        "sha256": "91907bfb62aaf6942eb2da099ed4107328cdcba83160238efc7a176f0f09d355"
+      }
+    },
+    "claim_results": {
+      "D2-01": "PASS",
+      "D2-02": "PASS",
+      "D2-03": "PASS",
+      "D2-04": "PASS",
+      "D2-05": "PASS",
+      "D2-06": "PASS",
+      "D2-07": "PASS",
+      "D2-08": "PASS",
+      "D2-09": "PASS",
+      "D2-10": "PASS",
+      "D2-11": "PASS"
+    },
+    "findings": [],
+    "historical_disposition": {
+      "id": "S3-01",
+      "status": "resolved",
+      "origin": {
+        "g3-d1-assessment": {
+          "version": 1,
+          "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+        }
+      },
+      "rechecked": [
+        "D2-05",
+        "D2-06",
+        "D2-07",
+        "D2-08"
+      ]
+    },
+    "yciel": {
+      "report": "FLAGSHIP-019-FINAL",
+      "manifest_sha256": "92f68a1e5e6027a6af624e0724cc42f76a3c88a300db207eabf40f52f6099e2d",
+      "advisory": "REVISION_RECOMMENDED",
+      "reason": "editorial-support/editorial.py, link_history L733–745. Báo cáo giữ REVISION_RECOMMENDED do còn S3-01 trong lịch sử. S4 hiện hành không có finding mới, mục thiếu hay lỗi trọng yếu. YCIEL không cập nhật quyết định của NarrativeLab."
+    }
+  }
+}
