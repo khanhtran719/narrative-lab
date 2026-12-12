@@ -84,21 +84,252 @@
       "provenance": "Direct tool result in the latest owner-requested access recheck turn.",
       "useful_documents": 0,
       "action": "Stop after this single browser recheck. The separate web route was not retested in this turn; no workaround or settings change attempted."
+    },
+    {
+      "id": "R07",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "official web.run",
+      "operation": "search",
+      "query": "\"thợ sửa xe máy\" \"khách quen\" uy tín học nghề mở tiệm thợ giỏi sửa xe máy báo Việt Nam",
+      "result": "TECHNICAL_ROUTE_FAILURE",
+      "useful_documents": 0,
+      "note": "Owner requested recheck in source thread, then continuation here. HTTP 404 route_not_found. Stop this route."
+    },
+    {
+      "id": "R08",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "site.honda.com.vn kỹ thuật viên xe máy đào tạo chẩn đoán dịch vụ khách hàng",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Search results visible. Access recovered in this session, cause unknown. Recruitment leads not used."
+    },
+    {
+      "id": "R09",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "\"thợ sửa xe máy\" \"khách quen\" uy tín học nghề mở tiệm thợ giỏi sửa xe máy báo Việt Nam",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Low-value leads including recruitment, social posts and course promotion. No quote or claim taken."
+    },
+    {
+      "id": "R10",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "xe máy nên sửa xe ở hãng hay tiệm ngoài thợ quen khách hàng site:vnexpress.net OR site:thanhnien.vn OR site:tuoitre.vn OR site:dantri.com.vn",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Q2, nearby service and disputed bill. Choose the motorcycle case."
+    },
+    {
+      "id": "R11",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://dantri.com.vn/o-to-xe-may/dat-niem-tin-nham-tho-sua-xe-may-nguoi-dung-phai-tra-hoc-phi-gap-doi-20251008141402263.htm",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Customer and separate shop owner, no market estimate.",
+      "source": "S01",
+      "origin": "O1-DanTri"
+    },
+    {
+      "id": "R12",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "\"sửa xe\" \"tiếng\" \"thợ\" chuyên trị xe máy bắt bệnh xe tay ga Hà Nội thợ giỏi khắp nơi site:dantri.com.vn OR site:vietnamnet.vn OR site:thanhnien.vn OR site:tuoitre.vn OR site:vnexpress.net",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Q1/Q2, specialist and team countercase."
+    },
+    {
+      "id": "R13",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://dantri.com.vn/o-to-xe-may/phu-thuy-vespa-co-tren-dat-co-do-2015110408185076.htm",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Different case, same publication conservatively grouped.",
+      "source": "S02",
+      "origin": "O1-DanTri"
+    },
+    {
+      "id": "R14",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://tuoitre.vn/nld/thoi-su-trong-nuoc/tiem-sua-xe-nhu-trai-linh-212916.htm",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "One reportage, including the hosted copy.",
+      "source": "S03",
+      "origin": "O2-NguyenThanh"
+    },
+    {
+      "id": "R15",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "auto repair shop economics parts cost labor gross profit overhead technician non billable hours comebacks auto repair shop management parts labor",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Q3, use definitions only. Ignore AI summary and templates."
+    },
+    {
+      "id": "R16",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://workshopsoftware.com/workshop-university/management/reading-pnl-no-jargon/",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Cost categories only. Exclude markup confusion and benchmark assumptions.",
+      "source": "S04",
+      "origin": "O3-WorkshopSoftware"
+    },
+    {
+      "id": "R17",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "first time managers identity transition individual contributor letting go expertise challenges research site:ccl.org OR site:pmc.ncbi.nlm.nih.gov OR site:frontiersin.org",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Q5, select CCL study summary with sample description."
+    },
+    {
+      "id": "R18",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://www.ccl.org/articles/leading-effectively-articles/first-time-managers-must-conquer-these-challenges/",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Practitioner-facing synthesis of participant data only.",
+      "source": "S05",
+      "origin": "O4-CCL"
+    },
+    {
+      "id": "R19",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "opening a second auto repair shop location owner manager first shop costs site:ratchetandwrench.com OR site:vehicleservicepros.com",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Q4, seek operators with actual multi-site experience."
+    },
+    {
+      "id": "R20",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://www.ratchetandwrench.com/running-a-shop/operations/article/55132553/5-things-to-consider-before-expanding-your-auto-repair-shop",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Security check cleared automatically in same tab. Read article on same navigation, no challenge interaction, reload or alternate copy.",
+      "source": "S06",
+      "origin": "O5-Scott"
+    },
+    {
+      "id": "R21",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://mechanics.app/blog/auto-repair-shop-kpis",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Separate revisit, bay time and billed hours only. Low reliability on figures and formulas.",
+      "source": "S07",
+      "origin": "O6-Mechanics"
+    },
+    {
+      "id": "R22",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search",
+      "query": "motorcycle technician apprenticeship standard diagnosis customer faults routine servicing handover site:skillsengland.education.gov.uk OR site:instituteforapprenticeships.org OR site:red-seal.ca",
+      "result": "DISCOVERY_ONLY",
+      "useful_documents": 0,
+      "note": "Q1, primary occupational reference to bound transfer beyond operator accounts."
+    },
+    {
+      "id": "R23",
+      "date_local": "2026-12-12",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "document",
+      "url": "https://skillsengland.education.gov.uk/apprenticeships/st0376-v1-1",
+      "result": "READ",
+      "useful_documents": 1,
+      "note": "Occupational range, communication, handover and progression. No transfer of legal rules.",
+      "source": "S08",
+      "origin": "O7-SkillsEngland"
     }
   ],
-  "attempts_used": 6,
-  "attempts_remaining": 18,
-  "useful_documents": 0,
-  "distinct_useful_origins": 0,
+  "attempts_used": 23,
+  "attempts_remaining": 1,
+  "useful_documents": 8,
+  "distinct_useful_origins": 7,
+  "history": [
+    {
+      "date_local": "2026-12-11",
+      "last_attempt": "R06",
+      "status": "BLOCKED_EXTERNAL_INPUT",
+      "scope": "Source access diagnostic checkpoint; not a foundation gate receipt.",
+      "foundation_state_revision_observed": 4,
+      "foundation_state_modified": false,
+      "g1_evaluation": "NOT_RUN; no supporting source evidence acquired",
+      "next_requirement": "An actual permission/policy change through the official owner/admin controls, or local source documents with provenance that can be read within current permissions.",
+      "limits": "Keep ceiling24, KEEP_CURRENT_SYSTEM, one Codex, StageA only; no S2 readiness, D1, review or YCIEL execution."
+    }
+  ],
+  "coverage_checkpoints": [
+    {
+      "after": 8,
+      "documents": 0,
+      "origins": 0,
+      "decision": "Access restored for discovery. G1 not ready. Prioritize Q2 and operator accounts, use internal occupational leads."
+    },
+    {
+      "after": 16,
+      "documents": 4,
+      "origins": 3,
+      "decision": "Q1/Q2 local cases, Q3 categories with unreliable ratios. Q4 multi-site and Q5 managerial identity outstanding, rework and diagnostic scope to check."
+    },
+    {
+      "after": 23,
+      "documents": 8,
+      "origins": 7,
+      "decision": "Stop early. Q1-Q5 supported at mechanism level only. No need to chase current quotes, laws or an eighth publisher."
+    }
+  ],
   "access_checkpoint": {
-    "date_local": "2026-12-11",
-    "last_attempt": "R06",
-    "status": "BLOCKED_EXTERNAL_INPUT",
-    "scope": "Source access diagnostic checkpoint; not a foundation gate receipt.",
-    "foundation_state_revision_observed": 4,
-    "foundation_state_modified": false,
-    "g1_evaluation": "NOT_RUN; no supporting source evidence acquired",
-    "next_requirement": "An actual permission/policy change through the official owner/admin controls, or local source documents with provenance that can be read within current permissions.",
-    "limits": "Keep ceiling24, KEEP_CURRENT_SYSTEM, one Codex, StageA only; no S2 readiness, D1, review or YCIEL execution."
+    "date_local": "2026-12-12",
+    "last_attempt": "R23",
+    "status": "ACCESS_RECOVERED_WITH_LIMITATIONS",
+    "scope": "Browser public pages only. Separate web.run route still HTTP404. No permission edits or inference on global settings. Not a gate receipt."
   }
 }

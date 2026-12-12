@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-019",
   "mode": "live",
-  "revision": 4,
+  "revision": 9,
   "profile": "standard",
-  "stage": "research",
+  "stage": "architecture",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -135,10 +135,207 @@
         }
       },
       "history": []
+    },
+    "retrieval-log": {
+      "path": "retrieval-log.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1bf018019abd65b3b99b0914076c56adf47971dd403f55e48f580e36c9ed56f5",
+      "status": "READY",
+      "dependencies": {
+        "research-plan": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "research-plan": {
+          "version": 1,
+          "sha256": "93594469d5448a655f7d6a33e1aa9f51608b023cb00a1908e18f7dfc873f009d"
+        }
+      },
+      "history": []
+    },
+    "research": {
+      "path": "research.md",
+      "kind": "research",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "retrieval-log": [
+          "all"
+        ],
+        "research-plan": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "retrieval-log": {
+          "version": 1,
+          "sha256": "1bf018019abd65b3b99b0914076c56adf47971dd403f55e48f580e36c9ed56f5"
+        },
+        "research-plan": {
+          "version": 1,
+          "sha256": "93594469d5448a655f7d6a33e1aa9f51608b023cb00a1908e18f7dfc873f009d"
+        }
+      },
+      "history": []
+    },
+    "g1-stage-a": {
+      "path": "evidence/g1-stage-a.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "0a1a4acd2f153d1e0e66c90e9566f51b1d7bff40355a8d38b5fc6beaa1aff248",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "retrieval-log": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "retrieval-log": {
+          "version": 1,
+          "sha256": "1bf018019abd65b3b99b0914076c56adf47971dd403f55e48f580e36c9ed56f5"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {},
-  "evidence": [],
+  "evidence": [
+    {
+      "gate": "G1",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "FLAGSHIP-019:2026-12-12:resume:G1",
+      "report": "g1-stage-a",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "retrieval-log": {
+          "version": 1,
+          "sha256": "1bf018019abd65b3b99b0914076c56adf47971dd403f55e48f580e36c9ed56f5"
+        }
+      },
+      "scope": "Tác giả tự kiểm S1 cho Stage A, tiệm độc lập đương đại ở Việt Nam, dự kiến 22 phút. Đọc S01–S08, đối chiếu phạm vi, phản chứng, sự khác nhau giữa mô hình và quan sát.",
+      "limitations": "Không xác nhận thực địa, tư vấn tài chính, kiểm tra luật hay nghiệm thu độc lập. Bảy nhóm, S07 chỉ hỗ trợ phân loại. Mở lại nếu cần 25–35 phút hoặc phát sinh claim trọng yếu.",
+      "result": "PASS",
+      "details": {
+        "source_origins": [
+          "O1-DanTri",
+          "O2-NguyenThanh",
+          "O3-WorkshopSoftware",
+          "O4-CCL",
+          "O5-Scott",
+          "O6-Mechanics",
+          "O7-SkillsEngland"
+        ],
+        "coverage": [
+          {
+            "domain": "Q1",
+            "question": "Q1 CENTRAL: How do diagnostic competence, learning and quality checks differ from repeatable routine work in motorcycle repair?",
+            "central": true,
+            "status": "COVERED",
+            "locator": "research.md · F01, F03",
+            "implication": "S08 và S02 phân biệt điều tra nguyên nhân, bảo dưỡng và kiểm trước giao.",
+            "gap": "Không xác định năng suất, thao tác hoặc chứng nhận của thợ."
+          },
+          {
+            "domain": "Q2",
+            "question": "Q2 CENTRAL: Why can trust attach to an individual or a workshop, and when do customers choose differently?",
+            "central": true,
+            "status": "COVERED",
+            "locator": "research.md · F02, F03",
+            "implication": "S01–S03 cho thấy lựa chọn vì gần, vì một cá nhân hoặc qua giới thiệu cho đội thợ.",
+            "gap": "Không có tỷ lệ chuyển khách hoặc bằng chứng khách nào cũng đi theo thợ."
+          },
+          {
+            "domain": "Q3",
+            "question": "Q3 CENTRAL: How do parts/labour, owner hours, staff, rework and fixed costs change capacity and contribution?",
+            "central": true,
+            "status": "COVERED",
+            "locator": "research.md · F04, F05",
+            "implication": "S01, S04, S05, S07 hỗ trợ tách tiền công, giá vốn, chi phí kỳ và giờ không thu tiền.",
+            "gap": "Không dùng tỷ lệ thương mại, giá thực hoặc kết luận sinh lời."
+          },
+          {
+            "domain": "Q4",
+            "question": "Q4 CENTRAL: What transfers or changes when adding a worker, partner or site; what credible alternatives exist?",
+            "central": true,
+            "status": "COVERED",
+            "locator": "research.md · F05, F06",
+            "implication": "S03, S06, S08 đặt câu hỏi ai có quyền và ai muốn đi, điểm mới lấy gì từ điểm cũ.",
+            "gap": "Hai xưởng ô tô Mỹ không đại diện thị trường Việt Nam. Điều khoản hợp tác giả định."
+          },
+          {
+            "domain": "Q5",
+            "question": "Q5 CENTRAL: What evidence supports considering craft identity, autonomy and managerial transition without diagnosing real mechanics?",
+            "central": true,
+            "status": "COVERED",
+            "locator": "research.md · F07",
+            "implication": "S02, S03, S05 và S06 hỗ trợ khảo sát giá trị của việc trực tiếp làm, kèm người và đổi vai.",
+            "gap": "Không suy nhân quả về hạnh phúc hay tâm lý thợ Việt."
+          },
+          {
+            "domain": "Q6",
+            "question": "Q6 SUPPORTING: What local access/technology/supplier context actually affects the chosen conflict?",
+            "central": false,
+            "status": "COVERED",
+            "locator": "research.md · F02, F03, F06",
+            "implication": "Chỉ địa điểm, lựa chọn thay thế và giới hạn cung ứng.",
+            "gap": "Cầu tại địa chỉ, cạnh tranh và mọi nhịp tăng đều giả định."
+          },
+          {
+            "domain": "Q7",
+            "question": "Q7 CONDITIONAL: Are specific legal/safety/technical claims necessary? If not, exclude procedures and compliance conclusions.",
+            "central": false,
+            "status": "NOT_APPLICABLE",
+            "locator": "research.md · Đánh giá G1",
+            "implication": "Không cần claim luật, thuế, an toàn hay hướng dẫn sửa.",
+            "gap": "Nếu thay đổi phải trở lại đánh giá nguồn chính thức đúng phạm vi."
+          }
+        ],
+        "legal": {
+          "applicable": false,
+          "reason": "Q7 đã loại toàn bộ kết luận về nghĩa vụ pháp luật, tiêu chuẩn kỹ thuật và bảo hành."
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "0a1a4acd2f153d1e0e66c90e9566f51b1d7bff40355a8d38b5fc6beaa1aff248"
+      }
+    }
+  ],
   "findings": [],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
@@ -148,8 +345,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "research",
-    "reason": "A0 reconciled; authorized StageA S1 within24attempt ceiling,0/1200delegated reservation. G1 pending; do not proceedS2 until substantively ready. STOP_AFTER_D1_FREEZE_BEFORE_S3 for laterD1, noD1 in current task."
+    "stage": "architecture",
+    "reason": "G1 PASS for scoped fiction at R23. Stage A author may design S2 only. No D1 in this commission stage. Later authorized task must STOP_AFTER_D1_FREEZE_BEFORE_S3."
   },
   "changes": [
     {
