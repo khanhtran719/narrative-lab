@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-019",
   "mode": "live",
-  "revision": 15,
+  "revision": 19,
   "profile": "standard",
-  "stage": "architecture",
+  "stage": "review",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -380,6 +380,74 @@
         }
       },
       "history": []
+    },
+    "draft": {
+      "path": "draft-d1.md",
+      "kind": "script",
+      "owner": "author",
+      "version": 1,
+      "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc",
+      "status": "FROZEN",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        }
+      },
+      "history": []
+    },
+    "stage-b-handover": {
+      "path": "stage-b-handover.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "dd3028fb34e3b7efb269d8fcc301a3aff4eafc16bce8a9df31de17b8dab36c6d",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "stage-a-handover": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "stage-a-handover": {
+          "version": 1,
+          "sha256": "357b8df6cfca0aa7983d297f804f7c0d5086d21b028627205583a0900af1a7dd"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {},
@@ -572,8 +640,8 @@
     "reserved_seconds": 0
   },
   "checkpoint": {
-    "stage": "architecture",
-    "reason": "READY_FOR_FIRST_DRAFT. Stage A stops at architecture. A new owner instruction is needed for D1. STOP_AFTER_D1_FREEZE_BEFORE_S3. No automatic review, YCIEL, D2 or G3–G5."
+    "stage": "review",
+    "reason": "STOP_AFTER_D1_FREEZE_BEFORE_S3. D1 v1 FROZEN. Dừng chờ chỉ đạo sau Stage B. Review chỉ là mốc chờ của foundation. Không tự dispatch S3, chạy YCIEL/S4, viết D2 hoặc cấp G3–G5."
   },
   "changes": [
     {
