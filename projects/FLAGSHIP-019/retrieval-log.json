@@ -1,0 +1,104 @@
+{
+  "limit": 24,
+  "unit": "one search query or requested document retrieval including failures",
+  "checkpoints": [
+    8,
+    16,
+    24
+  ],
+  "attempts": [
+    {
+      "id": "R01",
+      "route": "official web.run",
+      "operation": "search",
+      "query": "site.honda.com.vn kỹ thuật viên xe máy đào tạo chẩn đoán dịch vụ khách hàng",
+      "result": "TECHNICAL_ROUTE_FAILURE",
+      "observed_error": "HTTP404 route_not_found",
+      "useful_documents": 0,
+      "action": "Stop this unchanged route. Do not retry blind or treat as publisher denial."
+    },
+    {
+      "id": "R02",
+      "route": "Browser Use / iab",
+      "operation": "search navigation requested",
+      "origin": "https://www.google.com",
+      "result": "KERNEL_RESET_NOT_EXECUTED",
+      "observed_error": "Kernel reset after inactivity; code was not executed.",
+      "provenance": "Reconciled from the conversation handoff; exact prior search URL was not retained in that handoff.",
+      "network_execution": false,
+      "budget_counted": true,
+      "useful_documents": 0,
+      "action": "Count conservatively as one attempted acquisition; no source was read."
+    },
+    {
+      "id": "R03",
+      "route": "Browser Use / iab",
+      "operation": "search navigation retry after kernel reset",
+      "origin": "https://www.google.com",
+      "result": "SAVED_PERMISSION_OR_MANAGED_POLICY_DENIAL",
+      "observed_error": "Origin approval gate did not grant network egress authority; saved permission or managed policy denied access.",
+      "provenance": "Reconciled from the conversation handoff; no successful tab or source returned.",
+      "useful_documents": 0,
+      "action": "Stop blocked browser access; do not use alternate surfaces or indirect workarounds."
+    },
+    {
+      "id": "R04",
+      "date_local": "2026-12-11",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "official web.run",
+      "operation": "search retry explicitly requested by owner",
+      "query": "site.honda.com.vn kỹ thuật viên xe máy đào tạo chẩn đoán dịch vụ khách hàng",
+      "authorization": "Owner: Kiểm tra lại thử xem",
+      "result": "TECHNICAL_ROUTE_FAILURE",
+      "observed_error": "http 404 Not Found: route_not_found",
+      "provenance": "Direct tool result in the current access recheck turn.",
+      "useful_documents": 0,
+      "action": "Technical route remains unavailable; stop retries."
+    },
+    {
+      "id": "R05",
+      "date_local": "2026-12-11",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search navigation retry explicitly requested by owner",
+      "origin": "https://www.google.com",
+      "query": "site.honda.com.vn kỹ thuật viên xe máy đào tạo chẩn đoán dịch vụ khách hàng",
+      "authorization": "Owner: Kiểm tra lại thử xem; this does not itself change saved permissions.",
+      "result": "SAVED_PERMISSION_OR_MANAGED_POLICY_DENIAL",
+      "observed_error": "Browser Use rejected this action due to browser security policy. A saved user permission setting blocks this action. The origin approval gate did not grant access for https://www.google.com. A saved permission or managed policy denies access.",
+      "provenance": "Direct tool result in the current access recheck turn.",
+      "useful_documents": 0,
+      "action": "Stop. No alternate browser, proxy, indirect execution, permission change or YCIEL dispatch attempted."
+    },
+    {
+      "id": "R06",
+      "date_local": "2026-12-11",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "route": "Browser Use / iab",
+      "operation": "search navigation retry explicitly requested by owner",
+      "origin": "https://www.google.com",
+      "query": "site.honda.com.vn kỹ thuật viên xe máy đào tạo chẩn đoán dịch vụ khách hàng",
+      "authorization": "Owner: Thử lại xem; no assertion that saved permissions have changed.",
+      "result": "SAVED_PERMISSION_OR_MANAGED_POLICY_DENIAL",
+      "observed_error": "Browser Use rejected this action due to browser security policy. A saved user permission setting blocks this action. The origin approval gate did not grant access for https://www.google.com. A saved permission or managed policy denies access.",
+      "provenance": "Direct tool result in the latest owner-requested access recheck turn.",
+      "useful_documents": 0,
+      "action": "Stop after this single browser recheck. The separate web route was not retested in this turn; no workaround or settings change attempted."
+    }
+  ],
+  "attempts_used": 6,
+  "attempts_remaining": 18,
+  "useful_documents": 0,
+  "distinct_useful_origins": 0,
+  "access_checkpoint": {
+    "date_local": "2026-12-11",
+    "last_attempt": "R06",
+    "status": "BLOCKED_EXTERNAL_INPUT",
+    "scope": "Source access diagnostic checkpoint; not a foundation gate receipt.",
+    "foundation_state_revision_observed": 4,
+    "foundation_state_modified": false,
+    "g1_evaluation": "NOT_RUN; no supporting source evidence acquired",
+    "next_requirement": "An actual permission/policy change through the official owner/admin controls, or local source documents with provenance that can be read within current permissions.",
+    "limits": "Keep ceiling24, KEEP_CURRENT_SYSTEM, one Codex, StageA only; no S2 readiness, D1, review or YCIEL execution."
+  }
+}
