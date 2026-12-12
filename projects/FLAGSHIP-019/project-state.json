@@ -2,7 +2,7 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-019",
   "mode": "live",
-  "revision": 9,
+  "revision": 15,
   "profile": "standard",
   "stage": "architecture",
   "author_id": "author",
@@ -223,6 +223,163 @@
         }
       },
       "history": []
+    },
+    "ledger": {
+      "path": "economic-model.md",
+      "kind": "ledger",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        }
+      },
+      "history": []
+    },
+    "architecture": {
+      "path": "story-design.md",
+      "kind": "architecture",
+      "owner": "author",
+      "version": 1,
+      "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "commission-scope": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "commission-scope": {
+          "version": 1,
+          "sha256": "5b5b70ec10ab9f7c9a7a35b07d3ac7b4cc3b3de4735654a74a1ac3f26755af9b"
+        }
+      },
+      "history": []
+    },
+    "g2-stage-a": {
+      "path": "evidence/g2-stage-a.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "94a5744ade8fe6d10b0bb0c64bf3546b286b5c64fe7724e83f01f5944b1f3fac",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        }
+      },
+      "history": []
+    },
+    "stage-a-handover": {
+      "path": "stage-a-handover.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "357b8df6cfca0aa7983d297f804f7c0d5086d21b028627205583a0900af1a7dd",
+      "status": "READY",
+      "dependencies": {
+        "commission-scope": [
+          "all"
+        ],
+        "g1-stage-a": [
+          "all"
+        ],
+        "g2-stage-a": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "commission-scope": {
+          "version": 1,
+          "sha256": "5b5b70ec10ab9f7c9a7a35b07d3ac7b4cc3b3de4735654a74a1ac3f26755af9b"
+        },
+        "g1-stage-a": {
+          "version": 1,
+          "sha256": "0a1a4acd2f153d1e0e66c90e9566f51b1d7bff40355a8d38b5fc6beaa1aff248"
+        },
+        "g2-stage-a": {
+          "version": 1,
+          "sha256": "94a5744ade8fe6d10b0bb0c64bf3546b286b5c64fe7724e83f01f5944b1f3fac"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {},
@@ -334,6 +491,76 @@
         "version": 1,
         "sha256": "0a1a4acd2f153d1e0e66c90e9566f51b1d7bff40355a8d38b5fc6beaa1aff248"
       }
+    },
+    {
+      "gate": "G2",
+      "kind": "assessment",
+      "actor_id": "author",
+      "execution_id": "FLAGSHIP-019:2026-12-12:resume:G2",
+      "report": "g2-stage-a",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        }
+      },
+      "scope": "Tác giả tự đối chiếu N1–N6, M1–M5, F01–F07 với brief và đọc các đoạn D2 của 018 nêu trong story-design.md. GO_FOR_FIRST_DRAFT khi được giao viết.",
+      "limitations": "Chưa viết hay đo thời lượng D1. Không suy hiệu quả khán giả, lãi, tỷ lệ chuyển khách hay xác nhận từ người trong nghề. Không có S3, S4, YCIEL hay nghiệm thu.",
+      "result": "PASS",
+      "details": {
+        "promise": "Ai được quyền theo một chiếc xe đến lần khách trở lại? Cùng một tham vọng làm Duy vừa tự hào vừa cạnh tranh với Tín.",
+        "scope": "Hai khu dân cư giả định tại Hà Nội, tháng 3–6/2026. Sáu nhịp dự trù 4900 đơn vị cách trắng, 19,6–22,3 phút ở 220–250 đơn vị/phút.",
+        "genre": "Primary, hành trình kinh tế và nghề nghiệp bằng tiếng Việt, ngôi hai giới hạn theo Duy.",
+        "ambition": "Duy muốn cả người làm nghề ở tiệm khác cũng gọi mình trước tiên khi gặp ca khó.",
+        "vision": "Tiệm thứ hai gánh việc thường để anh có thêm giờ làm nghề chuyên sâu và Tín có chỗ tiến lên.",
+        "experience_gap": "Biết trao việc và đào tạo nhưng chưa từng phải nhường chính phần việc tạo nên danh tiếng của mình.",
+        "causality": "Vinh hỏi Duy ở N1. Lần đổi lịch N2 thuyết phục Tín và cho Vinh biết năng lực của anh. Điểm mới ăn vào giờ chuyên môn ở N3. N4 có một phương án ngang tiền nhưng Duy giữ quyền gặp lại khách. Tín đi, phương án đứng điểm mới hết người ở N5. N6 đảo vai người gọi.",
+        "industry": "F01–F07, M1–M5. Giờ thợ và chỗ làm, lời kể của hai người dùng xe, phạm vi đồng ý, công và giá vốn, chuyển khách giữa điểm. Không dùng thao tác sửa xe.",
+        "world": "Tín có đề nghị cạnh tranh ngang lương và được theo ca. Khách có thể từ chối. Chưa trả cọc, chưa mở điểm, chưa có thợ thay. Vinh cần người tại chỗ.",
+        "ending": "Duy chủ động gọi sang tiệm khác xin gặp Tín và để khách tự trao đổi. Không lấy lại người, khách hay tiền bằng lời kết.",
+        "verification": {
+          "method": "Tự kiểm bằng Python đọc hai bảng M2/M3, cộng giờ, tính lại tiền từ công + bán − giá mua theo nghìn đồng, đối chiếu chênh A và ngưỡng lấp chỗ. Cộng dự trù N1–N6, đọc chéo quyền biết và thời điểm.",
+          "hours_per_worker_each_of_8_rows": 160,
+          "before_owner_and_capital_thousand_vnd_per_four_weeks": {
+            "A": 21400,
+            "B1": 17800,
+            "B2": 22600,
+            "C": 21400,
+            "D": 11200
+          },
+          "old_site_refills": [
+            0,
+            23,
+            24,
+            25,
+            32
+          ],
+          "delta_vs_A_thousand_vnd": [
+            -3600,
+            -150,
+            0,
+            150,
+            1200
+          ],
+          "basis": "VERIFIED arithmetic only, inputs SIMULATION."
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "94a5744ade8fe6d10b0bb0c64bf3546b286b5c64fe7724e83f01f5944b1f3fac"
+      }
     }
   ],
   "findings": [],
@@ -346,7 +573,7 @@
   },
   "checkpoint": {
     "stage": "architecture",
-    "reason": "G1 PASS for scoped fiction at R23. Stage A author may design S2 only. No D1 in this commission stage. Later authorized task must STOP_AFTER_D1_FREEZE_BEFORE_S3."
+    "reason": "READY_FOR_FIRST_DRAFT. Stage A stops at architecture. A new owner instruction is needed for D1. STOP_AFTER_D1_FREEZE_BEFORE_S3. No automatic review, YCIEL, D2 or G3–G5."
   },
   "changes": [
     {
