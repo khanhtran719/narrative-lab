@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-019",
   "mode": "live",
-  "revision": 52,
+  "revision": 56,
   "profile": "standard",
-  "stage": "human_acceptance",
+  "stage": "accepted",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -1715,6 +1715,81 @@
         }
       },
       "history": []
+    },
+    "g5-owner-acceptance-01": {
+      "path": "evidence/g5-owner-acceptance-01.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f9b9a6793e63c2143edca955e27ff93bb02aa0010c3ff0101d43a90694f21153",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "g4-d2-assessment": [
+          "all"
+        ],
+        "stage-d-handover": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f"
+        },
+        "g4-d2-assessment": {
+          "version": 1,
+          "sha256": "c7d06f554130883df4a25b4b352ae8f326f7bbbd211f30e2e9a9f2f797c47778"
+        },
+        "stage-d-handover": {
+          "version": 1,
+          "sha256": "6dff2f0e75f9e28149b4d7a2b7c29ebace3a6faf70bc2a647696437c4681fb19"
+        }
+      },
+      "history": []
+    },
+    "acceptance-d2": {
+      "path": "acceptance-d2.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "ac1c6e2386ddb03bb024b097b7b6b486929cfb3c263a329462cc04923934a8af",
+      "status": "READY",
+      "dependencies": {
+        "final": [
+          "all"
+        ],
+        "g5-owner-acceptance-01": [
+          "all"
+        ],
+        "stage-d-handover": [
+          "all"
+        ],
+        "g4-d2-assessment": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "final": {
+          "version": 1,
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f"
+        },
+        "g5-owner-acceptance-01": {
+          "version": 1,
+          "sha256": "f9b9a6793e63c2143edca955e27ff93bb02aa0010c3ff0101d43a90694f21153"
+        },
+        "stage-d-handover": {
+          "version": 1,
+          "sha256": "6dff2f0e75f9e28149b4d7a2b7c29ebace3a6faf70bc2a647696437c4681fb19"
+        },
+        "g4-d2-assessment": {
+          "version": 1,
+          "sha256": "c7d06f554130883df4a25b4b352ae8f326f7bbbd211f30e2e9a9f2f797c47778"
+        }
+      },
+      "history": []
     }
   },
   "tasks": {
@@ -2602,6 +2677,47 @@
         "version": 1,
         "sha256": "c7d06f554130883df4a25b4b352ae8f326f7bbbd211f30e2e9a9f2f797c47778"
       }
+    },
+    {
+      "gate": "G5",
+      "kind": "human_acceptance",
+      "actor_id": "user",
+      "execution_id": "01a269b7-39e3-7d50-a77f-f28c8a9fb1bb",
+      "report": "g5-owner-acceptance-01",
+      "targets": {
+        "final": {
+          "version": 1,
+          "sha256": "feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f"
+        }
+      },
+      "scope": "Chủ dự án nghiệm thu FLAGSHIP-019, Cho tôi gặp thợ Tín, bản D2 (final v1 FROZEN) và yêu cầu commit cục bộ.",
+      "limitations": "Chỉ áp dụng cho đúng nội dung D2 đã bàn giao. Giữ nguyên giới hạn của G4. Quyết định này không đánh giá hiệu quả YCIEL và không cấp quyền xuất bản hay push.",
+      "result": "PASS",
+      "details": {
+        "decision": "accepted",
+        "date": "2026-12-12",
+        "external_reference": "Codex thread 01a2689d-8ef3-7e40-88a4-5a1d1243e56e / turn 01a269b5-6062-7e11-aaa7-8c0d835e27e7 / user message 01a269b7-39e3-7d50-a77f-f28c8a9fb1bb",
+        "owner_response": "Tôi duyệt D2. Chốt G5 và commit cục bộ.",
+        "project_id": "FLAGSHIP-019",
+        "script_title": "Cho tôi gặp thợ Tín",
+        "version_label": "D2",
+        "script_path": "draft-d2.md",
+        "handover_commit": "7800fb3d8a062bf6820912d18f5cab1cb4db6828",
+        "basis": {
+          "g4-d2-assessment": {
+            "version": 1,
+            "sha256": "c7d06f554130883df4a25b4b352ae8f326f7bbbd211f30e2e9a9f2f797c47778"
+          },
+          "stage-d-handover": {
+            "version": 1,
+            "sha256": "6dff2f0e75f9e28149b4d7a2b7c29ebace3a6faf70bc2a647696437c4681fb19"
+          }
+        }
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "f9b9a6793e63c2143edca955e27ff93bb02aa0010c3ff0101d43a90694f21153"
+      }
     }
   ],
   "findings": [
@@ -2743,8 +2859,8 @@
     "reserved_seconds": 600
   },
   "checkpoint": {
-    "stage": "human_acceptance",
-    "reason": "KEEP_CURRENT_SYSTEM. Stage D đã hoàn tất G4 trên D2 v1 FROZEN. S3-01 resolved. Chờ chủ dự án quyết định G5 cho đúng draft-d2.md SHA-256 feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f. Không tự duyệt hoặc chuyển chấp nhận từ bản khác."
+    "stage": "accepted",
+    "reason": "Ngày 12/12/2026, chủ dự án duyệt Cho tôi gặp thợ Tín, D2 (final v1 FROZEN, SHA-256 feee1f2ee7357dfe1b7861bf4bcbcfd35d8fef0ffdd66b05b50475ba65c8cc3f). G1–G5 PASS. Dừng tại bản đã nghiệm thu, chỉ commit cục bộ."
   },
   "changes": [
     {
