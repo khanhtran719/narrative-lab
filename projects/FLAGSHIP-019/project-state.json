@@ -2,9 +2,9 @@
   "schema_version": 2,
   "project_id": "FLAGSHIP-019",
   "mode": "live",
-  "revision": 19,
+  "revision": 38,
   "profile": "standard",
-  "stage": "review",
+  "stage": "revision",
   "author_id": "author",
   "designated_humans": [
     "user"
@@ -448,9 +448,881 @@
         }
       },
       "history": []
+    },
+    "d1-title": {
+      "path": "d1-title.txt",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        }
+      },
+      "history": []
+    },
+    "d1-intake": {
+      "path": "d1-yciel-intake.json",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ],
+        "d1-title": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "d1-title": {
+          "version": 1,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        }
+      },
+      "history": []
+    },
+    "s3-attempt-1": {
+      "path": "evidence/s3-attempt-1.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "4603439423e5f4d3c51f62e5dd2e854545ea508806ce91e3efecbe404686bab5",
+      "status": "READY",
+      "dependencies": {
+        "d1-intake": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        }
+      },
+      "history": []
+    },
+    "s3-raw": {
+      "path": "review/d1-s3-raw.json",
+      "kind": "evidence",
+      "owner": "n019-d1-independent-editorial-1",
+      "version": 1,
+      "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e",
+      "status": "READY",
+      "dependencies": {
+        "draft": [
+          "all"
+        ],
+        "brief": [
+          "all"
+        ],
+        "d1-title": [
+          "all"
+        ],
+        "d1-intake": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "d1-title": {
+          "version": 1,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        }
+      },
+      "history": []
+    },
+    "s3-attempt-2": {
+      "path": "evidence/s3-attempt-2.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a",
+      "status": "READY",
+      "dependencies": {
+        "s3-raw": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "s3-raw": {
+          "version": 1,
+          "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+        }
+      },
+      "history": []
+    },
+    "s3-normalized": {
+      "path": "review/d1-s3-normalized.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0",
+      "status": "READY",
+      "dependencies": {
+        "s3-raw": [
+          "all"
+        ],
+        "d1-intake": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "s3-raw": {
+          "version": 1,
+          "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+        },
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        }
+      },
+      "history": []
+    },
+    "s3-execution": {
+      "path": "evidence/d1-s3-execution.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477",
+      "status": "READY",
+      "dependencies": {
+        "s3-normalized": [
+          "all"
+        ],
+        "s3-attempt-2": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "s3-normalized": {
+          "version": 1,
+          "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0"
+        },
+        "s3-attempt-2": {
+          "version": 1,
+          "sha256": "1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a"
+        }
+      },
+      "history": []
+    },
+    "s3-acceptance": {
+      "path": "evidence/d1-s3-acceptance.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955",
+      "status": "READY",
+      "dependencies": {
+        "s3-raw": [
+          "all"
+        ],
+        "s3-execution": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "s3-raw": {
+          "version": 1,
+          "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+        },
+        "s3-execution": {
+          "version": 1,
+          "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477"
+        }
+      },
+      "history": []
+    },
+    "d1-yciel-reconciliation": {
+      "path": "evidence/d1-yciel-reconciliation.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "d1-title": [
+          "all"
+        ],
+        "d1-intake": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "s3-attempt-1": [
+          "all"
+        ],
+        "s3-attempt-2": [
+          "all"
+        ],
+        "s3-raw": [
+          "all"
+        ],
+        "s3-normalized": [
+          "all"
+        ],
+        "s3-execution": [
+          "all"
+        ],
+        "s3-acceptance": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "d1-title": {
+          "version": 1,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "s3-attempt-1": {
+          "version": 1,
+          "sha256": "4603439423e5f4d3c51f62e5dd2e854545ea508806ce91e3efecbe404686bab5"
+        },
+        "s3-attempt-2": {
+          "version": 1,
+          "sha256": "1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a"
+        },
+        "s3-raw": {
+          "version": 1,
+          "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+        },
+        "s3-normalized": {
+          "version": 1,
+          "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0"
+        },
+        "s3-execution": {
+          "version": 1,
+          "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477"
+        },
+        "s3-acceptance": {
+          "version": 1,
+          "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+        }
+      },
+      "history": []
+    },
+    "g3-d1-assessment": {
+      "path": "evidence/g3-d1-assessment.json",
+      "kind": "evidence",
+      "owner": "author",
+      "version": 1,
+      "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0",
+      "status": "READY",
+      "dependencies": {
+        "brief": [
+          "all"
+        ],
+        "architecture": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "d1-title": [
+          "all"
+        ],
+        "d1-intake": [
+          "all"
+        ],
+        "research": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "d1-yciel-reconciliation": [
+          "all"
+        ],
+        "s3-execution": [
+          "all"
+        ],
+        "s3-raw": [
+          "all"
+        ],
+        "s3-normalized": [
+          "all"
+        ],
+        "s3-acceptance": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "d1-title": {
+          "version": 1,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "d1-yciel-reconciliation": {
+          "version": 1,
+          "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162"
+        },
+        "s3-execution": {
+          "version": 1,
+          "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477"
+        },
+        "s3-raw": {
+          "version": 1,
+          "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+        },
+        "s3-normalized": {
+          "version": 1,
+          "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0"
+        },
+        "s3-acceptance": {
+          "version": 1,
+          "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+        }
+      },
+      "history": []
+    },
+    "stage-c-handover": {
+      "path": "stage-c-handover.md",
+      "kind": "other",
+      "owner": "author",
+      "version": 1,
+      "sha256": "b361d7fcf29a8a394787dca2b3c3ab389e9077f6c64dbbc54e316efb4872be50",
+      "status": "READY",
+      "dependencies": {
+        "stage-b-handover": [
+          "all"
+        ],
+        "draft": [
+          "all"
+        ],
+        "ledger": [
+          "all"
+        ],
+        "g3-d1-assessment": [
+          "all"
+        ],
+        "d1-yciel-reconciliation": [
+          "all"
+        ]
+      },
+      "dependency_inputs": {
+        "stage-b-handover": {
+          "version": 1,
+          "sha256": "dd3028fb34e3b7efb269d8fcc301a3aff4eafc16bce8a9df31de17b8dab36c6d"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "g3-d1-assessment": {
+          "version": 1,
+          "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+        },
+        "d1-yciel-reconciliation": {
+          "version": 1,
+          "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162"
+        }
+      },
+      "history": []
     }
   },
-  "tasks": {},
+  "tasks": {
+    "n019-d1-editorial-1": {
+      "id": "n019-d1-editorial-1",
+      "project_id": "FLAGSHIP-019",
+      "purpose": "One independent S3 of full D1 with P1 supplement; stop before D2",
+      "role": "A2",
+      "actor": "n019-d1-independent-editorial-1",
+      "inputs": {
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "d1-title": {
+          "version": 1,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        }
+      },
+      "context": [
+        {
+          "path": "draft-d1.md",
+          "section": "FULL",
+          "reason": "script P1",
+          "required": true,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        {
+          "path": "brief-v2.json",
+          "section": "FULL",
+          "reason": "brief P1",
+          "required": true,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        {
+          "path": "d1-title.txt",
+          "section": "FULL",
+          "reason": "title P1",
+          "required": true,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        {
+          "path": "d1-yciel-intake.json",
+          "section": "content_promise",
+          "reason": "content_promise P1",
+          "required": true,
+          "sha256": "d75e6ad242d3c941aa2365ab00fecf549b09ddabc0def597a4f67f174a7099b5"
+        },
+        {
+          "path": "economic-model.md",
+          "section": "FULL",
+          "reason": "ledger P1",
+          "required": true,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        },
+        {
+          "path": "research.md",
+          "section": "FULL",
+          "reason": "research P1",
+          "required": true,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        {
+          "path": "studio/core-identity.md",
+          "section": "FULL",
+          "reason": "S3 P1 instructions",
+          "required": true,
+          "sha256": "d2d43562616d320af4002e888cf714dd4c8c12892e3e81ab689adb86d21834dc"
+        },
+        {
+          "path": "contracts/standards/editorial-standard-v1.0.md",
+          "section": "FULL",
+          "reason": "S3 P1 instructions",
+          "required": true,
+          "sha256": "28c30efbc9a01643eb83efe8f4f6ca9b1143ba63232237f5839ddd9f59b6b0c6"
+        },
+        {
+          "path": "contracts/skills/narrative-editorial-review/SKILL.md",
+          "section": "FULL",
+          "reason": "S3 P1 instructions",
+          "required": true,
+          "sha256": "f118d9bb5022e587cf1ffb1a07343971cef92b2131baee2540f46c74bfba0b21"
+        },
+        {
+          "path": "REVIEW-S3.md",
+          "section": "FULL",
+          "reason": "S3 P1 instructions",
+          "required": true,
+          "sha256": "199ad162d5a02262b156cfaa958380b1e6e4bed64bb704f753acfaafedea2d11"
+        },
+        {
+          "path": "SUPPLEMENT.md",
+          "section": "FULL",
+          "reason": "S3 P1 instructions",
+          "required": true,
+          "sha256": "0c76ba4521ddaf13613881df4ee0a62ee499014fce44d2ecee7f5daa25518b55"
+        }
+      ],
+      "permissions": "read-only",
+      "writes": [
+        "s3-raw"
+      ],
+      "outputs": [
+        "s3-raw"
+      ],
+      "acceptance_criteria": [
+        "Full script & own brief, version, ranges, actual execution, evidence, findings with counterevidence and recommendations, coverage, limitations"
+      ],
+      "limit_seconds": 300,
+      "stop_conditions": [
+        "300s",
+        "incomplete packet or review"
+      ],
+      "failure_behavior": "Retain incomplete execution with real gaps and no invented receipt",
+      "escalation": "Hold G3 for missing independent review",
+      "status": "COMPLETE",
+      "attempts": [
+        {
+          "attempt": 1,
+          "reserved_seconds": 300,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+            },
+            "research-plan": {
+              "version": 1,
+              "sha256": "93594469d5448a655f7d6a33e1aa9f51608b023cb00a1908e18f7dfc873f009d"
+            },
+            "commission-scope": {
+              "version": 1,
+              "sha256": "5b5b70ec10ab9f7c9a7a35b07d3ac7b4cc3b3de4735654a74a1ac3f26755af9b"
+            },
+            "retrieval-log": {
+              "version": 1,
+              "sha256": "1bf018019abd65b3b99b0914076c56adf47971dd403f55e48f580e36c9ed56f5"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+            },
+            "g1-stage-a": {
+              "version": 1,
+              "sha256": "0a1a4acd2f153d1e0e66c90e9566f51b1d7bff40355a8d38b5fc6beaa1aff248"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+            },
+            "g2-stage-a": {
+              "version": 1,
+              "sha256": "94a5744ade8fe6d10b0bb0c64bf3546b286b5c64fe7724e83f01f5944b1f3fac"
+            },
+            "stage-a-handover": {
+              "version": 1,
+              "sha256": "357b8df6cfca0aa7983d297f804f7c0d5086d21b028627205583a0900af1a7dd"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+            },
+            "stage-b-handover": {
+              "version": 1,
+              "sha256": "dd3028fb34e3b7efb269d8fcc301a3aff4eafc16bce8a9df31de17b8dab36c6d"
+            },
+            "d1-title": {
+              "version": 1,
+              "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+            },
+            "d1-intake": {
+              "version": 1,
+              "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+            }
+          },
+          "output": {
+            "status": "FAILED",
+            "scope": "S3 P1 attempt 1. CLI returned exit 1 before any review.",
+            "evidence": [
+              "s3-attempt-1"
+            ],
+            "gaps": [
+              "No critic output. upstream_request_rejected"
+            ],
+            "unresolved": [
+              "G3 pending"
+            ],
+            "next_action": "One authorized retry on P1 with configured subagent model.",
+            "evidence_inputs": {
+              "s3-attempt-1": {
+                "version": 1,
+                "sha256": "4603439423e5f4d3c51f62e5dd2e854545ea508806ce91e3efecbe404686bab5"
+              }
+            },
+            "actual_outputs": {}
+          }
+        },
+        {
+          "attempt": 2,
+          "reserved_seconds": 300,
+          "artifacts_at_start": {
+            "brief": {
+              "version": 2,
+              "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+            },
+            "research-plan": {
+              "version": 1,
+              "sha256": "93594469d5448a655f7d6a33e1aa9f51608b023cb00a1908e18f7dfc873f009d"
+            },
+            "commission-scope": {
+              "version": 1,
+              "sha256": "5b5b70ec10ab9f7c9a7a35b07d3ac7b4cc3b3de4735654a74a1ac3f26755af9b"
+            },
+            "retrieval-log": {
+              "version": 1,
+              "sha256": "1bf018019abd65b3b99b0914076c56adf47971dd403f55e48f580e36c9ed56f5"
+            },
+            "research": {
+              "version": 1,
+              "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+            },
+            "g1-stage-a": {
+              "version": 1,
+              "sha256": "0a1a4acd2f153d1e0e66c90e9566f51b1d7bff40355a8d38b5fc6beaa1aff248"
+            },
+            "ledger": {
+              "version": 1,
+              "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+            },
+            "architecture": {
+              "version": 1,
+              "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+            },
+            "g2-stage-a": {
+              "version": 1,
+              "sha256": "94a5744ade8fe6d10b0bb0c64bf3546b286b5c64fe7724e83f01f5944b1f3fac"
+            },
+            "stage-a-handover": {
+              "version": 1,
+              "sha256": "357b8df6cfca0aa7983d297f804f7c0d5086d21b028627205583a0900af1a7dd"
+            },
+            "draft": {
+              "version": 1,
+              "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+            },
+            "stage-b-handover": {
+              "version": 1,
+              "sha256": "dd3028fb34e3b7efb269d8fcc301a3aff4eafc16bce8a9df31de17b8dab36c6d"
+            },
+            "d1-title": {
+              "version": 1,
+              "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+            },
+            "d1-intake": {
+              "version": 1,
+              "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+            },
+            "s3-attempt-1": {
+              "version": 1,
+              "sha256": "4603439423e5f4d3c51f62e5dd2e854545ea508806ce91e3efecbe404686bab5"
+            }
+          },
+          "output": {
+            "status": "COMPLETE",
+            "scope": "Full independent S3 of P1/D1. Text only. No thumbnail.",
+            "evidence": [
+              "s3-attempt-2",
+              "s3-execution",
+              "s3-normalized",
+              "s3-acceptance"
+            ],
+            "gaps": [],
+            "unresolved": [],
+            "acceptance": {
+              "evidence": {
+                "s3-acceptance": {
+                  "version": 1,
+                  "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+                }
+              }
+            },
+            "next_action": "YCIEL collect and draft report, then NarrativeLab disposition. Stop before D2.",
+            "evidence_inputs": {
+              "s3-attempt-2": {
+                "version": 1,
+                "sha256": "1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a"
+              },
+              "s3-execution": {
+                "version": 1,
+                "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477"
+              },
+              "s3-normalized": {
+                "version": 1,
+                "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0"
+              },
+              "s3-acceptance": {
+                "version": 1,
+                "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+              }
+            },
+            "actual_outputs": {
+              "s3-raw": {
+                "version": 1,
+                "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+              }
+            }
+          }
+        }
+      ],
+      "output": {
+        "status": "COMPLETE",
+        "scope": "Full independent S3 of P1/D1. Text only. No thumbnail.",
+        "evidence": [
+          "s3-attempt-2",
+          "s3-execution",
+          "s3-normalized",
+          "s3-acceptance"
+        ],
+        "gaps": [],
+        "unresolved": [],
+        "acceptance": {
+          "evidence": {
+            "s3-acceptance": {
+              "version": 1,
+              "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+            }
+          }
+        },
+        "next_action": "YCIEL collect and draft report, then NarrativeLab disposition. Stop before D2.",
+        "evidence_inputs": {
+          "s3-attempt-2": {
+            "version": 1,
+            "sha256": "1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a"
+          },
+          "s3-execution": {
+            "version": 1,
+            "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477"
+          },
+          "s3-normalized": {
+            "version": 1,
+            "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0"
+          },
+          "s3-acceptance": {
+            "version": 1,
+            "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+          }
+        },
+        "actual_outputs": {
+          "s3-raw": {
+            "version": 1,
+            "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+          }
+        }
+      }
+    }
+  },
   "evidence": [
     {
       "gate": "G1",
@@ -629,19 +1501,179 @@
         "version": 1,
         "sha256": "94a5744ade8fe6d10b0bb0c64bf3546b286b5c64fe7724e83f01f5944b1f3fac"
       }
+    },
+    {
+      "gate": "G3",
+      "kind": "independent_review",
+      "actor_id": "n019-d1-independent-editorial-1",
+      "execution_id": "n019-s3-run-2",
+      "report": "g3-d1-assessment",
+      "targets": {
+        "brief": {
+          "version": 2,
+          "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+        },
+        "architecture": {
+          "version": 1,
+          "sha256": "6115eb02fd58a7ff595a7a7f82434201ac9e29ebfeb47cd0a346ae58b9d7a90c"
+        },
+        "draft": {
+          "version": 1,
+          "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+        },
+        "d1-title": {
+          "version": 1,
+          "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+        },
+        "d1-intake": {
+          "version": 1,
+          "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+        },
+        "research": {
+          "version": 1,
+          "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+        },
+        "ledger": {
+          "version": 1,
+          "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+        }
+      },
+      "scope": "D1 v1 L1–441, brief v2 L1–64 và bốn đầu vào bổ sung của P1. Reviewer S3 độc lập đọc văn bản trong ngữ cảnh riêng. Coordinator đối soát và ghi quyết định G3. Architecture là phụ thuộc của draft và nguồn lời hứa do coordinator liên kết, ngoài phạm vi đọc của reviewer.",
+      "limitations": "Một lượt phản biện AI hoàn chỉnh. Phạm vi đọc dựa trên hồ sơ giao việc, khai báo và nội dung phản biện. Chưa có chứng thực riêng về model phục vụ. Không đối chiếu toàn danh mục, thumbnail, audio, thời lượng thực, phản hồi khán giả hoặc S4. Chỉ áp dụng D1.",
+      "result": "PASS",
+      "details": {
+        "full_read": true,
+        "read_scope": {
+          "script": [
+            1,
+            441
+          ],
+          "brief": [
+            1,
+            64
+          ],
+          "content_promise": [
+            1,
+            5
+          ],
+          "title": [
+            1,
+            1
+          ],
+          "research": [
+            1,
+            42
+          ],
+          "ledger": [
+            1,
+            54
+          ]
+        },
+        "execution_receipt": {
+          "s3-execution": {
+            "version": 1,
+            "sha256": "7f15cf2c6859787b435eb3a68a24a88c6babdcb47032fbe1d38bb3d03efcc477"
+          }
+        },
+        "supporting_evidence": {
+          "s3-attempt-2": {
+            "version": 1,
+            "sha256": "1e59d2441820827a89f2d421bb74ed0ddd9bbafb2151fcfdbc8a0deab737647a"
+          },
+          "s3-raw": {
+            "version": 1,
+            "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+          },
+          "s3-normalized": {
+            "version": 1,
+            "sha256": "3d7e8d29b90469806e215933dc17238ed6e62c46de665adb127b9653bfd23cd0"
+          },
+          "s3-acceptance": {
+            "version": 1,
+            "sha256": "c9ec5fb90cd0119ff092bae038bd4a4e9c4d7b89b43940eecd7824a7e82fb955"
+          },
+          "d1-yciel-reconciliation": {
+            "version": 1,
+            "sha256": "eccb5dade163360e6039230f796121be1d63ad01c9adde4f58d1301867493162"
+          }
+        },
+        "brief_assessment": "Bản truyện đáp ứng brief bằng một lựa chọn nghề cụ thể: Duy muốn tăng quyền chọn việc và uy tín chuyên môn, nhưng phương án mở rộng lại dành cho Tín phần việc mà chính Duy muốn thoát khỏi. Experience gap hiện ra trong khoảng cách giữa giao quyền vận hành và giao quyền theo một ca từ đầu đến cuối. Tín có phương án riêng, Duy gây ra hệ quả bằng lựa chọn của mình, và kết chỉ cho thấy một bước thay đổi hành vi có căn cứ. Kinh tế tham gia vào quyết định thay vì trở thành bài giảng tách rời. Không ghi nhận vấn đề Major hoặc Critical trong phạm vi biên tập văn bản này; có một đề nghị Minor về mật độ số. Mốc 22 phút vẫn là giả định của brief, chưa được xác nhận bằng lượt đọc thực.",
+        "strengths": [
+          "L31–37, L299–303 · Tham vọng được dựng qua quan hệ nghề nghiệp và sự hãnh diện rất riêng của Duy. Cảnh mở vừa vui vừa đặt đúng thứ anh sợ mất: được người khác tìm đến vì chính mình. Đến đoạn giữ quyền nhận và trả khách, hạn chế của anh hiện ra bằng hành động, không cần lời kết tội.",
+          "L259–265, L233, L321–323 · Tín có mục tiêu, quyền thương lượng và quyền rời đi. Cậu muốn sở hữu tính liên tục của công việc, không chỉ được tăng lương hoặc mang danh phụ trách. Giữ chi tiết Vinh cũng chưa giao ngay khách quen: nơi đến là một cơ hội có giới hạn, không phải phần thưởng lý tưởng được dựng để trừng phạt Duy.",
+          "L203, L267–269 · Kịch bản giữ được phương án thay thế thực sự: hai người đổi vai trong cùng tiệm mà không mặc định phải hy sinh tiền. Nhờ vậy, việc Duy từ chối bắt nguồn từ giá trị anh gắn với nghề và quan hệ khách, không bị phép tính ép sẵn. Khả năng mở rộng có lợi vẫn được để ngỏ.",
+          "L103–107, L357–359 · Chi tiết nghề có chức năng kể chuyện: người kể triệu chứng, người sử dụng xe và người nghe lại có thể đang nói về những việc khác nhau. Cảnh chị Hạnh không biến một câu hỏi hay thành phép giải bệnh; cảnh bác Tuấn phát triển tiếp sự khác biệt giữa mô phỏng của người và biểu hiện của xe. Đây là nét cần giữ khi rút gọn.",
+          "L371–377, L379–383 · Hệ quả sau khi Tín đi có cả phần kinh doanh lẫn phần tình cảm. Một khách phải tìm hàng khác cho thấy giới hạn công suất; chuyện hàm răng giả không còn người để kể cho thấy mất mát quan hệ. Không cần thêm biến cố nặng hoặc lời tự thú để làm đoạn này có trọng lượng.",
+          "L427–437, L439–441 · Kết trả lời lời hứa bằng một thay đổi nhỏ nhưng chính xác: Duy đã chuẩn bị kể hộ rồi trao điện thoại để khách nói trực tiếp. Câu cuối mở thêm một dữ kiện ngoài bản tóm tắt của anh, khiến việc nhường quyền hỏi có ý nghĩa ngay trong cảnh. Cần giữ độ mở của cả ca xe lẫn sự thay đổi của Duy."
+        ],
+        "findings": [
+          {
+            "id": "S3-01",
+            "severity": "Minor",
+            "confirmed": true,
+            "material_hold": false,
+            "category": "pacing",
+            "summary": "Cụm tính phương án hai tiệm dồn nhiều tầng số vào một đoạn ngắn, tạo rủi ro mất mạch ở lần chuyển từ thiếu tiền sang chỗ nhận xe.",
+            "impact": "Điểm quyết định cần nổi là sáu khách mới mỗi tuần tại tiệm cũ trong điều kiện bên Tín đã kín. Mật độ trung gian có thể khiến điều kiện ấy cạnh tranh với việc nhớ số, làm chậm bước chuyển sang câu hỏi Tín có được làm nghề mình muốn hay không.",
+            "proposed_change": "Polish cục bộ 177–203 theo hai nhịp rõ: chốt mức thiếu và số lượt phải bù trước, rồi mới xét lịch có chỗ nhưng khách có đến đều không. Có thể gộp phần diễn giải trung gian hoặc chuyển một số sang lời nói đời thường; giữ mốc 40 khách chuyển chỗ, 24 lượt phải bù và sáu lượt mỗi tuần cùng điều kiện điểm mới đã kín. Không cần thêm bảng hoặc giải thích kế toán.",
+            "verification": "Đọc lại riêng đoạn sửa để kiểm rằng mỗi nhịp có một câu hỏi chính, sáu lượt luôn được hiểu là khách bổ sung tại tiệm cũ, và đoạn vẫn phân biệt chỗ trống với nhu cầu thực. Đối chiếu lại các số bị sửa với ledger trước khi bàn giao; bước đối chiếu đó chưa được thực hiện trong review S3 này.",
+            "limitation": "Câu 193 đã neo rõ hai địa điểm, câu 197 chuyển tốt sang đơn vị tuần và câu 201 có hành động kiểm sổ. Vì vậy đây là đề nghị giảm tải nhẹ, không phải thiếu causal bridge hoặc lý do buộc bỏ cảnh kinh tế.",
+            "origin_review": "FLAGSHIP-019-S3",
+            "origin_sha256": "32fe036e2f4f829aa0748fece676b34102c557529608aef26c6773da6672f364",
+            "affected": [
+              "draft"
+            ],
+            "locator": "draft-d1.md v1 L177–203 · Riêng tiền phải chi thêm cho hai nơi đã mười hai triệu.",
+            "source_affected": [
+              "script"
+            ]
+          }
+        ],
+        "reviewer_recommendation": "Hoàn tất review độc lập S3 cho D1 được giao. Chuyển S3-01 cho tác giả cân nhắc trong một lượt polish cục bộ; giữ các cảnh và giới hạn đã nêu ở strengths. Không có sửa đổi nào được thực hiện, không cấp approval hoặc chuyển gate. Review này chỉ ràng buộc với phiên bản script mang hash đã cung cấp.",
+        "disposition": "ACCEPT · S3-01, Minor. NarrativeLab nhận hướng tách nhịp tính số lượt phải bù và nhịp dò sổ xem có đủ khách. D1 L193, 197, 201 đã có mốc chuyển nên chỉ cần sửa cục bộ. Giữ acknowledged cho đến khi có bản sửa và kiểm lại trên đúng phiên bản.",
+        "decision_by": "author/coordinator"
+      },
+      "report_input": {
+        "version": 1,
+        "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+      }
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "id": "S3-01",
+      "severity": "Minor",
+      "confirmed": true,
+      "material_hold": false,
+      "affected": [
+        "draft"
+      ],
+      "locator": "draft-d1.md v1 L177–203 · Riêng tiền phải chi thêm cho hai nơi đã mười hai triệu.",
+      "summary": "Cụm tính phương án hai tiệm dồn nhiều tầng số vào một đoạn ngắn, tạo rủi ro mất mạch ở lần chuyển từ thiếu tiền sang chỗ nhận xe.",
+      "origins": [
+        {
+          "g3-d1-assessment": {
+            "version": 1,
+            "sha256": "599c6bc9335f4dee074d6f6d3675c12603d632cffa6bfa706e928a686329d0a0"
+          }
+        }
+      ],
+      "disposition": "acknowledged",
+      "decision": "ACCEPT · S3-01, Minor. NarrativeLab nhận hướng tách nhịp tính số lượt phải bù và nhịp dò sổ xem có đủ khách. D1 L193, 197, 201 đã có mốc chuyển nên chỉ cần sửa cục bộ. Giữ acknowledged cho đến khi có bản sửa và kiểm lại trên đúng phiên bản.",
+      "required_recheck": "D2 mới nếu được giao. Đọc lại đoạn đã sửa trong mạch L167–209 của D1, đối chiếu M2–M3 và điều kiện đổi buổi ở L267–273. Kiểm sáu lượt bổ sung mỗi tuần tại tiệm cũ khác tám chỗ trống và khác nhu cầu có thật.",
+      "history": []
+    }
+  ],
   "assumptions": [
     "Defaults có thể đổi; chưa research hoặc viết script"
   ],
   "budget": {
     "limit_seconds": 1200,
-    "reserved_seconds": 0
+    "reserved_seconds": 600
   },
   "checkpoint": {
-    "stage": "review",
-    "reason": "STOP_AFTER_D1_FREEZE_BEFORE_S3. D1 v1 FROZEN. Dừng chờ chỉ đạo sau Stage B. Review chỉ là mốc chờ của foundation. Không tự dispatch S3, chạy YCIEL/S4, viết D2 hoặc cấp G3–G5."
+    "stage": "revision",
+    "reason": "STOP_AFTER_STAGE_C_BEFORE_D2. Hoàn tất C1–C5, G3 PASS trên D1 v1 FROZEN. S3-01 Minor đã nhận sửa, còn mở. Chờ chỉ đạo của chủ dự án trước khi tác giả gốc viết D2. Không tự chạy P2, S4 hoặc chuyển G4/G5."
   },
   "changes": [
     {

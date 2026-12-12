@@ -1,0 +1,24 @@
+{
+  "task_id": "n019-d1-editorial-1",
+  "attempt": 1,
+  "actor": "n019-d1-independent-editorial-1",
+  "exit_code": 1,
+  "start_unix_seconds": 1797060033.7687418,
+  "elapsed_seconds": 12.716,
+  "packet_sha256": "4dbc43c0c966b6cb73daa34855d57fd712ba7f99fb91222871da3f324e01026d",
+  "input_sha256": "9bb1041049906fdfa4d7f84b093d1bac4175be51e88b1323e8ec02f729c07d8b",
+  "reviewer_runtime": "codex exec --ephemeral --sandbox read-only --json, no model/effort override",
+  "events": [
+    {
+      "type": "thread.started",
+      "thread_id": "01a2691f-fe30-7663-b58d-79ca950f92e6"
+    }
+  ],
+  "item_types": [
+    "error",
+    "error"
+  ],
+  "error": "upstream_request_rejected",
+  "result": "FAILED before review output",
+  "requested_defaults": "gpt-6.3-astra ultra per CLI config. Metadata fallback warning; serving model unverified."
+}

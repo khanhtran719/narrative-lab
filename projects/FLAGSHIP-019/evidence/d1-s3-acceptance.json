@@ -1,0 +1,39 @@
+{
+  "task_id": "n019-d1-editorial-1",
+  "attempt": 2,
+  "inputs": {
+    "draft": {
+      "version": 1,
+      "sha256": "54dd7b02f993daf57180ac3a6ace356052e8cd36c9fc32df4409573ae63eddbc"
+    },
+    "brief": {
+      "version": 2,
+      "sha256": "fc334ece11b283f8d94c4abf24d8a48c644b45fab7d4647033a369f4096c0494"
+    },
+    "d1-title": {
+      "version": 1,
+      "sha256": "f33480cddf432f2fb2e59abf443b95301b1db6bc8989430e5cc1d84e3a523bae"
+    },
+    "d1-intake": {
+      "version": 1,
+      "sha256": "e3ff672c7c9fae5ffc9a833138d8112f4089550e4756aa6ca0cc0032d6a9408f"
+    },
+    "ledger": {
+      "version": 1,
+      "sha256": "c84d1b1d125f735fa0a9d11ba6174c8e18366aebcfcc92b299f3b207f61392a6"
+    },
+    "research": {
+      "version": 1,
+      "sha256": "7b41c04d551f315edf77a9e8de8d0ff76e460d1a27e252e6920f098d6157c860"
+    }
+  },
+  "outputs": {
+    "s3-raw": {
+      "version": 1,
+      "sha256": "3b46e432be014fb5057bc9b1361853020a98f5f4cec856b59d633901ff25139e"
+    }
+  },
+  "mode": "PRODUCED",
+  "checked_by": "author/coordinator",
+  "method": "Read full returned critique and inspected execution metadata. Verified all six read ranges including lines 1–441 of script, 1–64 of brief, 38 exact locators and bindings, six strengths, one Minor and its counterevidence, eight assessed coverage dimensions, absent thumbnail. Acceptance of review delivery only."
+}
